@@ -15,14 +15,14 @@
 
 ## 2. Site code: legal notice and privacy policy
 
-- [ ] 2.1 Change `app/app.config.ts` `host` to `{ name, address, phone }` with empty strings; `app/pages/legal.vue` shows the host section only when all three are set, phone as a `tel:` link; verify with `npm run generate` that the section is absent with empty values and present in the four languages with test values
-- [ ] 2.2 Add the server-logs sentence (anonymised IP, no cookies or identifiers, deleted after 7 days) to the website section of `content/pages/{fr,en,es,pt-br}/privacy.md`; verify `npm run check:content` passes and the sentence renders on the four privacy pages
+- [x] 2.1 Change `app/app.config.ts` `host` to `{ name, address, phone }` with empty strings; `app/pages/legal.vue` shows the host section only when all three are set, phone as a `tel:` link; verify with `npm run generate` that the section is absent with empty values and present in the four languages with test values
+- [x] 2.2 Add the server-logs sentence (anonymised IP, no cookies or identifiers, deleted after 7 days) to the website section of `content/pages/{fr,en,es,pt-br}/privacy.md`; verify `npm run check:content` passes and the sentence renders on the four privacy pages
 
 ## 3. Build scripts
 
-- [ ] 3.1 Write `scripts/check-host.mjs` (exits non-zero naming each empty host field) and an npm script `check:host`; verify it fails with an empty phone and passes with all three set
-- [ ] 3.2 Write `scripts/build-csp.mjs`: hash every inline executable script (classic and import map; skip `application/json` and `application/ld+json`) of `.output/public/**/*.html` and write `.output/apache-csp.conf` with the policy of design D5; verify the hashes of a generated page match its inline scripts and the file is one line matching the pattern `activate` accepts
-- [ ] 3.3 Add an npm script `build:release` chaining `generate`, `check:budget` and `build-csp`; verify it runs from a clean checkout
+- [x] 3.1 Write `scripts/check-host.mjs` (exits non-zero naming each empty host field) and an npm script `check:host`; verify it fails with an empty phone and passes with all three set
+- [x] 3.2 Write `scripts/build-csp.mjs`: hash every inline executable script (classic and import map; skip `application/json` and `application/ld+json`) of `.output/public/**/*.html` and write `.output/apache-csp.conf` with the policy of design D5; verify the hashes of a generated page match its inline scripts and the file is one line matching the pattern `activate` accepts
+- [x] 3.3 Add an npm script `build:release` chaining `generate`, `check:budget` and `build-csp`; verify it runs from a clean checkout
 
 ## 4. Server files in the repo (`deploy/`), tested in a Debian 11 container with Apache
 

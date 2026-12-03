@@ -32,6 +32,8 @@ Los recordatorios diarios se programan en el teléfono. Los permisos solicitados
 
 Este sitio no instala ninguna cookie, no usa herramientas de medición de audiencia y no carga nada de otros sitios: las fuentes, imágenes y scripts los sirve caissio.app. Solo se recuerda en tu navegador, sin salir de tu dispositivo, si ocultaste la sugerencia de idioma. Los enlaces a Google Play llevan a la ficha de la aplicación, sujeta a la política de Google.
 
+El servidor que aloja el sitio registra cada visita (página solicitada, fecha, navegador) con una dirección IP anonimizada, sin cookies ni identificadores, y borra estos registros a los 7 días. Solo sirven para detectar errores y abusos.
+
 ## Menores
 
 Caïssio no está dirigido a menores de 13 años y no recopila a sabiendas ningún dato sobre ellos.

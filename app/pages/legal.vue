@@ -2,6 +2,8 @@
 const { t } = useI18n()
 const localePath = useLocalePath()
 const { publisher, host } = useAppConfig()
+const hasHost = [host.name, host.address, host.phone].every(value => value.trim() !== '')
+const phoneHref = `tel:${host.phone.replace(/[^\d+]/g, '')}`
 
 usePageSeo({ title: t('meta.legalTitle'), description: t('meta.legalDescription') })
 </script>
@@ -19,9 +21,9 @@ usePageSeo({ title: t('meta.legalTitle'), description: t('meta.legalDescription'
       <h2>{{ t('legal.contactTitle') }}</h2>
       <p>{{ t('legal.contactText') }} <a :href="`mailto:${publisher.email}`">{{ publisher.email }}</a></p>
 
-      <template v-if="host">
+      <template v-if="hasHost">
         <h2>{{ t('legal.hostTitle') }}</h2>
-        <p>{{ host.name }}, {{ host.address }}</p>
+        <p>{{ host.name }}, {{ host.address }} · {{ t('legal.hostPhone') }} <a :href="phoneHref">{{ host.phone }}</a></p>
       </template>
 
       <h2>{{ t('legal.licenseTitle') }}</h2>
