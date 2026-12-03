@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "homeTitle": "Caïssio: Chess Opening Trainer with Spaced Repetition",
+    "homeDescription": "Learn your chess opening repertoire with FSRS spaced repetition: whole variations, offline Stockfish, PGN and lichess import. Free on Android.",
+    "privacyTitle": "Privacy policy",
+    "privacyDescription": "Caïssio asks for no account, sends no data to its publisher and has no ads or trackers. Here is what stays on your phone and what never leaves it.",
+    "legalTitle": "Legal notice",
+    "legalDescription": "Legal notice of Caïssio and caissio.app: publisher, contact, the GNU GPL v3 license, source code on request and the piece set credits.",
+    "blogTitle": "Blog: learning chess openings",
+    "blogDescription": "Articles on spaced repetition, memorising chess openings and building a repertoire you remember, by the author of Caïssio.",
+    "notFoundTitle": "Page not found"
+  },
+  "nav": {
+    "features": "Features",
+    "pricing": "Free and Pro",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "home": "Home",
+    "skip": "Skip to content",
+    "language": "Language",
+    "mainLabel": "Main navigation"
+  },
+  "cta": {
+    "badgeAlt": "Get it on Google Play",
+    "download": "Download",
+    "downloadLong": "Download Caïssio",
+    "stickyText": "Caïssio, free on Android"
+  },
+  "hero": {
+    "eyebrow": "Chess opening trainer",
+    "title": "Learn your chess openings and never forget them",
+    "subtitle": "Caïssio has you replay the whole variations of your repertoire right before you would forget them, with FSRS spaced repetition.",
+    "perks": "Free · No account · No ads · Offline",
+    "phoneAlt": "Caïssio's Training screen: 11 variations to learn, 53 to review, hard variations and hard moves",
+    "floatMemory": "Memory",
+    "floatMemoryValue": "90%",
+    "floatStreak": "day streak",
+    "floatStreakValue": "11"
+  },
+  "trust": {
+    "label": "Caïssio at a glance",
+    "items": [
+      {
+        "value": "FSRS-6",
+        "label": "the most accurate spaced repetition algorithm to date"
+      },
+      {
+        "value": "12",
+        "label": "ready-made repertoires"
+      },
+      {
+        "value": "Stockfish",
+        "label": "built in, even offline"
+      },
+      {
+        "value": "4",
+        "label": "languages: English, French, Spanish, Portuguese"
+      },
+      {
+        "value": "0",
+        "label": "accounts, ads or trackers"
+      }
+    ]
+  },
+  "features": {
+    "title": "Everything you need to remember your repertoire",
+    "subtitle": "From the first variation you import to the game where you play your prep without a second thought.",
+    "proTag": "Pro",
+    "items": {
+      "training": {
+        "kicker": "Daily training",
+        "title": "Your openings, reviewed right on time",
+        "text": "Every day, FSRS works out the moves you are about to forget, and Caïssio groups them into as few variations as possible. You replay whole lines, as in a game, not isolated positions.",
+        "bullets": [
+          "A daily session computed by FSRS-6",
+          "Whole variations, from the key move",
+          "Visual, sound and haptic feedback"
+        ],
+        "alt": "Training screen: variations to learn and to review, recent and hard variations"
+      },
+      "learning": {
+        "kicker": "Learning",
+        "title": "Learn each variation move by move",
+        "text": "A new variation is shown to you first, then you replay it from memory. The alternative moves you noted are accepted with a soft fail.",
+        "bullets": [
+          "A demo, then an unaided replay",
+          "Notes, arrows and glyphs on the board",
+          "A key move marks where training starts"
+        ],
+        "alt": "Learning screen: a board with an arrow showing the move to play"
+      },
+      "repertoire": {
+        "kicker": "Your repertoire",
+        "title": "White and black, sorted into chapters",
+        "text": "Build your repertoire your way or bring it in: paste a PGN, open a file or a lichess study, then update it from the source study.",
+        "bullets": [
+          "PGN and lichess study import, export",
+          "Chapters, variations, notes and arrows",
+          "Memory rate for each repertoire"
+        ],
+        "alt": "Repertoires screen: three repertoires with their chapters, variations and moves to review"
+      },
+      "starters": {
+        "kicker": "To get started",
+        "title": "Twelve ready-made repertoires",
+        "text": "No repertoire yet? Start in two minutes with a classic opening, named in your language.",
+        "bullets": [
+          "White: Italian Game, Ruy Lopez, London System, Queen's Gambit, English Opening, 1.e4 against the rest",
+          "Black: Caro-Kann, Sicilian Najdorf, French Defense, 1…e5, Queen's Gambit Declined, Slav Defense"
+        ]
+      },
+      "explorer": {
+        "kicker": "Explore",
+        "title": "Your whole repertoire as one tree",
+        "text": "Browse all your openings in a single tree, transpositions merged, with the lichess explorer, the masters database and your own games.",
+        "bullets": [
+          "One global tree, transpositions merged",
+          "Built-in offline Stockfish: gauge and best lines",
+          "Repertoire audit by Stockfish and lichess statistics",
+          "Play on against Stockfish from any position"
+        ],
+        "alt": "Repertoire tree screen of a Caro-Kann with its chapters and variations"
+      },
+      "games": {
+        "kicker": "Your games",
+        "title": "Your games analysed, your mistakes found",
+        "text": "Sync your lichess and chess.com games: Caïssio finds where you left your preparation. Analyse them blind first, then with the engine.",
+        "bullets": [
+          "lichess and chess.com sync",
+          "Blind analysis, then with Stockfish",
+          "Moves forgotten in games, to train again",
+          "Mistakes summarised by theme, and training on those positions"
+        ],
+        "alt": "Game review screen: evaluation, accuracy and mistakes by game phase"
+      },
+      "stats": {
+        "kicker": "Statistics",
+        "title": "Your memory, measured not guessed",
+        "text": "Follow your real retention, not an estimate: Caïssio measures what you remember and fits FSRS to your memory.",
+        "bullets": [
+          "Real retention and upcoming reviews",
+          "Stats of your games against your repertoire",
+          "Preparation: the lines played at your level"
+        ],
+        "alt": "Statistics screen: memory at 90%, a retention curve and the split of moves"
+      },
+      "themes": {
+        "kicker": "Cozy",
+        "title": "16 cozy themes, light or dark",
+        "text": "Soft palettes for the app, many boards and piece sets, a daily reminder and a home-screen widget.",
+        "bullets": [
+          "4 free themes, 12 more with Pro",
+          "Every board and piece set",
+          "Daily reminder and widget"
+        ],
+        "alt": "Three Caïssio screens in different light and dark themes"
+      },
+      "private": {
+        "kicker": "Offline and private",
+        "title": "Your data stays on your phone",
+        "text": "No account, no ads, no trackers. Training works offline; lichess and chess.com are only contacted when you use them.",
+        "bullets": [
+          "Works fully offline",
+          "Backup and restore to a file you own",
+          "No data sent to the publisher"
+        ]
+      }
+    },
+    "illustration": {
+      "offline": "Offline",
+      "noTracker": "No trackers",
+      "onDevice": "On your phone",
+      "noAds": "No ads"
+    }
+  },
+  "pricing": {
+    "title": "Daily training stays free",
+    "subtitle": "Caïssio Pro lifts the daily limits and unlocks the advanced stats and modes.",
+    "feature": "Feature",
+    "free": "Free",
+    "pro": "Pro",
+    "included": "Included",
+    "notIncluded": "Not included",
+    "rows": {
+      "daily": {
+        "label": "Daily review and learning",
+        "free": "100 moves learnt and 100 reviewed a day",
+        "pro": "Unlimited"
+      },
+      "recent": {
+        "label": "Recent variations"
+      },
+      "repertoires": {
+        "label": "Repertoires, PGN and lichess import, export"
+      },
+      "starters": {
+        "label": "12 ready-made repertoires"
+      },
+      "explorer": {
+        "label": "Explorer and offline Stockfish"
+      },
+      "games": {
+        "label": "Game sync and analysis"
+      },
+      "learningStats": {
+        "label": "Learning stats"
+      },
+      "boards": {
+        "label": "Every board and piece set"
+      },
+      "themes": {
+        "label": "App themes",
+        "free": "4",
+        "pro": "16"
+      },
+      "hard": {
+        "label": "Hard variations and moves"
+      },
+      "forgotten": {
+        "label": "Moves forgotten in games"
+      },
+      "preparation": {
+        "label": "Preparation for the lines played at your level"
+      },
+      "gameStats": {
+        "label": "Game stats"
+      },
+      "summary": {
+        "label": "Analyses' summary and training on your mistakes"
+      },
+      "audit": {
+        "label": "Repertoire audit by Stockfish"
+      },
+      "sparring": {
+        "label": "Play against Stockfish"
+      }
+    },
+    "plansTitle": "Three ways to go Pro",
+    "yearly": "Yearly",
+    "monthly": "Monthly",
+    "lifetime": "Lifetime",
+    "perYear": "a year",
+    "perMonth": "a month",
+    "once": "once",
+    "monthlyEquivalent": "that is {price} a month",
+    "trial": "7 days free",
+    "saving": "−{percent}%",
+    "recommended": "Recommended",
+    "planCta": "Try it on Google Play",
+    "note": "Prices in euros including VAT; they may differ in your country. Payment and cancellation go through Google Play."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "Is Caïssio free?",
+        "a": "Yes. Building a repertoire, learning it and reviewing it every day is free, up to 100 moves learnt and 100 moves reviewed a day, with no ads. Caïssio Pro lifts those limits and adds advanced modes and stats."
+      },
+      {
+        "q": "How much is Caïssio Pro?",
+        "a": "€3.99 a month, €19.99 a year with a 7-day free trial, or €49.99 once for life. Prices may differ in your country; everything goes through Google Play."
+      },
+      {
+        "q": "Is my data private?",
+        "a": "Yes. Caïssio asks for no account and sends nothing to its publisher. Your repertoires, games and stats stay on your phone; a backup is a file you keep wherever you like."
+      },
+      {
+        "q": "Does it work offline?",
+        "a": "Yes. Training, the tree of your openings and Stockfish all work offline. Only the lichess explorer, study import and game sync need the internet."
+      },
+      {
+        "q": "Is there an iOS or web version?",
+        "a": "Not yet: Caïssio is available on Android, through Google Play."
+      },
+      {
+        "q": "How are lichess and chess.com used?",
+        "a": "Only if you choose to: an optional lichess sign-in to import your studies, sync your games and use the explorer; a chess.com username to fetch your public games. Caïssio is not affiliated with lichess.org or Chess.com."
+      },
+      {
+        "q": "Can I import my existing repertoire?",
+        "a": "Yes: paste a PGN, open a file or import a lichess study, which you can later update from its source. PGN export is available too."
+      },
+      {
+        "q": "Which languages does Caïssio speak?",
+        "a": "English, French, Spanish and Brazilian Portuguese: your phone's language, or the one you pick in the settings."
+      }
+    ]
+  },
+  "final": {
+    "title": "Your next game starts with your preparation",
+    "text": "Install Caïssio, pick a ready-made repertoire or import your own: your first session takes two minutes."
+  },
+  "footer": {
+    "tagline": "Your chess openings, learnt for good.",
+    "notAffiliated": "Caïssio is not affiliated with lichess.org or Chess.com.",
+    "privacy": "Privacy",
+    "legal": "Legal notice",
+    "blog": "Blog",
+    "googlePlayTrademark": "Google Play and the Google Play logo are trademarks of Google LLC."
+  },
+  "banner": {
+    "text": "This site is available in English.",
+    "go": "Read in English",
+    "dismiss": "Close"
+  },
+  "legal": {
+    "title": "Legal notice",
+    "publisherTitle": "Publisher",
+    "publisherText": "The caissio.app website and the Caïssio app are published by {name}, as an individual.",
+    "directorTitle": "Publication director",
+    "contactTitle": "Contact",
+    "contactText": "By e-mail:",
+    "hostTitle": "Host",
+    "licenseTitle": "App license",
+    "licenseText": "Caïssio is distributed under the GNU GPL version 3, which allows its redistribution under its terms, with no warranty.",
+    "licenseLink": "Read the license",
+    "sourceTitle": "Source code",
+    "sourceText": "Source code on request at {email}, for at least three years after each version.",
+    "piecesTitle": "Piece sets",
+    "piecesText": "The \"Caïssio\" piece set is the work of {name}, all rights reserved, usable only as part of Caïssio. The other piece sets and boards are credited in the app, under Settings, About.",
+    "trademarksTitle": "Trademarks",
+    "privacyLink": "Privacy policy"
+  },
+  "blog": {
+    "title": "Blog",
+    "intro": "Learning chess openings, remembering them and playing them in your games.",
+    "readingTime": "{minutes} min read",
+    "published": "Published on {date}",
+    "updated": "Updated on {date}",
+    "empty": "The first articles in English are coming soon.",
+    "emptyLink": "Read the articles in French",
+    "more": "Read next",
+    "back": "All articles",
+    "ctaTitle": "Put it into practice with Caïssio",
+    "ctaText": "Learn your repertoire with FSRS and replay whole variations, free on Android.",
+    "breadcrumb": "Breadcrumb"
+  },
+  "notFound": {
+    "title": "This page does not exist",
+    "text": "The link may be old, or the address mistyped.",
+    "home": "Back to the home page"
+  },
+  "page": {
+    "updated": "Last updated: {date}"
+  }
+}

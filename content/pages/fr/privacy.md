@@ -1,0 +1,45 @@
+---
+title: "Politique de confidentialité de Caïssio"
+updated: 2026-12-03
+---
+
+Caïssio est une application Android d'entraînement aux ouvertures d'échecs, éditée par Tristan Bonnal. En bref : **Caïssio ne vous demande aucun compte, n'envoie aucune donnée à son éditeur, ne contient ni publicité ni outil de suivi ou de mesure d'audience.**
+
+## Données stockées sur votre téléphone
+
+Vos répertoires, variantes, notes, parties, analyses, statistiques d'entraînement et réglages sont enregistrés uniquement sur votre téléphone. L'éditeur n'y a pas accès. Ils sont effacés quand vous désinstallez l'application ou videz ses données.
+
+La sauvegarde est un fichier que vous créez vous-même et que vous placez où vous voulez (fichiers, cloud, partage). Elle ne contient pas votre jeton lichess.
+
+## Services tiers que vous choisissez d'utiliser
+
+Certaines fonctions interrogent des services d'échecs tiers, uniquement quand vous les utilisez :
+
+- **lichess.org** : connexion facultative à votre compte (OAuth), import d'études, synchronisation de vos parties, explorateur d'ouvertures, évaluation dans le cloud. Caïssio transmet à lichess les positions consultées, votre nom d'utilisateur et le jeton d'accès que lichess lui a délivré. Le jeton est chiffré sur le téléphone et révoqué quand vous vous déconnectez.
+- **chess.com** : synchronisation de vos parties publiques à partir du nom d'utilisateur que vous saisissez.
+
+Ces services appliquent leurs propres politiques : [lichess.org/privacy](https://lichess.org/privacy), [chess.com/legal/privacy](https://www.chess.com/legal/privacy). Caïssio n'est affilié ni à lichess.org ni à Chess.com.
+
+## Achats
+
+Les abonnements et achats de Caïssio Pro sont traités par Google Play. Caïssio reçoit seulement l'état de votre achat (actif ou non), jamais vos informations de paiement. Voir la [politique de confidentialité de Google](https://policies.google.com/privacy).
+
+## Notifications et permissions
+
+Les rappels quotidiens sont programmés sur le téléphone. Les permissions demandées servent uniquement au fonctionnement de l'application : notifications, vibration, reprise des rappels après redémarrage et synchronisation des parties en arrière-plan.
+
+## Le site caissio.app
+
+Ce site ne dépose aucun cookie, ne contient aucun outil de mesure d'audience et ne charge aucune ressource d'un autre site : polices, images et scripts sont servis par caissio.app. Seul le choix de masquer la suggestion de langue est mémorisé dans votre navigateur, sans quitter votre appareil. Les liens vers Google Play mènent à la fiche de l'application, soumise à la politique de Google.
+
+## Enfants
+
+Caïssio ne s'adresse pas aux enfants de moins de 13 ans et ne collecte sciemment aucune donnée les concernant.
+
+## Vos droits
+
+Vos données étant sur votre téléphone, vous pouvez les consulter, les exporter et les supprimer depuis l'application. Pour toute question sur cette politique : bonnal.tristan91@gmail.com. Vous pouvez aussi saisir la CNIL ([cnil.fr](https://www.cnil.fr)).
+
+## Modifications
+
+Toute modification de cette politique sera publiée sur cette page, avec sa date de mise à jour.

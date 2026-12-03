@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "homeTitle": "Caïssio : vos ouvertures d'échecs, sans les oublier",
+    "homeDescription": "Apprenez votre répertoire d'ouvertures d'échecs avec la répétition espacée FSRS : variantes entières, Stockfish hors ligne, import PGN. Gratuit sur Android.",
+    "privacyTitle": "Politique de confidentialité",
+    "privacyDescription": "Caïssio ne demande aucun compte, n'envoie aucune donnée à son éditeur et ne contient ni publicité ni traceur. Détails de ce qui reste sur votre téléphone.",
+    "legalTitle": "Mentions légales",
+    "legalDescription": "Mentions légales de Caïssio et de caissio.app : éditeur, contact, licence GNU GPL v3, code source sur demande et crédits des jeux de pièces.",
+    "blogTitle": "Blog : apprendre ses ouvertures d'échecs",
+    "blogDescription": "Articles sur la répétition espacée, la mémorisation des ouvertures d'échecs et la préparation d'un répertoire, par l'auteur de Caïssio.",
+    "notFoundTitle": "Page introuvable"
+  },
+  "nav": {
+    "features": "Fonctionnalités",
+    "pricing": "Gratuit et Pro",
+    "faq": "Questions",
+    "blog": "Blog",
+    "home": "Accueil",
+    "skip": "Aller au contenu",
+    "language": "Langue",
+    "mainLabel": "Navigation principale"
+  },
+  "cta": {
+    "badgeAlt": "Disponible sur Google Play",
+    "download": "Télécharger",
+    "downloadLong": "Télécharger Caïssio",
+    "stickyText": "Caïssio, gratuit sur Android"
+  },
+  "hero": {
+    "eyebrow": "Entraîneur d'ouvertures d'échecs",
+    "title": "Apprenez vos ouvertures d'échecs et ne les oubliez plus",
+    "subtitle": "Caïssio fait rejouer à votre mémoire les variantes entières de votre répertoire, au moment où vous alliez les oublier, grâce à la répétition espacée FSRS.",
+    "perks": "Gratuit · Sans compte · Sans publicité · Hors ligne",
+    "phoneAlt": "Écran Entraînement de Caïssio : 11 variantes à apprendre, 53 à réviser, variantes et coups difficiles",
+    "floatMemory": "Mémoire",
+    "floatMemoryValue": "90 %",
+    "floatStreak": "jours de suite",
+    "floatStreakValue": "11"
+  },
+  "trust": {
+    "label": "Caïssio en bref",
+    "items": [
+      {
+        "value": "FSRS-6",
+        "label": "l'algorithme de répétition espacée le plus précis à ce jour"
+      },
+      {
+        "value": "12",
+        "label": "répertoires prêts à l'emploi"
+      },
+      {
+        "value": "Stockfish",
+        "label": "intégré, même hors ligne"
+      },
+      {
+        "value": "4",
+        "label": "langues : français, anglais, espagnol, portugais"
+      },
+      {
+        "value": "0",
+        "label": "compte, publicité ou traceur"
+      }
+    ]
+  },
+  "features": {
+    "title": "Tout pour retenir votre répertoire",
+    "subtitle": "De la première variante importée à la partie où vous jouez votre préparation sans hésiter.",
+    "proTag": "Pro",
+    "items": {
+      "training": {
+        "kicker": "Entraînement du jour",
+        "title": "Vos ouvertures, révisées au bon moment",
+        "text": "Chaque jour, FSRS calcule les coups que vous êtes sur le point d'oublier et Caïssio les regroupe en un minimum de variantes. Vous rejouez des lignes entières, comme en partie, pas des positions isolées.",
+        "bullets": [
+          "Séance quotidienne calculée par FSRS-6",
+          "Variantes entières, depuis le coup clé",
+          "Retours visuels, sonores et haptiques"
+        ],
+        "alt": "Écran Entraînement : variantes à apprendre et à réviser, variantes récentes et difficiles"
+      },
+      "learning": {
+        "kicker": "Apprentissage",
+        "title": "Chaque variante apprise coup par coup",
+        "text": "Une nouvelle variante vous est d'abord montrée, puis vous la rejouez de mémoire. Les coups alternatifs que vous avez notés sont acceptés avec une pénalité légère.",
+        "bullets": [
+          "Démonstration, puis rejeu sans aide",
+          "Notes, flèches et symboles sur l'échiquier",
+          "Un coup clé marque où commence l'entraînement"
+        ],
+        "alt": "Écran d'apprentissage : un échiquier avec une flèche indiquant le coup à jouer"
+      },
+      "repertoire": {
+        "kicker": "Votre répertoire",
+        "title": "Blancs et noirs, rangés par chapitres",
+        "text": "Construisez votre répertoire à votre façon ou importez-le : collez un PGN, ouvrez un fichier ou une étude lichess, puis mettez-le à jour depuis l'étude d'origine.",
+        "bullets": [
+          "Import PGN et études lichess, export",
+          "Chapitres, variantes, notes et flèches",
+          "Taux de mémorisation par répertoire"
+        ],
+        "alt": "Écran Répertoires : trois répertoires avec leurs chapitres, variantes et coups à réviser"
+      },
+      "starters": {
+        "kicker": "Pour démarrer",
+        "title": "Douze répertoires prêts à l'emploi",
+        "text": "Pas encore de répertoire ? Commencez en deux minutes avec une ouverture classique, nommée dans votre langue.",
+        "bullets": [
+          "Blancs : Italienne, Espagnole, Système de Londres, Gambit Dame, Anglaise, 1.e4 contre le reste",
+          "Noirs : Caro-Kann, Sicilienne Najdorf, Française, 1…e5, Gambit Dame refusé, Slave"
+        ]
+      },
+      "explorer": {
+        "kicker": "Explorer",
+        "title": "Tout votre répertoire en un arbre",
+        "text": "Parcourez toutes vos ouvertures dans un seul arbre, transpositions comprises, avec l'explorateur lichess, la base des maîtres et vos propres parties.",
+        "bullets": [
+          "Arbre global, transpositions fusionnées",
+          "Stockfish intégré et hors ligne : jauge et meilleures lignes",
+          "Audit du répertoire par Stockfish et les statistiques lichess",
+          "Partie contre Stockfish depuis n'importe quelle position"
+        ],
+        "alt": "Écran arbre du répertoire Caro-Kann avec ses chapitres et ses variantes"
+      },
+      "games": {
+        "kicker": "Vos parties",
+        "title": "Vos parties analysées, vos erreurs repérées",
+        "text": "Synchronisez vos parties lichess et chess.com : Caïssio repère où vous sortez de votre préparation. Analysez-les d'abord à l'aveugle, puis avec le moteur.",
+        "bullets": [
+          "Synchronisation lichess et chess.com",
+          "Analyse à l'aveugle, puis avec Stockfish",
+          "Coups oubliés en partie, à réentraîner",
+          "Bilan des erreurs par thème et entraînement sur les positions"
+        ],
+        "alt": "Écran Bilan de la partie : évaluation, précision et erreurs par phase de jeu"
+      },
+      "stats": {
+        "kicker": "Statistiques",
+        "title": "Une mémoire mesurée, pas devinée",
+        "text": "Suivez votre rétention réelle, et non une estimation : Caïssio mesure ce que vous retenez et ajuste FSRS à votre mémoire.",
+        "bullets": [
+          "Rétention réelle et révisions à venir",
+          "Statistiques de vos parties contre votre répertoire",
+          "Préparation : les lignes jouées à votre niveau"
+        ],
+        "alt": "Écran Statistiques : mémoire à 90 %, courbe de rétention et répartition des coups"
+      },
+      "themes": {
+        "kicker": "Cosy",
+        "title": "16 thèmes cosy, clairs ou sombres",
+        "text": "Des palettes douces pour l'application, de nombreux échiquiers et jeux de pièces, un rappel quotidien et un widget d'écran d'accueil.",
+        "bullets": [
+          "4 thèmes gratuits, 12 de plus avec Pro",
+          "Tous les échiquiers et jeux de pièces",
+          "Rappel quotidien et widget"
+        ],
+        "alt": "Trois écrans de Caïssio dans des thèmes clairs et sombres différents"
+      },
+      "private": {
+        "kicker": "Hors ligne et privé",
+        "title": "Vos données restent sur votre téléphone",
+        "text": "Aucun compte, aucune publicité, aucun traceur. L'entraînement fonctionne sans connexion ; lichess et chess.com ne sont contactés que si vous les utilisez.",
+        "bullets": [
+          "Fonctionne entièrement hors ligne",
+          "Sauvegarde et restauration dans un fichier à vous",
+          "Aucune donnée envoyée à l'éditeur"
+        ]
+      }
+    },
+    "illustration": {
+      "offline": "Hors ligne",
+      "noTracker": "Aucun traceur",
+      "onDevice": "Sur votre téléphone",
+      "noAds": "Sans publicité"
+    }
+  },
+  "pricing": {
+    "title": "L'entraînement quotidien reste gratuit",
+    "subtitle": "Caïssio Pro lève les limites quotidiennes et ouvre les statistiques et modes avancés.",
+    "feature": "Fonctionnalité",
+    "free": "Gratuit",
+    "pro": "Pro",
+    "included": "Inclus",
+    "notIncluded": "Non inclus",
+    "rows": {
+      "daily": {
+        "label": "Révision et apprentissage quotidiens",
+        "free": "100 coups appris et 100 révisés par jour",
+        "pro": "Illimités"
+      },
+      "recent": {
+        "label": "Variantes récentes"
+      },
+      "repertoires": {
+        "label": "Répertoires, import PGN et lichess, export"
+      },
+      "starters": {
+        "label": "12 répertoires prêts à l'emploi"
+      },
+      "explorer": {
+        "label": "Explorateur et Stockfish hors ligne"
+      },
+      "games": {
+        "label": "Synchronisation et analyse des parties"
+      },
+      "learningStats": {
+        "label": "Statistiques d'apprentissage"
+      },
+      "boards": {
+        "label": "Tous les échiquiers et jeux de pièces"
+      },
+      "themes": {
+        "label": "Thèmes de l'application",
+        "free": "4",
+        "pro": "16"
+      },
+      "hard": {
+        "label": "Variantes et coups difficiles"
+      },
+      "forgotten": {
+        "label": "Coups oubliés en partie"
+      },
+      "preparation": {
+        "label": "Préparation aux lignes jouées à votre niveau"
+      },
+      "gameStats": {
+        "label": "Statistiques de parties"
+      },
+      "summary": {
+        "label": "Bilan des analyses et entraînement sur vos erreurs"
+      },
+      "audit": {
+        "label": "Audit du répertoire par Stockfish"
+      },
+      "sparring": {
+        "label": "Partie contre Stockfish"
+      }
+    },
+    "plansTitle": "Trois façons de passer Pro",
+    "yearly": "Annuel",
+    "monthly": "Mensuel",
+    "lifetime": "À vie",
+    "perYear": "par an",
+    "perMonth": "par mois",
+    "once": "en une fois",
+    "monthlyEquivalent": "soit {price} par mois",
+    "trial": "7 jours gratuits",
+    "saving": "−{percent} %",
+    "recommended": "Recommandé",
+    "planCta": "Essayer sur Google Play",
+    "note": "Prix en euros TTC, susceptibles de varier selon le pays. Le paiement et la résiliation passent par Google Play."
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "q": "Caïssio est-il gratuit ?",
+        "a": "Oui. Construire un répertoire, l'apprendre et le réviser chaque jour est gratuit, jusqu'à 100 coups appris et 100 coups révisés par jour, sans publicité. Caïssio Pro lève ces limites et ajoute des modes et statistiques avancés."
+      },
+      {
+        "q": "Que coûte Caïssio Pro ?",
+        "a": "3,99 € par mois, 19,99 € par an avec 7 jours d'essai gratuit, ou 49,99 € une fois pour toujours. Les prix peuvent varier selon le pays ; tout passe par Google Play."
+      },
+      {
+        "q": "Mes données sont-elles privées ?",
+        "a": "Oui. Caïssio ne demande aucun compte et n'envoie rien à son éditeur. Vos répertoires, parties et statistiques restent sur votre téléphone ; la sauvegarde est un fichier que vous placez où vous voulez."
+      },
+      {
+        "q": "Fonctionne-t-il hors ligne ?",
+        "a": "Oui. L'entraînement, l'arbre de vos ouvertures et Stockfish fonctionnent sans connexion. Seuls l'explorateur lichess, l'import d'études et la synchronisation des parties ont besoin d'internet."
+      },
+      {
+        "q": "Existe-t-il une version iOS ou web ?",
+        "a": "Pas pour l'instant : Caïssio est disponible sur Android, via Google Play."
+      },
+      {
+        "q": "Comment lichess et chess.com sont-ils utilisés ?",
+        "a": "Uniquement si vous le choisissez : connexion facultative à lichess pour importer vos études, synchroniser vos parties et consulter l'explorateur ; nom d'utilisateur chess.com pour récupérer vos parties publiques. Caïssio n'est affilié ni à lichess.org ni à Chess.com."
+      },
+      {
+        "q": "Puis-je importer mon répertoire existant ?",
+        "a": "Oui : collez un PGN, ouvrez un fichier ou importez une étude lichess, que vous pourrez mettre à jour depuis sa source. L'export en PGN est aussi disponible."
+      },
+      {
+        "q": "Dans quelles langues est Caïssio ?",
+        "a": "Français, anglais, espagnol et portugais du Brésil : la langue de votre téléphone, ou celle que vous choisissez dans les réglages."
+      }
+    ]
+  },
+  "final": {
+    "title": "Votre prochaine partie commence par votre préparation",
+    "text": "Installez Caïssio, choisissez un répertoire prêt à l'emploi ou importez le vôtre : votre première séance prend deux minutes."
+  },
+  "footer": {
+    "tagline": "Vos ouvertures d'échecs, apprises pour de bon.",
+    "notAffiliated": "Caïssio n'est affilié ni à lichess.org ni à Chess.com.",
+    "privacy": "Confidentialité",
+    "legal": "Mentions légales",
+    "blog": "Blog",
+    "googlePlayTrademark": "Google Play et le logo Google Play sont des marques de Google LLC."
+  },
+  "banner": {
+    "text": "Ce site est disponible en français.",
+    "go": "Lire en français",
+    "dismiss": "Fermer"
+  },
+  "legal": {
+    "title": "Mentions légales",
+    "publisherTitle": "Éditeur",
+    "publisherText": "Le site caissio.app et l'application Caïssio sont édités par {name}, personne physique.",
+    "directorTitle": "Directeur de la publication",
+    "contactTitle": "Contact",
+    "contactText": "Par e-mail :",
+    "hostTitle": "Hébergeur",
+    "licenseTitle": "Licence de l'application",
+    "licenseText": "Caïssio est distribué sous licence GNU GPL version 3, qui en permet la redistribution selon ses termes, sans aucune garantie.",
+    "licenseLink": "Lire la licence",
+    "sourceTitle": "Code source",
+    "sourceText": "Code source sur demande à {email}, pendant au moins trois ans après chaque version.",
+    "piecesTitle": "Jeux de pièces",
+    "piecesText": "Le jeu de pièces « Caïssio » est l'œuvre de {name}, tous droits réservés, utilisable uniquement au sein de Caïssio. Les autres jeux de pièces et échiquiers sont crédités dans l'application, sous Réglages, À propos.",
+    "trademarksTitle": "Marques",
+    "privacyLink": "Politique de confidentialité"
+  },
+  "blog": {
+    "title": "Blog",
+    "intro": "Apprendre ses ouvertures d'échecs, les retenir et les jouer en partie.",
+    "readingTime": "{minutes} min de lecture",
+    "published": "Publié le {date}",
+    "updated": "Mis à jour le {date}",
+    "empty": "Les premiers articles en français arrivent bientôt.",
+    "emptyLink": "Lire les articles en anglais",
+    "more": "À lire aussi",
+    "back": "Tous les articles",
+    "ctaTitle": "Mettez-le en pratique avec Caïssio",
+    "ctaText": "Apprenez votre répertoire avec FSRS et rejouez des variantes entières, gratuitement sur Android.",
+    "breadcrumb": "Fil d'Ariane"
+  },
+  "notFound": {
+    "title": "Cette page n'existe pas",
+    "text": "Le lien est peut-être ancien, ou l'adresse mal saisie.",
+    "home": "Retour à l'accueil"
+  },
+  "page": {
+    "updated": "Dernière mise à jour : {date}"
+  }
+}

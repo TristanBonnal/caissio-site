@@ -1,0 +1,42 @@
+# caissio.app
+
+Site vitrine de [Caïssio](https://play.google.com/store/apps/details?id=fr.tristan.caissio), l'application Android d'entraînement aux ouvertures d'échecs. Site statique en quatre langues : français (`/`), anglais (`/en/`), espagnol (`/es/`), portugais du Brésil (`/pt-br/`).
+
+## Stack
+
+- Nuxt 4 en génération statique (`nuxt generate`), sortie dans `.output/public`, servable par n'importe quel serveur de fichiers (nginx, Raspberry Pi…).
+- Tailwind CSS 4, polices Lexend et Nunito auto-hébergées (`@nuxt/fonts`).
+- `@nuxtjs/i18n`, `@nuxt/content` (blog et pages légales), `@nuxt/image` (AVIF/WebP générés au build).
+- SEO : `@nuxtjs/sitemap`, `@nuxtjs/robots`, `nuxt-schema-org`, `nuxt-seo-utils`, `nuxt-og-image` (images Open Graph générées au build).
+- Aucun traceur, cookie ni ressource tierce.
+
+## Commandes
+
+Node 22 ou plus.
+
+```bash
+npm install
+npm run dev            # développement, http://localhost:3000
+npm run preview        # build statique puis service de .output/public, http://localhost:4173
+npm run generate       # build statique seul (lance d'abord check:content)
+npm run lint
+npm run typecheck
+npm run check:content  # clés de traduction manquantes, typographie française
+npm run import:screens -- ../caissio   # recadre les captures du dépôt de l'app
+```
+
+## Où vit le contenu
+
+| Contenu | Fichier | Reflète, dans le dépôt de l'app |
+|---|---|---|
+| Textes du site (accueil, FAQ, menus, métadonnées) | `i18n/locales/{fr,en,es,pt-br}.json` | `docs/store-listing.md` |
+| Prix, essai, identifiant Play Store, éditeur, hébergeur | `app/app.config.ts` | écran Pro et écran À propos |
+| Liste des fonctionnalités, tableau Gratuit/Pro, captures associées | `app/utils/siteContent.ts` | quotas et fonctions Pro de l'app |
+| Politique de confidentialité | `content/pages/<langue>/privacy.md` | ancien `privacy.html` (dans `legacy/`) |
+| Articles de blog | `content/blog/<langue>/<slug>.md` | `docs/srs-simulation.md` pour l'article FSRS |
+| Captures d'écran | `public/screens/{fr,en}/` | `docs/store/{fr,en}-{1..7}.png` via `npm run import:screens` |
+| Badges Google Play | `public/badges/` | — |
+
+Un article traduit garde le même `translationKey` dans chaque langue ; le sélecteur de langue et les balises hreflang ne pointent que vers les traductions existantes, sinon vers le blog de la langue.
+
+`/privacy.html` (URL déclarée dans la Play Console) redirige vers `/privacy/` par une page de rafraîchissement ; à remplacer par une redirection 301 côté serveur à la mise en ligne.

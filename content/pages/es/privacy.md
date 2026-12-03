@@ -1,0 +1,45 @@
+---
+title: "Política de privacidad de Caïssio"
+updated: 2026-12-03
+---
+
+Caïssio es una aplicación Android para entrenar aperturas de ajedrez, editada por Tristan Bonnal. En resumen: **Caïssio no pide ninguna cuenta, no envía ningún dato a su editor y no contiene anuncios, rastreadores ni herramientas de medición de audiencia.**
+
+## Datos guardados en tu teléfono
+
+Tus repertorios, variantes, notas, partidas, análisis, estadísticas de entrenamiento y ajustes se guardan únicamente en tu teléfono. El editor no tiene acceso a ellos. Se borran cuando desinstalas la aplicación o borras sus datos.
+
+La copia de seguridad es un archivo que creas tú y que guardas donde quieras (archivos, nube, compartir). No contiene tu token de lichess.
+
+## Servicios de terceros que eliges usar
+
+Algunas funciones consultan servicios de ajedrez de terceros, solo cuando las usas:
+
+- **lichess.org**: conexión opcional a tu cuenta (OAuth), importación de estudios, sincronización de tus partidas, explorador de aperturas, evaluación en la nube. Caïssio envía a lichess las posiciones consultadas, tu nombre de usuario y el token de acceso que lichess le entregó. El token se cifra en el teléfono y se revoca cuando cierras la sesión.
+- **chess.com**: sincronización de tus partidas públicas a partir del nombre de usuario que introduces.
+
+Estos servicios aplican sus propias políticas: [lichess.org/privacy](https://lichess.org/privacy), [chess.com/legal/privacy](https://www.chess.com/legal/privacy). Caïssio no está afiliado a lichess.org ni a Chess.com.
+
+## Compras
+
+Las suscripciones y compras de Caïssio Pro las gestiona Google Play. Caïssio solo recibe el estado de tu compra (activa o no), nunca tus datos de pago. Consulta la [política de privacidad de Google](https://policies.google.com/privacy).
+
+## Notificaciones y permisos
+
+Los recordatorios diarios se programan en el teléfono. Los permisos solicitados sirven solo para el funcionamiento de la aplicación: notificaciones, vibración, recuperación de los recordatorios tras un reinicio y sincronización de partidas en segundo plano.
+
+## El sitio caissio.app
+
+Este sitio no instala ninguna cookie, no usa herramientas de medición de audiencia y no carga nada de otros sitios: las fuentes, imágenes y scripts los sirve caissio.app. Solo se recuerda en tu navegador, sin salir de tu dispositivo, si ocultaste la sugerencia de idioma. Los enlaces a Google Play llevan a la ficha de la aplicación, sujeta a la política de Google.
+
+## Menores
+
+Caïssio no está dirigido a menores de 13 años y no recopila a sabiendas ningún dato sobre ellos.
+
+## Tus derechos
+
+Como tus datos están en tu teléfono, puedes consultarlos, exportarlos y borrarlos desde la aplicación. Para cualquier pregunta sobre esta política: bonnal.tristan91@gmail.com.
+
+## Cambios
+
+Cualquier cambio de esta política se publicará en esta página, con su fecha de actualización.

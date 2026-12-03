@@ -1,0 +1,103 @@
+# Spec Delta
+
+## Purpose
+
+Turn a visitor into a Caïssio install: say what the app does, prove it with real screens, show what is free and what Pro adds, and keep the Play Store button within reach on every scroll position.
+
+## ADDED Requirements
+
+### Requirement: Section order
+The home page SHALL show, in this order: header, hero, a short trust strip, the feature sections, the Free/Pro comparison with the plans, the FAQ, a final call to action, and the footer.
+
+#### Scenario: Visitor scrolls the whole page
+- **WHEN** a visitor scrolls the home page from top to bottom
+- **THEN** they meet the hero, trust strip, features, comparison and plans, FAQ, final call to action and footer in that order
+
+### Requirement: Hero
+The hero SHALL show one `h1` stating the benefit (French: "Apprenez vos ouvertures d'échecs et ne les oubliez plus", or the localized equivalent), a subtitle of at most 160 characters naming spaced repetition and whole variations, the Google Play badge, the line "Free · No account · No ads · Offline" localized, and a phone showing the app's training screen.
+
+#### Scenario: Above the fold on a phone
+- **GIVEN** a 375 × 667 px viewport
+- **WHEN** the home page loads
+- **THEN** the `h1`, the subtitle and the Google Play badge are visible without scrolling
+
+#### Scenario: Above the fold on a desktop
+- **GIVEN** a 1440 × 900 px viewport
+- **WHEN** the home page loads
+- **THEN** the text sits on the left and the phone on the right, all visible without scrolling
+
+### Requirement: Play Store link
+Every Google Play call to action SHALL link to `https://play.google.com/store/apps/details?id=fr.tristan.caissio` with the `hl` parameter set to the page language and a `referrer` naming the placement (`utm_source=caissio.app&utm_medium=site&utm_campaign=<placement>`), open in the same tab, and use Google's official badge in the page language.
+
+#### Scenario: Hero badge on the Spanish page
+- **WHEN** a visitor taps the hero badge on `/es/`
+- **THEN** the browser opens the Caïssio Play Store page with `hl=es` and a referrer whose campaign is `hero`
+
+### Requirement: Download button always available
+A Google Play download button SHALL be reachable without scrolling at every scroll position of every page: the sticky header holds a compact "Download" button on screens 768 px wide or more, and on narrower screens a bottom floating bar holds it, shown once the hero badge has left the viewport and hidden while the final call to action or the footer badge is visible. The floating bar SHALL NOT hide content (the page keeps room for it below).
+
+#### Scenario: Scrolled past the hero on a desktop
+- **GIVEN** a 1440 px wide viewport
+- **WHEN** the hero badge scrolls out of view
+- **THEN** the header's download button is visible and links to the Play Store with campaign `header`
+
+#### Scenario: Scrolled past the hero on a phone
+- **GIVEN** a 375 px wide viewport
+- **WHEN** the hero badge scrolls out of view
+- **THEN** a floating bar with the download button shows at the bottom and links to the Play Store with campaign `sticky`
+
+#### Scenario: Other pages
+- **WHEN** a visitor reads a blog article or a legal page
+- **THEN** the download button is visible in the header or the floating bar
+
+### Requirement: Trust strip
+The trust strip SHALL state facts only, each checked against the app repo: FSRS-6 scheduling, 12 ready-made repertoires, offline Stockfish, 4 languages, no account and no tracker. It SHALL NOT show ratings, download counts or reviews until real ones exist.
+
+#### Scenario: No invented social proof
+- **WHEN** the trust strip renders
+- **THEN** it shows no star rating, review quote or install count
+
+### Requirement: Feature sections
+The page SHALL present these features, each with a benefit title, at most 3 short sentences or 4 bullets, and a real app screenshot where a capture of that screen exists (an icon card otherwise, never a fake screen): FSRS training on whole variations; learning by demo then from memory; repertoire and PGN/lichess import; 12 ready-made repertoires; explorer and offline Stockfish; game sync and error training; memory stats; 16 themes; offline and private.
+
+#### Scenario: Screenshot language
+- **GIVEN** a feature has a screenshot captured in the page language
+- **WHEN** the page renders
+- **THEN** that screenshot is shown, and the English one otherwise
+
+#### Scenario: Pro feature marked
+- **WHEN** a feature section describes something that is Pro in the app
+- **THEN** the section carries a "Pro" tag
+
+### Requirement: Free and Pro comparison
+The page SHALL show a comparison of Free and Pro whose lines match the app's rules: free daily review and learning (100 moves learnt and 100 reviewed per day), repertoires, imports, explorer, learning stats, game analysis, all boards and pieces, 4 themes; Pro lifts the daily limits and adds game stats, moves forgotten in games, preparation, analyses' summary, hard variations and moves, repertoire audit, play against Stockfish and 12 more themes.
+
+#### Scenario: Daily training stays free
+- **WHEN** a visitor reads the comparison
+- **THEN** the Free column shows daily training as included, with its daily limit stated
+
+### Requirement: Plans and prices
+The plans block SHALL show three plans: yearly at €19.99 with a 7-day free trial, highlighted and marked with its saving against twelve monthly payments (58 %), monthly at €3.99, and lifetime at €49.99 paid once; it SHALL say that prices are in euros VAT included, may differ by country and are charged by Google Play, and each plan SHALL lead to the Play Store.
+
+#### Scenario: Yearly plan highlighted
+- **WHEN** the plans render
+- **THEN** the yearly plan is visually first, shows "7 days free" and "−58 %"
+
+#### Scenario: Price format by language
+- **WHEN** the plans render on `/en/`
+- **THEN** prices read "€19.99", and on `/` they read "19,99 €"
+
+### Requirement: FAQ
+The page SHALL answer at least: is it free, what Pro adds and costs, is my data private, does it work offline, is there an iOS or web version (Android only for now), how lichess and chess.com are used, can I import my PGN, which languages. Each answer SHALL be collapsible and readable without JavaScript.
+
+#### Scenario: JavaScript disabled
+- **GIVEN** JavaScript is disabled
+- **WHEN** a visitor opens a FAQ question
+- **THEN** its answer expands
+
+### Requirement: Footer
+The footer SHALL show the logo, the Play Store badge, the language switcher, links to the blog, privacy policy and legal notice, the copyright line, and the sentence "Caïssio is not affiliated with lichess.org or Chess.com" localized.
+
+#### Scenario: Not-affiliated mention
+- **WHEN** any page renders
+- **THEN** its footer contains the localized not-affiliated sentence

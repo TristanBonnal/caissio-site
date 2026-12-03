@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "homeTitle": "Caïssio: aberturas de xadrez com repetição espaçada",
+    "homeDescription": "Aprenda seu repertório de aberturas de xadrez com a repetição espaçada FSRS: variantes inteiras, Stockfish offline, importação PGN e lichess. Grátis no Android.",
+    "privacyTitle": "Política de privacidade",
+    "privacyDescription": "O Caïssio não pede conta, não envia dados ao editor e não tem anúncios nem rastreadores. Veja o que fica no seu celular e o que nunca sai dele.",
+    "legalTitle": "Informações legais",
+    "legalDescription": "Aviso legal do Caïssio e do caissio.app: editor, contato, licença GNU GPL v3, código-fonte sob pedido e créditos dos conjuntos de peças.",
+    "blogTitle": "Blog: aprender aberturas de xadrez",
+    "blogDescription": "Artigos sobre repetição espaçada, memorização de aberturas de xadrez e como montar um repertório que você não esquece, pelo autor do Caïssio.",
+    "notFoundTitle": "Página não encontrada"
+  },
+  "nav": {
+    "features": "Recursos",
+    "pricing": "Grátis e Pro",
+    "faq": "Perguntas",
+    "blog": "Blog",
+    "home": "Início",
+    "skip": "Ir para o conteúdo",
+    "language": "Idioma",
+    "mainLabel": "Navegação principal"
+  },
+  "cta": {
+    "badgeAlt": "Disponível no Google Play",
+    "download": "Baixar",
+    "downloadLong": "Baixar o Caïssio",
+    "stickyText": "Caïssio, grátis no Android"
+  },
+  "hero": {
+    "eyebrow": "Treinador de aberturas de xadrez",
+    "title": "Aprenda suas aberturas de xadrez e nunca mais as esqueça",
+    "subtitle": "O Caïssio faz você repetir as variantes inteiras do seu repertório logo antes de esquecê-las, com a repetição espaçada FSRS.",
+    "perks": "Grátis · Sem conta · Sem anúncios · Offline",
+    "phoneAlt": "Tela Treino do Caïssio: 11 variantes para aprender, 53 para revisar, variantes e lances difíceis",
+    "floatMemory": "Memória",
+    "floatMemoryValue": "90%",
+    "floatStreak": "dias seguidos",
+    "floatStreakValue": "11"
+  },
+  "trust": {
+    "label": "O Caïssio em resumo",
+    "items": [
+      {
+        "value": "FSRS-6",
+        "label": "o algoritmo de repetição espaçada mais preciso até hoje"
+      },
+      {
+        "value": "12",
+        "label": "repertórios prontos para usar"
+      },
+      {
+        "value": "Stockfish",
+        "label": "integrado, até offline"
+      },
+      {
+        "value": "4",
+        "label": "idiomas: português, inglês, francês e espanhol"
+      },
+      {
+        "value": "0",
+        "label": "conta, anúncio ou rastreador"
+      }
+    ]
+  },
+  "features": {
+    "title": "Tudo para lembrar do seu repertório",
+    "subtitle": "Da primeira variante importada à partida em que você joga sua preparação sem hesitar.",
+    "proTag": "Pro",
+    "items": {
+      "training": {
+        "kicker": "Treino do dia",
+        "title": "Suas aberturas, revisadas na hora certa",
+        "text": "Todo dia, o FSRS calcula os lances que você está prestes a esquecer e o Caïssio os agrupa no mínimo de variantes. Você repete linhas inteiras, como numa partida, não posições soltas.",
+        "bullets": [
+          "Sessão diária calculada pelo FSRS-6",
+          "Variantes inteiras, a partir do lance-chave",
+          "Retorno visual, sonoro e tátil"
+        ],
+        "alt": "Tela Treino: variantes para aprender e revisar, variantes recentes e difíceis"
+      },
+      "learning": {
+        "kicker": "Aprendizado",
+        "title": "Cada variante aprendida lance a lance",
+        "text": "Primeiro a nova variante é mostrada, depois você a repete de memória. Os lances alternativos que você anotou são aceitos com uma falha leve.",
+        "bullets": [
+          "Demonstração, depois repetição sem ajuda",
+          "Notas, setas e símbolos no tabuleiro",
+          "Um lance-chave marca onde o treino começa"
+        ],
+        "alt": "Tela de aprendizado: um tabuleiro com uma seta indicando o lance"
+      },
+      "repertoire": {
+        "kicker": "Seu repertório",
+        "title": "Brancas e pretas, organizadas em capítulos",
+        "text": "Monte seu repertório do seu jeito ou importe-o: cole um PGN, abra um arquivo ou um estudo do lichess e atualize-o a partir do estudo de origem.",
+        "bullets": [
+          "Importação de PGN e estudos do lichess, exportação",
+          "Capítulos, variantes, notas e setas",
+          "Taxa de memória de cada repertório"
+        ],
+        "alt": "Tela Repertórios: três repertórios com seus capítulos, variantes e lances para revisar"
+      },
+      "starters": {
+        "kicker": "Para começar",
+        "title": "Doze repertórios prontos para usar",
+        "text": "Ainda não tem repertório? Comece em dois minutos com uma abertura clássica, com o nome no seu idioma.",
+        "bullets": [
+          "Brancas: Italiana, Ruy López, Sistema Londres, Gambito da Dama, Inglesa, 1.e4 contra o resto",
+          "Pretas: Caro-Kann, Siciliana Najdorf, Francesa, 1…e5, Gambito da Dama Recusado, Eslava"
+        ]
+      },
+      "explorer": {
+        "kicker": "Explorar",
+        "title": "Todo o seu repertório em uma árvore",
+        "text": "Percorra todas as suas aberturas em uma só árvore, transposições incluídas, com o explorador do lichess, a base de mestres e suas próprias partidas.",
+        "bullets": [
+          "Árvore global, transposições unificadas",
+          "Stockfish integrado e offline: barra e melhores linhas",
+          "Auditoria do repertório com o Stockfish e as estatísticas do lichess",
+          "Continue jogando contra o Stockfish a partir de qualquer posição"
+        ],
+        "alt": "Tela da árvore de um repertório Caro-Kann com seus capítulos e variantes"
+      },
+      "games": {
+        "kicker": "Suas partidas",
+        "title": "Suas partidas analisadas, seus erros encontrados",
+        "text": "Sincronize suas partidas do lichess e do chess.com: o Caïssio encontra onde você sai da preparação. Analise-as primeiro às cegas, depois com o motor.",
+        "bullets": [
+          "Sincronização com lichess e chess.com",
+          "Análise às cegas, depois com o Stockfish",
+          "Lances esquecidos em partida, para treinar de novo",
+          "Erros agrupados por tema e treino nessas posições"
+        ],
+        "alt": "Tela de resumo da partida: avaliação, precisão e erros por fase do jogo"
+      },
+      "stats": {
+        "kicker": "Estatísticas",
+        "title": "Uma memória medida, não adivinhada",
+        "text": "Acompanhe sua retenção real, não uma estimativa: o Caïssio mede o que você lembra e ajusta o FSRS à sua memória.",
+        "bullets": [
+          "Retenção real e próximas revisões",
+          "Estatísticas das suas partidas contra o seu repertório",
+          "Preparação: as linhas jogadas no seu nível"
+        ],
+        "alt": "Tela Estatísticas: memória em 90%, curva de retenção e distribuição dos lances"
+      },
+      "themes": {
+        "kicker": "Aconchegante",
+        "title": "16 temas aconchegantes, claros ou escuros",
+        "text": "Paletas suaves para o app, vários tabuleiros e conjuntos de peças, um lembrete diário e um widget na tela inicial.",
+        "bullets": [
+          "4 temas grátis, mais 12 com o Pro",
+          "Todos os tabuleiros e conjuntos de peças",
+          "Lembrete diário e widget"
+        ],
+        "alt": "Três telas do Caïssio em diferentes temas claros e escuros"
+      },
+      "private": {
+        "kicker": "Offline e privado",
+        "title": "Seus dados ficam no seu celular",
+        "text": "Sem conta, sem anúncios, sem rastreadores. O treino funciona offline; o lichess e o chess.com só são consultados quando você os usa.",
+        "bullets": [
+          "Funciona totalmente offline",
+          "Backup e restauração em um arquivo seu",
+          "Nenhum dado enviado ao editor"
+        ]
+      }
+    },
+    "illustration": {
+      "offline": "Offline",
+      "noTracker": "Sem rastreadores",
+      "onDevice": "No seu celular",
+      "noAds": "Sem anúncios"
+    }
+  },
+  "pricing": {
+    "title": "O treino diário continua grátis",
+    "subtitle": "O Caïssio Pro remove os limites diários e libera as estatísticas e os modos avançados.",
+    "feature": "Recurso",
+    "free": "Grátis",
+    "pro": "Pro",
+    "included": "Incluído",
+    "notIncluded": "Não incluído",
+    "rows": {
+      "daily": {
+        "label": "Revisão e aprendizado diários",
+        "free": "100 lances aprendidos e 100 revisados por dia",
+        "pro": "Ilimitados"
+      },
+      "recent": {
+        "label": "Variantes recentes"
+      },
+      "repertoires": {
+        "label": "Repertórios, importação PGN e lichess, exportação"
+      },
+      "starters": {
+        "label": "12 repertórios prontos para usar"
+      },
+      "explorer": {
+        "label": "Explorador e Stockfish offline"
+      },
+      "games": {
+        "label": "Sincronização e análise de partidas"
+      },
+      "learningStats": {
+        "label": "Estatísticas de aprendizado"
+      },
+      "boards": {
+        "label": "Todos os tabuleiros e conjuntos de peças"
+      },
+      "themes": {
+        "label": "Temas do app",
+        "free": "4",
+        "pro": "16"
+      },
+      "hard": {
+        "label": "Variantes e lances difíceis"
+      },
+      "forgotten": {
+        "label": "Lances esquecidos em partida"
+      },
+      "preparation": {
+        "label": "Preparação das linhas jogadas no seu nível"
+      },
+      "gameStats": {
+        "label": "Estatísticas de partidas"
+      },
+      "summary": {
+        "label": "Resumo das análises e treino dos seus erros"
+      },
+      "audit": {
+        "label": "Auditoria do repertório com o Stockfish"
+      },
+      "sparring": {
+        "label": "Partida contra o Stockfish"
+      }
+    },
+    "plansTitle": "Três jeitos de virar Pro",
+    "yearly": "Anual",
+    "monthly": "Mensal",
+    "lifetime": "Vitalício",
+    "perYear": "por ano",
+    "perMonth": "por mês",
+    "once": "pagamento único",
+    "monthlyEquivalent": "ou seja, {price} por mês",
+    "trial": "7 dias grátis",
+    "saving": "−{percent}%",
+    "recommended": "Recomendado",
+    "planCta": "Experimentar no Google Play",
+    "note": "Preços em euros com impostos incluídos; podem variar no seu país. O pagamento e o cancelamento passam pelo Google Play."
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "O Caïssio é grátis?",
+        "a": "Sim. Montar um repertório, aprendê-lo e revisá-lo todo dia é grátis, até 100 lances aprendidos e 100 revisados por dia, sem anúncios. O Caïssio Pro remove esses limites e acrescenta modos e estatísticas avançados."
+      },
+      {
+        "q": "Quanto custa o Caïssio Pro?",
+        "a": "3,99 € por mês, 19,99 € por ano com 7 dias de teste grátis, ou 49,99 € uma única vez para sempre. Os preços podem variar no seu país; tudo passa pelo Google Play."
+      },
+      {
+        "q": "Meus dados são privados?",
+        "a": "Sim. O Caïssio não pede conta e não envia nada ao editor. Seus repertórios, partidas e estatísticas ficam no seu celular; o backup é um arquivo que você guarda onde quiser."
+      },
+      {
+        "q": "Funciona offline?",
+        "a": "Sim. O treino, a árvore das suas aberturas e o Stockfish funcionam offline. Só o explorador do lichess, a importação de estudos e a sincronização de partidas precisam de internet."
+      },
+      {
+        "q": "Existe versão para iOS ou web?",
+        "a": "Ainda não: o Caïssio está disponível no Android, pelo Google Play."
+      },
+      {
+        "q": "Como o lichess e o chess.com são usados?",
+        "a": "Só se você quiser: conexão opcional ao lichess para importar seus estudos, sincronizar suas partidas e usar o explorador; nome de usuário do chess.com para buscar suas partidas públicas. O Caïssio não é afiliado ao lichess.org nem ao Chess.com."
+      },
+      {
+        "q": "Posso importar meu repertório atual?",
+        "a": "Sim: cole um PGN, abra um arquivo ou importe um estudo do lichess, que você poderá atualizar a partir da origem. A exportação em PGN também está disponível."
+      },
+      {
+        "q": "Em quais idiomas está o Caïssio?",
+        "a": "Português do Brasil, inglês, francês e espanhol: o idioma do seu celular ou o que você escolher nas configurações."
+      }
+    ]
+  },
+  "final": {
+    "title": "Sua próxima partida começa pela sua preparação",
+    "text": "Instale o Caïssio, escolha um repertório pronto ou importe o seu: sua primeira sessão leva dois minutos."
+  },
+  "footer": {
+    "tagline": "Suas aberturas de xadrez, aprendidas de vez.",
+    "notAffiliated": "O Caïssio não é afiliado ao lichess.org nem ao Chess.com.",
+    "privacy": "Privacidade",
+    "legal": "Informações legais",
+    "blog": "Blog",
+    "googlePlayTrademark": "Google Play e o logotipo do Google Play são marcas da Google LLC."
+  },
+  "banner": {
+    "text": "Este site está disponível em português.",
+    "go": "Ler em português",
+    "dismiss": "Fechar"
+  },
+  "legal": {
+    "title": "Informações legais",
+    "publisherTitle": "Editor",
+    "publisherText": "O site caissio.app e o app Caïssio são publicados por {name}, pessoa física.",
+    "directorTitle": "Diretor da publicação",
+    "contactTitle": "Contato",
+    "contactText": "Por e-mail:",
+    "hostTitle": "Hospedagem",
+    "licenseTitle": "Licença do app",
+    "licenseText": "O Caïssio é distribuído sob a licença GNU GPL versão 3, que permite sua redistribuição nos termos dela, sem nenhuma garantia.",
+    "licenseLink": "Ler a licença",
+    "sourceTitle": "Código-fonte",
+    "sourceText": "Código-fonte sob pedido em {email}, por pelo menos três anos após cada versão.",
+    "piecesTitle": "Conjuntos de peças",
+    "piecesText": "O conjunto de peças \"Caïssio\" é obra de {name}, todos os direitos reservados, e só pode ser usado dentro do Caïssio. Os demais conjuntos de peças e tabuleiros têm seus créditos no app, em Configurações, Sobre.",
+    "trademarksTitle": "Marcas",
+    "privacyLink": "Política de privacidade"
+  },
+  "blog": {
+    "title": "Blog",
+    "intro": "Aprender aberturas de xadrez, lembrar delas e jogá-las nas suas partidas.",
+    "readingTime": "{minutes} min de leitura",
+    "published": "Publicado em {date}",
+    "updated": "Atualizado em {date}",
+    "empty": "Os primeiros artigos em português chegam em breve.",
+    "emptyLink": "Ler os artigos em inglês",
+    "more": "Leia também",
+    "back": "Todos os artigos",
+    "ctaTitle": "Coloque em prática com o Caïssio",
+    "ctaText": "Aprenda seu repertório com o FSRS e repita variantes inteiras, grátis no Android.",
+    "breadcrumb": "Trilha de navegação"
+  },
+  "notFound": {
+    "title": "Esta página não existe",
+    "text": "O link pode ser antigo ou o endereço pode estar errado.",
+    "home": "Voltar ao início"
+  },
+  "page": {
+    "updated": "Última atualização: {date}"
+  }
+}

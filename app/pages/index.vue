@@ -1,0 +1,52 @@
+<script setup lang="ts">
+const { t, locale } = useI18n()
+const { pricing } = useAppConfig()
+const playStoreLink = usePlayStoreLink()
+const faqItems = useFaqItems()
+
+usePageSeo({
+  title: t('meta.homeTitle'),
+  description: t('meta.homeDescription'),
+  ogImageProps: { title: t('hero.title'), subtitle: t('hero.perks') },
+})
+
+useHead({ titleTemplate: null })
+
+function offer(name: string, price: number) {
+  return { '@type': 'Offer', 'name': name, 'price': price.toFixed(2), 'priceCurrency': pricing.currency }
+}
+
+useSchemaOrg([
+  defineWebSite({ name: 'Caïssio', inLanguage: locale.value }),
+  defineWebPage({ '@type': ['WebPage', 'FAQPage'], name: t('meta.homeTitle'), description: t('meta.homeDescription') }),
+  defineSoftwareApp({
+    'name': 'Caïssio',
+    'description': t('meta.homeDescription'),
+    'operatingSystem': 'Android',
+    'applicationCategory': 'EducationalApplication',
+    'inLanguage': ['fr', 'en', 'es', 'pt-BR'],
+    'downloadUrl': playStoreLink('schema'),
+    'installUrl': playStoreLink('schema'),
+    'image': 'https://caissio.app/logo-512.png',
+    'offers': [
+      offer(t('pricing.free'), 0),
+      offer(`Caïssio Pro, ${t('pricing.monthly')}`, pricing.monthly),
+      offer(`Caïssio Pro, ${t('pricing.yearly')}`, pricing.yearly),
+      offer(`Caïssio Pro, ${t('pricing.lifetime')}`, pricing.lifetime),
+    ],
+  }),
+  ...faqItems.value.map(item => defineQuestion({ name: item.question, acceptedAnswer: item.answer })),
+])
+</script>
+
+<template>
+  <div>
+    <LanguageBanner v-if="locale === 'fr'" />
+    <HeroSection />
+    <TrustStrip />
+    <FeaturesSection />
+    <PricingSection />
+    <FaqSection />
+    <FinalCta />
+  </div>
+</template>

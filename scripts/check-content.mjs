@@ -1,0 +1,68 @@
+import { readFile, readdir } from 'node:fs/promises'
+import { join } from 'node:path'
+
+const localesDir = 'i18n/locales'
+const contentDir = 'content'
+const referenceLocale = 'fr'
+
+function flattenKeys(value, prefix = '') {
+  if (Array.isArray(value)) {
+    return value.flatMap((item, index) => flattenKeys(item, `${prefix}[${index}]`))
+  }
+  if (value && typeof value === 'object') {
+    return Object.entries(value).flatMap(([key, item]) => flattenKeys(item, prefix ? `${prefix}.${key}` : key))
+  }
+  return [[prefix, value]]
+}
+
+function frenchTypographyFaults(text) {
+  const faults = []
+  const withoutUrls = text.replace(/https?:\/\/\S+/g, '')
+  for (const match of withoutUrls.matchAll(/ ([:;!?»])|« /g)) {
+    faults.push(withoutUrls.slice(Math.max(0, match.index - 20), match.index + 3))
+  }
+  return faults
+}
+
+const errors = []
+const localeFiles = (await readdir(localesDir)).filter(file => file.endsWith('.json'))
+const messagesByLocale = Object.fromEntries(await Promise.all(localeFiles.map(async file => [
+  file.replace('.json', ''),
+  new Map(flattenKeys(JSON.parse(await readFile(join(localesDir, file), 'utf8')))),
+])))
+
+const allKeys = new Set(Object.values(messagesByLocale).flatMap(messages => [...messages.keys()]))
+for (const [locale, messages] of Object.entries(messagesByLocale)) {
+  for (const key of allKeys) {
+    if (!messages.has(key)) errors.push(`${locale}: missing key "${key}"`)
+    else if (typeof messages.get(key) === 'string' && messages.get(key).trim() === '') errors.push(`${locale}: empty key "${key}"`)
+  }
+}
+
+for (const [key, value] of messagesByLocale[referenceLocale]) {
+  if (typeof value !== 'string') continue
+  for (const fault of frenchTypographyFaults(value)) {
+    errors.push(`${referenceLocale}: French typography in "${key}": …${fault}…`)
+  }
+}
+
+async function markdownFiles(directory) {
+  const entries = await readdir(directory, { withFileTypes: true }).catch(() => [])
+  const files = await Promise.all(entries.map(entry => {
+    const path = join(directory, entry.name)
+    return entry.isDirectory() ? markdownFiles(path) : entry.name.endsWith('.md') ? [path] : []
+  }))
+  return files.flat()
+}
+
+for (const file of await markdownFiles(contentDir)) {
+  if (!file.split('/').includes(referenceLocale)) continue
+  const text = (await readFile(file, 'utf8')).replace(/^---[\s\S]*?---/, '').replace(/```[\s\S]*?```/g, '').replace(/`[^`]*`/g, '').replace(/\]\([^)]*\)/g, ']')
+  for (const fault of frenchTypographyFaults(text)) errors.push(`${file}: French typography: …${fault}…`)
+}
+
+if (errors.length) {
+  console.error(`Content check failed (${errors.length}):\n${errors.map(error => `  - ${error}`).join('\n')}`)
+  process.exit(1)
+}
+console.log(`Content check passed: ${allKeys.size} keys in ${localeFiles.length} locales.`)

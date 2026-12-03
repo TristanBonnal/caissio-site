@@ -1,0 +1,128 @@
+import tailwindcss from '@tailwindcss/vite'
+
+const siteUrl = 'https://caissio.app'
+
+const latinUnicodeRangeStart = 'U+0000-00FF'
+
+function preloadLatinFace(weight: number) {
+  return (_family: string, font: { weight?: unknown, unicodeRange?: string[] }) =>
+    font.weight === weight && font.unicodeRange?.[0] === latinUnicodeRangeStart
+}
+
+export default defineNuxtConfig({
+  compatibilityDate: '2026-12-01',
+  devtools: { enabled: false },
+
+  modules: [
+    '@nuxt/eslint',
+    '@nuxt/fonts',
+    '@nuxt/image',
+    '@nuxtjs/i18n',
+    '@nuxtjs/sitemap',
+    '@nuxtjs/robots',
+    'nuxt-schema-org',
+    'nuxt-seo-utils',
+    'nuxt-og-image',
+    '@nuxt/content',
+  ],
+
+  css: ['~/assets/css/main.css'],
+
+  vite: {
+    plugins: [tailwindcss()],
+  },
+
+  app: {
+    head: {
+      htmlAttrs: { dir: 'ltr' },
+      meta: [
+        { name: 'theme-color', content: '#FBF2EB', media: '(prefers-color-scheme: light)' },
+        { name: 'theme-color', content: '#0B2230', media: '(prefers-color-scheme: dark)' },
+        { name: 'color-scheme', content: 'light dark' },
+      ],
+      link: [
+        { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
+        { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
+      ],
+    },
+  },
+
+  experimental: {
+    defaults: {
+      nuxtLink: { trailingSlash: 'append' },
+    },
+  },
+
+  site: {
+    url: siteUrl,
+    name: 'Caïssio',
+    defaultLocale: 'fr',
+    trailingSlash: true,
+  },
+
+  i18n: {
+    baseUrl: siteUrl,
+    strategy: 'prefix_except_default',
+    defaultLocale: 'fr',
+    detectBrowserLanguage: false,
+    trailingSlash: true,
+    experimental: { strictSeo: true },
+    locales: [
+      { code: 'fr', language: 'fr', name: 'Français', file: 'fr.json' },
+      { code: 'en', language: 'en', name: 'English', file: 'en.json' },
+      { code: 'es', language: 'es', name: 'Español', file: 'es.json' },
+      { code: 'pt-br', language: 'pt-BR', name: 'Português', file: 'pt-br.json' },
+    ],
+  },
+
+  fonts: {
+    defaults: {
+      subsets: ['latin', 'latin-ext'],
+      styles: ['normal'],
+    },
+    families: [
+      { name: 'Lexend', provider: 'npm', weights: [500, 600, 700], global: true, preload: preloadLatinFace(700) },
+      { name: 'Nunito', provider: 'npm', weights: [400, 600, 700], preload: preloadLatinFace(400) },
+    ],
+  },
+
+  image: {
+    format: ['avif', 'webp'],
+    quality: 80,
+  },
+
+  content: {
+    experimental: { nativeSqlite: true },
+  },
+
+  sitemap: {
+    exclude: ['/privacy.html', '/404', '/200'],
+    autoLastmod: true,
+  },
+
+  schemaOrg: {
+    identity: {
+      type: 'Organization',
+      name: 'Caïssio',
+      url: siteUrl,
+      logo: `${siteUrl}/logo-512.png`,
+    },
+  },
+
+  ogImage: {
+    zeroRuntime: true,
+    defaults: { width: 1200, height: 630 },
+  },
+
+  nitro: {
+    prerender: {
+      crawlLinks: true,
+      routes: ['/', '/en/', '/es/', '/pt-br/', '/sitemap.xml', '/robots.txt'],
+      failOnError: true,
+    },
+  },
+
+  typescript: {
+    strict: true,
+  },
+})

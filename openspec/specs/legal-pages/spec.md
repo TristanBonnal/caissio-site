@@ -1,0 +1,40 @@
+# legal-pages Specification
+
+## Purpose
+
+Publish the legal pages that the Play Store, French law and visitors expect, in every language, without breaking the privacy URL already declared to Google Play.
+
+## Requirements
+
+### Requirement: Privacy policy
+The site SHALL publish the privacy policy at `/privacy/` under each language prefix, with the same commitments as the current `privacy.html` (no account, no data sent to the publisher, no ads, tracker or audience measurement, lichess and chess.com only when the user uses them, purchases handled by Google Play, permissions, children under 13), its last update date, and a section stating that the website itself sets no cookie and loads no third-party resource.
+
+#### Scenario: Same content as before
+- **WHEN** the French privacy policy renders
+- **THEN** it contains every section of the previous `privacy.html` French text, plus the website section
+
+### Requirement: Old privacy URL kept
+`/privacy.html` SHALL remain a page that sends the visitor at once to `/privacy/` (immediate refresh, a visible link and a canonical to `/privacy/`), so that it works on any static server.
+
+#### Scenario: Play Console link
+- **WHEN** a browser or Google's review bot opens `https://caissio.app/privacy.html`
+- **THEN** it ends on the French privacy policy
+
+### Requirement: Legal notice
+The site SHALL publish a legal notice at `/legal/` under each language prefix with the facts of the app's About screen: publisher and publication director Tristan Bonnal, the copyright line, the contact e-mail bonnal.tristan91@gmail.com, the GNU GPL v3 license of the app and its written source offer, the piece set notice, and the not-affiliated sentence; the host section SHALL show only once a host is chosen.
+
+#### Scenario: Publisher named
+- **WHEN** the legal notice renders
+- **THEN** it names Tristan Bonnal as publisher with the contact e-mail
+
+#### Scenario: No host chosen yet
+- **GIVEN** no host is configured
+- **WHEN** the legal notice renders
+- **THEN** it shows no host section and no placeholder text
+
+### Requirement: Not found page
+Any unknown URL SHALL answer with status 404 and a page in the language of its prefix (French when none), with a link to the home page and the Play Store badge, marked `noindex`.
+
+#### Scenario: Unknown English URL
+- **WHEN** a visitor opens `/en/does-not-exist/`
+- **THEN** the server answers 404 and shows the English not-found page
