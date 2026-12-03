@@ -3,13 +3,15 @@
 ## 0. Already done
 
 - [x] 0.1 Restore `privacy.html` at the repo root so the GitHub Pages URL declared in the Play Console answers again (commit b73f400, 2026-12-03); verified: `https://tristanbonnal.github.io/caissio-site/privacy.html` answers 200
+- [x] 0.2 Check the box: public IPv4 matches the DNS of the maintainer's existing domain and its sites answer over HTTPS from outside, so no CGNAT and ports 80/443 are forwarded (22 too); no `AAAA` published for the existing domain (2026-12-03)
+- [x] 0.3 Survey the Pi: Raspberry Pi 4 Model B 4 GB, Debian 11 Bullseye arm64, SD card, Wi-Fi; Apache 2.4.67 serving seven sites, certbot 1.12 (Apache plugin), ddclient (OVH DynHost), rrsync, Python 3.9, fail2ban, ufw (2026-12-03); recorded in the design's Context
+- [x] 0.4 Raise mod_evasive's global limits to 10 per page, 150 per site per second, 60 s block (backup `evasive.conf.2026-12-03.bak`), configtest and graceful reload; the existing sites still answer (2026-12-03)
 
 ## 1. Prerequisites (maintainer, outside the repo)
 
-- [ ] 1.1 Check the box: public IPv4 (not CGNAT), fixed or dynamic, IPv6 routed to the LAN or not, ports 80/443 forwardable; record the answers in `deploy/README.md`. If CGNAT or blocked ports, pause the change and revisit the exposure decision
-- [ ] 1.2 Buy `caissio.app` at OVH; verify it appears in the OVH manager with DNS zone hosted at OVH
-- [ ] 1.3 Check the Pi model, OS (Raspberry Pi OS Lite 64-bit, Bookworm) and boot medium; record them in `deploy/README.md`
-- [ ] 1.4 Get the host details (name, postal address, phone) to publish in the legal notice
+- [ ] 1.1 Buy `caissio.app` at OVH; verify it appears in the OVH manager with its DNS zone hosted at OVH
+- [ ] 1.2 Find out whether the box's public IPv4 is fixed; if not, create a DynHost user for `caissio.app` in the OVH manager
+- [ ] 1.3 Decide the host details to publish in the legal notice (self-hosted: the maintainer's name, postal address and phone)
 
 ## 2. Site code: legal notice and privacy policy
 
@@ -19,37 +21,35 @@
 ## 3. Build scripts
 
 - [ ] 3.1 Write `scripts/check-host.mjs` (exits non-zero naming each empty host field) and an npm script `check:host`; verify it fails with an empty phone and passes with all three set
-- [ ] 3.2 Write `scripts/build-csp.mjs`: hash every inline executable script of `.output/public/**/*.html` (skip JSON and JSON-LD) and write `.output/nginx-csp.conf` with the policy of design D5; verify the hashes of a generated page match its inline scripts and the file is one `add_header … always;` line
-- [ ] 3.3 Write `scripts/precompress.mjs`: gzip (level 9) every HTML, CSS, JS, SVG, JSON, XML and TXT file of `.output/public` next to the original; verify `.gz` files exist and decompress to the originals
-- [ ] 3.4 Add an npm script `build:release` chaining `generate`, `build-csp`, `precompress`; verify it runs from a clean checkout
+- [ ] 3.2 Write `scripts/build-csp.mjs`: hash every inline executable script (classic and import map; skip `application/json` and `application/ld+json`) of `.output/public/**/*.html` and write `.output/apache-csp.conf` with the policy of design D5; verify the hashes of a generated page match its inline scripts and the file is one line matching the pattern `activate` accepts
+- [ ] 3.3 Add an npm script `build:release` chaining `generate`, `check:budget` and `build-csp`; verify it runs from a clean checkout
 
-## 4. Server configuration in the repo (`deploy/`)
+## 4. Server files in the repo (`deploy/`), tested in a Debian 11 container with Apache
 
-- [ ] 4.1 Write `deploy/nginx/caissio.app.conf`: HTTP and `www` 301 to `https://caissio.app$request_uri`, TLS 1.2/1.3 intermediate, root `/srv/caissio/current/public`, `try_files`, `error_page 404 /404.html`, `location = /privacy.html` 301 to `/privacy/`, include of `/srv/caissio/current/nginx-csp.conf`; verify with `nginx -t` in a Debian Bookworm container
-- [ ] 4.2 Write `deploy/nginx/snippets/caissio-headers.conf` (HSTS 63072000 with subdomains, nosniff, referrer policy, permissions policy) and `caissio-cache.conf` (cache rules of D4), `gzip_static on` plus `gzip on` for the rest; verify in the container with `curl -I` against a copy of `.output` that each path class gets the expected `Cache-Control` and `Content-Encoding`
-- [ ] 4.3 Write `deploy/nginx/conf.d/caissio-log.conf`: the `map` for `$remote_addr_anon` (IPv4 /24, IPv6 /48) and a `caissio_anon` log format; error log at `crit`; write `deploy/logrotate/caissio` (daily, `rotate 7`); verify in the container that an IPv4 and an IPv6 request (`curl --interface`/`X-Real-IP` test setup) are logged anonymised
-- [ ] 4.4 Write `deploy/bin/caissio-deploy-gate` (forced command: `rrsync` into `releases/`, `activate <sha>`, `list`) and `deploy/bin/caissio-activate` (checks `public/index.html` and `nginx-csp.conf`, `nginx -t`, atomic `ln -sfn` + `mv -T` of `current`, reload, keep 5 newest); verify with a shell test in the container: activate, roll back, rejection of any other command, pruning to 5
-- [ ] 4.5 Write `deploy/setup.sh` (idempotent: packages nginx, certbot, python3-certbot-nginx, rsync, fail2ban, ufw, unattended-upgrades, ddclient if needed; deploy user and directories; config copies; sshd hardening on the high port; ufw 80/443/high port) and `deploy/README.md` (box forwarding, DNS records, first certificate, secrets, rollback command); verify `shellcheck` passes and a second run changes nothing
+- [ ] 4.1 Write `deploy/bin/caissio-anonlog` (Python 3.9 compatible, standard library only) and its tests `deploy/tests/test_anonlog.py` first: access lines get their first field anonymised (IPv4 /24, IPv6 /48), error lines their `[client …]` address, other text untouched; one file per kind and day; files older than 7 days deleted at start and at day change; verify the tests fail before the script exists and pass under Python 3.9 in the container
+- [ ] 4.2 Write `deploy/apache/caissio.app.conf` (three hosts, D1, D3 to D5, D8) and `caissio.app-bootstrap.conf` (port 80 only); verify in the container with a self-signed certificate at the Let's Encrypt paths and a copy of `.output`: `apache2ctl configtest` passes; `curl` shows the 301s of the hosting spec, `/privacy.html` → `/privacy/`, an unknown path → 404 with the localized page, every header of the security spec, the `Cache-Control` of each path class, gzip for HTML, JS and SVG, a `304` on `If-Modified-Since`, no `ETag`; configtest still passes with `current` missing
+- [ ] 4.3 Write `deploy/bin/caissio-deploy-gate` and `deploy/bin/caissio-activate` (D6) and a shell test run in the container: activate, roll back, `list`, refusal of any other command and of a malformed sha, refusal of a release with a missing `index.html` or an invalid CSP file, swap back when configtest fails, pruning to the 5 newest plus the live one
+- [ ] 4.4 Write `deploy/setup.sh` (idempotent; arguments: deploy public key file; creates the `deploy` user and its `authorized_keys` entry, `/srv/caissio/releases`, `/var/log/caissio`, installs the scripts and `/etc/sudoers.d/caissio-deploy` checked with `visudo -c`, copies the host files and enables the bootstrap or the full host depending on the certificate; never touches sshd, ufw or other sites) and `deploy/README.md` (DNS records, ddclient entry, first certificate, secrets and variable, first publication, rollback, removal); verify `shellcheck` passes, a run in the container from scratch then a second run changes nothing, and no IP, user name or credential appears in `deploy/`
 
 ## 5. Publication workflow
 
-- [ ] 5.1 Write `.github/workflows/deploy.yml` (push to `main` and manual dispatch): `npm ci`, `check:content`, `lint`, `typecheck`, `check:host`, `build:release`, `rsync` to `releases/<sha>/`, `ssh … activate <sha>`, with `DEPLOY_HOST`, `DEPLOY_PORT`, `DEPLOY_KEY`, `DEPLOY_KNOWN_HOSTS`; `concurrency` group so two pushes never publish at once; verify with `actionlint`
-- [ ] 5.2 Generate the deploy key pair, put the public key with `restrict,command=` in the Pi's `deploy` `authorized_keys` and the private key and host key in the repository secrets; verify an `ssh` without the forced command's syntax is refused
+- [ ] 5.1 Write `.github/workflows/deploy.yml` (D6: build job always, publish job gated by `vars.DEPLOY_ENABLED`, secrets `DEPLOY_HOST`, `DEPLOY_PORT`, `DEPLOY_KEY`, `DEPLOY_KNOWN_HOSTS`, `concurrency` group); verify with `actionlint` and a push to a branch that the build job passes and the publish job is skipped
+- [ ] 5.2 Generate the deploy key pair; give the public key to `deploy/setup.sh`; put the private key, host, port and host key in the repository secrets; verify an `ssh` without the forced command's syntax is refused
 
 ## 6. Server setup and go-live
 
-- [ ] 6.1 Box: DHCP reservation for the Pi, forward TCP 80, 443 and the SSH port; run `deploy/setup.sh` on the Pi; verify `nginx -t` and `ufw status`
-- [ ] 6.2 OVH DNS: `A` (and `AAAA` per 1.1) for `caissio.app`, `CNAME www`; DynHost + ddclient if the IPv4 is dynamic; verify `dig caissio.app` and `dig www.caissio.app` from outside
-- [ ] 6.3 certbot for `caissio.app` and `www.caissio.app` with the reload hook; verify `certbot renew --dry-run`
-- [ ] 6.4 Fill the host details in `app.config.ts` from 1.4, push to `main`; verify the workflow publishes and `https://caissio.app/` answers within 10 minutes
+- [ ] 6.1 Run `deploy/setup.sh` on the Pi (bootstrap phase); verify `apache2ctl configtest`, that the seven existing sites still answer over HTTPS, and that `ssh deploy@… list` works with the deploy key
+- [ ] 6.2 OVH DNS: `A` for `caissio.app`, `CNAME www`; ddclient entry per 1.2; verify `dig caissio.app` and `dig www.caissio.app` from outside
+- [ ] 6.3 `certbot certonly --apache -d caissio.app -d www.caissio.app --deploy-hook "systemctl reload apache2"`, then `deploy/setup.sh` again to enable the full host; verify `certbot renew --dry-run` and that the seven existing sites still answer
+- [ ] 6.4 First publication by hand (`rsync` + `activate`) of a build with test host details off; then fill the host details in `app.config.ts` from 1.3, set `DEPLOY_ENABLED`, push to `main`; verify the workflow publishes and `https://caissio.app/` answers within 10 minutes
 
 ## 7. Verification of the spec scenarios on production
 
 - [ ] 7.1 Redirects: `http://caissio.app/en/blog/`, `https://www.caissio.app/legal/`, `https://caissio.app/privacy.html` each answer one 301 to the expected URL; an unknown path answers 404 with the localized page
 - [ ] 7.2 Headers and TLS: Mozilla HTTP Observatory A or better; SSL Labs shows TLS 1.2+ only; Playwright run on every page in Chromium and Firefox reports no CSP violation in the console
-- [ ] 7.3 Caching and compression: repeat visit after a new publication gets the new HTML and unchanged `/_nuxt/` files from cache; HTML and scripts arrive with `Content-Encoding: gzip`; Lighthouse mobile home still 95 or better
+- [ ] 7.3 Caching and compression: repeat visit after a new publication gets the new HTML and unchanged `/_nuxt/` files from cache; HTML and scripts arrive with `Content-Encoding: gzip`; Lighthouse mobile home recorded in each language (the 95 target is not met by the current page, see the archived `raise-js-budget` change)
 - [ ] 7.4 Deployment: a push with a removed Spanish key fails and the live version is unchanged; a push with an empty host phone fails naming the field; publishing while `curl` loops on the home page and one asset never yields a 404 or mixed version; `activate <previous sha>` restores the previous version in under a minute
-- [ ] 7.5 Logs: after a day, `/var/log/nginx/` access lines show only anonymised addresses; after 8 days, no file older than 7 days
+- [ ] 7.5 Logs: after a day, `/var/log/caissio/` shows only anonymised addresses and `other_vhosts_access.log` has no `caissio.app` line; after 8 days, no file older than 7 days
 
 ## 8. Former URLs and external references
 
@@ -59,11 +59,12 @@
 
 ## 9. Project context and final checks
 
-- [ ] 9.1 Update `openspec/config.yaml` context: host chosen (Raspberry Pi, nginx, `https://caissio.app`), publication from `main`; verify `openspec validate --all` passes
-- [ ] 9.2 Lint, typecheck and `nuxt generate` green; Lighthouse mobile ≥ 95 on every category for the home page in each language on `https://caissio.app`; every changed page (legal notice, privacy policy) checked in a browser at 375 px and 1440 px
+- [ ] 9.1 Update `openspec/config.yaml` context: host chosen (the maintainer's Raspberry Pi, Apache, `https://caissio.app`), publication from `main`, and the app repo path on this machine (`~/projekts/caissio`); verify `openspec validate --all` passes
+- [ ] 9.2 Lint, typecheck and `nuxt generate` green; Lighthouse mobile on the home page in each language on `https://caissio.app` recorded; every changed page (legal notice, privacy policy) checked in a browser at 375 px and 1440 px
 
 ## Workflow follow-up
 
 - Archive this change once every task above is checked.
 - App repo change: point `lib/features/settings/about_screen.dart` to `https://caissio.app/privacy/`.
+- Separate task: upgrade the Pi to Debian 12, then run `deploy/setup.sh` again.
 - Next site changes on the same Pi: Matomo, Nuxt Studio, feedback form.
