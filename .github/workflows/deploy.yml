@@ -13,10 +13,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version: 24
           cache: npm
       - run: npm ci
       - run: npm run check:content
@@ -30,7 +30,7 @@ jobs:
           LEGAL_HOST_NAME: ${{ vars.LEGAL_HOST_NAME }}
           LEGAL_HOST_ADDRESS: ${{ vars.LEGAL_HOST_ADDRESS }}
           LEGAL_HOST_PHONE: ${{ vars.LEGAL_HOST_PHONE }}
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: release
           path: |
@@ -49,17 +49,17 @@ jobs:
       group: deploy
       cancel-in-progress: false
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version: 24
       - name: Legal notice host details are set
         run: node scripts/check-host.mjs
         env:
           LEGAL_HOST_NAME: ${{ vars.LEGAL_HOST_NAME }}
           LEGAL_HOST_ADDRESS: ${{ vars.LEGAL_HOST_ADDRESS }}
           LEGAL_HOST_PHONE: ${{ vars.LEGAL_HOST_PHONE }}
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: release
           path: release
