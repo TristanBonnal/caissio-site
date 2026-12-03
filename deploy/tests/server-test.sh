@@ -29,7 +29,8 @@ check "no LAN or public address, user name or key in deploy/" \
     bash -c "! grep -rEn '192\.168\.|10\.[0-9]+\.[0-9]+\.[0-9]+|89\.90\.|tristan|BEGIN [A-Z ]*PRIVATE KEY' deploy --exclude=server-test.sh"
 
 echo "# a server shaped like the Pi"
-a2enmod -q ssl headers rewrite deflate >/dev/null
+# http2 with Debian's http2.conf, as on the Pi: HTTP/2 for every site.
+a2enmod -q ssl headers rewrite deflate http2 >/dev/null
 mkdir -p /etc/letsencrypt
 cp deploy/tests/fixtures/options-ssl-apache.conf /etc/letsencrypt/options-ssl-apache.conf
 cat > /etc/apache2/sites-available/other.conf <<'EOF'
@@ -86,6 +87,8 @@ export -f upload
 check "upload release aaaaaaa" upload aaaaaaa
 check "activate aaaaaaa" $ssh_deploy activate aaaaaaa
 check "home page answers 200" [ "$(status https://caissio.app/)" = 200 ]
+check "home page answers over HTTP/2" [ "$(curl $site --http2 -o /dev/null -w '%{http_version}' https://caissio.app/)" = 2 ]
+check "HTTP/1.1 clients still served" [ "$(curl $site --http1.1 -o /dev/null -w '%{http_version} %{http_code}' https://caissio.app/)" = "1.1 200" ]
 
 echo "# hosting spec on the live release"
 check "http://caissio.app/en/blog/ → 301 https://caissio.app/en/blog/" [ "$(location http://caissio.app/en/blog/)" = "https://caissio.app/en/blog/" ]
