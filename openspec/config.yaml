@@ -13,8 +13,11 @@ context: |
   https://caissio.app, served as plain static files by the maintainer's Raspberry Pi
   (its existing Apache, beside other sites; server files in deploy/). Every push to main
   is built and published by .github/workflows/deploy.yml; legal notice host details come
-  from repository variables, never from the repo. No server runtime, no tracker, no cookie,
-  no third-party font or script at runtime: the privacy promise of the app holds here too.
+  from repository variables, never from the repo. No server runtime for the site, no
+  third-party tracker, no cookie, no third-party font or script at runtime: the privacy
+  promise of the app holds here too. Audience is measured first-party and consent-exempt
+  by a Matomo on the same server (stats.caissio.app; hits to caissio.app/stats/matomo.php,
+  never from other hosts, nor with Do Not Track, Global Privacy Control or the opt-out).
   Languages: French (default, at /), English, Spanish, Portuguese pt-BR, each under its
   own prefix with hreflang. Copy written natively per language, not machine-literal.
   Visual identity follows the app: Harbor palette (background #FBF2EB, surface #F3DDD0,
