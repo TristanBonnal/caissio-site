@@ -3,6 +3,7 @@ const { t, locale } = useI18n()
 const { pricing } = useAppConfig()
 const playStoreLink = usePlayStoreLink()
 const faqItems = useFaqItems()
+const earlyHydration = { rootMargin: '600px' }
 
 usePageSeo({
   title: t('meta.homeTitle'),
@@ -44,9 +45,9 @@ useSchemaOrg([
     <LanguageBanner v-if="locale === 'fr'" />
     <HeroSection />
     <TrustStrip />
-    <FeaturesSection />
-    <PricingSection />
-    <FaqSection />
-    <FinalCta />
+    <LazyFeaturesSection :hydrate-on-visible="earlyHydration" />
+    <LazyPricingSection :hydrate-on-visible="earlyHydration" />
+    <LazyFaqSection :hydrate-on-visible="earlyHydration" />
+    <LazyFinalCta :hydrate-on-visible="earlyHydration" />
   </div>
 </template>

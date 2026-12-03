@@ -23,4 +23,5 @@ None.
 ## Impact
 
 - Code: hero section (pointer handling, reflection layer, floating cards), feature block (backdrop shape), parallax styles in the global stylesheet.
-- No dependency, content or URL change.
+- Dependencies: `motion-v` and `@vueuse/core` (same animation stack as the user's other Nuxt projects) for the hero's pointer springs; `playwright-core` as a dev dependency for the sharpness check.
+- No content or URL change.
