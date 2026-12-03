@@ -1,5 +1,6 @@
 #!/bin/sh
-# Switches caissio.app to an uploaded release, atomically (design D6 of host-on-raspberry-pi).
+# Switches caissio.app to an uploaded release, atomically, keeping the assets of the release
+# it replaces (design D6 of host-on-raspberry-pi).
 # Usage: caissio-activate <sha> | caissio-activate --list
 # Runs as the deploy user; sudo is limited to `apache2ctl configtest` and `apache2ctl graceful`.
 set -eu
@@ -29,6 +30,28 @@ list_releases() {
     done
 }
 
+# The fingerprinted assets a release was built with, recorded at its first activation so
+# that assets carried over from older releases are never carried again.
+record_own_assets() {
+    [ -f "$1/own-assets" ] && return 0
+    (cd "$1/public" && if [ -d _nuxt ]; then find _nuxt -type f; fi) > "$1/own-assets"
+}
+
+# A page loaded just before the switch asks for its assets just after: hard-link the own
+# assets of the live release into the new one. Names are content hashes, so they never
+# collide; a file the new release already has (the build manifest) is kept.
+carry_assets() {
+    from=$releases/$1
+    to=$2
+    [ -f "$from/own-assets" ] || record_own_assets "$from"
+    while read -r asset; do
+        if [ -f "$from/public/$asset" ] && [ ! -e "$to/public/$asset" ]; then
+            mkdir -p "$to/public/$(dirname "$asset")"
+            ln "$from/public/$asset" "$to/public/$asset"
+        fi
+    done < "$from/own-assets"
+}
+
 point_current_at() {
     ln -sfn "releases/$1" "$root/current.next"
     mv -T "$root/current.next" "$root/current"
@@ -51,6 +74,10 @@ release=$releases/$sha
 grep -Eq "$csp_line" "$release/apache-csp.conf" || fail "apache-csp.conf of $sha is not a single Content-Security-Policy header"
 
 previous=$(live_release)
+record_own_assets "$release"
+if [ -n "$previous" ] && [ "$previous" != "$sha" ] && [ -d "$releases/$previous" ]; then
+    carry_assets "$previous" "$release"
+fi
 point_current_at "$sha"
 
 if ! sudo -n /usr/sbin/apache2ctl configtest >/dev/null 2>&1; then

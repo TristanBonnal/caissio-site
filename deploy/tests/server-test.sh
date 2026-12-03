@@ -147,6 +147,21 @@ for sha in 1111111 2222222 3333333 4444444 5555555 6666666; do upload "$sha" >/d
 check "pruned to 5 releases" [ "$(ls /srv/caissio/releases | wc -l)" -eq 5 ]
 check "live release kept" bash -c "$ssh_deploy list | grep -qx '6666666 (live)'"
 
+echo "# a page loaded just before a switch still gets its assets"
+with_asset() { # <dir> <asset name>: a copy of the release with one more fingerprinted asset
+    cp -a /tmp/release "$1" && echo "/* $2 */" > "$1/public/_nuxt/$2" && echo "{\"id\":\"$2\"}" > "$1/public/_nuxt/builds/latest.json"
+}
+asset_status() { status "https://caissio.app/_nuxt/$1"; }
+with_asset /tmp/r-g g.js && with_asset /tmp/r-h h.js && with_asset /tmp/r-i i.js
+check "upload and activate g, then h" bash -c "upload 7777777 /tmp/r-g && $ssh_deploy activate 7777777 && upload 8888888 /tmp/r-h && $ssh_deploy activate 8888888"
+check "h serves its own asset" [ "$(asset_status h.js)" = 200 ]
+check "h still serves the asset of g, live just before" [ "$(asset_status g.js)" = 200 ]
+check "h keeps its own build manifest" bash -c "curl $site https://caissio.app/_nuxt/builds/latest.json | grep -q h.js"
+check "upload and activate i" bash -c "upload 9999999 /tmp/r-i && $ssh_deploy activate 9999999"
+check "i serves the asset of h" [ "$(asset_status h.js)" = 200 ]
+check "i no longer serves the asset of g, two versions back" [ "$(asset_status g.js)" = 404 ]
+check "rollback to h serves the asset of i" bash -c "$ssh_deploy activate 8888888 && [ \"\$(curl $site -o /dev/null -w '%{http_code}' https://caissio.app/_nuxt/i.js)\" = 200 ]"
+
 echo "# logs"
 sleep 1
 check "access log written" bash -c "ls /var/log/caissio/access-*.log"
