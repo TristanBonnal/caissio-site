@@ -173,7 +173,13 @@ stats_status() { curl $stats -o /dev/null -w '%{http_code}' "$@"; }
 php=$(ls /etc/php)
 service mariadb start >/dev/null 2>&1
 check "matomo setup refuses an unknown PHP version" bash -c "! deploy/matomo/setup.sh 0.0"
-check "matomo setup runs without a certificate" deploy/matomo/setup.sh "$php"
+mysql -e "ALTER USER 'root'@'localhost' IDENTIFIED BY 'admin-secret'"
+check "without database administrator access, setup prints the SQL and stops" \
+    bash -c "out=\$(deploy/matomo/setup.sh $php 2>&1); [ \$? -ne 0 ] && echo \"\$out\" | grep -q 'CREATE USER IF NOT EXISTS'"
+mysql -uroot -padmin-secret < deploy/matomo/database.sql
+check "once the database exists, setup needs no administrator access" deploy/matomo/setup.sh "$php"
+mysql -uroot -padmin-secret -e "ALTER USER 'root'@'localhost' IDENTIFIED VIA unix_socket"
+check "matomo setup runs again without a certificate" deploy/matomo/setup.sh "$php"
 check "stats bootstrap host enabled" a2query -q -s stats.caissio.app-bootstrap
 check "stats port 80 redirects during bootstrap" [ "$(curl $stats -o /dev/null -w '%{redirect_url}' http://stats.caissio.app/x)" = "https://stats.caissio.app/x" ]
 mkdir -p /etc/letsencrypt/live/stats.caissio.app
@@ -208,10 +214,10 @@ check "tracking endpoint keeps the site's CSP" bash -c "curl $site -D - -o /dev/
 check "the other site still answers" other_ok
 
 echo "# database backup"
-mkdir -p /var/backups/matomo && touch -d '10 days ago' /var/backups/matomo/matomo-2000-01-01.sql.gz
-check "backup runs" /usr/local/bin/matomo-backup
+touch -d '10 days ago' /var/backups/matomo/matomo-2000-01-01.sql.gz && chown matomo:matomo /var/backups/matomo/matomo-2000-01-01.sql.gz
+check "backup runs as the matomo user" su -s /bin/sh matomo -c /usr/local/bin/matomo-backup
 check "backup is a gzipped dump of the matomo database" bash -c "zcat /var/backups/matomo/matomo-\$(date +%F).sql.gz | grep -q 'Database: matomo'"
-check "backups are readable by root only" bash -c "[ \"\$(stat -c '%a %U' /var/backups/matomo/matomo-\$(date +%F).sql.gz)\" = '600 root' ]"
+check "backups are readable by the matomo user only" bash -c "[ \"\$(stat -c '%a %U' /var/backups/matomo/matomo-\$(date +%F).sql.gz)\" = '600 matomo' ]"
 check "backups older than 7 days deleted" [ ! -e /var/backups/matomo/matomo-2000-01-01.sql.gz ]
 
 echo "# logs"

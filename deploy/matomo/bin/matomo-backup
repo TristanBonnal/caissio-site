@@ -1,7 +1,7 @@
 #!/bin/sh
-# Dumps the Matomo database to /var/backups/matomo/matomo-<date>.sql.gz, readable by root
-# only, and deletes dumps older than 7 days (design D1 of add-audience-measurement).
-# Run as root by matomo-backup.timer; MariaDB lets root in through its Unix socket.
+# Dumps the Matomo database to /var/backups/matomo/matomo-<date>.sql.gz, readable by the
+# matomo user only, and deletes dumps older than 7 days (design D1 of add-audience-measurement).
+# Run as matomo by matomo-backup.timer; MariaDB lets matomo in through its Unix socket.
 set -eu
 
 directory=/var/backups/matomo

@@ -1,7 +1,7 @@
 #!/bin/sh
 # Installs the statistics server of caissio.app (design D1 of add-audience-measurement) on the
 # machine that already serves the site through deploy/setup.sh: system user matomo, its
-# PHP-FPM pool, its MariaDB database (Unix socket login, no password), the Apache host
+# PHP-FPM pool, its MariaDB database (Unix socket login, no password; deploy/matomo/database.sql), the Apache host
 # stats.caissio.app, the archiving and backup timers. The Matomo release itself is unpacked
 # in /srv/matomo by hand (deploy/README.md). Idempotent: run it again after a change here or
 # once the certificate exists. It never touches other sites, other pools or other databases.
@@ -61,7 +61,7 @@ if ! id matomo >/dev/null 2>&1; then
 fi
 install_directory 755 matomo:matomo /srv/matomo
 install_directory 750 root:adm /var/log/caissio/stats
-install_directory 700 root:root /var/backups/matomo
+install_directory 700 matomo:matomo /var/backups/matomo
 
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
@@ -71,12 +71,15 @@ if install_file 644 root:root "$here/php-fpm-pool.conf" "/etc/php/$php/fpm/pool.
     pool_changed=true
 fi
 
-# Database: the matomo system user logs in through MariaDB's Unix socket, no password.
-mysql <<'SQL'
-CREATE DATABASE IF NOT EXISTS matomo CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
-CREATE USER IF NOT EXISTS 'matomo'@'localhost' IDENTIFIED VIA unix_socket;
-GRANT ALL PRIVILEGES ON matomo.* TO 'matomo'@'localhost';
-SQL
+# Database: the matomo system user logs in through MariaDB's Unix socket, no password. When
+# root cannot log in without a password, the administrator runs database.sql once by hand.
+if mysql -e 'SELECT 1' >/dev/null 2>&1; then
+    mysql < "$here/database.sql"
+elif ! su -s /bin/sh matomo -c "mysql -e 'SELECT 1' matomo" >/dev/null 2>&1; then
+    echo "matomo setup: MariaDB needs an administrator login here. Run once, for example with mysql -u root -p:" >&2
+    cat "$here/database.sql" >&2
+    fail "then run this script again"
+fi
 
 # Archiving and backup timers.
 if install_file 755 root:root "$here/bin/matomo-backup" /usr/local/bin/matomo-backup; then
@@ -105,7 +108,9 @@ else
     phase=bootstrap
 fi
 
-if [ "$pool_changed" = true ]; then
+# A pool file installed by an earlier run that stopped before the reload has no socket yet.
+if [ "$pool_changed" = true ] || [ ! -S /run/php/matomo.sock ]; then
+    pool_changed=true
     "php-fpm$php" -t >/dev/null 2>&1 || fail "PHP-FPM $php configuration rejected; nothing reloaded"
     if service "php$php-fpm" status >/dev/null 2>&1; then
         service "php$php-fpm" reload >/dev/null
