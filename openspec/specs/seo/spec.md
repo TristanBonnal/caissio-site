@@ -72,11 +72,16 @@ Every content image SHALL have a localized `alt` text describing what the screen
 - **THEN** its `img` has `alt`, `width`, `height`, `loading="lazy"` and a `srcset`
 
 ### Requirement: Performance budgets
-On a Lighthouse mobile run of the home page in each language, served from the built output, the site SHALL score at least 95 in Performance, Accessibility, Best Practices and SEO, with LCP under 2.0 s, CLS under 0.05 and TBT under 150 ms; the JavaScript sent to the home page SHALL weigh at most 140 KB gzipped.
+On a Lighthouse mobile run of the home page in each language, served from the built output, the site SHALL score at least 95 in Performance, Accessibility, Best Practices and SEO, with LCP under 2.0 s, CLS under 0.05 and TBT under 150 ms; the JavaScript the home page downloads without interaction (entry module, module preloads and script prefetches) SHALL weigh at most 180 KB gzipped.
 
 #### Scenario: Lighthouse on /pt-br/
 - **WHEN** Lighthouse runs on `/pt-br/` in mobile mode
 - **THEN** every category scores 95 or more
+
+#### Scenario: JavaScript weight of a home page
+- **GIVEN** the built output
+- **WHEN** the JavaScript of `/`, `/en/`, `/es/` and `/pt-br/` is measured gzipped
+- **THEN** each home page stays at or under 180 KB
 
 ### Requirement: Keywords per language
 Each language's home page SHALL cover, in its title, `h1`, subtitle, feature titles or FAQ, the launch plan's keywords translated: chess openings, opening repertoire, spaced repetition, FSRS, Stockfish, lichess, PGN.

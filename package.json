@@ -11,7 +11,8 @@
     "lint": "eslint .",
     "typecheck": "nuxt typecheck",
     "postinstall": "nuxt prepare",
-    "check:sharpness": "node scripts/check-sharpness.mjs"
+    "check:sharpness": "node scripts/check-sharpness.mjs",
+    "check:budget": "node scripts/check-budget.mjs"
   },
   "dependencies": {
     "@nuxt/content": "^3.17.0",
