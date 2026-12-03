@@ -3,22 +3,25 @@ schema: spec-driven
 context: |
   caissio-site: the marketing website of Caïssio, an Android app (Flutter, Play Store,
   package fr.tristan.caissio) that trains chess opening repertoires with FSRS-6 spaced
-  repetition. App repo: /var/www/html/caissio (features in its README.md and
+  repetition. App repo: ~/projekts/caissio (features in its README.md and
   openspec/specs/, store copy in docs/store-listing.md, Free/Pro rules in
   openspec/specs/pro-subscription/spec.md, plan in docs/LAUNCH.md, store screenshots
   in docs/store/). The app repo is the source of truth for every feature claim.
   Goal #1: Play Store installs. Every page is judged by SEO (Core Web Vitals, structured
   data, hreflang) and by how clearly it leads to the Play Store button.
   Stack: Nuxt (Vue 3, TypeScript) fully prerendered (static generation), canonical domain
-  https://caissio.app; host not chosen yet (Raspberry Pi with nginx or a static host), so
-  the output stays plain static files. No server runtime, no tracker, no cookie,
+  https://caissio.app, served as plain static files by the maintainer's Raspberry Pi
+  (its existing Apache, beside other sites; server files in deploy/). Every push to main
+  is built and published by .github/workflows/deploy.yml; legal notice host details come
+  from repository variables, never from the repo. No server runtime, no tracker, no cookie,
   no third-party font or script at runtime: the privacy promise of the app holds here too.
   Languages: French (default, at /), English, Spanish, Portuguese pt-BR, each under its
   own prefix with hreflang. Copy written natively per language, not machine-literal.
   Visual identity follows the app: Harbor palette (background #FBF2EB, surface #F3DDD0,
   soft #D99B7F, ink/accent #0F3040, highlight #A56F63), Lexend titles, Nunito text,
   radii 16/24, shadows tinted by the ink tone, cosy and uncluttered, never pure white/black.
-  /privacy.html is declared in the Play Console: its URL must keep answering.
+  The repo-root privacy.html (GitHub Pages) forwards to https://caissio.app/privacy/ for
+  app versions that still link to it; Apache redirects /privacy.html to /privacy/.
   Store rules also apply to the site's copy: lichess and chess.com only as services the
   app connects to, "not affiliated" mention kept.
   Write every artifact in English.
