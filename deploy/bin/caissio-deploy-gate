@@ -1,0 +1,27 @@
+#!/bin/sh
+# Forced command of the deploy key (design D6 of host-on-raspberry-pi): the key can upload a
+# release into /srv/caissio/releases, activate one, or list them, and nothing else.
+set -eu
+set -f
+
+command=${SSH_ORIGINAL_COMMAND:-}
+
+case "$command" in
+    "rsync --server "*)
+        # rrsync reads SSH_ORIGINAL_COMMAND and confines rsync to the releases directory.
+        exec /usr/bin/rrsync /srv/caissio/releases
+        ;;
+    "activate "*)
+        # shellcheck disable=SC2086 # split the command into words; globbing is off
+        set -- $command
+        [ $# -eq 2 ] || { echo "caissio-deploy-gate: usage: activate <sha>" >&2; exit 1; }
+        exec /usr/local/bin/caissio-activate "$2"
+        ;;
+    list)
+        exec /usr/local/bin/caissio-activate --list
+        ;;
+    *)
+        echo "caissio-deploy-gate: refused; allowed: rsync into releases, activate <sha>, list" >&2
+        exit 1
+        ;;
+esac

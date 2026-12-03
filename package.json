@@ -12,7 +12,11 @@
     "typecheck": "nuxt typecheck",
     "postinstall": "nuxt prepare",
     "check:sharpness": "node scripts/check-sharpness.mjs",
-    "check:budget": "node scripts/check-budget.mjs"
+    "check:budget": "node scripts/check-budget.mjs",
+    "check:host": "node scripts/check-host.mjs",
+    "build:csp": "node scripts/build-csp.mjs",
+    "build:release": "npm run generate && npm run check:budget && npm run build:csp",
+    "test": "node --test scripts/*.test.mjs"
   },
   "dependencies": {
     "@nuxt/content": "^3.17.0",

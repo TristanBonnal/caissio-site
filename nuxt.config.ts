@@ -1,4 +1,5 @@
 import tailwindcss from '@tailwindcss/vite'
+import { legalHostFromEnv } from './scripts/legal-host.mjs'
 
 const siteUrl = 'https://caissio.app'
 
@@ -31,6 +32,8 @@ export default defineNuxtConfig({
 
   vite: {
     plugins: [tailwindcss()],
+    // The legal notice's host details, baked into its page at build time (see scripts/legal-host.mjs).
+    define: { __LEGAL_HOST__: JSON.stringify(legalHostFromEnv()) },
   },
 
   app: {

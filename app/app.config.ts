@@ -17,5 +17,4 @@ export default defineAppConfig({
     copyrightYear: 2026,
     licenseUrl: 'https://www.gnu.org/licenses/gpl-3.0.html',
   },
-  host: null as null | { name: string, address: string },
 })

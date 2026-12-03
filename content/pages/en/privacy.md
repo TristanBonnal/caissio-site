@@ -32,6 +32,8 @@ Daily reminders are scheduled on the phone. The permissions requested serve only
 
 This website sets no cookie, runs no analytics and loads nothing from another site: fonts, images and scripts are served by caissio.app. Only your choice to hide the language suggestion is remembered in your browser, without leaving your device. Links to Google Play lead to the app's store page, which Google's policy governs.
 
+The server hosting the website records each visit (page requested, date, browser) with an anonymised IP address, without cookies or identifiers, and deletes these logs after 7 days. They are only used to spot errors and abuse.
+
 ## Children
 
 Caïssio is not directed at children under 13 and does not knowingly collect any data about them.

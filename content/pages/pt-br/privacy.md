@@ -32,6 +32,8 @@ Os lembretes diários são agendados no celular. As permissões solicitadas serv
 
 Este site não grava nenhum cookie, não usa ferramentas de medição de audiência e não carrega nada de outros sites: fontes, imagens e scripts são servidos pelo caissio.app. Só a sua escolha de ocultar a sugestão de idioma fica guardada no seu navegador, sem sair do seu aparelho. Os links para o Google Play levam à página do app, sujeita à política do Google.
 
+O servidor que hospeda o site registra cada visita (página acessada, data, navegador) com um endereço IP anonimizado, sem cookies nem identificadores, e apaga esses registros após 7 dias. Eles servem apenas para detectar erros e abusos.
+
 ## Crianças
 
 O Caïssio não é destinado a crianças menores de 13 anos e não coleta conscientemente nenhum dado sobre elas.

@@ -32,6 +32,8 @@ Les rappels quotidiens sont programmés sur le téléphone. Les permissions dema
 
 Ce site ne dépose aucun cookie, ne contient aucun outil de mesure d'audience et ne charge aucune ressource d'un autre site : polices, images et scripts sont servis par caissio.app. Seul le choix de masquer la suggestion de langue est mémorisé dans votre navigateur, sans quitter votre appareil. Les liens vers Google Play mènent à la fiche de l'application, soumise à la politique de Google.
 
+Le serveur qui héberge le site enregistre chaque visite (page demandée, date, navigateur) avec une adresse IP anonymisée, sans cookie ni identifiant, et supprime ces journaux au bout de 7 jours. Ils ne servent qu'à repérer les erreurs et les abus.
+
 ## Enfants
 
 Caïssio ne s'adresse pas aux enfants de moins de 13 ans et ne collecte sciemment aucune donnée les concernant.

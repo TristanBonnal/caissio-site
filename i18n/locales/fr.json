@@ -311,6 +311,7 @@
     "contactTitle": "Contact",
     "contactText": "Par e-mail :",
     "hostTitle": "Hébergeur",
+    "hostPhone": "Téléphone :",
     "licenseTitle": "Licence de l'application",
     "licenseText": "Caïssio est distribué sous licence GNU GPL version 3, qui en permet la redistribution selon ses termes, sans aucune garantie.",
     "licenseLink": "Lire la licence",
