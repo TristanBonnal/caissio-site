@@ -25,7 +25,7 @@ Out of scope: a form inside the app, attachments or screenshots, an admin interf
 ## Impact
 
 - Site: feedback page and thank-you page, footer link, strings and privacy copy in four languages.
-- New service `services/feedback/` (Node.js, SQLite, SMTP), its tests, a systemd unit and the nginx route `/api/feedback` on `caissio.app`.
+- New service `services/feedback/` (Node.js, SQLite, SMTP), its tests, a systemd unit and the Apache route `/api/feedback` on `caissio.app` (mod_proxy_http).
 - Deploy workflow and gate: build, upload and activate the service.
 - External: OVH mailbox on `caissio.app` with SPF, DKIM and DMARC records.
 - Depends on `host-on-raspberry-pi`; its footer delta assumes `add-whats-new-page` is applied first.

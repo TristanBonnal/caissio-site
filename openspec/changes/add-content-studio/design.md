@@ -19,8 +19,8 @@ Nuxt Studio is now an open-source Nuxt module (`nuxt-studio`) that adds an in-pa
 `nuxt.config.ts` adds `nuxt-studio` and the Nitro `node-server` preset only when `CAISSIO_ADMIN=1`; the public build is unchanged (static preset, no module). The admin build keeps every page server-rendered on request so the preview reflects unpublished edits; measurement and the Play Store campaign links behave as on any non-production host (nothing sent).
 - Rejected: a separate admin repository — two copies of components and content config to keep in step. Studio in every build — editor code and server routes in a static site.
 
-### D2. Runs on the Pi as a systemd service behind nginx
-Node.js 22 LTS from NodeSource; `caissio-admin.service` (user `caissio-admin`, `NODE_ENV=production`, `PORT=3100`, bound to 127.0.0.1, `EnvironmentFile=/etc/caissio-admin.env` holding the OAuth client id and secret, mode 0600, memory limit 512 MB, restart on failure). nginx vhost `admin.caissio.app` (certificate via certbot) proxies to it, adds `X-Robots-Tag` and the site's security headers, and rate-limits the auth routes.
+### D2. Runs on the Pi as a systemd service behind Apache
+Node.js 24 LTS from NodeSource; `caissio-admin.service` (user `caissio-admin`, `NODE_ENV=production`, `PORT=3100`, bound to 127.0.0.1, `EnvironmentFile=/etc/caissio-admin.env` holding the OAuth client id and secret, mode 0600, memory limit 512 MB, restart on failure). An Apache virtual host `admin.caissio.app` (certificate via certbot, mod_proxy_http enabled for it) proxies to it and adds `X-Robots-Tag` and the site's security headers. Apache has no per-route request limit, so the admin server rate-limits its auth routes itself; mod_evasive stays the server-wide backstop.
 - Rejected: Studio on Vercel or NuxtHub — a third party hosting the editor and the token flow, against the self-hosting choice. Running `nuxt dev` on the Pi — dev server on the internet.
 
 ### D3. Access limited to repository writers
@@ -37,6 +37,6 @@ Studio edits the `blog` and `pages` collections and uploads images to `public/bl
 ## Risks / Trade-offs
 
 - [`nuxt-studio` incompatible with the installed `@nuxt/content` or `@nuxtjs/i18n` versions] → task 1.1 is a spike in a branch; if it fails, the change pauses and the user decides (wait for a release, or local-only Studio).
-- [Pi memory with Node, nginx, PHP and MariaDB] → 512 MB limit on the service, checked under use.
+- [Pi memory with Node, Apache, PHP and MariaDB] → 512 MB limit on the service, checked under use.
 - [Studio commit breaks content rules] → the deploy workflow's content check refuses publication; the previous version stays live, and the editor shows the failing commit in GitHub.
 - [OAuth secret leak] → secret only in `/etc/caissio-admin.env` (0600) and GitHub's OAuth app; rotating it is documented.

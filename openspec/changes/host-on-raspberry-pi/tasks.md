@@ -55,7 +55,7 @@
 ## 8. Former URLs and external references
 
 - [x] 8.1 Turn the repo-root `privacy.html` into the forwarding page of D9 (meta refresh, canonical, visible FR/EN link, `noindex`); verify the GitHub Pages URL lands on `https://caissio.app/privacy/`
-- [ ] 8.2 Play Console: privacy policy URL `https://caissio.app/privacy/`, website `https://caissio.app/`; verify both in the store listing
+- [x] 8.2 Play Console: privacy policy URL `https://caissio.app/privacy/`, website `https://caissio.app/`; verify both in the store listing (2026-12-03: set by the maintainer in the Play Console; the app is not public yet, so the public listing cannot show them)
 - [x] 8.3 App repo: update `docs/PLAY_CONSOLE.md` and `docs/LAUNCH.md` with the new URLs and the hosting choice (commit in that repo); verify no `github.io` reference remains in them (2026-12-03: app repo commit a374077, merged and pushed; the About screen link stays a separate app change)
 
 ## 9. Project context and final checks

@@ -8,7 +8,7 @@
 
 - [ ] 2.1 Create `services/feedback/` with validation, HMAC token, honeypot, timing and rate limit (D2), with `node:test` tests for each rule; verify `npm test` in the service passes
 - [ ] 2.2 Add SQLite storage, SMTP sending with retry and the retention job (D3, D4), with tests using a fake SMTP server; verify a stored message is mailed, a failed send is retried, and a 13-month-old row is deleted
-- [ ] 2.3 Add `caissio-feedback.service`, the retention timer, the nginx route with body limit and `limit_req`, and the environment file template to `deploy/`; verify `systemd-analyze verify`, `nginx -t` and an idempotent second run of the setup
+- [ ] 2.3 Add `caissio-feedback.service`, the retention timer, the Apache route with `LimitRequestBody`, and the environment file template to `deploy/`; verify `systemd-analyze verify`, `apache2ctl configtest` and an idempotent second run of the setup
 
 ## 3. Site
 

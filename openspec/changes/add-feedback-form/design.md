@@ -2,7 +2,7 @@
 
 ## Context
 
-The site is static on the Pi behind nginx (`host-on-raspberry-pi`), with CSP `form-action 'self'` and `connect-src 'self'`. Sending mail directly from a home connection is blocked or lands in spam, so the user chose the OVH mailbox's SMTP. Node.js is installed on the Pi by whichever of this change and `add-content-studio` comes first. The publisher's contact address is in `app.config.ts`.
+The site is static on the Pi behind Apache 2.4 (`host-on-raspberry-pi`), with CSP `form-action 'self'` and `connect-src 'self'`. Sending mail directly from a home connection is blocked or lands in spam, so the user chose the OVH mailbox's SMTP. Node.js is installed on the Pi by whichever of this change and `add-content-studio` comes first. The publisher's contact address is in `app.config.ts`.
 
 ## Goals / Non-Goals
 
@@ -16,7 +16,7 @@ The site is static on the Pi behind nginx (`host-on-raspberry-pi`), with CSP `fo
 ## Decisions
 
 ### D1. Same-origin endpoint, small Node service
-`POST /api/feedback` on `caissio.app` is proxied by nginx to `services/feedback` (Node 22, `node:http` + a validation module, `better-sqlite3`, `nodemailer`), listening on 127.0.0.1:3200 under systemd (`caissio-feedback.service`, own user, `EnvironmentFile` with SMTP credentials, memory limit 128 MB). It accepts `application/x-www-form-urlencoded` (no-JS post → `303` to `/<lang>/feedback/thanks/`) and `application/json` (JS → `200`/`400`/`429` JSON). nginx limits body size to 16 KB and adds its own `limit_req`.
+`POST /api/feedback` on `caissio.app` is proxied by Apache (`ProxyPass`, mod_proxy_http) to `services/feedback` (Node 24, `node:http` + a validation module, `better-sqlite3`, `nodemailer`), listening on 127.0.0.1:3200 under systemd (`caissio-feedback.service`, own user, `EnvironmentFile` with SMTP credentials, memory limit 128 MB). It accepts `application/x-www-form-urlencoded` (no-JS post → `303` to `/<lang>/feedback/thanks/`) and `application/json` (JS → `200`/`400`/`429` JSON). Apache limits the body to 16 KB (`LimitRequestBody`). Apache has no per-route request limit, so the service's per-IP hourly limit is the only one (mod_evasive stays the server-wide backstop); the service reads the address from the last `X-Forwarded-For` entry, which Apache's proxy sets.
 - Rejected: a PHP script on the Matomo PHP-FPM — couples feedback to an optional change, and the site's code is TypeScript. A third-party form service (Formspree, Tally) — a third party receives visitors' messages. Nitro server routes in the site — the public site must stay static.
 
 ### D2. Spam filtering
