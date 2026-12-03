@@ -1,0 +1,17 @@
+#!/bin/sh
+# Dumps the Matomo database to /var/backups/matomo/matomo-<date>.sql.gz, readable by root
+# only, and deletes dumps older than 7 days (design D1 of add-audience-measurement).
+# Run as root by matomo-backup.timer; MariaDB lets root in through its Unix socket.
+set -eu
+
+directory=/var/backups/matomo
+target="$directory/matomo-$(date +%F).sql.gz"
+
+umask 077
+install -d -m 700 "$directory"
+# Through a file rather than a pipe, so that a failed dump stops here (sh has no pipefail).
+mysqldump --single-transaction --quick --routines --result-file="$directory/dump.sql" matomo
+gzip -c "$directory/dump.sql" > "$target.tmp"
+rm "$directory/dump.sql"
+mv "$target.tmp" "$target"
+find "$directory" -name 'matomo-*.sql.gz' -mtime +6 -delete

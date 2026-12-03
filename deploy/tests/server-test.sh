@@ -24,13 +24,14 @@ header_is() { headers "${@:3}" | grep -qi "^$1: $2\$"; }
 
 echo "# unit tests and static checks"
 check "anonlog tests pass under $(python3 --version)" python3 -m unittest discover -s deploy/tests
-check "shellcheck passes" shellcheck -s sh deploy/setup.sh deploy/bin/caissio-activate deploy/bin/caissio-deploy-gate deploy/tests/run.sh
+check "shellcheck passes" shellcheck -s sh deploy/setup.sh deploy/bin/caissio-activate deploy/bin/caissio-deploy-gate deploy/tests/run.sh \
+    deploy/matomo/setup.sh deploy/matomo/bin/matomo-backup
 check "no LAN or public address, user name or key in deploy/" \
     bash -c "! grep -rEn '192\.168\.|10\.[0-9]+\.[0-9]+\.[0-9]+|89\.90\.|tristan|BEGIN [A-Z ]*PRIVATE KEY' deploy --exclude=server-test.sh"
 
 echo "# a server shaped like the Pi"
 # http2 with Debian's http2.conf, as on the Pi: HTTP/2 for every site.
-a2enmod -q ssl headers rewrite deflate http2 >/dev/null
+a2enmod -q ssl headers rewrite deflate http2 proxy_fcgi >/dev/null
 mkdir -p /etc/letsencrypt
 cp deploy/tests/fixtures/options-ssl-apache.conf /etc/letsencrypt/options-ssl-apache.conf
 cat > /etc/apache2/sites-available/other.conf <<'EOF'
@@ -165,9 +166,58 @@ check "i serves the asset of h" [ "$(asset_status h.js)" = 200 ]
 check "i no longer serves the asset of g, two versions back" [ "$(asset_status g.js)" = 404 ]
 check "rollback to h serves the asset of i" bash -c "$ssh_deploy activate 8888888 && [ \"\$(curl $site -o /dev/null -w '%{http_code}' https://caissio.app/_nuxt/i.js)\" = 200 ]"
 
+echo "# statistics server (add-audience-measurement)"
+stats="--resolve stats.caissio.app:443:127.0.0.1 --resolve stats.caissio.app:80:127.0.0.1 -k -s"
+# shellcheck disable=SC2086
+stats_status() { curl $stats -o /dev/null -w '%{http_code}' "$@"; }
+php=$(ls /etc/php)
+service mariadb start >/dev/null 2>&1
+check "matomo setup refuses an unknown PHP version" bash -c "! deploy/matomo/setup.sh 0.0"
+check "matomo setup runs without a certificate" deploy/matomo/setup.sh "$php"
+check "stats bootstrap host enabled" a2query -q -s stats.caissio.app-bootstrap
+check "stats port 80 redirects during bootstrap" [ "$(curl $stats -o /dev/null -w '%{redirect_url}' http://stats.caissio.app/x)" = "https://stats.caissio.app/x" ]
+mkdir -p /etc/letsencrypt/live/stats.caissio.app
+openssl req -x509 -newkey rsa:2048 -nodes -days 2 -subj /CN=stats.caissio.app -addext "subjectAltName=DNS:stats.caissio.app" \
+    -keyout /etc/letsencrypt/live/stats.caissio.app/privkey.pem -out /etc/letsencrypt/live/stats.caissio.app/fullchain.pem 2>/dev/null
+check "matomo setup runs with the certificate" deploy/matomo/setup.sh "$php"
+check "stats full host enabled, bootstrap removed" bash -c "a2query -q -s stats.caissio.app && ! a2query -q -s stats.caissio.app-bootstrap"
+check "a second matomo setup run changes nothing" bash -c "deploy/matomo/setup.sh $php | grep -q 'nothing to change'"
+check "the matomo user reaches its database without a password" su -s /bin/sh matomo -c "mysql -e 'select 1' matomo"
+check "the matomo user sees no other database" bash -c "[ \"\$(su -s /bin/sh matomo -c 'mysql -N -e \"show databases\"' | grep -vx information_schema)\" = matomo ]"
+check "timers and services are valid units" systemd-analyze verify /etc/systemd/system/matomo-archive.timer /etc/systemd/system/matomo-backup.timer
+check "the other site still answers" other_ok
+check "the site still answers" [ "$(status https://caissio.app/)" = 200 ]
+# A stand-in for the Matomo release: matomo.php answers with the client address it sees,
+# and config/ carries Matomo's own .htaccess.
+install -d -o matomo -g matomo /srv/matomo/config
+printf '<?php http_response_code(204); header("X-Stub-Client: " . $_SERVER["REMOTE_ADDR"]);\n' > /srv/matomo/matomo.php
+printf '<?php echo "matomo ui";\n' > /srv/matomo/index.php
+printf '[database]\npassword = secret\n' > /srv/matomo/config/config.ini.php
+cp deploy/tests/fixtures/matomo-config.htaccess /srv/matomo/config/.htaccess
+chown -R matomo:matomo /srv/matomo
+apache2ctl graceful && sleep 1
+check "stats UI runs PHP" bash -c "[ \"\$(curl $stats https://stats.caissio.app/)\" = 'matomo ui' ]"
+check "stats config file refused" [ "$(stats_status https://stats.caissio.app/config/config.ini.php)" = 403 ]
+check "HSTS on stats" bash -c "curl $stats -D - -o /dev/null https://stats.caissio.app/ | tr -d '\r' | grep -qi '^strict-transport-security: max-age=63072000; includeSubDomains$'"
+check "stats not indexed" bash -c "curl $stats -D - -o /dev/null https://stats.caissio.app/ | tr -d '\r' | grep -qi '^x-robots-tag: noindex, nofollow$'"
+check "tracking endpoint on the site answers 204" [ "$(status 'https://caissio.app/stats/matomo.php?idsite=1&rec=1')" = 204 ]
+check "tracking endpoint sees the client's own address" bash -c "curl $site -D - -o /dev/null 'https://caissio.app/stats/matomo.php?rec=1' | tr -d '\r' | grep -qi '^x-stub-client: 127.0.0.1$'"
+check "beacon POST accepted" [ "$(status -X POST --data 'idsite=1&rec=1' https://caissio.app/stats/matomo.php)" = 204 ]
+check "nothing else of Matomo on the site" bash -c "[ \"\$(curl $site -o /dev/null -w '%{http_code}' https://caissio.app/stats/index.php)\" = 404 ] && [ \"\$(curl $site -o /dev/null -w '%{http_code}' https://caissio.app/stats/config/config.ini.php)\" = 404 ]"
+check "tracking endpoint keeps the site's CSP" bash -c "curl $site -D - -o /dev/null 'https://caissio.app/stats/matomo.php?rec=1' | grep -qi '^content-security-policy:'"
+check "the other site still answers" other_ok
+
+echo "# database backup"
+mkdir -p /var/backups/matomo && touch -d '10 days ago' /var/backups/matomo/matomo-2000-01-01.sql.gz
+check "backup runs" /usr/local/bin/matomo-backup
+check "backup is a gzipped dump of the matomo database" bash -c "zcat /var/backups/matomo/matomo-\$(date +%F).sql.gz | grep -q 'Database: matomo'"
+check "backups are readable by root only" bash -c "[ \"\$(stat -c '%a %U' /var/backups/matomo/matomo-\$(date +%F).sql.gz)\" = '600 root' ]"
+check "backups older than 7 days deleted" [ ! -e /var/backups/matomo/matomo-2000-01-01.sql.gz ]
+
 echo "# logs"
 sleep 1
 check "access log written" bash -c "ls /var/log/caissio/access-*.log"
+check "stats access log written and anonymised" bash -c "grep -q '^127\.0\.0\.0 ' /var/log/caissio/stats/access-*.log && ! grep -q '127\.0\.0\.1' /var/log/caissio/stats/access-*.log"
 check "access log has anonymised addresses only" bash -c "grep -q '^127\.0\.0\.0 ' /var/log/caissio/access-*.log && ! grep -q '127\.0\.0\.1' /var/log/caissio/access-*.log"
 check "log files are 640" bash -c "[ \"\$(stat -c %a /var/log/caissio/access-*.log)\" = 640 ]"
 check "no caissio request in other_vhosts_access.log" bash -c "! grep -q 'caissio.app' /var/log/apache2/other_vhosts_access.log 2>/dev/null"

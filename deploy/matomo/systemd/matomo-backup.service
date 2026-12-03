@@ -1,0 +1,8 @@
+[Unit]
+Description=Nightly dump of the Matomo database (add-audience-measurement)
+After=mariadb.service
+
+[Service]
+Type=oneshot
+Nice=10
+ExecStart=/usr/local/bin/matomo-backup

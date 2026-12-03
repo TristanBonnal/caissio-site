@@ -10,6 +10,7 @@ RUN printf '%s\n' \
     && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
         apache2 python3 rsync sudo openssh-server openssh-client curl ca-certificates \
         openssl ssl-cert shellcheck procps adduser \
+        php7.4-fpm php7.4-mysql php7.4-mbstring php7.4-xml php7.4-gd php7.4-curl mariadb-server systemd \
     && rm -rf /var/lib/apt/lists/*
 COPY . /work
 WORKDIR /work
