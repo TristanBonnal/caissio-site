@@ -24,6 +24,7 @@ export default defineNuxtConfig({
     'nuxt-seo-utils',
     'nuxt-og-image',
     '@nuxt/content',
+    'motion-v/nuxt',
   ],
 
   css: ['~/assets/css/main.css'],
@@ -45,6 +46,10 @@ export default defineNuxtConfig({
         { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
       ],
     },
+  },
+
+  features: {
+    inlineStyles: true,
   },
 
   experimental: {

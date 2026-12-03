@@ -10,14 +10,13 @@ export default defineNuxtPlugin((nuxtApp) => {
           element.classList.add('reveal-shown')
           requestAnimationFrame(() => element.classList.remove('reveal-pending'))
         }
-      }, { rootMargin: '0px 0px -8% 0px' })
+      }, { rootMargin: revealRootMargin })
 
   nuxtApp.vueApp.directive<HTMLElement, number | undefined>('reveal', {
     mounted(element, binding) {
       if (!observer) return
       if (binding.value) element.style.setProperty('--reveal-delay', `${binding.value}ms`)
-      const isBelowFold = element.getBoundingClientRect().top > window.innerHeight
-      if (!isBelowFold) return
+      if (!isBelowFold(element)) return
       element.classList.add('reveal-pending')
       observer.observe(element)
     },

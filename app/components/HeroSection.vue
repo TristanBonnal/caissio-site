@@ -3,79 +3,35 @@ import { heroScreens } from '~/utils/siteContent'
 
 const { t } = useI18n()
 const heroElement = useTemplateRef<HTMLElement>('hero')
-const phoneElement = useTemplateRef<HTMLElement>('phone')
+const memoryCard = useTemplateRef<HTMLElement>('memoryCard')
+const memoryFigure = useTemplateRef<{ play: () => void }>('memoryFigure')
+const memoryCurve = useTemplateRef<SVGPathElement>('memoryCurve')
+const memoryCurveTween = useProgressTween((progress) => {
+  memoryCurve.value?.style.setProperty('stroke-dashoffset', String(1 - progress))
+})
+let hasMemoryCardPlayed = false
 
-const maxTiltDegrees = 6
-const easingFactor = 0.12
-const settleThresholdDegrees = 0.02
-const targetTilt = { x: 0, y: 0 }
-const currentTilt = { x: 0, y: 0 }
-let animationFrame = 0
-let pointerInside = false
-
-function isMousePointer(event: PointerEvent) {
-  return event.pointerType === 'mouse' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches
+function playMemoryCard() {
+  if (hasMemoryCardPlayed) return
+  hasMemoryCardPlayed = true
+  memoryFigure.value?.play()
+  memoryCurveTween.play()
 }
 
-function applyTilt(phone: HTMLElement) {
-  const atRest = currentTilt.x === 0 && currentTilt.y === 0
-  phone.style.transform = atRest
-    ? ''
-    : `perspective(1200px) rotateX(${currentTilt.x.toFixed(3)}deg) rotateY(${currentTilt.y.toFixed(3)}deg)`
-  if (atRest && !pointerInside) phone.style.willChange = ''
-}
+usePointerSprings(heroElement, { onFirstEnter: playMemoryCard })
+useEnterFromBelow(memoryCard, playMemoryCard)
 
-function easeTowardTarget() {
-  const phone = phoneElement.value
-  if (!phone) {
-    animationFrame = 0
-    return
-  }
-  currentTilt.x += (targetTilt.x - currentTilt.x) * easingFactor
-  currentTilt.y += (targetTilt.y - currentTilt.y) * easingFactor
-  const settled = Math.abs(targetTilt.x - currentTilt.x) < settleThresholdDegrees
-    && Math.abs(targetTilt.y - currentTilt.y) < settleThresholdDegrees
-  if (settled) {
-    currentTilt.x = targetTilt.x
-    currentTilt.y = targetTilt.y
-  }
-  applyTilt(phone)
-  animationFrame = settled ? 0 : requestAnimationFrame(easeTowardTarget)
-}
+const pageLoaded = ref(false)
+const displayedScreens = computed(() => (pageLoaded.value ? heroScreens : heroScreens.slice(0, 1)))
 
-function startEasing() {
-  if (!animationFrame) animationFrame = requestAnimationFrame(easeTowardTarget)
-}
-
-function onPointerEnter(event: PointerEvent) {
-  if (!isMousePointer(event) || !phoneElement.value) return
-  pointerInside = true
-  phoneElement.value.style.willChange = 'transform'
-}
-
-function onPointerMove(event: PointerEvent) {
-  if (!isMousePointer(event) || !heroElement.value) return
-  if (!pointerInside) onPointerEnter(event)
-  const bounds = heroElement.value.getBoundingClientRect()
-  const relativeX = (event.clientX - bounds.left) / bounds.width - 0.5
-  const relativeY = (event.clientY - bounds.top) / bounds.height - 0.5
-  targetTilt.y = relativeX * maxTiltDegrees * 2
-  targetTilt.x = -relativeY * maxTiltDegrees * 2
-  startEasing()
-}
-
-function onPointerLeave() {
-  pointerInside = false
-  targetTilt.x = 0
-  targetTilt.y = 0
-  startEasing()
-}
-
-onBeforeUnmount(() => cancelAnimationFrame(animationFrame))
+onMounted(() => {
+  if (document.readyState === 'complete') pageLoaded.value = true
+  else window.addEventListener('load', () => { pageLoaded.value = true }, { once: true })
+})
 </script>
 
 <template>
-  <section ref="hero" class="hero relative" aria-labelledby="hero-title" @pointerenter="onPointerEnter" @pointermove="onPointerMove" @pointerleave="onPointerLeave">
+  <section ref="hero" class="hero relative" aria-labelledby="hero-title">
     <div class="hero-glow" aria-hidden="true" />
     <div class="container-site grid items-center gap-12 pt-8 pb-16 md:grid-cols-[1.15fr_1fr] md:pt-16 lg:gap-16 lg:pb-24">
       <div class="hero-copy">
@@ -96,10 +52,10 @@ onBeforeUnmount(() => cancelAnimationFrame(animationFrame))
       </div>
 
       <div class="hero-visual relative mx-auto w-full max-w-[300px] sm:max-w-[320px]">
-        <div ref="phone" class="hero-phone">
+        <div class="hero-phone">
           <PhoneFrame>
             <div class="hero-screens">
-              <div v-for="(screen, index) in heroScreens" :key="screen" class="hero-screen" :style="{ '--screen-index': index }">
+              <div v-for="(screen, index) in displayedScreens" :key="screen" class="hero-screen" :style="{ '--screen-index': index }">
                 <AppScreen
                   :name="screen"
                   :alt="index === 0 ? t('hero.phoneAlt') : ''"
@@ -108,14 +64,15 @@ onBeforeUnmount(() => cancelAnimationFrame(animationFrame))
                 />
               </div>
             </div>
+            <div class="glass-reflection" aria-hidden="true" />
           </PhoneFrame>
         </div>
 
-        <div class="float-card float-memory card" aria-hidden="true">
+        <div ref="memoryCard" class="float-card float-memory card" aria-hidden="true">
           <span class="text-xs font-semibold text-muted">{{ t('hero.floatMemory') }}</span>
           <span class="flex items-end gap-2">
-            <span class="font-display text-2xl font-bold">{{ t('hero.floatMemoryValue') }}</span>
-            <svg viewBox="0 0 60 20" class="mb-1.5 h-4 w-14 text-soft" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15 12 9l8 4 10-8 9 5 9-6 10 3" /></svg>
+            <CountingFigure ref="memoryFigure" :value="t('hero.floatMemoryValue')" :from="60" :autoplay="false" class="font-display text-2xl font-bold" />
+            <svg viewBox="0 0 60 20" class="mb-1.5 h-4 w-14 text-soft" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path ref="memoryCurve" class="memory-curve" pathLength="1" d="M2 15 12 9l8 4 10-8 9 5 9-6 10 3" /></svg>
           </span>
         </div>
         <div class="float-card float-streak card" aria-hidden="true">
@@ -131,6 +88,19 @@ onBeforeUnmount(() => cancelAnimationFrame(animationFrame))
 </template>
 
 <style scoped>
+.hero {
+  --pointer-x: 0;
+  --pointer-y: 0;
+  --pointer-presence: 0;
+  --reflection-opacity: 0.55;
+}
+
+@media (prefers-color-scheme: dark) {
+  .hero {
+    --reflection-opacity: 0.35;
+  }
+}
+
 .hero-glow {
   position: absolute;
   inset: -10% 0 auto;
@@ -161,13 +131,33 @@ onBeforeUnmount(() => cancelAnimationFrame(animationFrame))
   opacity: 0;
 }
 
+.glass-reflection {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(circle closest-side, rgb(255 255 255 / 0.9), rgb(255 255 255 / 0.25) 55%, transparent);
+  background-size: 160% 160%;
+  background-repeat: no-repeat;
+  background-position:
+    calc(50% - var(--pointer-x) * 90%)
+    calc(50% - var(--pointer-y) * 90%);
+  mix-blend-mode: soft-light;
+  opacity: calc(var(--pointer-presence) * var(--reflection-opacity));
+}
+
 .float-card {
   position: absolute;
+  translate: calc(var(--pointer-x) * 12px) calc(var(--pointer-y) * 12px);
   display: flex;
   align-items: center;
   gap: 0.6rem;
   padding: 0.7rem 0.95rem;
   box-shadow: var(--shadow-raised);
+}
+
+.memory-curve {
+  stroke-dasharray: 1;
 }
 
 .float-memory {

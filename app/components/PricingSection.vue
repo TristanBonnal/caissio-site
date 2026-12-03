@@ -43,12 +43,12 @@ function cellLabel(rowId: string, column: 'free' | 'pro', cell: PlanCell) {
           </tr>
         </thead>
         <tbody>
-          <tr v-for="row in comparisonRows" :key="row.id" class="border-b border-line last:border-b-0">
+          <tr v-for="(row, rowIndex) in comparisonRows" :key="row.id" class="border-b border-line last:border-b-0">
             <th scope="row" class="px-4 py-3.5 text-[15px] font-normal sm:px-6">{{ t(`pricing.rows.${row.id}.label`) }}</th>
             <td v-for="column in (['free', 'pro'] as const)" :key="column" class="px-2 py-3.5 text-center text-sm" :class="{ 'bg-tint/60': column === 'pro' }">
               <span v-if="row[column] === 'text'" class="font-display text-xs font-semibold sm:text-sm">{{ cellLabel(row.id, column, row[column]) }}</span>
               <template v-else>
-                <svg v-if="row[column] === 'included'" aria-hidden="true" viewBox="0 0 24 24" class="mx-auto h-5 w-5 text-highlight" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+                <svg v-if="row[column] === 'included'" aria-hidden="true" viewBox="0 0 24 24" class="mx-auto h-5 w-5 text-highlight" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path class="drawn-check" pathLength="1" :style="{ '--check-index': rowIndex }" d="m5 12 4.5 4.5L19 7" /></svg>
                 <span v-else aria-hidden="true" class="mx-auto block h-0.5 w-3 rounded bg-line" />
                 <span class="sr-only">{{ cellLabel(row.id, column, row[column]) }}</span>
               </template>
