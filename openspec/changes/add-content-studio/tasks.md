@@ -10,7 +10,7 @@
 
 ## 3. Pi
 
-- [ ] 3.1 Add to `deploy/`: Node.js install, `caissio-admin.service`, nginx vhost `admin.caissio.app` (proxy, headers, `X-Robots-Tag`, rate limit on auth routes), environment file template; verify `nginx -t`, `systemd-analyze verify` and a second run of the setup changes nothing
+- [ ] 3.1 Add to `deploy/`: Node.js install, `caissio-admin.service`, Apache virtual host `admin.caissio.app` (proxy, headers, `X-Robots-Tag`), the auth routes' rate limit in the admin server, environment file template; verify `apache2ctl configtest`, `systemd-analyze verify` and a second run of the setup changes nothing
 - [ ] 3.2 DNS record and certificate for `admin.caissio.app`, OAuth app created, secrets in `/etc/caissio-admin.env`; verify the sign-in screen answers over HTTPS with `X-Robots-Tag: noindex, nofollow`
 
 ## 4. Deployment

@@ -24,6 +24,6 @@ Out of scope: heatmaps, session recordings, A/B tests, goals or funnels beyond P
 
 ## Impact
 
-- Pi (after `host-on-raspberry-pi`): PHP-FPM, MariaDB, Matomo at `stats.caissio.app`, certificate, archiving timer, backups; nginx proxy of `/stats/` on `caissio.app` to Matomo's tracking endpoint.
+- Pi (after `host-on-raspberry-pi`): Matomo 5 at `stats.caissio.app` on the existing PHP 8.3-FPM (a pool of its own) and MariaDB, an Apache virtual host with its certificate (CNAME `stats` at OVH), archiving and backup timers, installed by its own `deploy/matomo/setup.sh`; on the `caissio.app` virtual host, `/stats/matomo.php` alone is run by Matomo's PHP-FPM pool.
 - Site code: a small tracker module (no Matomo script), opt-out switch on the privacy page, privacy copy and trust strip label in four languages.
 - `deploy/` config and README; `openspec/config.yaml` context ("no tracker" becomes "no third-party tracker; first-party consent-exempt measurement").

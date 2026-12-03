@@ -14,7 +14,7 @@ The site SHALL measure its audience with a Matomo instance hosted on its own ser
 - **THEN** no cookie is set, no consent banner shows, and nothing is written to the browser's storage
 
 ### Requirement: What is measured
-The site SHALL send one hit per page displayed (path, language, referrer, screen size) and one event per press on a Play Store button, naming the button's position (header, hero, sticky bar, pricing, article card, What's new card); it SHALL send nothing else.
+The site SHALL send one hit per page displayed (path, language, referrer, screen size) and one event per press on a Play Store button, naming the button's position, the same placement as its Play Store campaign parameter (header, hero, sticky bar, plans, final call to action, footer, not-found page, blog article, and any later one); it SHALL send nothing else.
 
 #### Scenario: Play Store press from the hero
 - **WHEN** a visitor presses the hero's Play Store badge
@@ -25,7 +25,7 @@ Measurement requests SHALL go to the site's own origin only, the code sending th
 
 #### Scenario: Network check
 - **WHEN** the home page loads and a Play Store badge is pressed
-- **THEN** every request goes to `caissio.app`, and the page's JavaScript stays within 140 KB gzipped
+- **THEN** every request goes to `caissio.app`, and the page's JavaScript stays within the seo spec's budget
 
 ### Requirement: Visitor opt-out
 No measurement SHALL be sent when the browser sends Do Not Track or Global Privacy Control, or when the visitor has turned measurement off with the switch on the privacy policy page; the switch SHALL remember the choice on this device without a cookie and SHALL work in the four languages.

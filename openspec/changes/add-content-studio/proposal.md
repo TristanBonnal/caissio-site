@@ -25,6 +25,6 @@ None: the public site keeps its hosting and deployment requirements; editing pub
 
 - New dependency: `nuxt-studio` (only in the admin build).
 - `nuxt.config.ts`: admin build variant (module and server preset enabled by an environment variable).
-- Pi (after `host-on-raspberry-pi`): Node.js LTS, a systemd service for the admin server, nginx vhost `admin.caissio.app` with certificate, environment file with the GitHub OAuth app secret.
+- Pi (after `host-on-raspberry-pi`): Node.js 24 LTS, a systemd service for the admin server, Apache virtual host `admin.caissio.app` (mod_proxy_http) with certificate, environment file with the GitHub OAuth app secret.
 - Deploy workflow and deploy gate: build, upload and activate the admin release with the public one.
 - External: a GitHub OAuth app.
