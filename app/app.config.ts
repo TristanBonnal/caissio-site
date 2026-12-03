@@ -13,7 +13,7 @@ export default defineAppConfig({
   },
   publisher: {
     name: 'Tristan Bonnal',
-    email: 'bonnal.tristan91@gmail.com',
+    email: 'contact@caissio.app',
     copyrightYear: 2026,
     licenseUrl: 'https://www.gnu.org/licenses/gpl-3.0.html',
   },

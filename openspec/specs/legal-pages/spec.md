@@ -21,7 +21,7 @@ The site SHALL publish the privacy policy at `/privacy/` under each language pre
 - **THEN** it ends on the French privacy policy
 
 ### Requirement: Legal notice
-The site SHALL publish a legal notice at `/legal/` under each language prefix with the facts of the app's About screen: publisher and publication director Tristan Bonnal, the copyright line, the contact e-mail bonnal.tristan91@gmail.com, the GNU GPL v3 license of the app and its written source offer, the piece set notice, and the not-affiliated sentence; the host section SHALL show only once a host is chosen.
+The site SHALL publish a legal notice at `/legal/` under each language prefix with the facts of the app's About screen: publisher and publication director Tristan Bonnal, the copyright line, the contact e-mail contact@caissio.app, the GNU GPL v3 license of the app and its written source offer, the piece set notice, and the not-affiliated sentence; the host section SHALL show only once a host is chosen.
 
 #### Scenario: Publisher named
 - **WHEN** the legal notice renders
