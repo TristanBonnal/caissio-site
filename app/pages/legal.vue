@@ -25,7 +25,7 @@ usePageSeo({ title: t('meta.legalTitle'), description: t('meta.legalDescription'
 
       <template v-if="hasHost">
         <h2>{{ t('legal.hostTitle') }}</h2>
-        <p>{{ host.name }}, {{ host.address }} · {{ t('legal.hostPhone') }} <a :href="phoneHref">{{ host.phone }}</a></p>
+        <p>{{ host.name }}, {{ host.address }} · {{ t('legal.hostPhone') }} <a :href="phoneHref" class="whitespace-nowrap">{{ host.phone }}</a></p>
       </template>
 
       <h2>{{ t('legal.licenseTitle') }}</h2>
