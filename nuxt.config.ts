@@ -72,6 +72,9 @@ export default defineNuxtConfig({
     detectBrowserLanguage: false,
     trailingSlash: true,
     experimental: { strictSeo: true },
+    // No <i18n-t> or v-t in the app, so vue-i18n's global components stay out of the bundle.
+    // Keep the message compiler: messages fetched at runtime with placeholders ({date}) need it.
+    bundle: { fullInstall: false },
     locales: [
       { code: 'fr', language: 'fr', name: 'Français', file: 'fr.json' },
       { code: 'en', language: 'en', name: 'English', file: 'en.json' },
@@ -98,6 +101,12 @@ export default defineNuxtConfig({
 
   content: {
     experimental: { nativeSqlite: true },
+  },
+
+  // Prose components are registered globally, so they would ship in the entry chunk of every
+  // page; articles and legal pages render plain HTML tags styled by `.prose-site` instead.
+  mdc: {
+    components: { prose: false },
   },
 
   sitemap: {
