@@ -25,6 +25,11 @@ jobs:
       - run: npm test
       - run: python3 -m unittest discover -s deploy/tests
       - run: npm run build:release
+        env:
+          # Host details of the legal notice, kept out of the public repository.
+          LEGAL_HOST_NAME: ${{ vars.LEGAL_HOST_NAME }}
+          LEGAL_HOST_ADDRESS: ${{ vars.LEGAL_HOST_ADDRESS }}
+          LEGAL_HOST_PHONE: ${{ vars.LEGAL_HOST_PHONE }}
       - uses: actions/upload-artifact@v4
         with:
           name: release
@@ -50,6 +55,10 @@ jobs:
           node-version: 22
       - name: Legal notice host details are set
         run: node scripts/check-host.mjs
+        env:
+          LEGAL_HOST_NAME: ${{ vars.LEGAL_HOST_NAME }}
+          LEGAL_HOST_ADDRESS: ${{ vars.LEGAL_HOST_ADDRESS }}
+          LEGAL_HOST_PHONE: ${{ vars.LEGAL_HOST_PHONE }}
       - uses: actions/download-artifact@v4
         with:
           name: release

@@ -39,7 +39,8 @@ mod_evasive, if enabled, must allow a page visit's burst of requests (about 30):
 5. Run `deploy/setup.sh caissio-deploy.pub` again: it switches to the full host.
 6. Repository settings on GitHub:
    - secrets `DEPLOY_HOST` (the server's host name), `DEPLOY_PORT` (its SSH port), `DEPLOY_KEY` (the private key `caissio-deploy`), `DEPLOY_KNOWN_HOSTS` (output of `ssh-keyscan -p <port> <host>`);
-   - variable `DEPLOY_ENABLED` = `true` once the host details of the legal notice are set in `app/app.config.ts`.
+   - variables `LEGAL_HOST_NAME`, `LEGAL_HOST_ADDRESS`, `LEGAL_HOST_PHONE`: the host details of the legal notice (kept out of the repository; the build reads them, publication refuses empty ones);
+   - variable `DEPLOY_ENABLED` = `true` once those three are set.
 
 From then on, every push builds the site, and every push to `main` publishes it (`.github/workflows/deploy.yml`).
 

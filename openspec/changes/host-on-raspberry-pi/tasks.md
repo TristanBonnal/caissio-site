@@ -10,8 +10,8 @@
 ## 1. Prerequisites (maintainer, outside the repo)
 
 - [x] 1.1 Buy `caissio.app` at OVH; verify it appears in the OVH manager with its DNS zone hosted at OVH
-- [ ] 1.2 Find out whether the box's public IPv4 is fixed; if not, create a DynHost user for `caissio.app` in the OVH manager (2026-12-03: dynamic, ddclient already updates the `tristan-bonnal.fr` DynHost; `caissio.app` still points at OVH's default address)
-- [ ] 1.3 Decide the host details to publish in the legal notice (self-hosted: the maintainer's name, postal address and phone)
+- [x] 1.2 Find out whether the box's public IPv4 is fixed; if not, create a DynHost user for `caissio.app` in the OVH manager (2026-12-03: dynamic; DynHost on the apex with its own login, ddclient already updating `tristan-bonnal.fr` answers `nochg` for both)
+- [x] 1.3 Decide the host details to publish in the legal notice (self-hosted: the maintainer's name, postal address and phone) (2026-12-03: decided, kept out of the repository in the variables of D7)
 
 ## 2. Site code: legal notice and privacy policy
 
@@ -23,6 +23,7 @@
 - [x] 3.1 Write `scripts/check-host.mjs` (exits non-zero naming each empty host field) and an npm script `check:host`; verify it fails with an empty phone and passes with all three set
 - [x] 3.2 Write `scripts/build-csp.mjs`: hash every inline executable script (classic and import map; skip `application/json` and `application/ld+json`) and every inline event handler attribute (with `'unsafe-hashes'`) of `.output/public/**/*.html` and write `.output/apache-csp.conf` with the policy of design D5; verify the hashes of a generated page match its inline scripts and the file is one line matching the pattern `activate` accepts
 - [x] 3.3 Add an npm script `build:release` chaining `generate`, `check:budget` and `build-csp`; verify it runs from a clean checkout
+- [x] 3.4 Move the host details out of `app.config.ts` into `LEGAL_HOST_NAME`, `LEGAL_HOST_ADDRESS`, `LEGAL_HOST_PHONE` (D7): `scripts/legal-host.mjs`, a Vite `define` in `nuxt.config.ts`, `check-host.mjs` naming each empty variable, the workflow passing the repository variables to the build and the check; verify the tests, that a build with test values shows them on the four legal pages and in no other page, and that a build without them has no host section
 
 ## 4. Server files in the repo (`deploy/`), tested in a Debian 11 container with Apache
 
@@ -39,9 +40,9 @@
 ## 6. Server setup and go-live
 
 - [x] 6.1 Run `deploy/setup.sh` on the Pi (bootstrap phase); verify `apache2ctl configtest`, that the seven existing sites still answer over HTTPS, and that `ssh deploy@… list` works with the deploy key
-- [ ] 6.2 OVH DNS: `A` for `caissio.app`, `CNAME www`; ddclient entry per 1.2; verify `dig caissio.app` and `dig www.caissio.app` from outside
-- [ ] 6.3 `certbot certonly --apache -d caissio.app -d www.caissio.app --deploy-hook "systemctl reload apache2"`, then `deploy/setup.sh` again to enable the full host; verify `certbot renew --dry-run` and that the seven existing sites still answer
-- [ ] 6.4 First publication by hand (`rsync` + `activate`) of a build with test host details off; then fill the host details in `app.config.ts` from 1.3, set `DEPLOY_ENABLED`, push to `main`; verify the workflow publishes and `https://caissio.app/` answers within 10 minutes
+- [x] 6.2 OVH DNS: `A` for `caissio.app`, `CNAME www`; ddclient entry per 1.2; verify `dig caissio.app` and `dig www.caissio.app` from outside (2026-12-03: OVH's parking `A`/`AAAA`, `TXT` markers and `ftp` CNAME removed; `ns17.ovh.net` answers the Pi's IPv4 with no `AAAA`)
+- [x] 6.3 `certbot certonly --apache -d caissio.app -d www.caissio.app --deploy-hook "systemctl reload apache2"`, then `deploy/setup.sh` again to enable the full host; verify `certbot renew --dry-run` and that the seven existing sites still answer (2026-12-03: certificate issued 17:06, full host enabled, renewal dry run succeeds, the seven sites answer as before)
+- [ ] 6.4 First publication by hand (`rsync` + `activate`) of a build with test host details off (2026-12-03: `acfa8f6` live since 17:33, host section absent); then set the host details' repository variables (D7) from 1.3, set `DEPLOY_ENABLED`, push to `main`; verify the workflow publishes and `https://caissio.app/` answers within 10 minutes
 
 ## 7. Verification of the spec scenarios on production
 

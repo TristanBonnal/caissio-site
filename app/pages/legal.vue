@@ -1,7 +1,9 @@
 <script setup lang="ts">
 const { t } = useI18n()
 const localePath = useLocalePath()
-const { publisher, host } = useAppConfig()
+const { publisher } = useAppConfig()
+// Set at build time from LEGAL_HOST_* (nuxt.config.ts); publication refuses empty details.
+const host = __LEGAL_HOST__
 const hasHost = [host.name, host.address, host.phone].every(value => value.trim() !== '')
 const phoneHref = `tel:${host.phone.replace(/[^\d+]/g, '')}`
 

@@ -17,7 +17,4 @@ export default defineAppConfig({
     copyrightYear: 2026,
     licenseUrl: 'https://www.gnu.org/licenses/gpl-3.0.html',
   },
-  // Shown in the legal notice once name, address and phone are all set; publication
-  // (scripts/check-host.mjs) refuses to go live without them.
-  host: { name: '', address: '', phone: '' },
 })

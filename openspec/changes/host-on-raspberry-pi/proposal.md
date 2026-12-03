@@ -29,7 +29,7 @@ Out of scope: Matomo, Nuxt Studio, the feedback service (later changes on the sa
 ## Impact
 
 - New: `deploy/` with the Apache virtual host files, the deploy gate, activation and log anonymising scripts with their tests, an idempotent setup script and notes; a GitHub Actions workflow, a deploy SSH key, repository secrets and a `DEPLOY_ENABLED` variable.
-- Code: `app.config.ts` host entry (adds phone), legal notice host section, privacy copy in `i18n`/`content` (four languages), build scripts for the host-details check and the security policy's script hashes.
+- Code: host details (name, address, phone) read at build time from repository variables, legal notice host section, privacy copy in `i18n`/`content` (four languages), build scripts for the host-details check and the security policy's script hashes.
 - Repo root: `privacy.html` (GitHub Pages) becomes a forwarding page.
 - Server: on the existing Apache of the Pi, a new virtual host, a `deploy` user, `/srv/caissio`, `/var/log/caissio`; mod_evasive's global limits raised (done). The box already forwards 80, 443 and 22.
 - External: OVH (domain purchase, DNS, DynHost if the IPv4 is dynamic), Let's Encrypt, Play Console URLs, app repo docs.
