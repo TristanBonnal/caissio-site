@@ -22,7 +22,7 @@ npm run generate       # build statique seul (lance d'abord check:content)
 npm run lint
 npm run typecheck
 npm run check:content  # clés de traduction manquantes, typographie française
-npm run import:screens -- ../caissio   # recadre les captures du dépôt de l'app
+npm run import:screens -- ../caissio   # copie les captures du dépôt de l'app (tool/store_screens.sh l'appelle)
 ```
 
 ## Où vit le contenu
@@ -34,7 +34,7 @@ npm run import:screens -- ../caissio   # recadre les captures du dépôt de l'ap
 | Liste des fonctionnalités, tableau Gratuit/Pro, captures associées | `app/utils/siteContent.ts` | quotas et fonctions Pro de l'app |
 | Politique de confidentialité | `content/pages/<langue>/privacy.md` | ancien `privacy.html` (dans `legacy/`) |
 | Articles de blog | `content/blog/<langue>/<slug>.md` | `docs/srs-simulation.md` pour l'article FSRS |
-| Captures d'écran | `public/screens/{fr,en}/` | `docs/store/{fr,en}-{1..7}.png` via `npm run import:screens` |
+| Captures d'écran | `public/screens/{fr,en,es,pt-br}/` | `docs/store/screens/<langue>/` (rendues depuis l'app par `tool/store_screens.sh`) via `npm run import:screens` |
 | Badges Google Play | `public/badges/` | — |
 
 Un article traduit garde le même `translationKey` dans chaque langue ; le sélecteur de langue et les balises hreflang ne pointent que vers les traductions existantes, sinon vers le blog de la langue.
