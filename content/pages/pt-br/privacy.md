@@ -30,7 +30,12 @@ Os lembretes diários são agendados no celular. As permissões solicitadas serv
 
 ## O site caissio.app
 
-Este site não grava nenhum cookie, não usa ferramentas de medição de audiência e não carrega nada de outros sites: fontes, imagens e scripts são servidos pelo caissio.app. Só a sua escolha de ocultar a sugestão de idioma fica guardada no seu navegador, sem sair do seu aparelho. Os links para o Google Play levam à página do app, sujeita à política do Google.
+Este site não grava nenhum cookie e não carrega nada de outros sites: fontes, imagens e scripts são servidos pelo caissio.app. Só a sua escolha de ocultar a sugestão de idioma e, se você fizer isso, a de desativar a medição de audiência ficam guardadas no seu navegador, sem sair do seu aparelho. Os links para o Google Play levam à página do app, sujeita à política do Google.
+
+Para saber quais páginas são lidas e quais botões levam ao Google Play, o site mede a sua audiência com o Matomo, instalado no próprio servidor. São registrados a página vista, o idioma dela, a página de onde você veio, o tamanho da tela e, quando você toca em um, qual botão do Google Play foi. Nenhum cookie é gravado, nada fica guardado no seu navegador, o seu endereço IP é encurtado em dois bytes antes de qualquer registro e nenhum dado é compartilhado com ninguém. Os dados brutos são apagados após 13 meses. Configurada assim, essa medição dispensa consentimento segundo as recomendações da CNIL, a autoridade francesa de proteção de dados. Nada é enviado se o seu navegador pedir para não ser rastreado (Do Not Track ou Global Privacy Control), nem se você desativá-la aqui:
+
+::measurement-switch
+::
 
 O servidor que hospeda o site registra cada visita (página acessada, data, navegador) com um endereço IP anonimizado, sem cookies nem identificadores, e apaga esses registros após 7 dias. Eles servem apenas para detectar erros e abusos.
 

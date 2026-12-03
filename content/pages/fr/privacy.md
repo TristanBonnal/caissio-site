@@ -30,7 +30,12 @@ Les rappels quotidiens sont programmés sur le téléphone. Les permissions dema
 
 ## Le site caissio.app
 
-Ce site ne dépose aucun cookie, ne contient aucun outil de mesure d'audience et ne charge aucune ressource d'un autre site : polices, images et scripts sont servis par caissio.app. Seul le choix de masquer la suggestion de langue est mémorisé dans votre navigateur, sans quitter votre appareil. Les liens vers Google Play mènent à la fiche de l'application, soumise à la politique de Google.
+Ce site ne dépose aucun cookie et ne charge aucune ressource d'un autre site : polices, images et scripts sont servis par caissio.app. Seuls votre choix de masquer la suggestion de langue et, si vous le faites, celui de désactiver la mesure d'audience sont mémorisés dans votre navigateur, sans quitter votre appareil. Les liens vers Google Play mènent à la fiche de l'application, soumise à la politique de Google.
+
+Pour savoir quelles pages sont lues et quels boutons mènent à Google Play, le site mesure son audience avec Matomo, installé sur son propre serveur. Sont enregistrés la page vue, sa langue, la page d'où vous arrivez, la taille de l'écran et, quand vous en pressez un, l'emplacement du bouton Google Play. Aucun cookie n'est déposé, rien n'est enregistré dans votre navigateur, votre adresse IP est tronquée de deux octets avant tout enregistrement et aucune donnée n'est transmise à qui que ce soit. Les données brutes sont supprimées au bout de 13 mois. Ainsi configurée, cette mesure est dispensée de consentement selon les recommandations de la CNIL. Rien n'est envoyé si votre navigateur demande à ne pas être suivi (Do Not Track ou Global Privacy Control), ni si vous la désactivez ici :
+
+::measurement-switch
+::
 
 Le serveur qui héberge le site enregistre chaque visite (page demandée, date, navigateur) avec une adresse IP anonymisée, sans cookie ni identifiant, et supprime ces journaux au bout de 7 jours. Ils ne servent qu'à repérer les erreurs et les abus.
 

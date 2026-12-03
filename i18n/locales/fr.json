@@ -58,7 +58,7 @@
       },
       {
         "value": "0",
-        "label": "compte, publicité ou traceur"
+        "label": "compte, publicité ou traceur dans l'app"
       }
     ]
   },
@@ -343,5 +343,12 @@
   },
   "page": {
     "updated": "Dernière mise à jour : {date}"
+  },
+  "measurement": {
+    "label": "Mesure d'audience sur ce site",
+    "on": "activée",
+    "off": "désactivée sur cet appareil",
+    "browserRefuses": "Votre navigateur demande à ne pas être suivi : aucune mesure n'est envoyée.",
+    "noScript": "JavaScript est désactivé : aucune mesure n'est envoyée."
   }
 }
