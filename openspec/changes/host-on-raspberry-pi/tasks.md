@@ -9,8 +9,8 @@
 
 ## 1. Prerequisites (maintainer, outside the repo)
 
-- [ ] 1.1 Buy `caissio.app` at OVH; verify it appears in the OVH manager with its DNS zone hosted at OVH
-- [ ] 1.2 Find out whether the box's public IPv4 is fixed; if not, create a DynHost user for `caissio.app` in the OVH manager
+- [x] 1.1 Buy `caissio.app` at OVH; verify it appears in the OVH manager with its DNS zone hosted at OVH
+- [ ] 1.2 Find out whether the box's public IPv4 is fixed; if not, create a DynHost user for `caissio.app` in the OVH manager (2026-12-03: dynamic, ddclient already updates the `tristan-bonnal.fr` DynHost; `caissio.app` still points at OVH's default address)
 - [ ] 1.3 Decide the host details to publish in the legal notice (self-hosted: the maintainer's name, postal address and phone)
 
 ## 2. Site code: legal notice and privacy policy
@@ -33,12 +33,12 @@
 
 ## 5. Publication workflow
 
-- [ ] 5.1 Write `.github/workflows/deploy.yml` (D6: build job always, publish job gated by `vars.DEPLOY_ENABLED`, secrets `DEPLOY_HOST`, `DEPLOY_PORT`, `DEPLOY_KEY`, `DEPLOY_KNOWN_HOSTS`, `concurrency` group); verify with `actionlint` and a push to a branch that the build job passes and the publish job is skipped
-- [ ] 5.2 Generate the deploy key pair; give the public key to `deploy/setup.sh`; put the private key, host, port and host key in the repository secrets; verify an `ssh` without the forced command's syntax is refused
+- [x] 5.1 Write `.github/workflows/deploy.yml` (D6: build job always, publish job gated by `vars.DEPLOY_ENABLED`, secrets `DEPLOY_HOST`, `DEPLOY_PORT`, `DEPLOY_KEY`, `DEPLOY_KNOWN_HOSTS`, `concurrency` group); verify with `actionlint` and a push to a branch that the build job passes and the publish job is skipped
+- [x] 5.2 Generate the deploy key pair; give the public key to `deploy/setup.sh`; put the private key, host, port and host key in the repository secrets; verify an `ssh` without the forced command's syntax is refused
 
 ## 6. Server setup and go-live
 
-- [ ] 6.1 Run `deploy/setup.sh` on the Pi (bootstrap phase); verify `apache2ctl configtest`, that the seven existing sites still answer over HTTPS, and that `ssh deploy@… list` works with the deploy key
+- [x] 6.1 Run `deploy/setup.sh` on the Pi (bootstrap phase); verify `apache2ctl configtest`, that the seven existing sites still answer over HTTPS, and that `ssh deploy@… list` works with the deploy key
 - [ ] 6.2 OVH DNS: `A` for `caissio.app`, `CNAME www`; ddclient entry per 1.2; verify `dig caissio.app` and `dig www.caissio.app` from outside
 - [ ] 6.3 `certbot certonly --apache -d caissio.app -d www.caissio.app --deploy-hook "systemctl reload apache2"`, then `deploy/setup.sh` again to enable the full host; verify `certbot renew --dry-run` and that the seven existing sites still answer
 - [ ] 6.4 First publication by hand (`rsync` + `activate`) of a build with test host details off; then fill the host details in `app.config.ts` from 1.3, set `DEPLOY_ENABLED`, push to `main`; verify the workflow publishes and `https://caissio.app/` answers within 10 minutes

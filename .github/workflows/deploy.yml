@@ -1,15 +1,10 @@
-# Builds every push to main and publishes it to the server (design D6 of host-on-raspberry-pi).
+# Builds every push and publishes pushes to main to the server (design D6 of host-on-raspberry-pi).
 # Publication runs only once the repository variable DEPLOY_ENABLED is 'true'; see deploy/README.md.
 name: Deploy
 
 on:
   push:
-    branches: [main]
   workflow_dispatch:
-
-concurrency:
-  group: deploy
-  cancel-in-progress: false
 
 permissions:
   contents: read
@@ -44,6 +39,10 @@ jobs:
     needs: build
     if: vars.DEPLOY_ENABLED == 'true' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    # One publication at a time, in push order.
+    concurrency:
+      group: deploy
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

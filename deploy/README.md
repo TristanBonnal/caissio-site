@@ -22,6 +22,8 @@ On the server: releases in `/srv/caissio/releases/<commit-sha>/` (`public/` and 
 
 Debian with Apache 2.4 and the modules `ssl`, `headers`, `deflate`, `alias` and `dir` enabled (`setup.sh` enables none and stops if one is missing), `rsync` (with `rrsync`), `python3`, `sudo`, `certbot` with its Apache plugin, ports 80, 443 and the SSH port reachable from the internet.
 
+If ufw limits the SSH port (`ufw limit`), a seventh connection within 30 seconds is refused. The workflow opens two; by hand, reuse one connection with `-o ControlMaster=auto -o ControlPath=~/.ssh/cm-%C -o ControlPersist=60`.
+
 mod_evasive, if enabled, must allow a page visit's burst of requests (about 30): `DOSPageCount 10`, `DOSSiteCount 150`, `DOSBlockingPeriod 60` work.
 
 ## First installation
@@ -39,7 +41,7 @@ mod_evasive, if enabled, must allow a page visit's burst of requests (about 30):
    - secrets `DEPLOY_HOST` (the server's host name), `DEPLOY_PORT` (its SSH port), `DEPLOY_KEY` (the private key `caissio-deploy`), `DEPLOY_KNOWN_HOSTS` (output of `ssh-keyscan -p <port> <host>`);
    - variable `DEPLOY_ENABLED` = `true` once the host details of the legal notice are set in `app/app.config.ts`.
 
-From then on, every push to `main` builds the site and publishes it (`.github/workflows/deploy.yml`).
+From then on, every push builds the site, and every push to `main` publishes it (`.github/workflows/deploy.yml`).
 
 ## By hand
 

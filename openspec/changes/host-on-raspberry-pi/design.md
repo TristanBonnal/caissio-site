@@ -10,7 +10,7 @@ The Raspberry Pi, surveyed on 2026-12-03, is not a fresh machine: it is the main
 - The box already forwards TCP 80, 443 and 22 to the Pi; the public IPv4 matches the DNS of `tristan-bonnal.fr`, so there is no CGNAT. The existing domain publishes no `AAAA` record.
 - Enabled Apache modules include ssl, headers, rewrite, deflate, alias, dir and evasive; http2, brotli and expires are available but not enabled. Debian's `other-vhosts-access-log.conf` logs every virtual host without its own `CustomLog` to `/var/log/apache2/other_vhosts_access.log` with full addresses, and `/etc/logrotate.d/apache2` keeps `/var/log/apache2/*.log` for 14 days.
 - mod_evasive is global; its limits were raised on 2026-12-03 (10 requests per page, 150 per site per second, 60 s block) because a home page visit makes about 30 requests and the former limits (3, 15, 100 s) blocked first visits.
-- `rrsync` is installed (`/usr/bin/rrsync`), Python 3.9 is available, sshd listens on 22 with fail2ban, ufw allows 22, 80, 443 and 3306.
+- `rrsync` is installed (`/usr/bin/rrsync`), Python 3.9 is available, sshd listens on 22 with fail2ban, ufw allows 80 and 443 and rate-limits 22 and 3306 (`ufw limit`: a seventh connection within 30 seconds from one address is refused, so the workflow opens only two).
 
 The maintainer decided on 2026-12-03 to add the site to this Apache, to keep Bullseye for now (the Bookworm upgrade is a separate task), and to leave SSH and the firewall as they are.
 
