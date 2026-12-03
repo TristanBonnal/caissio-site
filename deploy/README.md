@@ -20,7 +20,7 @@ On the server: releases in `/srv/caissio/releases/<commit-sha>/` (`public/` and 
 
 ## Requirements on the server
 
-Debian with Apache 2.4 and the modules `ssl`, `headers`, `deflate`, `alias` and `dir` enabled (`setup.sh` enables none and stops if one is missing), `rsync` (with `rrsync`), `python3`, `sudo`, `certbot` with its Apache plugin, ports 80, 443 and the SSH port reachable from the internet.
+Debian with Apache 2.4 and the modules `ssl`, `headers`, `deflate`, `alias` and `dir` enabled (`setup.sh` enables none and stops if one is missing); `http2` is recommended (`a2enmod http2`: Debian's `http2.conf` turns HTTP/2 on for every site of the server, which is why `setup.sh` leaves it to you), `rsync` (with `rrsync`), `python3`, `sudo`, `certbot` with its Apache plugin, ports 80, 443 and the SSH port reachable from the internet.
 
 If ufw limits the SSH port (`ufw limit`), a seventh connection within 30 seconds is refused. The workflow opens two; by hand, reuse one connection with `-o ControlMaster=auto -o ControlPath=~/.ssh/cm-%C -o ControlPersist=60`.
 
