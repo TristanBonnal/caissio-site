@@ -1,37 +1,25 @@
 <script setup lang="ts">
-import { useEventListener } from '@vueuse/core'
 import { heroScreens } from '~/utils/siteContent'
 
 const { t } = useI18n()
 const heroElement = useTemplateRef<HTMLElement>('hero')
-const prefersReducedMotion = useReducedMotion()
-
-const pointerSpring = { stiffness: 140, damping: 22 }
-const pointerProperties = {
-  '--pointer-x': useSpring(0, pointerSpring),
-  '--pointer-y': useSpring(0, pointerSpring),
-  '--pointer-presence': useSpring(0, pointerSpring),
-}
-
-for (const [property, value] of Object.entries(pointerProperties)) {
-  useMotionValueEvent(value, 'change', latest => heroElement.value?.style.setProperty(property, latest.toFixed(4)))
-}
-
-function clampUnit(value: number) {
-  return Math.max(-1, Math.min(1, value))
-}
-
-useEventListener(heroElement, 'pointermove', (event: PointerEvent) => {
-  if (event.pointerType !== 'mouse' || prefersReducedMotion.value || !heroElement.value) return
-  const bounds = heroElement.value.getBoundingClientRect()
-  pointerProperties['--pointer-x'].set(clampUnit(((event.clientX - bounds.left) / bounds.width) * 2 - 1))
-  pointerProperties['--pointer-y'].set(clampUnit(((event.clientY - bounds.top) / bounds.height) * 2 - 1))
-  pointerProperties['--pointer-presence'].set(1)
+const memoryCard = useTemplateRef<HTMLElement>('memoryCard')
+const memoryFigure = useTemplateRef<{ play: () => void }>('memoryFigure')
+const memoryCurve = useTemplateRef<SVGPathElement>('memoryCurve')
+const memoryCurveTween = useProgressTween((progress) => {
+  memoryCurve.value?.style.setProperty('stroke-dashoffset', String(1 - progress))
 })
+let hasMemoryCardPlayed = false
 
-useEventListener(heroElement, 'pointerleave', () => {
-  for (const value of Object.values(pointerProperties)) value.set(0)
-})
+function playMemoryCard() {
+  if (hasMemoryCardPlayed) return
+  hasMemoryCardPlayed = true
+  memoryFigure.value?.play()
+  memoryCurveTween.play()
+}
+
+usePointerSprings(heroElement, { onFirstEnter: playMemoryCard })
+useEnterFromBelow(memoryCard, playMemoryCard)
 
 const pageLoaded = ref(false)
 const displayedScreens = computed(() => (pageLoaded.value ? heroScreens : heroScreens.slice(0, 1)))
@@ -80,11 +68,11 @@ onMounted(() => {
           </PhoneFrame>
         </div>
 
-        <div class="float-card float-memory card" aria-hidden="true">
+        <div ref="memoryCard" class="float-card float-memory card" aria-hidden="true">
           <span class="text-xs font-semibold text-muted">{{ t('hero.floatMemory') }}</span>
           <span class="flex items-end gap-2">
-            <span class="font-display text-2xl font-bold">{{ t('hero.floatMemoryValue') }}</span>
-            <svg viewBox="0 0 60 20" class="mb-1.5 h-4 w-14 text-soft" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15 12 9l8 4 10-8 9 5 9-6 10 3" /></svg>
+            <CountingFigure ref="memoryFigure" :value="t('hero.floatMemoryValue')" :from="60" :autoplay="false" class="font-display text-2xl font-bold" />
+            <svg viewBox="0 0 60 20" class="mb-1.5 h-4 w-14 text-soft" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path ref="memoryCurve" class="memory-curve" pathLength="1" d="M2 15 12 9l8 4 10-8 9 5 9-6 10 3" /></svg>
           </span>
         </div>
         <div class="float-card float-streak card" aria-hidden="true">
@@ -166,6 +154,10 @@ onMounted(() => {
   gap: 0.6rem;
   padding: 0.7rem 0.95rem;
   box-shadow: var(--shadow-raised);
+}
+
+.memory-curve {
+  stroke-dasharray: 1;
 }
 
 .float-memory {

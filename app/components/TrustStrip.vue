@@ -16,7 +16,7 @@ const items = computed(() => (tm('trust.items') as Array<{ value: unknown, label
         class="card flex flex-col gap-1 px-5 py-4"
         :class="{ 'col-span-2 sm:col-span-1': index === items.length - 1 }"
       >
-        <span class="font-display text-2xl font-bold">{{ item.value }}</span>
+        <CountingFigure :value="item.value" class="font-display text-2xl font-bold" />
         <span class="text-sm leading-snug text-muted">{{ item.label }}</span>
       </li>
     </ul>

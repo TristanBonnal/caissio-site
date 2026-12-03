@@ -164,6 +164,24 @@
   }
 }
 
+@keyframes check-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* A check mark draws only when its block reveals; otherwise it is complete from the start. */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-shown .drawn-check {
+    stroke-dasharray: 1;
+    animation: check-draw 350ms var(--ease-out-soft) backwards;
+    animation-delay: calc(var(--reveal-delay, 0ms) + 100ms + var(--check-index, 0) * 70ms);
+  }
+}
+
 @media (max-width: 767px) {
   html.sticky-bar-mode .site-footer {
     padding-bottom: 84px;

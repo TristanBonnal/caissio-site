@@ -26,4 +26,4 @@ None.
 
 - Code: trust strip, hero floating memory card, starter and privacy illustrations, feature bullets, pricing table, final call-to-action card. A shared pointer composable is extracted from the hero so the hero, the call-to-action card and the privacy cards use the same springs.
 - Dependencies: none new (`motion-v` and `@vueuse/core` are already installed).
-- Performance: the new code lives in sections that hydrate near the viewport, except the trust strip. Lighthouse mobile stays ≥ 95 under the measurement method recorded in the archived `sharpen-phone-mockups` change.
+- Performance: the new code lives in sections that hydrate near the viewport, except the trust strip. Lighthouse mobile performance stays ≥ 94 behind the 40 ms latency proxy with simulated throttling (the method recorded in the archived `sharpen-phone-mockups` change), and 100 with devtools throttling; accessibility, best practices and SEO stay at 100. The user accepted 94 instead of 95 on 2026-12-03.
