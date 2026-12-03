@@ -15,7 +15,7 @@
 - [x] 3.1 Write the tracker plugin (D2, D4): page views and Play Store presses with placement, guards for DNT, GPC, host and opt-out; verify with Playwright that a page view sends one beacon to `/stats/matomo.php` and that a hero, header, sticky and plans press each send one with their placement, and that none is sent on localhost, with GPC, or after opting out
 - [x] 3.2 Add the opt-out switch to the privacy page and the measurement paragraph to the website section of `content/pages/{fr,en,es,pt-br}/privacy.md`; verify the switch toggles in the four languages and is reachable and announced with a keyboard and screen reader
 - [x] 3.3 Reword the trust strip "0" fact (D5) in four languages; verify `check:content` passes
-- [ ] 3.4 Verify no cookie and no storage entry after browsing five pages without opting out, and that the home page JS stays within the seo spec budget (`check:budget`)
+- [x] 3.4 Verify no cookie and no storage entry from the measurement after browsing five pages without opting out (the only entry is vue-router's scroll positions in `sessionStorage`, kept for the tab and already there before this change), and that the home page JS stays within the seo spec budget (`check:budget`)
 
 ## 4. Project context and docs
 

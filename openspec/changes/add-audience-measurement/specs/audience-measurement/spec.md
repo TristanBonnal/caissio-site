@@ -11,7 +11,7 @@ The site SHALL measure its audience with a Matomo instance hosted on its own ser
 
 #### Scenario: First visit
 - **WHEN** a visitor opens any page for the first time
-- **THEN** no cookie is set, no consent banner shows, and nothing is written to the browser's storage
+- **THEN** no cookie is set, no consent banner shows, and the measurement writes nothing to the browser's storage
 
 ### Requirement: What is measured
 The site SHALL send one hit per page displayed (path, language, referrer, screen size) and one event per press on a Play Store button, naming the button's position, the same placement as its Play Store campaign parameter (header, hero, sticky bar, plans, final call to action, footer, not-found page, blog article, and any later one); it SHALL send nothing else.
