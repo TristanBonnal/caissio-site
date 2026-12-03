@@ -1,0 +1,69 @@
+#!/bin/sh
+# Switches caissio.app to an uploaded release, atomically (design D6 of host-on-raspberry-pi).
+# Usage: caissio-activate <sha> | caissio-activate --list
+# Runs as the deploy user; sudo is limited to `apache2ctl configtest` and `apache2ctl graceful`.
+set -eu
+
+root=/srv/caissio
+releases=$root/releases
+keep=5
+csp_line='^Header always set Content-Security-Policy "[A-Za-z0-9 '"'"':;/+=.-]+"$'
+
+fail() {
+    echo "caissio-activate: $*" >&2
+    exit 1
+}
+
+live_release() {
+    if [ -L "$root/current" ]; then
+        basename "$(readlink "$root/current")"
+    fi
+}
+
+list_releases() {
+    live=$(live_release)
+    # Newest first: a release is touched when it is activated. Names are commit shas.
+    # shellcheck disable=SC2012
+    ls -1t "$releases" | while read -r name; do
+        if [ "$name" = "$live" ]; then echo "$name (live)"; else echo "$name"; fi
+    done
+}
+
+point_current_at() {
+    ln -sfn "releases/$1" "$root/current.next"
+    mv -T "$root/current.next" "$root/current"
+}
+
+if [ "${1:-}" = "--list" ]; then
+    list_releases
+    exit 0
+fi
+
+[ $# -eq 1 ] || fail "usage: caissio-activate <sha> | --list"
+sha=$1
+printf '%s\n' "$sha" | grep -Eqx '[0-9a-f]{7,40}' || fail "not a commit sha: $sha"
+
+release=$releases/$sha
+[ -d "$release" ] || fail "no release $sha"
+[ -f "$release/public/index.html" ] || fail "release $sha has no public/index.html"
+[ -f "$release/apache-csp.conf" ] || fail "release $sha has no apache-csp.conf"
+[ "$(wc -l < "$release/apache-csp.conf")" -eq 1 ] || fail "apache-csp.conf of $sha is not one line"
+grep -Eq "$csp_line" "$release/apache-csp.conf" || fail "apache-csp.conf of $sha is not a single Content-Security-Policy header"
+
+previous=$(live_release)
+point_current_at "$sha"
+
+if ! sudo -n /usr/sbin/apache2ctl configtest >/dev/null 2>&1; then
+    if [ -n "$previous" ]; then point_current_at "$previous"; else rm -f "$root/current"; fi
+    fail "apache configtest failed with $sha; ${previous:-no release} stays live"
+fi
+sudo -n /usr/sbin/apache2ctl graceful
+touch "$release"
+
+# Keep the newest releases and the live one. Names are commit shas.
+# shellcheck disable=SC2012
+ls -1t "$releases" | tail -n +$((keep + 1)) | while read -r name; do
+    [ "$name" = "$sha" ] || rm -rf -- "${releases:?}/$name"
+done
+
+echo "caissio.app now serves $sha"

@@ -22,19 +22,43 @@ function inlineExecutableScripts(html) {
   return scripts
 }
 
-const hashes = new Set()
+function decodeEntities(text) {
+  return text
+    .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, code) => String.fromCodePoint(Number.parseInt(code, 16)))
+    .replace(/&quot;/g, '"').replace(/&apos;/g, '\'').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&')
+}
+
+// Inline event handler attributes (on…="…") of every tag, as the browser reads them.
+// @nuxt/image renders onerror="this.setAttribute('data-error', 1)" on each image.
+function inlineEventHandlers(html) {
+  const handlers = []
+  const withoutScripts = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, '')
+  for (const [tag] of withoutScripts.matchAll(/<[a-zA-Z][^>]*>/g)) {
+    for (const [, , doubleQuoted, singleQuoted] of tag.matchAll(/\son([a-z]+)=(?:"([^"]*)"|'([^']*)')/g)) {
+      handlers.push(decodeEntities(doubleQuoted ?? singleQuoted))
+    }
+  }
+  return handlers
+}
+
+const sha256 = text => `'sha256-${createHash('sha256').update(text, 'utf8').digest('base64')}'`
+
+const scriptHashes = new Set()
+const handlerHashes = new Set()
 const entries = await readdir(publicDirectory, { recursive: true, withFileTypes: true })
 for (const entry of entries) {
   if (!entry.isFile() || !entry.name.endsWith('.html')) continue
   const html = await readFile(join(entry.parentPath, entry.name), 'utf8')
-  for (const body of inlineExecutableScripts(html)) {
-    hashes.add(`'sha256-${createHash('sha256').update(body, 'utf8').digest('base64')}'`)
-  }
+  for (const body of inlineExecutableScripts(html)) scriptHashes.add(sha256(body))
+  for (const handler of inlineEventHandlers(html)) handlerHashes.add(sha256(handler))
 }
 
+// 'unsafe-hashes' lets hashes match event handler attributes too; only hashed code runs.
 const policy = [
   "default-src 'self'",
-  ['script-src', "'self'", ...[...hashes].sort()].join(' '),
+  ['script-src', "'self'", ...(handlerHashes.size ? ["'unsafe-hashes'"] : []), ...[...new Set([...scriptHashes, ...handlerHashes])].sort()].join(' '),
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data:",
   "font-src 'self'",
@@ -47,4 +71,4 @@ const policy = [
 ].join('; ')
 
 await writeFile(outFile, `Header always set Content-Security-Policy "${policy}"\n`)
-console.log(`Content security policy with ${hashes.size} script hashes written to ${outFile}`)
+console.log(`Content security policy with ${scriptHashes.size} script and ${handlerHashes.size} event handler hashes written to ${outFile}`)

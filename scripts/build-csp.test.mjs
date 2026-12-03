@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url'
 
 const script = fileURLToPath(new URL('./build-csp.mjs', import.meta.url))
 // The exact pattern deploy/bin/caissio-activate accepts.
-const acceptedLine = /^Header always set Content-Security-Policy "[A-Za-z0-9 '\-:;/+=.]+"$/
+const acceptedLine = /^Header always set Content-Security-Policy "[A-Za-z0-9 ':;/+=.-]+"$/
 
 const sha256 = text => `'sha256-${createHash('sha256').update(text, 'utf8').digest('base64')}'`
 
@@ -63,4 +63,18 @@ test('collects scripts from every page once, in a stable order', () => {
   })
   const hashes = conf.match(/'sha256-[^']+'/g)
   assert.deepEqual(hashes, [sha256(nuxtConfig), sha256('console.log(1)')].sort())
+})
+
+test('allows inline event handlers by hash, decoded as the browser reads them', () => {
+  const conf = build({
+    'index.html': `<img src="/a.png" onerror="this.setAttribute(&#39;data-error&#39;, 1)"><img src="/b.png" onerror="this.setAttribute(&#39;data-error&#39;, 1)">`,
+  })
+  const handler = "this.setAttribute('data-error', 1)"
+  assert.ok(conf.includes(`script-src 'self' 'unsafe-hashes' ${sha256(handler)};`), conf)
+  assert.match(conf.trimEnd(), acceptedLine)
+})
+
+test('ignores handler-like text outside tags', () => {
+  const conf = build({ 'index.html': '<p>Use onerror="alert(1)" with care</p><pre>&lt;img onerror="x"&gt;</pre>' })
+  assert.doesNotMatch(conf, /unsafe-hashes|sha256/)
 })

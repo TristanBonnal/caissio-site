@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+"""Apache piped logger for caissio.app (design D8 of host-on-raspberry-pi).
+
+Reads log lines on stdin, anonymises client addresses (IPv4 /24, IPv6 /48) and writes
+<directory>/<kind>-<YYYY-MM-DD>.log, one file per day, deleting files of the same kind
+older than 7 days. Usage: caissio-anonlog <directory> access|error
+"""
+import datetime
+import ipaddress
+import os
+import re
+import sys
+
+RETENTION_DAYS = 7
+KINDS = ('access', 'error')
+CLIENT_PATTERN = re.compile(r'\[client ([^\]]+)\]')
+IPV4_PATTERN = re.compile(r'(?<![\d.])(\d{1,3}(?:\.\d{1,3}){3})(?![\d.])')
+
+
+def anonymize_address(text):
+    """Return the address with its host part zeroed, or '-' if it is not an IP address."""
+    try:
+        address = ipaddress.ip_address(text)
+    except ValueError:
+        return '-'
+    if address.version == 6 and address.ipv4_mapped is not None:
+        address = address.ipv4_mapped
+    prefix = 24 if address.version == 4 else 48
+    return str(ipaddress.ip_network('%s/%d' % (address, prefix), strict=False).network_address)
+
+
+def anonymize_access_line(line):
+    """Anonymise the first field (Apache's %h) of an access log line."""
+    head, separator, rest = line.partition(' ')
+    newline = '\n' if not separator and head.endswith('\n') else ''
+    return anonymize_address(head.rstrip('\n')) + newline + separator + rest
+
+
+def _client(match):
+    address = match.group(1)
+    if address.count(':') == 1 or (address.count(':') > 1 and not _is_ip(address)):
+        address = address.rsplit(':', 1)[0]
+    return '[client %s]' % anonymize_address(address)
+
+
+def _is_ip(text):
+    try:
+        ipaddress.ip_address(text)
+        return True
+    except ValueError:
+        return False
+
+
+def _ipv4(match):
+    return anonymize_address(match.group(1)) if _is_ip(match.group(1)) else match.group(1)
+
+
+def anonymize_error_line(line):
+    """Anonymise the [client …] address of an error log line and any other IPv4 address."""
+    return IPV4_PATTERN.sub(_ipv4, CLIENT_PATTERN.sub(_client, line))
+
+
+class DailyLog:
+    """Appends lines to <directory>/<kind>-<date>.log and keeps RETENTION_DAYS files."""
+
+    def __init__(self, directory, kind, today=datetime.date.today):
+        self.directory = directory
+        self.kind = kind
+        self.today = today
+        self.day = None
+        self.handle = None
+        self._open(self.today())
+
+    def _path(self, day):
+        return os.path.join(self.directory, '%s-%s.log' % (self.kind, day.isoformat()))
+
+    def _open(self, day):
+        if self.handle is not None:
+            self.handle.close()
+        self.day = day
+        descriptor = os.open(self._path(day), os.O_WRONLY | os.O_APPEND | os.O_CREAT, 0o640)
+        os.chmod(self._path(day), 0o640)
+        self.handle = os.fdopen(descriptor, 'w', encoding='latin-1', newline='')
+        self._delete_old_files()
+
+    def _delete_old_files(self):
+        oldest_kept = self.day - datetime.timedelta(days=RETENTION_DAYS - 1)
+        pattern = re.compile(r'^%s-(\d{4}-\d{2}-\d{2})\.log$' % re.escape(self.kind))
+        for name in os.listdir(self.directory):
+            match = pattern.match(name)
+            if not match:
+                continue
+            try:
+                day = datetime.date.fromisoformat(match.group(1))
+            except ValueError:
+                continue
+            if day < oldest_kept:
+                os.remove(os.path.join(self.directory, name))
+
+    def write(self, line):
+        today = self.today()
+        if today != self.day:
+            self._open(today)
+        self.handle.write(line)
+        self.handle.flush()
+
+    def close(self):
+        if self.handle is not None:
+            self.handle.close()
+            self.handle = None
+
+
+def main(arguments):
+    if len(arguments) != 2 or arguments[1] not in KINDS:
+        sys.stderr.write('usage: caissio-anonlog <directory> access|error\n')
+        return 2
+    directory, kind = arguments
+    anonymize = anonymize_access_line if kind == 'access' else anonymize_error_line
+    log = DailyLog(directory, kind)
+    # latin-1 maps every byte to one character, so lines pass through byte for byte.
+    for raw in sys.stdin.buffer:
+        log.write(anonymize(raw.decode('latin-1')))
+    log.close()
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))
