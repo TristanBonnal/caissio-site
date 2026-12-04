@@ -15,12 +15,17 @@ The light theme SHALL use the app's Harbor palette: background #FBF2EB, surface 
 - **THEN** its background is #FBF2EB and its body text #0F3040
 
 ### Requirement: Dark theme
-The site SHALL follow the system's `prefers-color-scheme`, with no flash of the wrong theme on load and no theme toggle.
+The site SHALL follow the system's `prefers-color-scheme` until the visitor picks a theme with the theme toggle, and from then on SHALL show the theme they picked on every page, with no flash of the other theme on load. Without JavaScript the site SHALL follow the system.
 
 #### Scenario: Dark system
-- **GIVEN** the system is in dark mode
+- **GIVEN** the system is in dark mode and the visitor never used the toggle
 - **WHEN** a page loads
 - **THEN** the first painted frame is already dark
+
+#### Scenario: Light chosen on a dark system
+- **GIVEN** the system is in dark mode and the visitor switched the site to light
+- **WHEN** they open another page or come back the next day
+- **THEN** the first painted frame is already light
 
 ### Requirement: Contrast
 All text SHALL meet WCAG AA contrast (4.5:1, 3:1 for text of 24 px or more) and focus rings 3:1, in both themes.
@@ -45,11 +50,20 @@ The layout SHALL be designed mobile first and checked at 360, 375, 768, 1024 and
 - **THEN** nothing overflows horizontally
 
 ### Requirement: Phone mockups
-App screenshots SHALL be shown inside a phone frame drawn by the site (rounded body, no brand-specific hardware), with the screenshot's status and navigation bars cut and no store caption.
+App screenshots SHALL be shown inside a phone frame drawn by the site with the Samsung Galaxy S26's screen proportions (1080 × 2340, screen corners of 84 px at that scale), even bezels and no logo or model name. The screen SHALL show a status bar with the time, network and battery icons and a centred punch-hole camera, the screenshot, then a gesture bar, both bars on the screenshot's edge colour, with no store caption.
 
 #### Scenario: Feature screenshot
 - **WHEN** a feature section renders
 - **THEN** its screenshot sits in the site's phone frame, with no store caption baked into the image
+
+#### Scenario: S26 proportions
+- **WHEN** any phone on the site renders, at any width
+- **THEN** its screen's width to height ratio is 1080 : 2340, its screen corners measure 84/1080 of the screen's width, and it shows the status bar with the camera at the top and the gesture bar at the bottom
+
+#### Scenario: Bars blend with the app
+- **GIVEN** a screenshot whose top edge is #FDF9F5
+- **WHEN** it shows in a phone
+- **THEN** the status bar behind the time and icons is #FDF9F5
 
 ### Requirement: Hero phone stays sharp
 The hero phone and its screenshots SHALL never be rotated, scaled or moved by a fraction of a pixel, so that the screenshot renders as sharp as the same image without any transform at every moment, including while the pointer moves and while the screens cross-fade. On a device with a mouse and without reduced motion, the pointer's position over the hero SHALL move a soft light reflection across the phone's glass and shift each floating card by at most 12 px, eased over about 300 ms.
@@ -179,3 +193,36 @@ On a device with a mouse and without reduced motion, a soft spotlight SHALL foll
 - **GIVEN** a touch device
 - **WHEN** the visitor taps the call-to-action card or a privacy card
 - **THEN** no spotlight appears and no card tilts
+
+### Requirement: Theme toggle
+The header SHALL show, on every page and at every width from 320 px, an icon button of at least 40 × 40 px that switches the site between light and dark at once: a moon while the site is light, a sun while it is dark, with a localized accessible name stating the theme it switches to.
+
+#### Scenario: Switching to dark
+- **GIVEN** a French page shown in light
+- **WHEN** the visitor presses the toggle
+- **THEN** the page turns dark without reloading, the button shows a sun and its accessible name reads "Passer en thème clair"
+
+#### Scenario: Narrow phone
+- **WHEN** a page renders at 320 px wide
+- **THEN** the toggle is visible in the header and nothing overflows horizontally
+
+### Requirement: Theme choice remembered on the device
+The site SHALL remember the visitor's theme only in the browser's local storage, never in a cookie and never sent anywhere, and SHALL forget it when the visitor switches to the theme the system asks for, so that the site follows the system again.
+
+#### Scenario: Back to the system's theme
+- **GIVEN** the system is in light mode and the visitor had switched the site to dark
+- **WHEN** they switch it back to light
+- **THEN** no choice remains stored
+- **AND** the site turns dark the next time the system does
+
+#### Scenario: No cookie
+- **WHEN** the visitor switches the theme
+- **THEN** no cookie is set and no request is sent
+
+### Requirement: Browser colour follows the theme
+The browser's interface colour (`theme-color`) SHALL match the theme shown: #FBF2EB in light, #0B2230 in dark.
+
+#### Scenario: Dark chosen on a light system
+- **GIVEN** the system is in light mode
+- **WHEN** the visitor switches the site to dark
+- **THEN** the browser's interface colour becomes #0B2230
