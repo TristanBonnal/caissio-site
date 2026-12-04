@@ -84,5 +84,8 @@ export function playStorePressHitUrl(page: MeasuredPage, placement: string) {
     e_c: 'Play Store',
     e_a: 'press',
     e_n: placement,
+    // Matomo's daily visitor hash includes the browser language: the same one as the page view
+    // keeps the press in the visit instead of opening a second one
+    lang: page.lang,
   })
 }

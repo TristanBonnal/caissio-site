@@ -99,3 +99,10 @@ test('a press is one Play Store event named after its placement', () => {
   assert.equal(query.get('e_n'), 'hero')
   for (const key of ['_id', 'action_name', 'urlref']) assert.equal(query.has(key), false, key)
 })
+
+test('a press carries the page view\'s language, so Matomo counts it in the same visit', () => {
+  const view = params(pageViewHitUrl(page)).query
+  const press = params(playStorePressHitUrl(page, 'hero')).query
+  assert.equal(press.get('lang'), 'en')
+  assert.equal(press.get('lang'), view.get('lang'))
+})
