@@ -8,13 +8,16 @@
     "legalDescription": "Mentions légales de Caïssio et de caissio.app : éditeur, contact, licence GNU GPL v3, code source sur demande et crédits des jeux de pièces.",
     "blogTitle": "Blog : apprendre ses ouvertures d'échecs",
     "blogDescription": "Articles sur la répétition espacée, la mémorisation des ouvertures d'échecs et la préparation d'un répertoire, par l'auteur de Caïssio.",
-    "notFoundTitle": "Page introuvable"
+    "notFoundTitle": "Page introuvable",
+    "whatsNewTitle": "Nouveautés de Caïssio, version par version",
+    "whatsNewDescription": "Ce que chaque version de Caïssio a apporté, de la plus récente à la plus ancienne : nouveaux répertoires, entraînement, import PGN et corrections."
   },
   "nav": {
     "features": "Fonctionnalités",
     "pricing": "Gratuit et Pro",
     "faq": "Questions",
     "blog": "Blog",
+    "whatsNew": "Nouveautés",
     "home": "Accueil",
     "skip": "Aller au contenu",
     "language": "Langue",
@@ -296,7 +299,8 @@
     "privacy": "Confidentialité",
     "legal": "Mentions légales",
     "blog": "Blog",
-    "googlePlayTrademark": "Google Play et le logo Google Play sont des marques de Google LLC."
+    "googlePlayTrademark": "Google Play et le logo Google Play sont des marques de Google LLC.",
+    "whatsNew": "Nouveautés"
   },
   "banner": {
     "text": "Ce site est disponible en français.",
@@ -350,5 +354,13 @@
     "off": "désactivée sur cet appareil",
     "browserRefuses": "Votre navigateur demande à ne pas être suivi : aucune mesure n'est envoyée.",
     "noScript": "JavaScript est désactivé : aucune mesure n'est envoyée."
+  },
+  "whatsNew": {
+    "title": "Nouveautés",
+    "intro": "Ce que chaque version de l'appli a apporté, de la plus récente à la plus ancienne, tel que Caïssio vous le montre après une mise à jour.",
+    "version": "Version {version}",
+    "latest": "Dernière version",
+    "ctaTitle": "Essayez la dernière version",
+    "ctaText": "Caïssio est gratuit sur Android, sans compte ni publicité."
   }
 }

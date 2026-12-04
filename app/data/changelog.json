@@ -1,0 +1,148 @@
+[
+  {
+    "version": "1.0.11",
+    "date": "2026-12-02",
+    "notes": {
+      "fr": [
+        "Une aide progressive, à choisir dans le guide ou les réglages, montre la note d'un coup avant de le jouer ses 4 premiers jours",
+        "Les 2 premiers jours, l'indice reste proposé quand un coup raté revient",
+        "Les variantes des répertoires prêts gardent leur nom en français pendant l'entraînement aussi"
+      ],
+      "en": [
+        "Optional progressive help, in the guide or the settings, shows a move's note before you play it for its first 4 days",
+        "For the first 2 days, the hint stays available when a missed move comes back",
+        "Ready-made variations keep their name in your language during training too"
+      ],
+      "es": [
+        "Una ayuda progresiva opcional, en la guía o los ajustes, muestra la nota de una jugada antes de jugarla durante sus 4 primeros días",
+        "Los 2 primeros días, la pista sigue disponible cuando vuelve una jugada fallada",
+        "Las variantes de los repertorios listos conservan su nombre en español también durante el entrenamiento"
+      ],
+      "pt-br": [
+        "Uma ajuda progressiva opcional, no guia ou nas configurações, mostra a nota de um lance antes de jogá-lo nos seus 4 primeiros dias",
+        "Nos 2 primeiros dias, a dica continua disponível quando um lance errado volta",
+        "As variantes dos repertórios prontos mantêm o nome em português também durante o treino"
+      ]
+    }
+  },
+  {
+    "version": "1.0.10",
+    "date": "2026-12-02",
+    "notes": {
+      "fr": [
+        "Les variantes des répertoires prêts portent leur nom en français",
+        "Une partie porte le même nom dans les analyses et dans les statistiques",
+        "Quitter une partie en cours contre Stockfish demande confirmation",
+        "Des statistiques plus fluides, et chaque bouton utilisable au lecteur d'écran"
+      ],
+      "en": [
+        "Ready-made repertoires' variations are named in your language",
+        "A game has the same name in the analyses and in the stats",
+        "Leaving a game against Stockfish under way asks first",
+        "Smoother stats, and every button usable with a screen reader"
+      ],
+      "es": [
+        "Las variantes de los repertorios listos llevan su nombre en español",
+        "Una partida tiene el mismo nombre en los análisis y en las estadísticas",
+        "Salir de una partida en curso contra Stockfish pide confirmación",
+        "Estadísticas más fluidas, y cada botón usable con un lector de pantalla"
+      ],
+      "pt-br": [
+        "As variantes dos repertórios prontos têm o nome em português",
+        "Uma partida tem o mesmo nome nas análises e nas estatísticas",
+        "Sair de uma partida em andamento contra o Stockfish pede confirmação",
+        "Estatísticas mais fluidas, e cada botão utilizável com um leitor de tela"
+      ]
+    }
+  },
+  {
+    "version": "1.0.9",
+    "date": "2026-12-01",
+    "notes": {
+      "fr": [
+        "Les PGN en notation française, espagnole, allemande ou en figurines sont lus correctement",
+        "Choisir les Noirs après l'import d'une partie ne bloque plus l'appli",
+        "Le bilan d'une partie s'ouvre même avant que le moteur l'ait analysée",
+        "Le numéro de version et cette page des nouveautés dans « À propos »"
+      ],
+      "en": [
+        "PGNs written in French, Spanish or German notation, or with figurines, are read correctly",
+        "Picking Black after importing a game no longer freezes the app",
+        "A game's summary opens even before the engine has analyzed it",
+        "The version number and this What's new page in About"
+      ],
+      "es": [
+        "Los PGN en notación francesa, española o alemana, o con figurinas, se leen correctamente",
+        "Elegir negras tras importar una partida ya no bloquea la app",
+        "El resumen de una partida se abre aunque el motor aún no la haya analizado",
+        "El número de versión y esta página de novedades en «Acerca de»"
+      ],
+      "pt-br": [
+        "PGNs em notação francesa, espanhola ou alemã, ou com figurinhas, são lidos corretamente",
+        "Escolher as pretas depois de importar uma partida não trava mais o app",
+        "O resumo de uma partida abre mesmo antes de o motor analisá-la",
+        "O número da versão e esta página de novidades em \"Sobre\""
+      ]
+    }
+  },
+  {
+    "version": "1.0.8",
+    "date": "2026-11-29",
+    "notes": {
+      "fr": [
+        "Une pastille par coup sous la séance, verte, orange ou rouge",
+        "Un coup raté qui revient plus tard dans la séance te le dit",
+        "Des noms d'ouvertures plus courts au sein d'un répertoire",
+        "La recherche trouve un coup n'importe où dans une variante (« 5 Cf6 »)"
+      ],
+      "en": [
+        "One pip per move under the session, green, amber or red",
+        "A missed move that comes back later in the session tells you so",
+        "Shorter opening names within a repertoire",
+        "The search finds a move anywhere in a variation (\"5 Nf6\")"
+      ],
+      "es": [
+        "Una pastilla por jugada bajo la sesión, verde, ámbar o roja",
+        "Una jugada fallada que vuelve más tarde en la sesión te lo indica",
+        "Nombres de aperturas más cortos dentro de un repertorio",
+        "La búsqueda encuentra una jugada en cualquier punto de una variante («5 Cf6»)"
+      ],
+      "pt-br": [
+        "Uma bolinha por lance sob a sessão, verde, âmbar ou vermelha",
+        "Um lance errado que volta mais tarde na sessão avisa você",
+        "Nomes de aberturas mais curtos dentro de um repertório",
+        "A busca encontra um lance em qualquer ponto de uma variante (\"5 Cf6\")"
+      ]
+    }
+  },
+  {
+    "version": "1.0.7",
+    "date": "2026-11-26",
+    "notes": {
+      "fr": [
+        "Douze répertoires prêts, six par camp",
+        "« Préparer un match » rejoue d'abord tes variantes les plus jouées à ton niveau",
+        "Réduire un répertoire après un nombre de coups, ou avant un coup adverse trop rare",
+        "Une recherche au-dessus des répertoires, par nom ou par coups"
+      ],
+      "en": [
+        "Twelve ready-made repertoires, six per side",
+        "\"Prepare a match\" first replays your variations most played at your level",
+        "Trim a repertoire after a number of moves, or before an opponent move too rare",
+        "A search above the repertoires, by name or by moves"
+      ],
+      "es": [
+        "Doce repertorios listos, seis por bando",
+        "«Preparar una partida» repite primero tus variantes más jugadas a tu nivel",
+        "Reducir un repertorio tras un número de jugadas, o antes de una jugada rival demasiado rara",
+        "Una búsqueda encima de los repertorios, por nombre o por jugadas"
+      ],
+      "pt-br": [
+        "Doze repertórios prontos, seis para cada lado",
+        "\"Preparar uma partida\" repete primeiro as suas variantes mais jogadas no seu nível",
+        "Reduzir um repertório após um número de lances, ou antes de um lance adversário raro demais",
+        "Uma busca acima dos repertórios, por nome ou por lances"
+      ]
+    }
+  }
+]
