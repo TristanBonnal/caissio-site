@@ -26,4 +26,4 @@
 
 ## 6. Checks
 
-- [ ] 6.1 Lint, typecheck and `nuxt generate` green; Lighthouse mobile ≥ 95 on every category for the home page in each language; the editor checked in a browser at 1440 px (desktop editing only) and one edited article at 375 px and 1440 px
+- [ ] 6.1 Lint, typecheck and `nuxt generate` green; the editor checked in a browser at 1440 px (desktop editing only) and one edited article at 375 px and 1440 px

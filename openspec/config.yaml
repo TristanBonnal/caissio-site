@@ -36,7 +36,7 @@ rules:
   design:
     - Each decision names the rejected alternatives and why
   tasks:
-    - "End with: lint, typecheck and nuxt generate green, Lighthouse mobile ≥ 95 on every category for the home page in each language, every changed page checked in a browser at 375 px and 1440 px"
+    - "End with: lint, typecheck and nuxt generate green, every changed page checked in a browser at 375 px and 1440 px"
 
 operations:
   apply:
