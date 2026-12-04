@@ -21,7 +21,8 @@
     "home": "Accueil",
     "skip": "Aller au contenu",
     "language": "Langue",
-    "mainLabel": "Navigation principale"
+    "mainLabel": "Navigation principale",
+    "newTab": "(s'ouvre dans un nouvel onglet)"
   },
   "cta": {
     "badgeAlt": "Disponible sur Google Play",
@@ -322,7 +323,7 @@
     "sourceTitle": "Code source",
     "sourceText": "Code source sur demande à {email}, pendant au moins trois ans après chaque version.",
     "piecesTitle": "Jeux de pièces",
-    "piecesText": "Le jeu de pièces « Caïssio » est l'œuvre de {name}, tous droits réservés, utilisable uniquement au sein de Caïssio. Les autres jeux de pièces et échiquiers sont crédités dans l'application, sous Réglages, À propos.",
+    "piecesText": "Le jeu de pièces « Caïssio », qui illustre aussi les diagrammes du blog, est l'œuvre de {name}, tous droits réservés, et ne peut être utilisé qu'au sein de l'application Caïssio et de ce site. Les autres jeux de pièces et échiquiers sont crédités dans l'application, sous Réglages, À propos.",
     "trademarksTitle": "Marques",
     "privacyLink": "Politique de confidentialité"
   },

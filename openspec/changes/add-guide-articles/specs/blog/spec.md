@@ -22,11 +22,22 @@ Each guide SHALL run 1,000 to 2,000 words, have a slug in its language, show at 
 - **THEN** they land on the Portuguese analysis guide, not on the blog listing
 
 ### Requirement: Board diagrams
-Diagrams SHALL be images generated from a FEN position by a project script, with the piece set credited in the legal notice, the board's colors from the site palette, an alt text naming the position and the side to move, and a caption; they SHALL stay sharp at any screen density.
+Diagrams SHALL be images generated from a FEN position by a project script, with Caïssio's own piece set (credited in the legal notice), the board's colors from the app's Harbor board, an alt text naming the position and the side to move, and a caption; the board, coordinates and arrows SHALL be vector, and the pieces SHALL stay sharp up to a 3× screen density.
 
 #### Scenario: Diagram in an article
 - **WHEN** an article shows the position after 1.e4 e5 2.Nf3 Nc6 3.Bb5
-- **THEN** the diagram is a vector image with the Ruy Lopez position, its alt text names it and says it is Black to move
+- **THEN** the diagram is an SVG image with the Ruy Lopez position in Caïssio's pieces, its alt text names it and says it is Black to move
+
+### Requirement: External links in a new tab
+Links in Markdown content (articles and Markdown pages) that lead to another site SHALL open in a new tab, with a screen-reader hint in the page's language; links within caissio.app SHALL open in place.
+
+#### Scenario: Source link in a guide
+- **WHEN** a reader follows a guide's link to a study or a Wikipedia article
+- **THEN** it opens in a new tab and the guide stays open
+
+#### Scenario: Link to another guide
+- **WHEN** a reader follows a guide's link to the FSRS article
+- **THEN** it opens in the same tab
 
 ## MODIFIED Requirements
 

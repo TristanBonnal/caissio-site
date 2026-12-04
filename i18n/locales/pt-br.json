@@ -21,7 +21,8 @@
     "home": "Início",
     "skip": "Ir para o conteúdo",
     "language": "Idioma",
-    "mainLabel": "Navegação principal"
+    "mainLabel": "Navegação principal",
+    "newTab": "(abre em uma nova aba)"
   },
   "cta": {
     "badgeAlt": "Disponível no Google Play",
@@ -322,7 +323,7 @@
     "sourceTitle": "Código-fonte",
     "sourceText": "Código-fonte sob pedido em {email}, por pelo menos três anos após cada versão.",
     "piecesTitle": "Conjuntos de peças",
-    "piecesText": "O conjunto de peças \"Caïssio\" é obra de {name}, todos os direitos reservados, e só pode ser usado dentro do Caïssio. Os demais conjuntos de peças e tabuleiros têm seus créditos no app, em Configurações, Sobre.",
+    "piecesText": "O conjunto de peças \"Caïssio\", usado também nos diagramas do blog, é obra de {name}, todos os direitos reservados, e só pode ser usado no app Caïssio e neste site. Os demais conjuntos de peças e tabuleiros têm seus créditos no app, em Configurações, Sobre.",
     "trademarksTitle": "Marcas",
     "privacyLink": "Política de privacidade"
   },

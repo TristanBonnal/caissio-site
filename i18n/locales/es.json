@@ -21,7 +21,8 @@
     "home": "Inicio",
     "skip": "Ir al contenido",
     "language": "Idioma",
-    "mainLabel": "Navegación principal"
+    "mainLabel": "Navegación principal",
+    "newTab": "(se abre en una pestaña nueva)"
   },
   "cta": {
     "badgeAlt": "Disponible en Google Play",
@@ -322,7 +323,7 @@
     "sourceTitle": "Código fuente",
     "sourceText": "Código fuente a petición en {email}, durante al menos tres años después de cada versión.",
     "piecesTitle": "Juegos de piezas",
-    "piecesText": "El juego de piezas «Caïssio» es obra de {name}, todos los derechos reservados, y solo puede usarse dentro de Caïssio. Los demás juegos de piezas y tableros se acreditan en la aplicación, en Ajustes, Acerca de.",
+    "piecesText": "El juego de piezas «Caïssio», usado también en los diagramas del blog, es obra de {name}, todos los derechos reservados, y solo puede usarse en la aplicación Caïssio y en este sitio. Los demás juegos de piezas y tableros se acreditan en la aplicación, en Ajustes, Acerca de.",
     "trademarksTitle": "Marcas",
     "privacyLink": "Política de privacidad"
   },
