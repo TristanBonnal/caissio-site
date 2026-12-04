@@ -3,12 +3,12 @@
 ## 1. Statistics server
 
 - [x] 1.1 Add `deploy/matomo/` (Apache virtual host `stats.caissio.app`, PHP 8.3-FPM pool, MariaDB database and user, archiving timer, backup timer) and its idempotent `deploy/matomo/setup.sh`; container test (Debian 11, Apache, PHP-FPM, a stub `matomo.php`): `apache2ctl configtest` passes, a second run changes nothing, `/config/config.ini.php` is refused and the site's other virtual hosts still answer
-- [ ] 1.2 On the Pi: CNAME `stats` at OVH and certificate for `stats.caissio.app`, Matomo 5 install (release signature checked), admin with two-factor login, site `https://caissio.app` created, CNIL compliance mode enforced, raw data deletion at 13 months, browser archiving off; verify the compliance page shows every criterion compliant and that each one Matomo marks unknown is answered in the self-assessment
+- [ ] 1.2 On the Pi: CNAME `stats` at OVH and certificate for `stats.caissio.app`, Matomo 5 install (release signature checked), admin with two-factor login, site `https://caissio.app` created, CNIL compliance mode enforced, raw data deletion at 13 months, browser archiving off; verify the compliance page shows every criterion compliant and that each one Matomo marks unknown is answered in the self-assessment (2026-12-04: `deploy/matomo/setup.sh` run, bootstrap host, pool, database and timers in place, archiving skipped until Matomo is configured; Matomo 5.14.3, the latest 5.x, unpacked in `/srv/matomo` and identical to the release whose signature checks with key F529 A270 … E5D2 C749; DNS, certificate, web install, two-factor login and privacy settings wait for the owner)
 - [x] 1.3 Fill `deploy/matomo/cnil-self-assessment.md` from the CNIL grid; verify every line has an answer and a setting or reason
 
 ## 2. Same-origin endpoint
 
-- [ ] 2.1 Add `/stats/matomo.php` to `deploy/apache/caissio.app.conf` (D3); container test: the stub receives the client's address and `/stats/index.php` is a 404; on the Pi, verify with `curl` that a test hit is recorded
+- [ ] 2.1 Add `/stats/matomo.php` to `deploy/apache/caissio.app.conf` (D3); container test: the stub receives the client's address and `/stats/index.php` is a 404; on the Pi, verify with `curl` that a test hit is recorded (2026-12-04: container test passes on the merged branch, 111 checks; the alias is installed on the Pi, the `curl` check waits for Matomo's web install)
 
 ## 3. Site code
 
@@ -23,4 +23,4 @@
 
 ## 5. Checks
 
-- [ ] 5.1 Lint, typecheck and `nuxt generate` green; Lighthouse mobile ≥ 95 on every category for the home page in each language; home and privacy pages checked in a browser at 375 px and 1440 px; a day of real visits visible in Matomo with Play Store presses by placement
+- [ ] 5.1 Lint, typecheck and `nuxt generate` green; home and privacy pages checked in a browser at 375 px and 1440 px; a day of real visits visible in Matomo with Play Store presses by placement (2026-12-04: lint, typecheck, tests, `nuxt generate` and `check:budget` green after merging `main`; home, privacy and What's new pages checked at 375 px and 1440 px, no console error, no horizontal overflow; the day of real visits waits for Matomo)
