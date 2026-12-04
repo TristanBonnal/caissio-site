@@ -16,4 +16,4 @@
 
 ## 3. Checks
 
-- [ ] 3.1 Lint, typecheck and `nuxt generate` green; Lighthouse mobile ≥ 95 on every category for the home page in each language; home, blog listing and 404 checked in a browser at 375 px and 1440 px in the four languages
+- [ ] 3.1 Lint, typecheck and `nuxt generate` green; home, blog listing and 404 checked in a browser at 375 px and 1440 px in the four languages

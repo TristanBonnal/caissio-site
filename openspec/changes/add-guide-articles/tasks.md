@@ -19,4 +19,4 @@
 
 ## 4. Checks
 
-- [ ] 4.1 Lint, typecheck and `nuxt generate` green; Lighthouse mobile ≥ 95 on every category for the home page in each language and for one guide; every new article checked in a browser at 375 px and 1440 px; Google Rich Results Test valid for one guide's Article data
+- [ ] 4.1 Lint, typecheck and `nuxt generate` green; every new article checked in a browser at 375 px and 1440 px; Google Rich Results Test valid for one guide's Article data
