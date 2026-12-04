@@ -1,7 +1,7 @@
 export type ScreenName = 'home' | 'learn' | 'tree' | 'rep' | 'stats' | 'game' | 'themes'
 
-// The app's raw screens (scripts/import-screens.mjs): the phone without its bars.
-const phone = { width: 1080, height: 2070 }
+// The app's screens in the Galaxy S26's full screen, bars drawn (scripts/import-screens.mjs).
+const phone = { width: 1080, height: 2340 }
 
 export const screenSizes: Record<ScreenName, { width: number, height: number }> = {
   home: phone,
