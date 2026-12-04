@@ -10,7 +10,11 @@
     "blogDescription": "Spaced repetition, memorising chess openings, building a repertoire that sticks: articles from one player to another, by the author of Caïssio.",
     "notFoundTitle": "Page not found",
     "whatsNewTitle": "What's new in Caïssio, version by version",
-    "whatsNewDescription": "What each version of Caïssio brought, newest first: new repertoires, training, PGN import and fixes."
+    "whatsNewDescription": "What each version of Caïssio brought, newest first: new repertoires, training, PGN import and fixes.",
+    "feedbackTitle": "Send feedback on Caïssio",
+    "feedbackDescription": "Found a bug, have an idea or a question about Caïssio? Write to its author here, no account and no captcha. Leave your e-mail for a reply.",
+    "feedbackThanksTitle": "Message sent",
+    "feedbackThanksDescription": "Your message has reached the author of Caïssio."
   },
   "nav": {
     "features": "Features",
@@ -301,7 +305,8 @@
     "legal": "Legal notice",
     "blog": "Blog",
     "googlePlayTrademark": "Google Play and the Google Play logo are trademarks of Google LLC.",
-    "whatsNew": "What's new"
+    "whatsNew": "What's new",
+    "feedback": "Feedback"
   },
   "banner": {
     "text": "This site is available in English.",
@@ -363,5 +368,38 @@
     "latest": "Latest version",
     "ctaTitle": "Try the latest version",
     "ctaText": "Caïssio is free on Android, with no account and no ads."
+  },
+  "feedback": {
+    "title": "Feedback",
+    "intro": "A bug mid-review, an idea for training, a question about your repertoire? Write it here. It goes straight to the author of Caïssio.",
+    "kindLegend": "What is it about?",
+    "kinds": {
+      "bug": "A bug",
+      "idea": "An idea",
+      "question": "A question",
+      "other": "Something else"
+    },
+    "messageLabel": "Your message",
+    "messageHint": "10 to 2,000 characters. For a bug, say what you were doing and what happened.",
+    "emailLabel": "Your e-mail (optional)",
+    "emailHint": "Only to reply to you. Without it, there's no way to answer.",
+    "send": "Send",
+    "sending": "Sending…",
+    "privacyText": "We receive the subject, the message, your e-mail if you give it, the language and the page you came from. They're used only to read and answer your message, are e-mailed to the publisher and are deleted from the server after 12 months.",
+    "privacyLink": "Privacy policy",
+    "errors": {
+      "kindRequired": "Pick a subject.",
+      "messageRequired": "Write your message.",
+      "messageTooShort": "The message needs at least 10 characters.",
+      "messageTooLong": "The message can have at most 2,000 characters.",
+      "emailInvalid": "This e-mail address isn't valid. Check it, or leave the field empty."
+    },
+    "errorSummary": "Your message wasn't sent: check the marked fields.",
+    "rateLimited": "You've already sent 5 messages this hour. Try again a little later.",
+    "unavailable": "Your message couldn't be sent: the service isn't answering. Write to us at",
+    "thanksTitle": "Message received, thanks",
+    "thanksText": "Your message has reached the author of Caïssio. If you left your e-mail, the reply will come by e-mail.",
+    "thanksBack": "Back to the home page",
+    "honeypot": "Leave this field empty"
   }
 }

@@ -1,0 +1,45 @@
+# The feedback form's service (design D1 of add-feedback-form): Apache proxies
+# https://caissio.app/api/feedback to it. Its code comes with each release of the site.
+[Unit]
+Description=caissio.app feedback form
+After=network-online.target
+Wants=network-online.target
+# Until a release with the service is live, there is nothing to run.
+ConditionPathExists=/srv/caissio/current/feedback/src/main.mjs
+
+[Service]
+Type=exec
+User=caissio-feedback
+Group=caissio-feedback
+EnvironmentFile=/etc/caissio-feedback.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node --max-old-space-size=64 /srv/caissio/current/feedback/src/main.mjs
+Restart=on-failure
+RestartSec=5
+# Ignored where the kernel has no memory controller (Raspberry Pi OS); the heap limit stays.
+MemoryMax=128M
+StateDirectory=caissio-feedback
+StateDirectoryMode=0750
+
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

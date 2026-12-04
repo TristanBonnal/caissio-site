@@ -1,0 +1,20 @@
+{
+  "name": "caissio-feedback",
+  "private": true,
+  "description": "Receives the feedback form of caissio.app, stores each message and e-mails it to the publisher.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/main.mjs",
+    "maintain": "node src/maintain.mjs",
+    "test": "node --test --test-reporter=dot"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.3"
+  },
+  "devDependencies": {
+    "smtp-server": "^3.21.9"
+  }
+}

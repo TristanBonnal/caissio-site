@@ -15,9 +15,10 @@ This repository is public: nothing here names the server's address, users or cre
 | `bin/caissio-anonlog` | `/usr/local/bin/` | Apache piped logger: anonymised addresses, one file per day, 7 days kept |
 | `setup.sh` | — | idempotent installer of all the above |
 | `matomo/` | see below | the statistics server, installed by `matomo/setup.sh` |
+| `feedback/` | see below | the feedback form's service, installed by `feedback/setup.sh` |
 | `tests/` | — | unit tests of the logger and an end-to-end test in a Debian 11 container |
 
-On the server: releases in `/srv/caissio/releases/<commit-sha>/` (`public/` and `apache-csp.conf`), the live one at `/srv/caissio/current`, logs in `/var/log/caissio/`.
+On the server: releases in `/srv/caissio/releases/<commit-sha>/` (`public/`, `apache-csp.conf` and `feedback/`, the feedback service's code), the live one at `/srv/caissio/current`, logs in `/var/log/caissio/`.
 
 ## Requirements on the server
 
@@ -88,11 +89,40 @@ Requirements: the site installed by `setup.sh`, PHP-FPM with `pdo_mysql`, `mbstr
 
 Monthly: step 3 with the new 5.x version, then `sudo -u matomo php8.3 /srv/matomo/console core:update --yes`. Restoring a dump: `zcat /var/backups/matomo/matomo-<date>.sql.gz | sudo -u matomo mysql matomo`. Removing: `a2dissite stats.caissio.app`, delete `/etc/php/<version>/fpm/pool.d/matomo.conf`, the four `matomo-*` units, `/srv/matomo`, `/var/backups/matomo`, the `matomo` database and users, then reload Apache and PHP-FPM.
 
+## Feedback form
+
+Design: `openspec/changes/add-feedback-form/design.md`. The form at `https://caissio.app/feedback/` posts to `https://caissio.app/api/feedback`, which Apache proxies to a small Node.js service on `127.0.0.1:3200` (`services/feedback/`). The service stores each message in `/var/lib/caissio-feedback/feedback.db` and e-mails it to `contact@caissio.app`, sending through that same OVH mailbox (SMTP submission, `ssl0.ovh.net:465`). Its code comes with each release (`/srv/caissio/current/feedback/`): `caissio-activate` restarts it and waits until it answers, and switches back to the previous release if it does not.
+
+| Path | Installed as | Role |
+|---|---|---|
+| `feedback/systemd/caissio-feedback.service` | `/etc/systemd/system/` | the service, user `caissio-feedback`, sandboxed |
+| `feedback/systemd/caissio-feedback-maintain.*` | `/etc/systemd/system/` | hourly: deletes messages older than 12 months, mails those a failed send left behind |
+| `feedback/caissio-feedback.env.example` | `/etc/caissio-feedback.env` | settings: signing secret, SMTP login |
+| `feedback/setup.sh` | — | idempotent installer of all the above, and the deploy user's right to restart the service |
+
+Requirements: the site installed by `setup.sh`, Node.js 24 or later at `/usr/bin/node`, the Apache modules `proxy` and `proxy_http`.
+
+1. Mail at OVH: the service logs in to the existing mailbox `contact@caissio.app` and sends to it. The domain's MX and SPF (`v=spf1 include:mx.ovh.com -all`) are OVH's; DKIM (enabled for the domain in the OVH manager) and a TXT record `_dmarc` = `v=DMARC1; p=quarantine; rua=mailto:contact@caissio.app` are recommended. Check that a mail sent through `ssl0.ovh.net:465` arrives with `spf=pass` in its `Authentication-Results` header.
+2. Node.js 24 from NodeSource, as root:
+   ```sh
+   install -d -m 755 /etc/apt/keyrings
+   curl -fsSL https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key -o /etc/apt/keyrings/nodesource.asc
+   echo 'deb [signed-by=/etc/apt/keyrings/nodesource.asc] https://deb.nodesource.com/node_24.x nodistro main' > /etc/apt/sources.list.d/nodesource.list
+   apt update && apt install nodejs
+   ```
+   Security updates then come with the system's (`apt upgrade`, unattended-upgrades if set up for this origin).
+3. `a2enmod proxy proxy_http && apache2ctl configtest && apache2ctl graceful`, then `deploy/setup.sh caissio-deploy.pub` so that the virtual host gets the `/api/feedback` route.
+4. As root: `deploy/feedback/setup.sh`. It creates `/etc/caissio-feedback.env` with a random signing secret; set `SMTP_PASSWORD` there (the password of `contact@caissio.app`) and run it again: it enables and starts the service and its timer. The service has nothing to run until a release with `feedback/` is live: the next publication from `main` brings it.
+
+Checks: `systemctl status caissio-feedback`, `journalctl -u caissio-feedback` (dropped spam is counted there, never stored), `systemctl list-timers caissio-feedback-maintain.timer`. Reading the stored messages: `sudo -u caissio-feedback node -e "console.table(new (require('node:sqlite').DatabaseSync)('/var/lib/caissio-feedback/feedback.db').prepare('SELECT id, received_at, kind, locale, mailed_at FROM messages').all())"` (times in milliseconds since 1970). Removing: disable and delete the three units, `/etc/caissio-feedback.env`, `/etc/sudoers.d/caissio-feedback`, `/var/lib/caissio-feedback` and the `caissio-feedback` user.
+
 ## By hand
 
 ```sh
 npm run build:release                      # .output/public and .output/apache-csp.conf
-mkdir -p /tmp/release && cp -a .output/public /tmp/release/ && cp .output/apache-csp.conf /tmp/release/
+mkdir -p .output/feedback && cp -r services/feedback/src services/feedback/package*.json .output/feedback/
+npm ci --omit=dev --ignore-scripts --prefix .output/feedback
+mkdir -p /tmp/release && cp -a .output/public .output/feedback /tmp/release/ && cp .output/apache-csp.conf /tmp/release/
 rsync -a --delete -e "ssh -i caissio-deploy -p <port>" /tmp/release/ deploy@<host>:<sha>/
 ssh -i caissio-deploy -p <port> deploy@<host> activate <sha>
 ssh -i caissio-deploy -p <port> deploy@<host> list            # releases, newest first, live one marked
@@ -109,7 +139,9 @@ As root: `a2dissite caissio.app && apache2ctl graceful`, then delete `/srv/caiss
 
 ```sh
 python3 -m unittest discover -s deploy/tests   # the log anonymiser
+(cd services/feedback && npm ci && npm test)   # the feedback service
 npm run build:release && deploy/tests/run.sh   # everything, in a Debian 11 container with Apache
+                                               # (build .output/feedback first, as in "By hand")
 ```
 
-`run.sh` uses `docker`, or Docker Desktop's `docker.exe` from WSL. The container reproduces the server (Apache 2.4.67 from Debian 11, certbot's TLS options, another site using `Define`, sshd), runs `setup.sh` in both phases, publishes through the deploy key and checks redirects, headers, caching, compression, refusals, rollback, pruning and logs.
+`run.sh` uses `docker`, or Docker Desktop's `docker.exe` from WSL. The container reproduces the server (Apache 2.4.67 from Debian 11, certbot's TLS options, another site using `Define`, sshd), runs `setup.sh` in both phases, publishes through the deploy key and checks redirects, headers, caching, compression, refusals, rollback, pruning and logs, then installs the statistics server and the feedback service and checks their routes.

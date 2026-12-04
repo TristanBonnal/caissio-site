@@ -39,6 +39,8 @@ To know which pages are read and which buttons lead to Google Play, the website 
 
 The server hosting the website records each visit (page requested, date, browser) with an anonymised IP address, without cookies or identifiers, and deletes these logs after 7 days. They are only used to spot errors and abuse.
 
+The [feedback form](/en/feedback/) collects the subject you pick, your message, your e-mail address if you give it, the page's language and the page you came from. They are used only to read and answer your message: they are e-mailed to the publisher, kept on the website's server and deleted from it 12 months after they are received. Your IP address is used only in memory, to limit the number of messages per hour, and is never stored. No third-party service or captcha is involved.
+
 ## Children
 
 Caïssio is not directed at children under 13 and does not knowingly collect any data about them.

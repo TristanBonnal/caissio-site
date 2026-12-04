@@ -2,19 +2,19 @@
 
 ## 1. Mail
 
-- [ ] 1.1 Check the OVH offer for a mailbox on `caissio.app`; create `feedback@caissio.app` and the MX, SPF, DKIM and DMARC records; verify a test mail sent through `ssl0.ovh.net:465` reaches the contact address and passes SPF, DKIM and DMARC in its headers
+- [ ] 1.1 Use the existing OVH mailbox `contact@caissio.app` as the sender (no separate `feedback@` mailbox, maintainer's choice); verify a test mail sent through `ssl0.ovh.net:465` with its login reaches the contact address and passes SPF in its headers
 
 ## 2. Service
 
-- [ ] 2.1 Create `services/feedback/` with validation, HMAC token, honeypot, timing and rate limit (D2), with `node:test` tests for each rule; verify `npm test` in the service passes
-- [ ] 2.2 Add SQLite storage, SMTP sending with retry and the retention job (D3, D4), with tests using a fake SMTP server; verify a stored message is mailed, a failed send is retried, and a 13-month-old row is deleted
-- [ ] 2.3 Add `caissio-feedback.service`, the retention timer, the Apache route with `LimitRequestBody`, and the environment file template to `deploy/`; verify `systemd-analyze verify`, `apache2ctl configtest` and an idempotent second run of the setup
+- [x] 2.1 Create `services/feedback/` with validation, HMAC token, honeypot, timing and rate limit (D2), with `node:test` tests for each rule; verify `npm test` in the service passes
+- [x] 2.2 Add SQLite storage, SMTP sending with retry and the retention job (D3, D4), with tests using a fake SMTP server; verify a stored message is mailed, a failed send is retried, and a 13-month-old row is deleted
+- [x] 2.3 Add `caissio-feedback.service`, the retention timer, the Apache route with `LimitRequestBody`, and the environment file template to `deploy/`; verify `systemd-analyze verify`, `apache2ctl configtest` and an idempotent second run of the setup
 
 ## 3. Site
 
-- [ ] 3.1 Add `/feedback/` and `/feedback/thanks/` (D5) with strings in the four languages, labels, error messages and the privacy notice; verify with axe that the form has no violation and errors are announced
-- [ ] 3.2 Add the page-scoped script for in-place sending; verify with Playwright: valid message (thank-you in place), 5-character message (error next to field), service down (message with contact address), and without JavaScript (lands on the thank-you page)
-- [ ] 3.3 Add the footer link with the source page, and the feedback paragraph to `content/pages/{fr,en,es,pt-br}/privacy.md`; verify the Portuguese footer links to `/pt-br/feedback/` and the four privacy pages describe the form's data
+- [x] 3.1 Add `/feedback/` and `/feedback/thanks/` (D5) with strings in the four languages, labels, error messages and the privacy notice; verify with axe that the form has no violation and errors are announced
+- [x] 3.2 Add the page-scoped script for in-place sending; verify with Playwright: valid message (thank-you in place), 5-character message (error next to field), service down (message with contact address), and without JavaScript (lands on the thank-you page)
+- [x] 3.3 Add the footer link with the source page, and the feedback paragraph to `content/pages/{fr,en,es,pt-br}/privacy.md`; verify the Portuguese footer links to `/pt-br/feedback/` and the four privacy pages describe the form's data
 
 ## 4. Deployment and verification
 
