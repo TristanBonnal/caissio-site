@@ -1,6 +1,6 @@
 ---
 title: "Política de privacidad de Caïssio"
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 Caïssio es una aplicación Android para entrenar aperturas de ajedrez, editada por Tristan Bonnal. En resumen: **Caïssio no pide ninguna cuenta, no envía ningún dato a su editor y no contiene anuncios, rastreadores ni herramientas de medición de audiencia.**
@@ -32,7 +32,7 @@ Los recordatorios diarios se programan en el teléfono. Los permisos solicitados
 
 Este sitio no instala ninguna cookie y no carga nada de otros sitios: las fuentes, imágenes y scripts los sirve caissio.app. Solo se recuerdan en tu navegador, sin salir de tu dispositivo, si ocultaste la sugerencia de idioma y, si lo haces, que desactivaste la medición de audiencia. Los enlaces a Google Play llevan a la ficha de la aplicación, sujeta a la política de Google.
 
-Para saber qué páginas se leen y qué botones llevan a Google Play, el sitio mide su audiencia con Matomo, instalado en su propio servidor. Se registran la página vista, su idioma, el sitio del que vienes (solo su dirección), el tamaño de la pantalla y, cuando pulsas uno, qué botón de Google Play fue. No se instala ninguna cookie, no se guarda nada en tu navegador, tu dirección IP se recorta en dos bytes antes de cualquier registro y no se comparte ningún dato con nadie. Los datos brutos se borran a los 13 meses. Configurada así, esta medición está exenta de consentimiento según las recomendaciones de la CNIL, la autoridad francesa de protección de datos. No se envía nada si tu navegador pide no ser rastreado (Do Not Track o Global Privacy Control), ni si la desactivas aquí:
+Para saber qué páginas se leen y qué botones llevan a Google Play, el sitio mide su audiencia con Matomo, instalado en su propio servidor. Se registran la página vista, su idioma, el sitio del que vienes (solo su dirección), el tipo de dispositivo, el navegador y el sistema (sin su versión detallada), una ubicación aproximada deducida de tu dirección IP ya recortada y, cuando pulsas uno, qué botón de Google Play fue. No se instala ninguna cookie, no se guarda nada en tu navegador, tu dirección IP se recorta en dos bytes antes de cualquier registro y no se comparte ningún dato con nadie. Los datos brutos se borran a los 13 meses. Configurada así, esta medición está exenta de consentimiento según las recomendaciones de la CNIL, la autoridad francesa de protección de datos. No se envía nada si tu navegador pide no ser rastreado (Do Not Track o Global Privacy Control), ni si la desactivas aquí:
 
 ::measurement-switch
 ::

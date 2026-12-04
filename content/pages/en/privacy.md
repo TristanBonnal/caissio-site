@@ -1,6 +1,6 @@
 ---
 title: "Caïssio Privacy Policy"
-updated: 2026-12-03
+updated: 2026-12-04
 ---
 
 Caïssio is an Android app for training chess openings, published by Tristan Bonnal. In short: **Caïssio requires no account, sends no data to its publisher, and contains no ads, trackers or analytics.**
@@ -32,7 +32,7 @@ Daily reminders are scheduled on the phone. The permissions requested serve only
 
 This website sets no cookie and loads nothing from another site: fonts, images and scripts are served by caissio.app. Only your choice to hide the language suggestion and, if you make it, your choice to turn audience measurement off are remembered in your browser, without leaving your device. Links to Google Play lead to the app's store page, which Google's policy governs.
 
-To know which pages are read and which buttons lead to Google Play, the website measures its audience with Matomo, installed on its own server. It records the page viewed, its language, the website you came from (its address only), your screen size and, when you press one, which Google Play button it was. No cookie is set, nothing is stored in your browser, your IP address is shortened by two bytes before anything is recorded, and no data is shared with anyone. Raw data is deleted after 13 months. Set up this way, the measurement is exempt from consent under the guidance of the CNIL, the French data protection authority. Nothing is sent if your browser asks not to be tracked (Do Not Track or Global Privacy Control), or if you turn it off here:
+To know which pages are read and which buttons lead to Google Play, the website measures its audience with Matomo, installed on its own server. It records the page viewed, its language, the website you came from (its address only), your type of device, browser and system (without their detailed version), an approximate location worked out from your already shortened IP address and, when you press one, which Google Play button it was. No cookie is set, nothing is stored in your browser, your IP address is shortened by two bytes before anything is recorded, and no data is shared with anyone. Raw data is deleted after 13 months. Set up this way, the measurement is exempt from consent under the guidance of the CNIL, the French data protection authority. Nothing is sent if your browser asks not to be tracked (Do Not Track or Global Privacy Control), or if you turn it off here:
 
 ::measurement-switch
 ::

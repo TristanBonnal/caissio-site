@@ -30,7 +30,6 @@ export default defineNuxtPlugin((nuxtApp) => {
       url: location.href,
       title: document.title,
       referrer,
-      screen: { width: screen.width, height: screen.height },
       lang: document.documentElement.lang,
     }
   }

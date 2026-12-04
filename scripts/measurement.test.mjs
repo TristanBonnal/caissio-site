@@ -13,7 +13,6 @@ const page = {
   url: 'https://caissio.app/en/blog/?utm_source=x#faq',
   title: 'Caïssio blog',
   referrer: 'https://www.google.com/',
-  screen: { width: 390, height: 844 },
   lang: 'en',
 }
 
@@ -62,7 +61,7 @@ test('ignores links that are not Play Store links with a campaign', () => {
   assert.equal(playStorePlacement('not a url'), undefined)
 })
 
-test('a page view carries path, title, referrer, screen and language, and no identifier', () => {
+test('a page view carries path, title, referrer and language, and no identifier or screen size', () => {
   const { path, query } = params(pageViewHitUrl(page))
   assert.equal(path, '/stats/matomo.php')
   assert.equal(query.get('idsite'), '1')
@@ -70,11 +69,10 @@ test('a page view carries path, title, referrer, screen and language, and no ide
   assert.equal(query.get('url'), 'https://caissio.app/en/blog/')
   assert.equal(query.get('action_name'), 'Caïssio blog')
   assert.equal(query.get('urlref'), 'https://www.google.com/')
-  assert.equal(query.get('res'), '390x844')
   assert.equal(query.get('lang'), 'en')
   assert.equal(query.get('send_image'), '0')
   assert.equal(query.get('cookie'), '0')
-  for (const key of ['_id', 'cid', 'uid', '_idts', 'e_c']) assert.equal(query.has(key), false, key)
+  for (const key of ['_id', 'cid', 'uid', '_idts', 'e_c', 'res']) assert.equal(query.has(key), false, key)
 })
 
 test('a referrer is cut to its origin, as the CNIL grid asks', () => {

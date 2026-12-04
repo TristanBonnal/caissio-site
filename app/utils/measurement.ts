@@ -19,7 +19,6 @@ export interface MeasuredPage {
   url: string
   title: string
   referrer?: string
-  screen: { width: number, height: number }
   lang: string
 }
 
@@ -75,7 +74,6 @@ export function pageViewHitUrl(page: MeasuredPage) {
     url: pageAddress(page.url),
     action_name: page.title,
     ...(referrer ? { urlref: referrer } : {}),
-    res: `${page.screen.width}x${page.screen.height}`,
     lang: page.lang,
   })
 }
