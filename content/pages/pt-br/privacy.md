@@ -39,6 +39,8 @@ Para saber quais páginas são lidas e quais botões levam ao Google Play, o sit
 
 O servidor que hospeda o site registra cada visita (página acessada, data, navegador) com um endereço IP anonimizado, sem cookies nem identificadores, e apaga esses registros após 7 dias. Eles servem apenas para detectar erros e abusos.
 
+O [formulário de opinião](/pt-br/feedback/) coleta o assunto que você escolhe, sua mensagem, seu endereço de e-mail se você informar, o idioma da página e a página de onde você veio. Esses dados servem só para ler e responder sua mensagem: são enviados por e-mail ao editor, guardados no servidor do site e apagados dele 12 meses após o recebimento. Seu endereço IP é usado só na memória, para limitar o número de mensagens por hora, e nunca é gravado. Nenhum serviço de terceiros nem captcha participa.
+
 ## Crianças
 
 O Caïssio não é destinado a crianças menores de 13 anos e não coleta conscientemente nenhum dado sobre elas.

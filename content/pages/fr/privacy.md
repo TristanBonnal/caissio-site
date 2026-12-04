@@ -39,6 +39,8 @@ Pour savoir quelles pages sont lues et quels boutons mènent à Google Play, le 
 
 Le serveur qui héberge le site enregistre chaque visite (page demandée, date, navigateur) avec une adresse IP anonymisée, sans cookie ni identifiant, et supprime ces journaux au bout de 7 jours. Ils ne servent qu'à repérer les erreurs et les abus.
 
+Le formulaire [Donner votre avis](/feedback/) recueille le sujet choisi, votre message, votre adresse e-mail si vous la donnez, la langue de la page et la page d'où vous venez. Ces données servent seulement à lire votre message et à y répondre : elles sont envoyées par e-mail à l'éditeur, conservées sur le serveur du site et effacées de ce serveur 12 mois après leur réception. Votre adresse IP sert seulement, en mémoire, à limiter le nombre de messages par heure ; elle n'est jamais enregistrée. Aucun service tiers ni captcha n'intervient.
+
 ## Enfants
 
 Caïssio ne s'adresse pas aux enfants de moins de 13 ans et ne collecte sciemment aucune donnée les concernant.

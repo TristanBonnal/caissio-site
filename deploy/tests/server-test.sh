@@ -25,7 +25,7 @@ header_is() { headers "${@:3}" | grep -qi "^$1: $2\$"; }
 echo "# unit tests and static checks"
 check "anonlog tests pass under $(python3 --version)" python3 -m unittest discover -s deploy/tests
 check "shellcheck passes" shellcheck -s sh deploy/setup.sh deploy/bin/caissio-activate deploy/bin/caissio-deploy-gate deploy/tests/run.sh \
-    deploy/matomo/setup.sh deploy/matomo/bin/matomo-backup
+    deploy/matomo/setup.sh deploy/matomo/bin/matomo-backup deploy/feedback/setup.sh
 check "no LAN or public address, user name or key in deploy/" \
     bash -c "! grep -rEn '192\.168\.|10\.[0-9]+\.[0-9]+\.[0-9]+|89\.90\.|tristan|BEGIN [A-Z ]*PRIVATE KEY' deploy --exclude=server-test.sh"
 
@@ -83,6 +83,7 @@ echo "# publication through the deploy key"
 export ssh_command="ssh -i /root/deploy_key -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR"
 export ssh_deploy="$ssh_command deploy@127.0.0.1"
 mkdir -p /tmp/release && cp -a .output/public /tmp/release/public && cp .output/apache-csp.conf /tmp/release/
+cp -a .output/feedback /tmp/release/feedback
 upload() { rsync -a --delete -e "$ssh_command" "${2:-/tmp/release}/" "deploy@127.0.0.1:$1/"; }
 export -f upload
 check "upload release aaaaaaa" upload aaaaaaa
@@ -219,6 +220,41 @@ check "backup runs as the matomo user" su -s /bin/sh matomo -c /usr/local/bin/ma
 check "backup is a gzipped dump of the matomo database" bash -c "zcat /var/backups/matomo/matomo-\$(date +%F).sql.gz | grep -q 'Database: matomo'"
 check "backups are readable by the matomo user only" bash -c "[ \"\$(stat -c '%a %U' /var/backups/matomo/matomo-\$(date +%F).sql.gz)\" = '600 matomo' ]"
 check "backups older than 7 days deleted" [ ! -e /var/backups/matomo/matomo-2000-01-01.sql.gz ]
+
+echo "# feedback service (add-feedback-form)"
+check "feedback setup refuses without mod_proxy_http" bash -c "! deploy/feedback/setup.sh"
+a2enmod -q proxy proxy_http >/dev/null && apache2ctl graceful && sleep 1
+check "feedback setup runs" deploy/feedback/setup.sh
+check "environment file is 640 root:caissio-feedback" bash -c "[ \"\$(stat -c '%a %U:%G' /etc/caissio-feedback.env)\" = '640 root:caissio-feedback' ]"
+check "environment file has a random secret of 64 characters" bash -c "grep -Eq '^FEEDBACK_SECRET=[A-Za-z0-9+/=]{64}$' /etc/caissio-feedback.env"
+check "setup asks for the SMTP password" bash -c "deploy/feedback/setup.sh | grep -q 'set SMTP_PASSWORD'"
+sed -i 's/^SMTP_PASSWORD=$/SMTP_PASSWORD=test-password/' /etc/caissio-feedback.env
+secret_before=$(grep ^FEEDBACK_SECRET /etc/caissio-feedback.env)
+check "setup keeps the environment file" bash -c "deploy/feedback/setup.sh && grep -qx '$secret_before' /etc/caissio-feedback.env && grep -qx SMTP_PASSWORD=test-password /etc/caissio-feedback.env"
+check "a second feedback setup run changes nothing" bash -c "deploy/feedback/setup.sh | grep -q 'nothing to change'"
+check "units verify" systemd-analyze verify /etc/systemd/system/caissio-feedback.service /etc/systemd/system/caissio-feedback-maintain.service /etc/systemd/system/caissio-feedback-maintain.timer
+check "deploy may restart the service" bash -c "sudo -l -U deploy | grep -q 'systemctl restart caissio-feedback.service'"
+check "configtest passes" apache2ctl configtest
+check "the other site still answers" other_ok
+# No systemd in the container: run the service as its unit would, from the live release.
+install -d -m 750 -o caissio-feedback -g caissio-feedback /var/lib/caissio-feedback
+su -s /bin/sh caissio-feedback -c 'umask 027; set -a; . /etc/caissio-feedback.env; SMTP_HOST=127.0.0.1 SMTP_PORT=2599 exec node /srv/caissio/current/feedback/src/main.mjs' >/tmp/feedback.log 2>&1 &
+feedback_pid=$!
+for _ in $(seq 20); do curl -fs -o /dev/null http://127.0.0.1:3200/api/feedback/token && break; sleep 0.5; done
+feedback_form() { curl $site -o /dev/null -w '%{http_code} %{redirect_url}' --data-urlencode locale=en --data-urlencode kind=idea --data-urlencode 'message=A dark board theme, please.' --data-urlencode website= "$@" https://caissio.app/api/feedback; }
+check "token through Apache" bash -c "curl $site https://caissio.app/api/feedback/token | grep -Eq '^\{\"token\":\"[0-9]+\.[A-Za-z0-9_-]{43}\"\}$'"
+check "token never cached" header_is cache-control no-store https://caissio.app/api/feedback/token
+check "a form without JavaScript lands on the thank-you page" [ "$(feedback_form)" = "303 https://caissio.app/en/feedback/thanks/" ]
+check "the message is stored without an IP address" bash -c "node -e \"const {DatabaseSync}=require('node:sqlite'); const rows=new DatabaseSync('/var/lib/caissio-feedback/feedback.db').prepare('select * from messages').all(); if (rows.length !== 1 || JSON.stringify(rows).includes('127.0.0')) process.exit(1)\" 2>/dev/null"
+check "database readable by the service user only" bash -c "[ \"\$(stat -c '%a %U' /var/lib/caissio-feedback/feedback.db)\" = '640 caissio-feedback' ]"
+check "a body over 16 KB is refused by Apache" [ "$(curl $site -o /dev/null -w '%{http_code}' --data-urlencode "message=$(head -c 20000 /dev/zero | tr '\0' a)" https://caissio.app/api/feedback)" = 413 ]
+for i in 1 2 3 4; do feedback_form -H "X-Forwarded-For: 198.51.100.$i" >/dev/null; done
+check "the sixth message in an hour is refused, whatever X-Forwarded-For says" [ "$(feedback_form -H 'X-Forwarded-For: 198.51.100.9')" = "429 " ]
+check "only /api/feedback reaches the service" [ "$(status https://caissio.app/api/other)" = 404 ]
+check "the delivery failure is in the service's log" grep -q 'not mailed yet' /tmp/feedback.log
+kill "$feedback_pid"; wait "$feedback_pid" 2>/dev/null
+check "service down: 503" [ "$(status -X POST --data 'kind=idea' https://caissio.app/api/feedback)" = 503 ]
+check "service down: the page gives the contact address" bash -c "curl $site -X POST --data kind=idea https://caissio.app/api/feedback | grep -q 'mailto:contact@caissio.app'"
 
 echo "# logs"
 sleep 1

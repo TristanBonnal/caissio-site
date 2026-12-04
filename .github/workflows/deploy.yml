@@ -23,6 +23,9 @@ jobs:
       - run: npm run lint
       - run: npm run typecheck
       - run: npm test
+      - name: Feedback service tests
+        working-directory: services/feedback
+        run: npm ci && npm test
       - run: python3 -m unittest discover -s deploy/tests
       - run: npm run build:release
         env:
@@ -30,12 +33,20 @@ jobs:
           LEGAL_HOST_NAME: ${{ vars.LEGAL_HOST_NAME }}
           LEGAL_HOST_ADDRESS: ${{ vars.LEGAL_HOST_ADDRESS }}
           LEGAL_HOST_PHONE: ${{ vars.LEGAL_HOST_PHONE }}
+      # The feedback service runs from the release (deploy/feedback/); its only dependency,
+      # nodemailer, is plain JavaScript, so modules installed here run on the server too.
+      - name: Feedback service for the release
+        run: |
+          mkdir -p .output/feedback
+          cp -r services/feedback/src services/feedback/package.json services/feedback/package-lock.json .output/feedback/
+          npm ci --omit=dev --ignore-scripts --prefix .output/feedback
       - uses: actions/upload-artifact@v7
         with:
           name: release
           path: |
             .output/public
             .output/apache-csp.conf
+            .output/feedback
           include-hidden-files: true
           if-no-files-found: error
           retention-days: 7
@@ -77,7 +88,7 @@ jobs:
           DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
           DEPLOY_PORT: ${{ secrets.DEPLOY_PORT }}
         run: |
-          test -f release/public/index.html && test -f release/apache-csp.conf
+          test -f release/public/index.html && test -f release/apache-csp.conf && test -f release/feedback/src/main.mjs
           rsync -a --delete -e "ssh -i $HOME/.ssh/deploy_key -p $DEPLOY_PORT -o StrictHostKeyChecking=yes" \
             release/ "deploy@$DEPLOY_HOST:$GITHUB_SHA/"
       - name: Activate it

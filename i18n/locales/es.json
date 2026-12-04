@@ -10,7 +10,11 @@
     "blogDescription": "Repetición espaciada, memorizar aperturas de ajedrez, armar un repertorio que no se olvida: artículos de jugador a jugador, por el autor de Caïssio.",
     "notFoundTitle": "Página no encontrada",
     "whatsNewTitle": "Novedades de Caïssio, versión a versión",
-    "whatsNewDescription": "Lo que trajo cada versión de Caïssio, de la más reciente a la más antigua: repertorios nuevos, entrenamiento, importación PGN y correcciones."
+    "whatsNewDescription": "Lo que trajo cada versión de Caïssio, de la más reciente a la más antigua: repertorios nuevos, entrenamiento, importación PGN y correcciones.",
+    "feedbackTitle": "Envía tu opinión sobre Caïssio",
+    "feedbackDescription": "¿Un error, una idea o una duda sobre Caïssio? Escríbele a su autor aquí, sin cuenta ni captcha. Deja tu correo si quieres respuesta.",
+    "feedbackThanksTitle": "Mensaje enviado",
+    "feedbackThanksDescription": "Tu mensaje ha llegado al autor de Caïssio."
   },
   "nav": {
     "features": "Funciones",
@@ -301,7 +305,8 @@
     "legal": "Aviso legal",
     "blog": "Blog",
     "googlePlayTrademark": "Google Play y el logotipo de Google Play son marcas de Google LLC.",
-    "whatsNew": "Novedades"
+    "whatsNew": "Novedades",
+    "feedback": "Opinión"
   },
   "banner": {
     "text": "Este sitio está disponible en español.",
@@ -363,5 +368,38 @@
     "latest": "Última versión",
     "ctaTitle": "Prueba la última versión",
     "ctaText": "Caïssio es gratis en Android, sin cuenta ni anuncios."
+  },
+  "feedback": {
+    "title": "Tu opinión",
+    "intro": "¿Un error en pleno repaso, una idea para el entrenamiento, una duda sobre tu repertorio? Escríbelo aquí. El mensaje llega directamente al autor de Caïssio.",
+    "kindLegend": "¿De qué se trata?",
+    "kinds": {
+      "bug": "Un error",
+      "idea": "Una idea",
+      "question": "Una pregunta",
+      "other": "Otra cosa"
+    },
+    "messageLabel": "Tu mensaje",
+    "messageHint": "Entre 10 y 2000 caracteres. Si es un error, cuenta qué estabas haciendo y qué pasó.",
+    "emailLabel": "Tu correo (opcional)",
+    "emailHint": "Solo para responderte. Sin él, no hay forma de contestarte.",
+    "send": "Enviar",
+    "sending": "Enviando…",
+    "privacyText": "Recibimos el tema, el mensaje, tu correo si lo das, el idioma y la página desde la que llegas. Solo sirven para leer y responder tu mensaje, se envían por correo al editor y se borran del servidor a los 12 meses.",
+    "privacyLink": "Política de privacidad",
+    "errors": {
+      "kindRequired": "Elige un tema.",
+      "messageRequired": "Escribe tu mensaje.",
+      "messageTooShort": "El mensaje necesita al menos 10 caracteres.",
+      "messageTooLong": "El mensaje puede tener como máximo 2000 caracteres.",
+      "emailInvalid": "Esta dirección de correo no es válida. Revísala o deja el campo vacío."
+    },
+    "errorSummary": "Tu mensaje no se ha enviado: revisa los campos marcados.",
+    "rateLimited": "Ya has enviado 5 mensajes en esta hora. Vuelve a intentarlo un poco más tarde.",
+    "unavailable": "Tu mensaje no se ha podido enviar: el servicio no responde. Escríbenos a",
+    "thanksTitle": "Mensaje recibido, gracias",
+    "thanksText": "Tu mensaje ha llegado al autor de Caïssio. Si dejaste tu correo, la respuesta te llegará por correo.",
+    "thanksBack": "Volver al inicio",
+    "honeypot": "Deja este campo vacío"
   }
 }

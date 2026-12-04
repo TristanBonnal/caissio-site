@@ -2,7 +2,8 @@
 # Switches caissio.app to an uploaded release, atomically, keeping the assets of the release
 # it replaces (design D6 of host-on-raspberry-pi).
 # Usage: caissio-activate <sha> | caissio-activate --list
-# Runs as the deploy user; sudo is limited to `apache2ctl configtest` and `apache2ctl graceful`.
+# Runs as the deploy user; sudo is limited to `apache2ctl configtest`, `apache2ctl graceful` and
+# `systemctl restart caissio-feedback.service` (deploy/feedback/setup.sh).
 set -eu
 
 root=/srv/caissio
@@ -57,6 +58,22 @@ point_current_at() {
     mv -T "$root/current.next" "$root/current"
 }
 
+# The feedback service runs the code of the live release (design of add-feedback-form): once
+# it is installed and enabled, restart it and wait until it answers.
+feedback_enabled() {
+    [ -f "$releases/$1/feedback/src/main.mjs" ] && systemctl is-enabled --quiet caissio-feedback.service 2>/dev/null
+}
+
+restart_feedback() {
+    sudo -n /usr/bin/systemctl restart caissio-feedback.service || return 1
+    tries=0
+    until curl -fsS -o /dev/null --max-time 2 http://127.0.0.1:3200/api/feedback/token 2>/dev/null; do
+        tries=$((tries + 1))
+        [ "$tries" -lt 20 ] || return 1
+        sleep 0.5
+    done
+}
+
 if [ "${1:-}" = "--list" ]; then
     list_releases
     exit 0
@@ -85,6 +102,15 @@ if ! sudo -n /usr/sbin/apache2ctl configtest >/dev/null 2>&1; then
     fail "apache configtest failed with $sha; ${previous:-no release} stays live"
 fi
 sudo -n /usr/sbin/apache2ctl graceful
+
+if feedback_enabled "$sha" && ! restart_feedback; then
+    if [ -n "$previous" ]; then
+        point_current_at "$previous"
+        sudo -n /usr/sbin/apache2ctl graceful
+        if feedback_enabled "$previous"; then restart_feedback || true; fi
+    fi
+    fail "the feedback service did not answer with $sha; ${previous:-no release} stays live"
+fi
 touch "$release"
 
 # Keep the newest releases and the live one. Names are commit shas.

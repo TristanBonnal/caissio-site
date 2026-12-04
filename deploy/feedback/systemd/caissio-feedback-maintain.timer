@@ -1,0 +1,10 @@
+[Unit]
+Description=Hourly retention and mail retry of the caissio.app feedback form
+
+[Timer]
+OnCalendar=hourly
+RandomizedDelaySec=5min
+Persistent=true
+
+[Install]
+WantedBy=timers.target
