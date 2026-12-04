@@ -1,13 +1,13 @@
 {
   "meta": {
     "homeTitle": "Caïssio: aperturas de ajedrez con repetición espaciada",
-    "homeDescription": "Aprende tu repertorio de aperturas de ajedrez con la repetición espaciada FSRS: variantes enteras, Stockfish sin conexión, PGN. Gratis en Android.",
+    "homeDescription": "No te quedes en blanco: aprende tu repertorio de aperturas de ajedrez con repetición espaciada FSRS, Stockfish sin conexión y PGN. Gratis en Android.",
     "privacyTitle": "Política de privacidad",
     "privacyDescription": "Caïssio no pide cuenta, no envía datos a su editor y no tiene anuncios ni rastreadores. Esto es lo que queda en tu teléfono y lo que nunca sale.",
     "legalTitle": "Aviso legal",
     "legalDescription": "Aviso legal de Caïssio y caissio.app: editor, contacto, licencia GNU GPL v3, código fuente a petición y créditos de los juegos de piezas.",
     "blogTitle": "Blog: aprender aperturas de ajedrez",
-    "blogDescription": "Artículos sobre la repetición espaciada, la memorización de aperturas de ajedrez y cómo construir un repertorio que no se olvida, por el autor de Caïssio.",
+    "blogDescription": "Repetición espaciada, memorizar aperturas de ajedrez, armar un repertorio que no se olvida: artículos de jugador a jugador, por el autor de Caïssio.",
     "notFoundTitle": "Página no encontrada",
     "whatsNewTitle": "Novedades de Caïssio, versión a versión",
     "whatsNewDescription": "Lo que trajo cada versión de Caïssio, de la más reciente a la más antigua: repertorios nuevos, entrenamiento, importación PGN y correcciones."
@@ -31,8 +31,8 @@
   },
   "hero": {
     "eyebrow": "Entrenador de aperturas de ajedrez",
-    "title": "Aprende tus aperturas de ajedrez y no las olvides nunca más",
-    "subtitle": "Caïssio te hace repetir las variantes enteras de tu repertorio justo antes de que las olvides, con la repetición espaciada FSRS.",
+    "title": "Aprende tus aperturas de ajedrez y no te quedes en blanco",
+    "subtitle": "Tu rival entra en tu línea y en la jugada 9 te quedas en blanco. Caïssio te hace repetir las variantes enteras justo antes de que se te olviden, con la repetición espaciada FSRS.",
     "perks": "Gratis · Sin cuenta · Sin anuncios · Sin conexión",
     "phoneAlt": "Pantalla Entrenamiento de Caïssio: 11 variantes por aprender, 53 por repasar, variantes y jugadas difíciles",
     "floatMemory": "Memoria",
@@ -45,11 +45,11 @@
     "items": [
       {
         "value": "FSRS-6",
-        "label": "el algoritmo de repetición espaciada más preciso hasta hoy"
+        "label": "repetición espaciada probada en cientos de millones de repasos"
       },
       {
         "value": "12",
-        "label": "repertorios listos para usar"
+        "label": "repertorios listos para jugar"
       },
       {
         "value": "Stockfish",
@@ -66,36 +66,36 @@
     ]
   },
   "features": {
-    "title": "Todo para recordar tu repertorio",
-    "subtitle": "Desde la primera variante que importas hasta la partida en la que juegas tu preparación sin dudar.",
+    "title": "De la preparación al tablero",
+    "subtitle": "Importas tus líneas, las aprendes, las repasas. Cuando tu rival entra en una, juegas las jugadas de libro sin gastar reloj.",
     "proTag": "Pro",
     "items": {
       "training": {
         "kicker": "Entrenamiento del día",
-        "title": "Tus aperturas, repasadas en el momento justo",
-        "text": "Cada día, FSRS calcula las jugadas que estás a punto de olvidar y Caïssio las agrupa en el mínimo de variantes. Repites líneas enteras, como en una partida, no posiciones sueltas.",
+        "title": "Cada día, las jugadas que ibas a olvidar",
+        "text": "FSRS detecta las jugadas que están a punto de escaparse y Caïssio las agrupa en el mínimo de variantes. Repites la línea entera, jugada tras jugada, como frente a un rival. Nada de posiciones sueltas sacadas de contexto.",
         "bullets": [
           "Sesión diaria calculada por FSRS-6",
-          "Variantes enteras, desde la jugada clave",
+          "La variante entera, desde la jugada clave",
           "Respuesta visual, sonora y háptica"
         ],
         "alt": "Pantalla Entrenamiento: variantes por aprender y por repasar, variantes recientes y difíciles"
       },
       "learning": {
         "kicker": "Aprendizaje",
-        "title": "Cada variante aprendida jugada a jugada",
-        "text": "Primero se te muestra la nueva variante y luego la repites de memoria. Las jugadas alternativas que anotaste se aceptan con un fallo leve.",
+        "title": "Una línea nueva: la ves una vez y la juegas de memoria",
+        "text": "Caïssio te muestra la variante una vez y luego la repites de memoria. ¿Conoces una alternativa jugable, como 3.Cc3 en vez de 3.Cd2? Anótala: se acepta con un fallo leve, no como error.",
         "bullets": [
           "Demostración y luego repetición sin ayuda",
           "Notas, flechas y símbolos en el tablero",
-          "Una jugada clave marca dónde empieza el entrenamiento"
+          "Una jugada clave marca dónde empieza el entrenamiento: nada de recitar 1.e4 e5 2.Cf3"
         ],
         "alt": "Pantalla de aprendizaje: un tablero con una flecha que indica la jugada"
       },
       "repertoire": {
         "kicker": "Tu repertorio",
-        "title": "Blancas y negras, ordenadas por capítulos",
-        "text": "Construye tu repertorio a tu manera o impórtalo: pega un PGN, abre un archivo o un estudio de lichess y actualízalo desde el estudio de origen.",
+        "title": "Tu preparación con blancas y negras, capítulo a capítulo",
+        "text": "¿Ya tienes tus líneas en un estudio de lichess o en un archivo PGN? Impórtalas tal cual o arma el repertorio jugada a jugada. ¿Retocaste el estudio después de un torneo? Actualiza el repertorio desde el estudio de origen.",
         "bullets": [
           "Importación de PGN y estudios de lichess, exportación",
           "Capítulos, variantes, notas y flechas",
@@ -105,8 +105,8 @@
       },
       "starters": {
         "kicker": "Para empezar",
-        "title": "Doce repertorios listos para usar",
-        "text": "¿Aún no tienes repertorio? Empieza en dos minutos con una apertura clásica, con su nombre en tu idioma.",
+        "title": "Doce repertorios listos para jugar",
+        "text": "¿Aún no tienes repertorio? Elige una apertura clásica, con su nombre en tu idioma, y haz tu primera sesión en dos minutos.",
         "bullets": [
           "Blancas: Italiana, Española, Sistema Londres, Gambito de Dama, Inglesa, 1.e4 contra el resto",
           "Negras: Caro-Kann, Siciliana Najdorf, Francesa, 1…e5, Gambito de Dama Rehusado, Eslava"
@@ -114,8 +114,8 @@
       },
       "explorer": {
         "kicker": "Explorar",
-        "title": "Todo tu repertorio en un árbol",
-        "text": "Recorre todas tus aperturas en un solo árbol, transposiciones incluidas, con el explorador de lichess, la base de maestros y tus propias partidas.",
+        "title": "Toda tu teoría en un solo árbol",
+        "text": "¿Tu Gambito de Dama y tu Inglesa se juntan por transposición? El árbol las fusiona. Compara tus jugadas con el explorador de lichess, la base de maestros y tus propias partidas.",
         "bullets": [
           "Árbol global, transposiciones fusionadas",
           "Stockfish integrado y sin conexión: barra y mejores líneas",
@@ -126,23 +126,23 @@
       },
       "games": {
         "kicker": "Tus partidas",
-        "title": "Tus partidas analizadas, tus errores encontrados",
-        "text": "Sincroniza tus partidas de lichess y chess.com: Caïssio detecta dónde sales de tu preparación. Analízalas primero a ciegas y luego con el motor.",
+        "title": "Dónde falló tu preparación, partida a partida",
+        "text": "Anoche, en blitz, tu rival jugó tu línea y te desviaste en la jugada 8. Sincroniza tus partidas de lichess y chess.com: Caïssio detecta dónde saliste de tu preparación. Analízalas primero a ciegas y luego con el motor.",
         "bullets": [
           "Sincronización con lichess y chess.com",
           "Análisis a ciegas y luego con Stockfish",
           "Jugadas olvidadas en partida, para volver a entrenarlas",
-          "Errores agrupados por tema y entrenamiento en esas posiciones"
+          "Errores clasificados por tema (pieza colgada, ataque doble, final de torres…) y entrenamiento en esas posiciones"
         ],
         "alt": "Pantalla de resumen de la partida: evaluación, precisión y errores por fase"
       },
       "stats": {
         "kicker": "Estadísticas",
-        "title": "Una memoria medida, no adivinada",
-        "text": "Sigue tu retención real, no una estimación: Caïssio mide lo que recuerdas y ajusta FSRS a tu memoria.",
+        "title": "Tu memoria, medida y no adivinada",
+        "text": "¿Cuánto de tu Najdorf recuerdas de verdad? Caïssio mide lo que retienes y ajusta FSRS a tu memoria, no a una media.",
         "bullets": [
           "Retención real y próximos repasos",
-          "Estadísticas de tus partidas frente a tu repertorio",
+          "Tus partidas frente a tu repertorio",
           "Preparación: las líneas que se juegan a tu nivel"
         ],
         "alt": "Pantalla Estadísticas: memoria al 90 %, curva de retención y reparto de jugadas"
@@ -150,7 +150,7 @@
       "themes": {
         "kicker": "Acogedor",
         "title": "16 temas acogedores, claros u oscuros",
-        "text": "Paletas suaves para la aplicación, muchos tableros y juegos de piezas, un recordatorio diario y un widget en la pantalla de inicio.",
+        "text": "Para la sesión de la noche o la del café: paletas suaves, muchos tableros y juegos de piezas, un recordatorio diario y un widget en la pantalla de inicio.",
         "bullets": [
           "4 temas gratis, 12 más con Pro",
           "Todos los tableros y juegos de piezas",
@@ -161,7 +161,7 @@
       "private": {
         "kicker": "Sin conexión y privado",
         "title": "Tus datos se quedan en tu teléfono",
-        "text": "Sin cuenta, sin anuncios, sin rastreadores. El entrenamiento funciona sin conexión; lichess y chess.com solo se consultan cuando los usas.",
+        "text": "Repasa tu Caro-Kann en el tren, sin cobertura. Sin cuenta, sin anuncios, sin rastreadores; lichess y chess.com solo se consultan cuando los usas.",
         "bullets": [
           "Funciona totalmente sin conexión",
           "Copia de seguridad y restauración en un archivo tuyo",
@@ -178,7 +178,7 @@
   },
   "pricing": {
     "title": "El entrenamiento diario sigue siendo gratis",
-    "subtitle": "Caïssio Pro quita los límites diarios y abre las estadísticas y modos avanzados.",
+    "subtitle": "Caïssio Pro quita los límites diarios y abre los modos y estadísticas avanzados: jugadas difíciles, preparación de partidas, resumen de tus errores.",
     "feature": "Función",
     "free": "Gratis",
     "pro": "Pro",
@@ -269,11 +269,11 @@
       },
       {
         "q": "¿Funciona sin conexión?",
-        "a": "Sí. El entrenamiento, el árbol de tus aperturas y Stockfish funcionan sin conexión. Solo el explorador de lichess, la importación de estudios y la sincronización de partidas necesitan internet."
+        "a": "Sí. El entrenamiento, el árbol de tus aperturas y Stockfish funcionan sin conexión: repasas igual en el tren que en un torneo. Solo el explorador de lichess, la importación de estudios y la sincronización de partidas necesitan internet."
       },
       {
         "q": "¿Hay versión para iOS o web?",
-        "a": "Todavía no: Caïssio está disponible en Android, a través de Google Play."
+        "a": "Todavía no: Caïssio está en Android, a través de Google Play."
       },
       {
         "q": "¿Cómo se usan lichess y chess.com?",
@@ -290,8 +290,8 @@
     ]
   },
   "final": {
-    "title": "Tu próxima partida empieza con tu preparación",
-    "text": "Instala Caïssio, elige un repertorio listo para usar o importa el tuyo: tu primera sesión dura dos minutos."
+    "title": "La próxima vez que te jueguen tu línea, sabrás cómo sigue",
+    "text": "Instala Caïssio, elige un repertorio listo para jugar o importa el tuyo: tu primera sesión dura dos minutos."
   },
   "footer": {
     "tagline": "Tus aperturas de ajedrez, aprendidas para siempre.",
@@ -328,7 +328,7 @@
   },
   "blog": {
     "title": "Blog",
-    "intro": "Aprender aperturas de ajedrez, recordarlas y jugarlas en tus partidas.",
+    "intro": "Cómo aprender tus aperturas, no olvidarlas y encontrarlas de nuevo en la partida.",
     "readingTime": "{minutes} min de lectura",
     "published": "Publicado el {date}",
     "updated": "Actualizado el {date}",
@@ -342,7 +342,7 @@
   },
   "notFound": {
     "title": "Esta página no existe",
-    "text": "Puede que el enlace sea antiguo o que la dirección esté mal escrita.",
+    "text": "Jugada ilegal: este enlace es antiguo o la dirección está mal escrita.",
     "home": "Volver al inicio"
   },
   "page": {

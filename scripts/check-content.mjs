@@ -1,5 +1,6 @@
 import { readFile, readdir } from 'node:fs/promises'
 import { join } from 'node:path'
+import { avoidedPhrases, isVoiceChecked, metaLengthFaults, articleLengthFaults } from './voice.mjs'
 
 const localesDir = 'i18n/locales'
 const contentDir = 'content'
@@ -59,6 +60,32 @@ for (const file of await markdownFiles(contentDir)) {
   if (!file.split('/').includes(referenceLocale)) continue
   const text = (await readFile(file, 'utf8')).replace(/^---[\s\S]*?---/, '').replace(/```[\s\S]*?```/g, '').replace(/`[^`]*`/g, '').replace(/\]\([^)]*\)/g, ']')
   for (const fault of frenchTypographyFaults(text)) errors.push(`${file}: French typography: …${fault}…`)
+}
+
+const avoidByLocale = JSON.parse(await readFile(join(contentDir, 'voice-avoid.json'), 'utf8'))
+for (const [locale, messages] of Object.entries(messagesByLocale)) {
+  const avoid = avoidByLocale[locale] ?? []
+  for (const [key, value] of messages) {
+    if (typeof value !== 'string' || !isVoiceChecked(key)) continue
+    for (const phrase of avoidedPhrases(value, avoid)) errors.push(`${locale}: "${key}" uses "${phrase}", avoided by the voice guide`)
+  }
+  errors.push(...metaLengthFaults(messages).map(fault => `${locale}: ${fault}`))
+}
+
+function frontmatterField(markdown, field) {
+  const frontmatter = markdown.match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? ''
+  const match = frontmatter.match(new RegExp(`^${field}:\\s*(.+)$`, 'm'))
+  if (!match) return ''
+  const raw = match[1].trim()
+  return raw.startsWith('"') ? JSON.parse(raw) : raw.replace(/^'(.*)'$/, '$1')
+}
+
+for (const file of await markdownFiles(join(contentDir, 'blog'))) {
+  const locale = file.split('/').at(-2)
+  const markdown = await readFile(file, 'utf8')
+  const article = { title: frontmatterField(markdown, 'title'), description: frontmatterField(markdown, 'description') }
+  errors.push(...articleLengthFaults(article).map(fault => `${file}: ${fault}`))
+  for (const phrase of avoidedPhrases(markdown, avoidByLocale[locale] ?? [])) errors.push(`${file}: uses "${phrase}", avoided by the voice guide`)
 }
 
 const changelogFile = process.env.CHANGELOG_FILE ?? 'app/data/changelog.json'
