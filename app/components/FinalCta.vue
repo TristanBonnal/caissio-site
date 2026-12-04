@@ -42,8 +42,13 @@ usePointerSprings(finalCard)
   position: relative;
 }
 
+/* Dark theme only, chosen or from the system: the light card keeps no border. */
+:root[data-theme="dark"] .final-card {
+  border: 1px solid var(--c-line);
+}
+
 @media (prefers-color-scheme: dark) {
-  .final-card {
+  :root:not([data-theme="light"]) .final-card {
     border: 1px solid var(--c-line);
   }
 }

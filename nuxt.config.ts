@@ -1,5 +1,6 @@
 import tailwindcss from '@tailwindcss/vite'
 import { legalHostFromEnv } from './scripts/legal-host.mjs'
+import { themeHeadScript } from './app/utils/theme'
 
 const siteUrl = 'https://caissio.app'
 
@@ -40,14 +41,14 @@ export default defineNuxtConfig({
     head: {
       htmlAttrs: { dir: 'ltr' },
       meta: [
-        { name: 'theme-color', content: '#FBF2EB', media: '(prefers-color-scheme: light)' },
-        { name: 'theme-color', content: '#0B2230', media: '(prefers-color-scheme: dark)' },
         { name: 'color-scheme', content: 'light dark' },
       ],
       link: [
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
         { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
       ],
+      // Applies the visitor's stored theme before the first paint (add-theme-toggle, design D2).
+      script: [{ innerHTML: themeHeadScript, tagPosition: 'head' }],
     },
   },
 

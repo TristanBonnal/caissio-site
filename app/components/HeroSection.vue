@@ -95,8 +95,13 @@ onMounted(() => {
   --reflection-opacity: 0.55;
 }
 
+/* A number cannot go through light-dark(): the dark theme, chosen or from the system. */
+:root[data-theme="dark"] .hero {
+  --reflection-opacity: 0.35;
+}
+
 @media (prefers-color-scheme: dark) {
-  .hero {
+  :root:not([data-theme="light"]) .hero {
     --reflection-opacity: 0.35;
   }
 }

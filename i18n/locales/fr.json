@@ -28,6 +28,10 @@
     "mainLabel": "Navigation principale",
     "newTab": "(s'ouvre dans un nouvel onglet)"
   },
+  "theme": {
+    "toDark": "Passer en thème sombre",
+    "toLight": "Passer en thème clair"
+  },
   "cta": {
     "badgeAlt": "Disponible sur Google Play",
     "download": "Télécharger",

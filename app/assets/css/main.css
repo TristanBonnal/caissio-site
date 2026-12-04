@@ -28,42 +28,31 @@
 }
 
 :root {
+  /* The system decides until the visitor picks a theme (add-theme-toggle, design D1). */
   color-scheme: light dark;
-  --c-canvas: #fbf2eb;
-  --c-surface: #f3ddd0;
-  --c-card: #fdf8f4;
-  --c-ink: #0f3040;
-  --c-muted: #48606c;
-  --c-soft: #d99b7f;
-  --c-highlight: #87544a;
-  --c-line: #ead3c5;
-  --c-primary: #0f3040;
-  --c-on-primary: #fbf2eb;
-  --c-tint: #f3ddd0;
-  --c-on-tint: #0f3040;
-  --c-shadow: rgb(15 48 64 / 0.07);
-  --c-shadow-strong: rgb(15 48 64 / 0.16);
-  --c-glow: rgb(217 155 127 / 0.35);
+  --c-canvas: light-dark(#fbf2eb, #0b2230);
+  --c-surface: light-dark(#f3ddd0, #12303f);
+  --c-card: light-dark(#fdf8f4, #163a4b);
+  --c-ink: light-dark(#0f3040, #f6e9df);
+  --c-muted: light-dark(#48606c, #c3b2a8);
+  --c-soft: light-dark(#d99b7f, #e0a887);
+  --c-highlight: light-dark(#87544a, #ecb9a3);
+  --c-line: light-dark(#ead3c5, #24495b);
+  --c-primary: light-dark(#0f3040, #e3a78c);
+  --c-on-primary: light-dark(#fbf2eb, #0b2230);
+  --c-tint: light-dark(#f3ddd0, #1d4558);
+  --c-on-tint: light-dark(#0f3040, #f6e9df);
+  --c-shadow: light-dark(rgb(15 48 64 / 0.07), rgb(3 14 20 / 0.3));
+  --c-shadow-strong: light-dark(rgb(15 48 64 / 0.16), rgb(3 14 20 / 0.5));
+  --c-glow: light-dark(rgb(217 155 127 / 0.35), rgb(224 168 135 / 0.16));
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --c-canvas: #0b2230;
-    --c-surface: #12303f;
-    --c-card: #163a4b;
-    --c-ink: #f6e9df;
-    --c-muted: #c3b2a8;
-    --c-soft: #e0a887;
-    --c-highlight: #ecb9a3;
-    --c-line: #24495b;
-    --c-primary: #e3a78c;
-    --c-on-primary: #0b2230;
-    --c-tint: #1d4558;
-    --c-on-tint: #f6e9df;
-    --c-shadow: rgb(3 14 20 / 0.3);
-    --c-shadow-strong: rgb(3 14 20 / 0.5);
-    --c-glow: rgb(224 168 135 / 0.16);
-  }
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
 }
 
 @layer base {
