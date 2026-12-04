@@ -75,15 +75,16 @@ Requirements: the site installed by `setup.sh`, PHP-FPM with `pdo_mysql`, `mbstr
    unzip -q "matomo-$v.zip" 'matomo/*' && sudo rsync -a --chown=matomo:matomo matomo/ /srv/matomo/
    sudo apache2ctl graceful     # activates /stats/matomo.php on caissio.app
    ```
-4. `https://stats.caissio.app/`: database server `localhost`, login `matomo`, no password, database `matomo`; your super user (then turn on two-factor authentication in its personal settings); website `https://caissio.app`, which must get the id 1.
+4. `https://stats.caissio.app/`: database server `localhost`, login `matomo`, no password, database `matomo`; your super user (a long, unique password; two-factor authentication in its personal settings is optional); website `https://caissio.app`, which must get the id 1. Bots find the host within a minute of its certificate: until the super user exists, keep the installer to your own network with a `/srv/matomo/.htaccess` holding `Require ip <your network>`, and delete that file afterwards.
 5. Settings, as root:
    ```sh
    m="sudo -u matomo php8.3 /srv/matomo/console"
    $m config:set --section=General --key=enable_browser_archiving_triggering --value=0
    $m config:set --section=General --key=force_ssl --value=1
    $m config:set --section=General --key=enable_auto_update --value=0
+   $m config:set --section=CnilPolicy --key=cnil_v1_policy_enabled --value=1   # CNIL mode, locked in the interface
    ```
-   Then, in Administration › Privacy: CNIL compliance mode enforced (Compliance), IP addresses anonymised by 2 bytes, referrers anonymised to their domain ("Keep only the domain") and old raw data deleted after 13 months (Anonymize data). Record each criterion in `matomo/cnil-self-assessment.md`.
+   Then, in Administration › Privacy › Anonymize data: IP addresses anonymised by 2 bytes, also for geolocation; referrers anonymised to their domain ("Keep only the domain"); old raw data deleted after 13 months (395 days). Check Administration › Privacy › Compliance: every criterion compliant, the opt-out one unknown (answered in the self-assessment). Record each criterion in `matomo/cnil-self-assessment.md`.
 
 Monthly: step 3 with the new 5.x version, then `sudo -u matomo php8.3 /srv/matomo/console core:update --yes`. Restoring a dump: `zcat /var/backups/matomo/matomo-<date>.sql.gz | sudo -u matomo mysql matomo`. Removing: `a2dissite stats.caissio.app`, delete `/etc/php/<version>/fpm/pool.d/matomo.conf`, the four `matomo-*` units, `/srv/matomo`, `/var/backups/matomo`, the `matomo` database and users, then reload Apache and PHP-FPM.
 
