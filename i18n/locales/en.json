@@ -28,6 +28,10 @@
     "mainLabel": "Main navigation",
     "newTab": "(opens in a new tab)"
   },
+  "theme": {
+    "toDark": "Switch to the dark theme",
+    "toLight": "Switch to the light theme"
+  },
   "cta": {
     "badgeAlt": "Get it on Google Play",
     "download": "Download",

@@ -32,6 +32,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', updateScrolled))
           <li><NuxtLink :to="localePath('/whats-new')" class="rounded-button px-3 py-2 hover:bg-tint">{{ t('nav.whatsNew') }}</NuxtLink></li>
         </ul>
       </nav>
+      <ThemeToggle />
       <LanguageSwitcher />
       <a :href="playStoreLink('header')" class="header-download button-primary text-sm">
         <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19h14" /></svg>
