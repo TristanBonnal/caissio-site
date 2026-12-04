@@ -61,7 +61,7 @@
       },
       {
         "value": "0",
-        "label": "conta, anúncio ou rastreador"
+        "label": "conta, anúncio ou rastreador no app"
       }
     ]
   },
@@ -347,6 +347,13 @@
   },
   "page": {
     "updated": "Última atualização: {date}"
+  },
+  "measurement": {
+    "label": "Medição de audiência neste site",
+    "on": "ativada",
+    "off": "desativada neste aparelho",
+    "browserRefuses": "Seu navegador pede para não ser rastreado: nenhuma medição é enviada.",
+    "noScript": "O JavaScript está desativado: nenhuma medição é enviada."
   },
   "whatsNew": {
     "title": "Novidades",

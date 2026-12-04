@@ -61,7 +61,7 @@
       },
       {
         "value": "0",
-        "label": "accounts, ads or trackers"
+        "label": "accounts, ads or trackers in the app"
       }
     ]
   },
@@ -347,6 +347,13 @@
   },
   "page": {
     "updated": "Last updated: {date}"
+  },
+  "measurement": {
+    "label": "Audience measurement on this site",
+    "on": "on",
+    "off": "off on this device",
+    "browserRefuses": "Your browser asks not to be tracked, so nothing is measured.",
+    "noScript": "JavaScript is off, so nothing is measured."
   },
   "whatsNew": {
     "title": "What's new",

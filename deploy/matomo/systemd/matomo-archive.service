@@ -1,0 +1,10 @@
+[Unit]
+Description=Matomo report archiving (add-audience-measurement)
+ConditionPathExists=/srv/matomo/config/config.ini.php
+
+[Service]
+Type=oneshot
+User=matomo
+Group=matomo
+Nice=10
+ExecStart=/usr/bin/php@PHP@ /srv/matomo/console core:archive --url=https://stats.caissio.app/
