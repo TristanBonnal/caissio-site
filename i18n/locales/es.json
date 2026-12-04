@@ -86,6 +86,16 @@
         ],
         "alt": "Pantalla Entrenamiento: variantes por aprender y por repasar, variantes recientes y difíciles"
       },
+      "gamesSchedule": {
+        "kicker": "Tus partidas cuentan",
+        "title": "Tus partidas también repasan",
+        "text": "¿Jugaste tu Caro-Kann anoche en blitz? Sincroniza tus partidas de lichess y chess.com: cada jugada de tu repertorio que encontraste cuenta como repasada y su próximo repaso se aleja. La jugada en la que te saliste de tu línea vuelve en la próxima sesión.",
+        "bullets": [
+          "Jugadas encontradas en partida, contadas como repasadas",
+          "Tus desvíos del repertorio, de vuelta al entrenamiento",
+          "Incluido en la versión gratuita"
+        ]
+      },
       "learning": {
         "kicker": "Aprendizaje",
         "title": "Una línea nueva: la ves una vez y la juegas de memoria",
@@ -93,7 +103,8 @@
         "bullets": [
           "Demostración y luego repetición sin ayuda",
           "Notas, flechas y símbolos en el tablero",
-          "Una jugada clave marca dónde empieza el entrenamiento: nada de recitar 1.e4 e5 2.Cf3"
+          "Una jugada clave marca dónde empieza el entrenamiento: nada de recitar 1.e4 e5 2.Cf3",
+          "Ayuda opcional: la nota de una jugada aparece antes de jugarla, sus 4 primeros días"
         ],
         "alt": "Pantalla de aprendizaje: un tablero con una flecha que indica la jugada"
       },
@@ -134,8 +145,8 @@
         "title": "Dónde falló tu preparación, partida a partida",
         "text": "Anoche, en blitz, tu rival jugó tu línea y te desviaste en la jugada 8. Sincroniza tus partidas de lichess y chess.com: Caïssio detecta dónde saliste de tu preparación. Analízalas primero a ciegas y luego con el motor.",
         "bullets": [
-          "Sincronización con lichess y chess.com",
-          "Análisis a ciegas y luego con Stockfish",
+          "Partidas de lichess y chess.com sincronizadas, o de torneo, introducidas jugada a jugada, en PGN o por enlace",
+          "Análisis a ciegas y luego con Stockfish, partida a partida o por torneo",
           "Jugadas olvidadas en partida, para volver a entrenarlas",
           "Errores clasificados por tema (pieza colgada, ataque doble, final de torres…) y entrenamiento en esas posiciones"
         ],
@@ -154,8 +165,8 @@
       },
       "themes": {
         "kicker": "Acogedor",
-        "title": "16 temas acogedores, claros u oscuros",
-        "text": "Para la sesión de la noche o la del café: paletas suaves, muchos tableros y juegos de piezas, un recordatorio diario y un widget en la pantalla de inicio.",
+        "title": "16 temas, suaves o de cristal esmerilado",
+        "text": "Para la sesión de la noche o la del café: 9 temas suaves de sombras tenues y 7 de cristal esmerilado con tarjetas translúcidas, cada uno claro u oscuro. Además, muchos tableros y juegos de piezas, un recordatorio diario y un widget en la pantalla de inicio.",
         "bullets": [
           "4 temas gratis, 12 más con Pro",
           "Todos los tableros y juegos de piezas",
@@ -178,7 +189,10 @@
       "offline": "Sin conexión",
       "noTracker": "Sin rastreadores",
       "onDevice": "En tu teléfono",
-      "noAds": "Sin anuncios"
+      "noAds": "Sin anuncios",
+      "synced": "Sincronizada",
+      "reviewed": "Repasada",
+      "backToTraining": "A repasar"
     }
   },
   "pricing": {
@@ -209,6 +223,9 @@
       },
       "games": {
         "label": "Sincronización y análisis de partidas"
+      },
+      "gamesSchedule": {
+        "label": "Tus partidas cuentan como repasos"
       },
       "learningStats": {
         "label": "Estadísticas de aprendizaje"
@@ -287,6 +304,10 @@
       {
         "q": "¿Puedo importar mi repertorio actual?",
         "a": "Sí: pega un PGN, abre un archivo o importa un estudio de lichess, que luego podrás actualizar desde su origen. También puedes exportar en PGN."
+      },
+      {
+        "q": "¿Mis partidas cuentan para mis repasos?",
+        "a": "Sí, y gratis. En tus partidas sincronizadas de lichess y chess.com (salvo las de correspondencia), cuenta cada jugada de una línea que ya aprendiste: una jugada encontrada vale como repaso acertado y un desvío de tu repertorio vuelve al entrenamiento."
       },
       {
         "q": "¿En qué idiomas está Caïssio?",
