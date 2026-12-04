@@ -1,13 +1,13 @@
 {
   "meta": {
-    "homeTitle": "Caïssio : vos ouvertures d'échecs, sans les oublier",
-    "homeDescription": "Apprenez votre répertoire d'ouvertures d'échecs avec la répétition espacée FSRS : variantes entières, Stockfish hors ligne, import PGN. Gratuit sur Android.",
+    "homeTitle": "Caïssio : vos ouvertures d'échecs, sans trou de mémoire",
+    "homeDescription": "Apprenez votre répertoire d'ouvertures d'échecs par répétition espacée FSRS : variantes entières, Stockfish hors ligne, import PGN. Gratuit sur Android.",
     "privacyTitle": "Politique de confidentialité",
     "privacyDescription": "Caïssio ne demande aucun compte, n'envoie aucune donnée à son éditeur et ne contient ni publicité ni traceur. Détails de ce qui reste sur votre téléphone.",
     "legalTitle": "Mentions légales",
     "legalDescription": "Mentions légales de Caïssio et de caissio.app : éditeur, contact, licence GNU GPL v3, code source sur demande et crédits des jeux de pièces.",
     "blogTitle": "Blog : apprendre ses ouvertures d'échecs",
-    "blogDescription": "Articles sur la répétition espacée, la mémorisation des ouvertures d'échecs et la préparation d'un répertoire, par l'auteur de Caïssio.",
+    "blogDescription": "Répétition espacée, mémorisation des ouvertures d'échecs, construction d'un répertoire : des articles de joueur à joueur, par l'auteur de Caïssio.",
     "notFoundTitle": "Page introuvable",
     "whatsNewTitle": "Nouveautés de Caïssio, version par version",
     "whatsNewDescription": "Ce que chaque version de Caïssio a apporté, de la plus récente à la plus ancienne : nouveaux répertoires, entraînement, import PGN et corrections."
@@ -31,8 +31,8 @@
   },
   "hero": {
     "eyebrow": "Entraîneur d'ouvertures d'échecs",
-    "title": "Apprenez vos ouvertures d'échecs et ne les oubliez plus",
-    "subtitle": "Caïssio fait rejouer à votre mémoire les variantes entières de votre répertoire, au moment où vous alliez les oublier, grâce à la répétition espacée FSRS.",
+    "title": "Apprenez vos ouvertures d'échecs et tenez votre prépa en partie",
+    "subtitle": "L'adversaire entre dans votre ligne et, au 9e coup, plus rien. Caïssio vous fait rejouer vos variantes entières juste avant que la mémoire lâche, grâce à la répétition espacée FSRS.",
     "perks": "Gratuit · Sans compte · Sans publicité · Hors ligne",
     "phoneAlt": "Écran Entraînement de Caïssio : 11 variantes à apprendre, 53 à réviser, variantes et coups difficiles",
     "floatMemory": "Mémoire",
@@ -45,11 +45,11 @@
     "items": [
       {
         "value": "FSRS-6",
-        "label": "l'algorithme de répétition espacée le plus précis à ce jour"
+        "label": "répétition espacée éprouvée sur des centaines de millions de révisions"
       },
       {
         "value": "12",
-        "label": "répertoires prêts à l'emploi"
+        "label": "répertoires prêts à jouer"
       },
       {
         "value": "Stockfish",
@@ -66,36 +66,36 @@
     ]
   },
   "features": {
-    "title": "Tout pour retenir votre répertoire",
-    "subtitle": "De la première variante importée à la partie où vous jouez votre préparation sans hésiter.",
+    "title": "De la prépa à l'échiquier",
+    "subtitle": "Importez vos lignes, apprenez-les, révisez-les. Le jour où l'adversaire entre dedans, vous jouez vos coups du livre sans brûler la pendule.",
     "proTag": "Pro",
     "items": {
       "training": {
         "kicker": "Entraînement du jour",
-        "title": "Vos ouvertures, révisées au bon moment",
-        "text": "Chaque jour, FSRS calcule les coups que vous êtes sur le point d'oublier et Caïssio les regroupe en un minimum de variantes. Vous rejouez des lignes entières, comme en partie, pas des positions isolées.",
+        "title": "Chaque jour, les coups que vous alliez oublier",
+        "text": "FSRS repère les coups sur le point de vous échapper, et Caïssio les regroupe en un minimum de variantes. Vous rejouez la ligne entière, coup après coup, comme face à l'adversaire. Pas une position isolée sortie de son contexte.",
         "bullets": [
           "Séance quotidienne calculée par FSRS-6",
-          "Variantes entières, depuis le coup clé",
+          "La variante entière, depuis le coup clé",
           "Retours visuels, sonores et haptiques"
         ],
         "alt": "Écran Entraînement : variantes à apprendre et à réviser, variantes récentes et difficiles"
       },
       "learning": {
         "kicker": "Apprentissage",
-        "title": "Chaque variante apprise coup par coup",
-        "text": "Une nouvelle variante vous est d'abord montrée, puis vous la rejouez de mémoire. Les coups alternatifs que vous avez notés sont acceptés avec une pénalité légère.",
+        "title": "Une ligne nouvelle, montrée puis rejouée de tête",
+        "text": "Caïssio vous montre la variante une fois, puis vous la rejouez de mémoire. Vous connaissez une alternative jouable, comme 3.Cc3 au lieu de 3.Cd2 ? Notez-la : elle est acceptée, avec une petite pénalité.",
         "bullets": [
           "Démonstration, puis rejeu sans aide",
           "Notes, flèches et symboles sur l'échiquier",
-          "Un coup clé marque où commence l'entraînement"
+          "Un coup clé marque où commence l'entraînement : pas de 1.e4 e5 2.Cf3 à réciter"
         ],
         "alt": "Écran d'apprentissage : un échiquier avec une flèche indiquant le coup à jouer"
       },
       "repertoire": {
         "kicker": "Votre répertoire",
-        "title": "Blancs et noirs, rangés par chapitres",
-        "text": "Construisez votre répertoire à votre façon ou importez-le : collez un PGN, ouvrez un fichier ou une étude lichess, puis mettez-le à jour depuis l'étude d'origine.",
+        "title": "Votre prépa aux blancs et aux noirs, chapitre par chapitre",
+        "text": "Vos lignes sont déjà dans une étude lichess ou un fichier PGN ? Importez-les telles quelles, ou construisez le répertoire coup par coup. Vous retouchez l'étude après un tournoi ? Mettez le répertoire à jour depuis l'étude d'origine.",
         "bullets": [
           "Import PGN et études lichess, export",
           "Chapitres, variantes, notes et flèches",
@@ -105,8 +105,8 @@
       },
       "starters": {
         "kicker": "Pour démarrer",
-        "title": "Douze répertoires prêts à l'emploi",
-        "text": "Pas encore de répertoire ? Commencez en deux minutes avec une ouverture classique, nommée dans votre langue.",
+        "title": "Douze répertoires prêts à jouer",
+        "text": "Pas encore de répertoire ? Prenez une ouverture classique, nommée dans votre langue, et faites votre première séance en deux minutes.",
         "bullets": [
           "Blancs : Italienne, Espagnole, Système de Londres, Gambit Dame, Anglaise, 1.e4 contre le reste",
           "Noirs : Caro-Kann, Sicilienne Najdorf, Française, 1…e5, Gambit Dame refusé, Slave"
@@ -114,35 +114,35 @@
       },
       "explorer": {
         "kicker": "Explorer",
-        "title": "Tout votre répertoire en un arbre",
-        "text": "Parcourez toutes vos ouvertures dans un seul arbre, transpositions comprises, avec l'explorateur lichess, la base des maîtres et vos propres parties.",
+        "title": "Toute votre théorie dans un seul arbre",
+        "text": "Votre Gambit Dame et votre Anglaise se rejoignent par transposition ? L'arbre les fusionne. Comparez vos coups à l'explorateur lichess, à la base des maîtres et à vos propres parties.",
         "bullets": [
           "Arbre global, transpositions fusionnées",
           "Stockfish intégré et hors ligne : jauge et meilleures lignes",
           "Audit du répertoire par Stockfish et les statistiques lichess",
-          "Partie contre Stockfish depuis n'importe quelle position"
+          "Continuez la partie contre Stockfish depuis n'importe quelle position"
         ],
         "alt": "Écran arbre du répertoire Caro-Kann avec ses chapitres et ses variantes"
       },
       "games": {
         "kicker": "Vos parties",
-        "title": "Vos parties analysées, vos erreurs repérées",
-        "text": "Synchronisez vos parties lichess et chess.com : Caïssio repère où vous sortez de votre préparation. Analysez-les d'abord à l'aveugle, puis avec le moteur.",
+        "title": "Là où votre prépa a lâché, partie par partie",
+        "text": "Hier soir en blitz, l'adversaire a joué votre ligne et vous avez dévié au 8e coup. Synchronisez vos parties lichess et chess.com : Caïssio repère où vous avez quitté votre préparation. Analysez d'abord à l'aveugle, puis avec le moteur.",
         "bullets": [
           "Synchronisation lichess et chess.com",
           "Analyse à l'aveugle, puis avec Stockfish",
-          "Coups oubliés en partie, à réentraîner",
-          "Bilan des erreurs par thème et entraînement sur les positions"
+          "Les coups oubliés en partie, à réentraîner",
+          "Erreurs classées par thème (pièce en prise, fourchette, finale de tours…) et entraînement sur ces positions"
         ],
         "alt": "Écran Bilan de la partie : évaluation, précision et erreurs par phase de jeu"
       },
       "stats": {
         "kicker": "Statistiques",
-        "title": "Une mémoire mesurée, pas devinée",
-        "text": "Suivez votre rétention réelle, et non une estimation : Caïssio mesure ce que vous retenez et ajuste FSRS à votre mémoire.",
+        "title": "Votre mémoire, mesurée et non devinée",
+        "text": "Combien de votre Najdorf tient vraiment ? Caïssio mesure ce que vous retenez réellement et ajuste FSRS à votre mémoire, pas à une moyenne.",
         "bullets": [
           "Rétention réelle et révisions à venir",
-          "Statistiques de vos parties contre votre répertoire",
+          "Vos parties face à votre répertoire",
           "Préparation : les lignes jouées à votre niveau"
         ],
         "alt": "Écran Statistiques : mémoire à 90 %, courbe de rétention et répartition des coups"
@@ -150,7 +150,7 @@
       "themes": {
         "kicker": "Cosy",
         "title": "16 thèmes cosy, clairs ou sombres",
-        "text": "Des palettes douces pour l'application, de nombreux échiquiers et jeux de pièces, un rappel quotidien et un widget d'écran d'accueil.",
+        "text": "Pour la séance du soir comme pour celle du café : des palettes douces, de nombreux échiquiers et jeux de pièces, un rappel quotidien et un widget d'écran d'accueil.",
         "bullets": [
           "4 thèmes gratuits, 12 de plus avec Pro",
           "Tous les échiquiers et jeux de pièces",
@@ -161,7 +161,7 @@
       "private": {
         "kicker": "Hors ligne et privé",
         "title": "Vos données restent sur votre téléphone",
-        "text": "Aucun compte, aucune publicité, aucun traceur. L'entraînement fonctionne sans connexion ; lichess et chess.com ne sont contactés que si vous les utilisez.",
+        "text": "Révisez votre Caro-Kann dans le train, sans réseau. Aucun compte, aucune publicité, aucun traceur ; lichess et chess.com ne sont contactés que si vous les utilisez.",
         "bullets": [
           "Fonctionne entièrement hors ligne",
           "Sauvegarde et restauration dans un fichier à vous",
@@ -178,7 +178,7 @@
   },
   "pricing": {
     "title": "L'entraînement quotidien reste gratuit",
-    "subtitle": "Caïssio Pro lève les limites quotidiennes et ouvre les statistiques et modes avancés.",
+    "subtitle": "Caïssio Pro lève les limites du jour et ouvre les modes et statistiques avancés : coups difficiles, préparation de match, bilan de vos erreurs.",
     "feature": "Fonctionnalité",
     "free": "Gratuit",
     "pro": "Pro",
@@ -257,7 +257,7 @@
     "items": [
       {
         "q": "Caïssio est-il gratuit ?",
-        "a": "Oui. Construire un répertoire, l'apprendre et le réviser chaque jour est gratuit, jusqu'à 100 coups appris et 100 coups révisés par jour, sans publicité. Caïssio Pro lève ces limites et ajoute des modes et statistiques avancés."
+        "a": "Oui. Construire un répertoire, l'apprendre et le réviser chaque jour est gratuit, jusqu'à 100 coups appris et 100 coups révisés par jour, sans publicité. Caïssio Pro lève ces limites et ajoute les modes et statistiques avancés."
       },
       {
         "q": "Que coûte Caïssio Pro ?",
@@ -269,11 +269,11 @@
       },
       {
         "q": "Fonctionne-t-il hors ligne ?",
-        "a": "Oui. L'entraînement, l'arbre de vos ouvertures et Stockfish fonctionnent sans connexion. Seuls l'explorateur lichess, l'import d'études et la synchronisation des parties ont besoin d'internet."
+        "a": "Oui. L'entraînement, l'arbre de vos ouvertures et Stockfish fonctionnent sans réseau : vous révisez dans le train comme en tournoi. Seuls l'explorateur lichess, l'import d'études et la synchronisation des parties ont besoin d'internet."
       },
       {
         "q": "Existe-t-il une version iOS ou web ?",
-        "a": "Pas pour l'instant : Caïssio est disponible sur Android, via Google Play."
+        "a": "Pas pour l'instant : Caïssio est sur Android, via Google Play."
       },
       {
         "q": "Comment lichess et chess.com sont-ils utilisés ?",
@@ -281,7 +281,7 @@
       },
       {
         "q": "Puis-je importer mon répertoire existant ?",
-        "a": "Oui : collez un PGN, ouvrez un fichier ou importez une étude lichess, que vous pourrez mettre à jour depuis sa source. L'export en PGN est aussi disponible."
+        "a": "Oui : collez un PGN, ouvrez un fichier ou importez une étude lichess, que vous pourrez remettre à jour depuis sa source. Vous pouvez aussi exporter votre répertoire en PGN."
       },
       {
         "q": "Dans quelles langues est Caïssio ?",
@@ -290,8 +290,8 @@
     ]
   },
   "final": {
-    "title": "Votre prochaine partie commence par votre préparation",
-    "text": "Installez Caïssio, choisissez un répertoire prêt à l'emploi ou importez le vôtre : votre première séance prend deux minutes."
+    "title": "La prochaine fois qu'on vous joue votre ligne, vous saurez la suite",
+    "text": "Installez Caïssio, prenez un répertoire prêt à jouer ou importez le vôtre : la première séance prend deux minutes."
   },
   "footer": {
     "tagline": "Vos ouvertures d'échecs, apprises pour de bon.",
@@ -328,7 +328,7 @@
   },
   "blog": {
     "title": "Blog",
-    "intro": "Apprendre ses ouvertures d'échecs, les retenir et les jouer en partie.",
+    "intro": "Comment apprendre ses ouvertures, les garder en tête et les retrouver en partie.",
     "readingTime": "{minutes} min de lecture",
     "published": "Publié le {date}",
     "updated": "Mis à jour le {date}",
@@ -336,13 +336,13 @@
     "emptyLink": "Lire les articles en anglais",
     "more": "À lire aussi",
     "back": "Tous les articles",
-    "ctaTitle": "Mettez-le en pratique avec Caïssio",
-    "ctaText": "Apprenez votre répertoire avec FSRS et rejouez des variantes entières, gratuitement sur Android.",
+    "ctaTitle": "Passez à la pratique avec Caïssio",
+    "ctaText": "Apprenez votre répertoire avec FSRS et rejouez vos variantes entières, gratuitement sur Android.",
     "breadcrumb": "Fil d'Ariane"
   },
   "notFound": {
     "title": "Cette page n'existe pas",
-    "text": "Le lien est peut-être ancien, ou l'adresse mal saisie.",
+    "text": "Coup illégal : ce lien est ancien, ou l'adresse est mal saisie.",
     "home": "Retour à l'accueil"
   },
   "page": {

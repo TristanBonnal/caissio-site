@@ -1,13 +1,13 @@
 {
   "meta": {
     "homeTitle": "Caïssio: Chess Opening Trainer with Spaced Repetition",
-    "homeDescription": "Learn your chess opening repertoire with FSRS spaced repetition: whole variations, offline Stockfish, PGN and lichess import. Free on Android.",
+    "homeDescription": "Stop blanking on your prep. Learn your chess opening repertoire with FSRS spaced repetition: whole lines, offline Stockfish, PGN import. Free on Android.",
     "privacyTitle": "Privacy policy",
     "privacyDescription": "Caïssio asks for no account, sends no data to its publisher and has no ads or trackers. Here is what stays on your phone and what never leaves it.",
     "legalTitle": "Legal notice",
     "legalDescription": "Legal notice of Caïssio and caissio.app: publisher, contact, the GNU GPL v3 license, source code on request and the piece set credits.",
     "blogTitle": "Blog: learning chess openings",
-    "blogDescription": "Articles on spaced repetition, memorising chess openings and building a repertoire you remember, by the author of Caïssio.",
+    "blogDescription": "Spaced repetition, memorising chess openings, building a repertoire that sticks: articles from one player to another, by the author of Caïssio.",
     "notFoundTitle": "Page not found",
     "whatsNewTitle": "What's new in Caïssio, version by version",
     "whatsNewDescription": "What each version of Caïssio brought, newest first: new repertoires, training, PGN import and fixes."
@@ -31,8 +31,8 @@
   },
   "hero": {
     "eyebrow": "Chess opening trainer",
-    "title": "Learn your chess openings and never forget them",
-    "subtitle": "Caïssio has you replay the whole variations of your repertoire right before you would forget them, with FSRS spaced repetition.",
+    "title": "Learn your chess openings and remember them over the board",
+    "subtitle": "Your opponent walks into your line, and by move 9 your mind goes blank. Caïssio has you replay whole variations right before they slip, with FSRS spaced repetition.",
     "perks": "Free · No account · No ads · Offline",
     "phoneAlt": "Caïssio's Training screen: 11 variations to learn, 53 to review, hard variations and hard moves",
     "floatMemory": "Memory",
@@ -45,11 +45,11 @@
     "items": [
       {
         "value": "FSRS-6",
-        "label": "the most accurate spaced repetition algorithm to date"
+        "label": "spaced repetition tested on hundreds of millions of reviews"
       },
       {
         "value": "12",
-        "label": "ready-made repertoires"
+        "label": "ready-to-play repertoires"
       },
       {
         "value": "Stockfish",
@@ -66,36 +66,36 @@
     ]
   },
   "features": {
-    "title": "Everything you need to remember your repertoire",
-    "subtitle": "From the first variation you import to the game where you play your prep without a second thought.",
+    "title": "From your prep to the board",
+    "subtitle": "Import your lines, learn them, review them. When your opponent goes down one, you play your book moves without burning the clock.",
     "proTag": "Pro",
     "items": {
       "training": {
         "kicker": "Daily training",
-        "title": "Your openings, reviewed right on time",
-        "text": "Every day, FSRS works out the moves you are about to forget, and Caïssio groups them into as few variations as possible. You replay whole lines, as in a game, not isolated positions.",
+        "title": "Every day, the moves you were about to forget",
+        "text": "FSRS spots the moves about to slip, and Caïssio groups them into as few variations as possible. You replay the whole line, move after move, as you would against an opponent. No isolated positions pulled out of context.",
         "bullets": [
           "A daily session computed by FSRS-6",
-          "Whole variations, from the key move",
+          "The whole variation, from the key move",
           "Visual, sound and haptic feedback"
         ],
         "alt": "Training screen: variations to learn and to review, recent and hard variations"
       },
       "learning": {
         "kicker": "Learning",
-        "title": "Learn each variation move by move",
-        "text": "A new variation is shown to you first, then you replay it from memory. The alternative moves you noted are accepted with a soft fail.",
+        "title": "A new line, shown once, then played from memory",
+        "text": "Caïssio shows you the variation once, then you replay it from memory. Know a playable alternative, like 3.Nc3 instead of 3.Nd2? Note it down: it is accepted with a soft fail, not marked wrong.",
         "bullets": [
           "A demo, then an unaided replay",
           "Notes, arrows and glyphs on the board",
-          "A key move marks where training starts"
+          "A key move marks where training starts: no reciting 1.e4 e5 2.Nf3"
         ],
         "alt": "Learning screen: a board with an arrow showing the move to play"
       },
       "repertoire": {
         "kicker": "Your repertoire",
-        "title": "White and black, sorted into chapters",
-        "text": "Build your repertoire your way or bring it in: paste a PGN, open a file or a lichess study, then update it from the source study.",
+        "title": "Your prep for white and black, chapter by chapter",
+        "text": "Your lines already live in a lichess study or a PGN file? Bring them in as they are, or build the repertoire move by move. Edited the study after a tournament? Update the repertoire from the source study.",
         "bullets": [
           "PGN and lichess study import, export",
           "Chapters, variations, notes and arrows",
@@ -105,8 +105,8 @@
       },
       "starters": {
         "kicker": "To get started",
-        "title": "Twelve ready-made repertoires",
-        "text": "No repertoire yet? Start in two minutes with a classic opening, named in your language.",
+        "title": "Twelve repertoires, ready to play",
+        "text": "No repertoire yet? Pick a classic opening, named in your language, and do your first session in two minutes.",
         "bullets": [
           "White: Italian Game, Ruy Lopez, London System, Queen's Gambit, English Opening, 1.e4 against the rest",
           "Black: Caro-Kann, Sicilian Najdorf, French Defense, 1…e5, Queen's Gambit Declined, Slav Defense"
@@ -114,8 +114,8 @@
       },
       "explorer": {
         "kicker": "Explore",
-        "title": "Your whole repertoire as one tree",
-        "text": "Browse all your openings in a single tree, transpositions merged, with the lichess explorer, the masters database and your own games.",
+        "title": "All your theory in one tree",
+        "text": "Your Queen's Gambit and your English meet by transposition? The tree merges them. Check your moves against the lichess explorer, the masters database and your own games.",
         "bullets": [
           "One global tree, transpositions merged",
           "Built-in offline Stockfish: gauge and best lines",
@@ -126,23 +126,23 @@
       },
       "games": {
         "kicker": "Your games",
-        "title": "Your games analysed, your mistakes found",
-        "text": "Sync your lichess and chess.com games: Caïssio finds where you left your preparation. Analyse them blind first, then with the engine.",
+        "title": "Where your prep broke down, game by game",
+        "text": "Last night's blitz: your opponent played your line and you drifted out of it on move 8. Sync your lichess and chess.com games, and Caïssio finds where you left your preparation. Analyse them blind first, then with the engine.",
         "bullets": [
           "lichess and chess.com sync",
           "Blind analysis, then with Stockfish",
           "Moves forgotten in games, to train again",
-          "Mistakes summarised by theme, and training on those positions"
+          "Mistakes sorted by theme (hanging piece, fork, rook endgame…) and training on those positions"
         ],
         "alt": "Game review screen: evaluation, accuracy and mistakes by game phase"
       },
       "stats": {
         "kicker": "Statistics",
         "title": "Your memory, measured not guessed",
-        "text": "Follow your real retention, not an estimate: Caïssio measures what you remember and fits FSRS to your memory.",
+        "text": "How much of your Najdorf really sticks? Caïssio measures what you actually retain and fits FSRS to your memory, not to an average.",
         "bullets": [
           "Real retention and upcoming reviews",
-          "Stats of your games against your repertoire",
+          "Your games against your repertoire",
           "Preparation: the lines played at your level"
         ],
         "alt": "Statistics screen: memory at 90%, a retention curve and the split of moves"
@@ -150,7 +150,7 @@
       "themes": {
         "kicker": "Cozy",
         "title": "16 cozy themes, light or dark",
-        "text": "Soft palettes for the app, many boards and piece sets, a daily reminder and a home-screen widget.",
+        "text": "For the late-evening session or the one with your morning coffee: soft palettes, many boards and piece sets, a daily reminder and a home-screen widget.",
         "bullets": [
           "4 free themes, 12 more with Pro",
           "Every board and piece set",
@@ -161,7 +161,7 @@
       "private": {
         "kicker": "Offline and private",
         "title": "Your data stays on your phone",
-        "text": "No account, no ads, no trackers. Training works offline; lichess and chess.com are only contacted when you use them.",
+        "text": "Review your Caro-Kann on the train with no signal. No account, no ads, no trackers; lichess and chess.com are only contacted when you use them.",
         "bullets": [
           "Works fully offline",
           "Backup and restore to a file you own",
@@ -178,7 +178,7 @@
   },
   "pricing": {
     "title": "Daily training stays free",
-    "subtitle": "Caïssio Pro lifts the daily limits and unlocks the advanced stats and modes.",
+    "subtitle": "Caïssio Pro lifts the daily limits and opens the advanced modes and stats: hard moves, match preparation, your mistakes summary.",
     "feature": "Feature",
     "free": "Free",
     "pro": "Pro",
@@ -269,11 +269,11 @@
       },
       {
         "q": "Does it work offline?",
-        "a": "Yes. Training, the tree of your openings and Stockfish all work offline. Only the lichess explorer, study import and game sync need the internet."
+        "a": "Yes. Training, the tree of your openings and Stockfish all work offline, so you can review on the train as well as at a tournament. Only the lichess explorer, study import and game sync need the internet."
       },
       {
         "q": "Is there an iOS or web version?",
-        "a": "Not yet: Caïssio is available on Android, through Google Play."
+        "a": "Not yet: Caïssio is on Android, through Google Play."
       },
       {
         "q": "How are lichess and chess.com used?",
@@ -290,7 +290,7 @@
     ]
   },
   "final": {
-    "title": "Your next game starts with your preparation",
+    "title": "Next time they play your line, you'll know what comes next",
     "text": "Install Caïssio, pick a ready-made repertoire or import your own: your first session takes two minutes."
   },
   "footer": {
@@ -328,7 +328,7 @@
   },
   "blog": {
     "title": "Blog",
-    "intro": "Learning chess openings, remembering them and playing them in your games.",
+    "intro": "How to learn your openings, keep them in your head and find them again over the board.",
     "readingTime": "{minutes} min read",
     "published": "Published on {date}",
     "updated": "Updated on {date}",
@@ -342,7 +342,7 @@
   },
   "notFound": {
     "title": "This page does not exist",
-    "text": "The link may be old, or the address mistyped.",
+    "text": "Illegal move: this link is old, or the address was mistyped.",
     "home": "Back to the home page"
   },
   "page": {

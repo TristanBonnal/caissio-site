@@ -1,6 +1,6 @@
 ---
 title: "FSRS ou SM-2 : répétition espacée et ouvertures"
-description: "SM-2 date de 1987, FSRS apprend de vos révisions. Ce que mesure le benchmark public sur 10 000 utilisateurs d'Anki, et ce que cela change pour vos ouvertures."
+description: "SM-2 date de 1987, FSRS apprend de vos révisions. Ce que dit le benchmark public sur 10 000 utilisateurs d'Anki, et ce que ça change pour vos ouvertures."
 date: "2026-12-03"
 translationKey: "fsrs-vs-sm-2"
 ---
