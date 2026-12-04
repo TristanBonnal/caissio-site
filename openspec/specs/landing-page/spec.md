@@ -96,7 +96,7 @@ The page SHALL answer at least: is it free, what Pro adds and costs, is my data 
 - **THEN** its answer expands
 
 ### Requirement: Footer
-The footer SHALL show the logo, the Play Store badge, the language switcher, links to the blog, the What's new page, the privacy policy and the legal notice, the copyright line, and the sentence "Caïssio is not affiliated with lichess.org or Chess.com" localized.
+The footer SHALL show the logo, the Play Store badge, the language switcher, links to the blog, the What's new page, the feedback page, the privacy policy and the legal notice, the copyright line, and the sentence "Caïssio is not affiliated with lichess.org or Chess.com" localized.
 
 #### Scenario: Not-affiliated mention
 - **WHEN** any page renders
@@ -105,6 +105,10 @@ The footer SHALL show the logo, the Play Store badge, the language switcher, lin
 #### Scenario: What's new link
 - **WHEN** any page renders in Spanish
 - **THEN** its footer links to `/es/whats-new/` with the label "Novedades"
+
+#### Scenario: Feedback link
+- **WHEN** any page renders in Portuguese
+- **THEN** its footer links to `/pt-br/feedback/`
 
 ### Requirement: Header menu
 On screens 1024 px wide or more, the header SHALL show a menu linking, in this order, to the features, the Free/Pro comparison, the FAQ, the blog and the What's new page, in the visitor's language.

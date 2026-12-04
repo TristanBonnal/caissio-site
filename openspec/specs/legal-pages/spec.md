@@ -38,3 +38,10 @@ Any unknown URL SHALL answer with status 404 and a page in the language of its p
 #### Scenario: Unknown English URL
 - **WHEN** a visitor opens `/en/does-not-exist/`
 - **THEN** the server answers 404 and shows the English not-found page
+
+### Requirement: Feedback data disclosed
+The privacy policy's website section SHALL state, in each of the four languages, that the feedback form collects the subject, the message, the optional e-mail address, the language and the page sent from, that they are used only to read and answer the message, are e-mailed to the publisher, and are deleted from the server after 12 months.
+
+#### Scenario: Privacy page in French
+- **WHEN** a visitor opens `/privacy/`
+- **THEN** the website section describes the feedback form's data and its 12-month deletion
