@@ -53,16 +53,28 @@ function pageAddress(url: string) {
   return `${address.origin}${address.pathname}`
 }
 
+function referrerOrigin(referrer?: string) {
+  if (!referrer) return undefined
+  try {
+    const address = new URL(referrer)
+    return ['http:', 'https:'].includes(address.protocol) ? `${address.origin}/` : undefined
+  }
+  catch {
+    return undefined
+  }
+}
+
 function hitUrl(parameters: Record<string, string>) {
   const query = new URLSearchParams({ idsite: measurementSiteId, rec: '1', ...parameters, send_image: '0', cookie: '0' })
   return `${measurementEndpoint}?${query.toString()}`
 }
 
 export function pageViewHitUrl(page: MeasuredPage) {
+  const referrer = referrerOrigin(page.referrer)
   return hitUrl({
     url: pageAddress(page.url),
     action_name: page.title,
-    ...(page.referrer ? { urlref: page.referrer } : {}),
+    ...(referrer ? { urlref: referrer } : {}),
     res: `${page.screen.width}x${page.screen.height}`,
     lang: page.lang,
   })

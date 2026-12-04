@@ -4,7 +4,7 @@
 
 - [x] 1.1 Add `deploy/matomo/` (Apache virtual host `stats.caissio.app`, PHP 8.3-FPM pool, MariaDB database and user, archiving timer, backup timer) and its idempotent `deploy/matomo/setup.sh`; container test (Debian 11, Apache, PHP-FPM, a stub `matomo.php`): `apache2ctl configtest` passes, a second run changes nothing, `/config/config.ini.php` is refused and the site's other virtual hosts still answer
 - [ ] 1.2 On the Pi: CNAME `stats` at OVH and certificate for `stats.caissio.app`, Matomo 5 install (release signature checked), admin with two-factor login, site `https://caissio.app` created, CNIL compliance mode enforced, raw data deletion at 13 months, browser archiving off; verify the compliance page shows every criterion compliant and that each one Matomo marks unknown is answered in the self-assessment
-- [ ] 1.3 Fill `deploy/matomo/cnil-self-assessment.md` from the CNIL grid; verify every line has an answer and a setting or reason
+- [x] 1.3 Fill `deploy/matomo/cnil-self-assessment.md` from the CNIL grid; verify every line has an answer and a setting or reason
 
 ## 2. Same-origin endpoint
 
@@ -19,7 +19,7 @@
 
 ## 4. Project context and docs
 
-- [ ] 4.1 Update `openspec/config.yaml` context (first-party, consent-exempt measurement) and `deploy/README.md` (`deploy/matomo/setup.sh`, Matomo access, monthly update step); verify `openspec validate --all` passes
+- [x] 4.1 Update `openspec/config.yaml` context (first-party, consent-exempt measurement) and `deploy/README.md` (`deploy/matomo/setup.sh`, Matomo access, monthly update step); verify `openspec validate --all` passes
 
 ## 5. Checks
 

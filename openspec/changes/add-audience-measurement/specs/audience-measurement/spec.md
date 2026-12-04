@@ -14,7 +14,7 @@ The site SHALL measure its audience with a Matomo instance hosted on its own ser
 - **THEN** no cookie is set, no consent banner shows, and the measurement writes nothing to the browser's storage
 
 ### Requirement: What is measured
-The site SHALL send one hit per page displayed (path, language, referrer, screen size) and one event per press on a Play Store button, naming the button's position, the same placement as its Play Store campaign parameter (header, hero, sticky bar, plans, final call to action, footer, not-found page, blog article, and any later one); it SHALL send nothing else.
+The site SHALL send one hit per page displayed (path, language, the referrer's origin only, screen size) and one event per press on a Play Store button, naming the button's position, the same placement as its Play Store campaign parameter (header, hero, sticky bar, plans, final call to action, footer, not-found page, blog article, and any later one); it SHALL send nothing else.
 
 #### Scenario: Play Store press from the hero
 - **WHEN** a visitor presses the hero's Play Store badge
