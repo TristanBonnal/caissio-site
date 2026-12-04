@@ -45,7 +45,7 @@ Caïssio is not directed at children under 13 and does not knowingly collect any
 
 ## Your rights
 
-As your data stays on your phone, you can view, export and delete it from the app. For any question about this policy: bonnal.tristan91@gmail.com.
+As your data stays on your phone, you can view, export and delete it from the app. For any question about this policy: contact@caissio.app.
 
 ## Changes
 

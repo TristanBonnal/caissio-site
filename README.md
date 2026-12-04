@@ -21,8 +21,9 @@ npm run preview        # build statique puis service de .output/public, http://l
 npm run generate       # build statique seul (lance d'abord check:content)
 npm run lint
 npm run typecheck
-npm run check:content  # clés de traduction manquantes, typographie française
-npm run import:screens -- ../caissio   # recadre les captures du dépôt de l'app
+npm run check:content  # clés de traduction manquantes, typographie française, notes de version
+npm run import:screens -- ../caissio   # copie les captures du dépôt de l'app (tool/store_screens.sh l'appelle)
+npm run import:changelog               # importe les notes de version de l'app
 ```
 
 ## Où vit le contenu
@@ -34,9 +35,14 @@ npm run import:screens -- ../caissio   # recadre les captures du dépôt de l'ap
 | Liste des fonctionnalités, tableau Gratuit/Pro, captures associées | `app/utils/siteContent.ts` | quotas et fonctions Pro de l'app |
 | Politique de confidentialité | `content/pages/<langue>/privacy.md` | ancien `privacy.html` (dans `legacy/`) |
 | Articles de blog | `content/blog/<langue>/<slug>.md` | `docs/srs-simulation.md` pour l'article FSRS |
-| Captures d'écran | `public/screens/{fr,en}/` | `docs/store/{fr,en}-{1..7}.png` via `npm run import:screens` |
+| Captures d'écran | `public/screens/{fr,en,es,pt-br}/` | `docs/store/screens/<langue>/` (rendues depuis l'app par `tool/store_screens.sh`) via `npm run import:screens` |
+| Page Nouveautés (`/whats-new/`) | `app/data/changelog.json` | `lib/features/settings/changelog.dart` et `lib/core/l10n/app_{fr,en,es,pt}.arb` via `npm run import:changelog` |
 | Badges Google Play | `public/badges/` | — |
 
 Un article traduit garde le même `translationKey` dans chaque langue ; le sélecteur de langue et les balises hreflang ne pointent que vers les traductions existantes, sinon vers le blog de la langue.
 
 `/privacy.html` (URL déclarée dans la Play Console) redirige vers `/privacy/` par une page de rafraîchissement ; à remplacer par une redirection 301 côté serveur à la mise en ligne.
+
+## Nouveautés
+
+À chaque nouvelle version de l'app, lancer `npm run import:changelog`, vérifier le diff de `app/data/changelog.json`, puis commiter et publier. Le script lit le dépôt de l'app dans `CAISSIO_APP_DIR` (par défaut `../caissio`), par exemple `CAISSIO_APP_DIR=~/dev/caissio npm run import:changelog`. Il échoue si une version n'a pas ses notes dans une des quatre langues ; `npm run check:content` refuse aussi une version sans notes dans une langue.

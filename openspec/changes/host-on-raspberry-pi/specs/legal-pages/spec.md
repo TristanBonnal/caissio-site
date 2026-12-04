@@ -23,7 +23,7 @@ The privacy policy's website section SHALL state, in each of the four languages,
 - **THEN** the page answers and sends them at once to `https://caissio.app/privacy/`, with a visible link to it
 
 ### Requirement: Legal notice
-The site SHALL publish a legal notice at `/legal/` under each language prefix with the facts of the app's About screen: publisher and publication director Tristan Bonnal, the copyright line, the contact e-mail bonnal.tristan91@gmail.com, the GNU GPL v3 license of the app and its written source offer, the piece set notice, and the not-affiliated sentence; the host section SHALL show only once a host is chosen, and then SHALL give the host's name, postal address and phone number.
+The site SHALL publish a legal notice at `/legal/` under each language prefix with the facts of the app's About screen: publisher and publication director Tristan Bonnal, the copyright line, the contact e-mail contact@caissio.app, the GNU GPL v3 license of the app and its written source offer, the piece set notice, and the not-affiliated sentence; the host section SHALL show only once a host is chosen, and then SHALL give the host's name, postal address and phone number.
 
 #### Scenario: Publisher named
 - **WHEN** the legal notice renders

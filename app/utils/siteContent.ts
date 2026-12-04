@@ -1,18 +1,26 @@
-export type ScreenName = 'home' | 'learn' | 'tree' | 'rep' | 'stats' | 'game' | 'themes'
+export type ScreenName = 'home' | 'learn' | 'tree' | 'rep' | 'weak' | 'stats' | 'game' | 'themes'
+
+// The app's raw screens (scripts/import-screens.mjs): the phone without its bars.
+const phone = { width: 1080, height: 2070 }
 
 export const screenSizes: Record<ScreenName, { width: number, height: number }> = {
-  home: { width: 800, height: 1533 },
-  learn: { width: 800, height: 1533 },
-  tree: { width: 800, height: 1533 },
-  rep: { width: 800, height: 1533 },
-  stats: { width: 800, height: 1533 },
-  game: { width: 800, height: 1533 },
+  home: phone,
+  learn: phone,
+  tree: phone,
+  rep: phone,
+  weak: phone,
+  stats: phone,
+  game: phone,
   themes: { width: 1080, height: 940 },
 }
 
+const allScreens: ScreenName[] = ['home', 'learn', 'tree', 'rep', 'weak', 'stats', 'game', 'themes']
+
 export const screenLocales: Record<string, ScreenName[]> = {
-  fr: ['home', 'learn', 'tree', 'rep', 'stats', 'game', 'themes'],
-  en: ['home', 'learn', 'tree', 'rep', 'stats', 'game', 'themes'],
+  'fr': allScreens,
+  'en': allScreens,
+  'es': allScreens,
+  'pt-br': allScreens,
 }
 
 export const fallbackScreenLocale = 'en'

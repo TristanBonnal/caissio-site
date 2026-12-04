@@ -45,7 +45,7 @@ Caïssio ne s'adresse pas aux enfants de moins de 13 ans et ne collecte sciemmen
 
 ## Vos droits
 
-Vos données étant sur votre téléphone, vous pouvez les consulter, les exporter et les supprimer depuis l'application. Pour toute question sur cette politique : bonnal.tristan91@gmail.com. Vous pouvez aussi saisir la CNIL ([cnil.fr](https://www.cnil.fr)).
+Vos données étant sur votre téléphone, vous pouvez les consulter, les exporter et les supprimer depuis l'application. Pour toute question sur cette politique : contact@caissio.app. Vous pouvez aussi saisir la CNIL ([cnil.fr](https://www.cnil.fr)).
 
 ## Modifications
 

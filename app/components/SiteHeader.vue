@@ -29,6 +29,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', updateScrolled))
           <li><NuxtLink :to="`${localePath('/')}#pricing`" class="rounded-button px-3 py-2 hover:bg-tint">{{ t('nav.pricing') }}</NuxtLink></li>
           <li><NuxtLink :to="`${localePath('/')}#faq`" class="rounded-button px-3 py-2 hover:bg-tint">{{ t('nav.faq') }}</NuxtLink></li>
           <li><NuxtLink :to="localePath('/blog')" class="rounded-button px-3 py-2 hover:bg-tint">{{ t('nav.blog') }}</NuxtLink></li>
+          <li><NuxtLink :to="localePath('/whats-new')" class="rounded-button px-3 py-2 hover:bg-tint">{{ t('nav.whatsNew') }}</NuxtLink></li>
         </ul>
       </nav>
       <LanguageSwitcher />
