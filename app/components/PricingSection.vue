@@ -80,7 +80,7 @@ function cellLabel(rowId: string, column: 'free' | 'pro', cell: PlanCell) {
           <span class="text-muted">{{ plan.period }}</span>
         </p>
         <p class="mt-1 mb-6 min-h-6 text-sm text-muted">{{ plan.detail }}</p>
-        <a :href="playStoreLink('plans')" class="mt-auto w-full whitespace-nowrap" :class="plan.isHighlighted ? 'button-primary' : 'plan-secondary'">
+        <a :href="playStoreLink('plans')" class="mt-auto w-full text-center sm:whitespace-nowrap" :class="plan.isHighlighted ? 'button-primary' : 'plan-secondary'">
           {{ t('pricing.planCta') }}
         </a>
       </li>
