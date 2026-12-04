@@ -8,7 +8,9 @@
     "legalDescription": "Legal notice of Caïssio and caissio.app: publisher, contact, the GNU GPL v3 license, source code on request and the piece set credits.",
     "blogTitle": "Blog: learning chess openings",
     "blogDescription": "Articles on spaced repetition, memorising chess openings and building a repertoire you remember, by the author of Caïssio.",
-    "notFoundTitle": "Page not found"
+    "notFoundTitle": "Page not found",
+    "whatsNewTitle": "What's new in Caïssio, version by version",
+    "whatsNewDescription": "What each version of Caïssio brought, newest first: new repertoires, training, PGN import and fixes."
   },
   "nav": {
     "features": "Features",
@@ -296,7 +298,8 @@
     "privacy": "Privacy",
     "legal": "Legal notice",
     "blog": "Blog",
-    "googlePlayTrademark": "Google Play and the Google Play logo are trademarks of Google LLC."
+    "googlePlayTrademark": "Google Play and the Google Play logo are trademarks of Google LLC.",
+    "whatsNew": "What's new"
   },
   "banner": {
     "text": "This site is available in English.",
@@ -343,5 +346,13 @@
   },
   "page": {
     "updated": "Last updated: {date}"
+  },
+  "whatsNew": {
+    "title": "What's new",
+    "intro": "What each version of the app brought, newest first, as Caïssio shows it to you after an update.",
+    "version": "Version {version}",
+    "latest": "Latest version",
+    "ctaTitle": "Try the latest version",
+    "ctaText": "Caïssio is free on Android, with no account and no ads."
   }
 }

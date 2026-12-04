@@ -61,6 +61,20 @@ for (const file of await markdownFiles(contentDir)) {
   for (const fault of frenchTypographyFaults(text)) errors.push(`${file}: French typography: …${fault}…`)
 }
 
+const changelogFile = process.env.CHANGELOG_FILE ?? 'app/data/changelog.json'
+const changelog = JSON.parse(await readFile(changelogFile, 'utf8'))
+const seenVersions = new Set()
+for (const [index, release] of changelog.entries()) {
+  if (seenVersions.has(release.version)) errors.push(`${changelogFile}: version ${release.version} listed twice`)
+  seenVersions.add(release.version)
+  const previous = changelog[index - 1]
+  if (previous && previous.date < release.date) errors.push(`${changelogFile}: version ${release.version} is newer than ${previous.version} listed above it`)
+  for (const locale of Object.keys(messagesByLocale)) {
+    const points = (release.notes?.[locale] ?? []).filter(point => typeof point === 'string' && point.trim() !== '')
+    if (points.length === 0) errors.push(`${changelogFile}: version ${release.version} has no notes in ${locale}`)
+  }
+}
+
 if (errors.length) {
   console.error(`Content check failed (${errors.length}):\n${errors.map(error => `  - ${error}`).join('\n')}`)
   process.exit(1)
