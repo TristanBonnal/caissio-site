@@ -86,6 +86,16 @@
         ],
         "alt": "Training screen: variations to learn and to review, recent and hard variations"
       },
+      "gamesSchedule": {
+        "kicker": "Your games count",
+        "title": "Your games do some of the reviewing",
+        "text": "Played your Caro-Kann in last night's blitz? Sync your lichess and chess.com games: every repertoire move you found counts as reviewed, and its next review moves further out. The move where you went out of book comes back in your very next session.",
+        "bullets": [
+          "Moves found in your games count as reviews",
+          "Where you left your repertoire goes back into training",
+          "Included in the free version"
+        ]
+      },
       "learning": {
         "kicker": "Learning",
         "title": "A new line, shown once, then played from memory",
@@ -93,7 +103,8 @@
         "bullets": [
           "A demo, then an unaided replay",
           "Notes, arrows and glyphs on the board",
-          "A key move marks where training starts: no reciting 1.e4 e5 2.Nf3"
+          "A key move marks where training starts: no reciting 1.e4 e5 2.Nf3",
+          "Optional help: a move's note shows before you play it, for its first 4 days"
         ],
         "alt": "Learning screen: a board with an arrow showing the move to play"
       },
@@ -134,8 +145,8 @@
         "title": "Where your prep broke down, game by game",
         "text": "Last night's blitz: your opponent played your line and you drifted out of it on move 8. Sync your lichess and chess.com games, and Caïssio finds where you left your preparation. Analyse them blind first, then with the engine.",
         "bullets": [
-          "lichess and chess.com sync",
-          "Blind analysis, then with Stockfish",
+          "Synced lichess and chess.com games, or OTB games entered move by move, from a PGN or a link",
+          "Blind analysis, then with Stockfish, game by game or by event",
           "Moves forgotten in games, to train again",
           "Mistakes sorted by theme (hanging piece, fork, rook endgame…) and training on those positions"
         ],
@@ -154,8 +165,8 @@
       },
       "themes": {
         "kicker": "Cozy",
-        "title": "16 cozy themes, light or dark",
-        "text": "For the late-evening session or the one with your morning coffee: soft palettes, many boards and piece sets, a daily reminder and a home-screen widget.",
+        "title": "16 themes, soft or frosted glass",
+        "text": "For the late-evening session or the one with your morning coffee: 9 soft themes with gentle shadows and 7 frosted-glass themes with translucent cards, each light or dark. Plus many boards and piece sets, a daily reminder and a home-screen widget.",
         "bullets": [
           "4 free themes, 12 more with Pro",
           "Every board and piece set",
@@ -178,7 +189,10 @@
       "offline": "Offline",
       "noTracker": "No trackers",
       "onDevice": "On your phone",
-      "noAds": "No ads"
+      "noAds": "No ads",
+      "synced": "Synced",
+      "reviewed": "Reviewed",
+      "backToTraining": "To train"
     }
   },
   "pricing": {
@@ -209,6 +223,9 @@
       },
       "games": {
         "label": "Game sync and analysis"
+      },
+      "gamesSchedule": {
+        "label": "Your games count as reviews"
       },
       "learningStats": {
         "label": "Learning stats"
@@ -287,6 +304,10 @@
       {
         "q": "Can I import my existing repertoire?",
         "a": "Yes: paste a PGN, open a file or import a lichess study, which you can later update from its source. PGN export is available too."
+      },
+      {
+        "q": "Do my games count for my reviews?",
+        "a": "Yes, and it's free. In your synced lichess and chess.com games (correspondence excluded), every move of a line you've already learnt counts: a move you found counts as a successful review, and a move where you left your repertoire goes back into training."
       },
       {
         "q": "Which languages does Caïssio speak?",

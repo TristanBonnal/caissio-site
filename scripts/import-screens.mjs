@@ -19,7 +19,6 @@ const shots = {
   train: 'learn',
   tree: 'tree',
   rep: 'rep',
-  weak: 'weak',
   stats: 'stats',
   game: 'game',
 }

@@ -86,6 +86,16 @@
         ],
         "alt": "Tela Treino: variantes para aprender e revisar, variantes recentes e difíceis"
       },
+      "gamesSchedule": {
+        "kicker": "Suas partidas contam",
+        "title": "Suas partidas também revisam",
+        "text": "Jogou sua Caro-Kann ontem à noite no blitz? Sincronize suas partidas do lichess e do chess.com: cada lance do seu repertório que você acertou conta como revisado, e a próxima revisão fica mais para frente. O lance em que você saiu da sua linha volta já na próxima sessão.",
+        "bullets": [
+          "Lances acertados em partida contam como revisados",
+          "Seus desvios do repertório voltam para o treino",
+          "Incluído na versão gratuita"
+        ]
+      },
       "learning": {
         "kicker": "Aprendizado",
         "title": "Linha nova: você vê uma vez e joga de memória",
@@ -93,7 +103,8 @@
         "bullets": [
           "Demonstração, depois repetição sem ajuda",
           "Notas, setas e símbolos no tabuleiro",
-          "Um lance-chave marca onde o treino começa: nada de recitar 1.e4 e5 2.Cf3"
+          "Um lance-chave marca onde o treino começa: nada de recitar 1.e4 e5 2.Cf3",
+          "Ajuda opcional: a nota de um lance aparece antes de jogá-lo, nos 4 primeiros dias"
         ],
         "alt": "Tela de aprendizado: um tabuleiro com uma seta indicando o lance"
       },
@@ -134,8 +145,8 @@
         "title": "Onde sua preparação falhou, partida por partida",
         "text": "Ontem à noite, no blitz, o adversário jogou sua linha e você desviou no lance 8. Sincronize suas partidas do lichess e do chess.com: o Caïssio encontra onde você saiu da preparação. Analise primeiro às cegas, depois com o motor.",
         "bullets": [
-          "Sincronização com lichess e chess.com",
-          "Análise às cegas, depois com o Stockfish",
+          "Partidas do lichess e do chess.com sincronizadas, ou de torneio, digitadas lance a lance, em PGN ou por link",
+          "Análise às cegas, depois com o Stockfish, partida a partida ou por torneio",
           "Lances esquecidos em partida, para treinar de novo",
           "Erros organizados por tema (peça pendurada, garfo, final de torres…) e treino nessas posições"
         ],
@@ -154,8 +165,8 @@
       },
       "themes": {
         "kicker": "Aconchegante",
-        "title": "16 temas aconchegantes, claros ou escuros",
-        "text": "Para a sessão da noite ou a do cafezinho: paletas suaves, vários tabuleiros e conjuntos de peças, um lembrete diário e um widget na tela inicial.",
+        "title": "16 temas, suaves ou de vidro fosco",
+        "text": "Para a sessão da noite ou a do cafezinho: 9 temas suaves de sombras leves e 7 de vidro fosco com cartões translúcidos, cada um claro ou escuro. E ainda vários tabuleiros e conjuntos de peças, um lembrete diário e um widget na tela inicial.",
         "bullets": [
           "4 temas grátis, mais 12 com o Pro",
           "Todos os tabuleiros e conjuntos de peças",
@@ -178,7 +189,10 @@
       "offline": "Offline",
       "noTracker": "Sem rastreadores",
       "onDevice": "No seu celular",
-      "noAds": "Sem anúncios"
+      "noAds": "Sem anúncios",
+      "synced": "Sincronizada",
+      "reviewed": "Revisado",
+      "backToTraining": "A treinar"
     }
   },
   "pricing": {
@@ -209,6 +223,9 @@
       },
       "games": {
         "label": "Sincronização e análise de partidas"
+      },
+      "gamesSchedule": {
+        "label": "Suas partidas contam como revisões"
       },
       "learningStats": {
         "label": "Estatísticas de aprendizado"
@@ -287,6 +304,10 @@
       {
         "q": "Posso importar meu repertório atual?",
         "a": "Sim: cole um PGN, abra um arquivo ou importe um estudo do lichess, que você poderá atualizar a partir da origem. A exportação em PGN também está disponível."
+      },
+      {
+        "q": "Minhas partidas contam para as revisões?",
+        "a": "Sim, e de graça. Nas suas partidas sincronizadas do lichess e do chess.com (exceto as por correspondência), cada lance de uma linha que você já aprendeu conta: um lance acertado vale como revisão bem-sucedida, e um desvio do repertório volta para o treino."
       },
       {
         "q": "Em quais idiomas está o Caïssio?",

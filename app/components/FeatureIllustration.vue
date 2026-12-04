@@ -2,7 +2,7 @@
 import type { AnimationPlaybackControls, AnimationSequence } from 'motion-v'
 import { useIntersectionObserver } from '@vueuse/core'
 
-defineProps<{ icon: 'starters' | 'private' }>()
+defineProps<{ icon: 'starters' | 'private' | 'gamesSchedule' }>()
 
 const { t } = useI18n()
 
@@ -83,6 +83,15 @@ useIntersectionObserver(() => boardScope.value as SVGElement | null, ([entry]) =
 onBeforeUnmount(() => boardLoop?.stop())
 
 const openingChips = ['1.e4 e5 2.♘f3', '1.d4 d5 2.c4', '1.e4 c6', '1.e4 c5', '1.c4', '1.d4 ♘f6']
+
+// A blitz game of a Caro-Kann player (Black): the repertoire moves found count as reviews,
+// the deviation (4...♞d7 instead of the repertoire's 4...e6) goes back into training.
+const gameMoves: Array<{ number: number, white: string, black: string, isFound: boolean }> = [
+  { number: 1, white: 'e4', black: 'c6', isFound: true },
+  { number: 2, white: 'd4', black: 'd5', isFound: true },
+  { number: 3, white: 'e5', black: '♝f5', isFound: true },
+  { number: 4, white: '♘f3', black: '♞d7', isFound: false },
+]
 </script>
 
 <template>
@@ -120,6 +129,32 @@ const openingChips = ['1.e4 e5 2.♘f3', '1.d4 d5 2.c4', '1.e4 c6', '1.e4 c5', '
     <ul class="mt-6 flex flex-wrap gap-2">
       <li v-for="chip in openingChips" :key="chip" class="pill bg-canvas px-3 py-1 text-[13px]" style="border: 1px solid var(--c-line)">{{ chip }}</li>
     </ul>
+  </div>
+
+  <div v-else-if="icon === 'gamesSchedule'" class="card relative mx-auto max-w-[420px] overflow-hidden p-4 sm:p-6" aria-hidden="true">
+    <div class="parallax">
+      <p class="flex items-center justify-between font-display text-sm font-semibold text-muted">
+        <span>Blitz · 3+2</span>
+        <span class="pill bg-canvas px-3 py-1 text-[13px]" style="border: 1px solid var(--c-line)">{{ t('features.illustration.synced') }}</span>
+      </p>
+      <ol class="mt-5 space-y-2 font-display text-[15px]">
+        <li
+          v-for="move in gameMoves"
+          :key="move.number"
+          class="grid grid-cols-[1.25rem_2.5rem_2.5rem_minmax(0,1fr)] items-center gap-x-3 rounded-2xl px-3 py-2 sm:grid-cols-[2rem_3.5rem_3.5rem_minmax(0,1fr)] sm:gap-x-2"
+          :class="move.isFound ? 'bg-canvas' : 'bg-tint'"
+        >
+          <span class="text-muted">{{ move.number }}.</span>
+          <span>{{ move.white }}</span>
+          <span class="font-bold">{{ move.black }}</span>
+          <span class="flex items-center justify-end gap-1.5 text-[13px] font-semibold" :class="move.isFound ? 'text-muted' : 'text-ink'">
+            <svg v-if="move.isFound" viewBox="0 0 24 24" class="h-5 w-5 text-highlight" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+            <svg v-else viewBox="0 0 24 24" class="h-5 w-5 text-highlight" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.6-5.9M4 4v4.5h4.5" /></svg>
+            {{ move.isFound ? t('features.illustration.reviewed') : t('features.illustration.backToTraining') }}
+          </span>
+        </li>
+      </ol>
+    </div>
   </div>
 
   <div v-else class="mx-auto grid max-w-[420px] grid-cols-2 gap-4" aria-hidden="true">
