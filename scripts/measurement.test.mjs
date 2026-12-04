@@ -77,6 +77,16 @@ test('a page view carries path, title, referrer, screen and language, and no ide
   for (const key of ['_id', 'cid', 'uid', '_idts', 'e_c']) assert.equal(query.has(key), false, key)
 })
 
+test('a referrer is cut to its origin, as the CNIL grid asks', () => {
+  const { query } = params(pageViewHitUrl({ ...page, referrer: 'https://news.example.org/forum/thread?id=42&utm_campaign=spring#reply' }))
+  assert.equal(query.get('urlref'), 'https://news.example.org/')
+})
+
+test('a referrer that is not a web address is not sent', () => {
+  const { query } = params(pageViewHitUrl({ ...page, referrer: 'android-app://com.google.android.gm/' }))
+  assert.equal(query.has('urlref'), false)
+})
+
 test('a page view without referrer sends none', () => {
   const { query } = params(pageViewHitUrl({ ...page, referrer: '' }))
   assert.equal(query.has('urlref'), false)

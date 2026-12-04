@@ -83,7 +83,7 @@ Requirements: the site installed by `setup.sh`, PHP-FPM with `pdo_mysql`, `mbstr
    $m config:set --section=General --key=force_ssl --value=1
    $m config:set --section=General --key=enable_auto_update --value=0
    ```
-   Then, in Administration › Privacy: CNIL compliance mode enforced (Compliance), IP addresses anonymised by 2 bytes and old raw data deleted after 13 months (Anonymize data). Record each criterion in `matomo/cnil-self-assessment.md`.
+   Then, in Administration › Privacy: CNIL compliance mode enforced (Compliance), IP addresses anonymised by 2 bytes, referrers anonymised to their domain ("Keep only the domain") and old raw data deleted after 13 months (Anonymize data). Record each criterion in `matomo/cnil-self-assessment.md`.
 
 Monthly: step 3 with the new 5.x version, then `sudo -u matomo php8.3 /srv/matomo/console core:update --yes`. Restoring a dump: `zcat /var/backups/matomo/matomo-<date>.sql.gz | sudo -u matomo mysql matomo`. Removing: `a2dissite stats.caissio.app`, delete `/etc/php/<version>/fpm/pool.d/matomo.conf`, the four `matomo-*` units, `/srv/matomo`, `/var/backups/matomo`, the `matomo` database and users, then reload Apache and PHP-FPM.
 
