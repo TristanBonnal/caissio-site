@@ -40,7 +40,7 @@ Caïssio no está dirigido a menores de 13 años y no recopila a sabiendas ning�
 
 ## Tus derechos
 
-Como tus datos están en tu teléfono, puedes consultarlos, exportarlos y borrarlos desde la aplicación. Para cualquier pregunta sobre esta política: bonnal.tristan91@gmail.com.
+Como tus datos están en tu teléfono, puedes consultarlos, exportarlos y borrarlos desde la aplicación. Para cualquier pregunta sobre esta política: contact@caissio.app.
 
 ## Cambios
 

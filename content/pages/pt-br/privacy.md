@@ -40,7 +40,7 @@ O Caïssio não é destinado a crianças menores de 13 anos e não coleta consci
 
 ## Seus direitos
 
-Como seus dados ficam no seu celular, você pode consultá-los, exportá-los e apagá-los pelo app. Para qualquer dúvida sobre esta política: bonnal.tristan91@gmail.com.
+Como seus dados ficam no seu celular, você pode consultá-los, exportá-los e apagá-los pelo app. Para qualquer dúvida sobre esta política: contact@caissio.app.
 
 ## Alterações
 
