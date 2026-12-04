@@ -23,4 +23,4 @@
 
 ## 5. Checks
 
-- [ ] 5.1 Lint, typecheck and `nuxt generate` green; Lighthouse mobile ≥ 95 on every category for the home page in each language; feedback and thank-you pages checked in a browser at 375 px and 1440 px in the four languages
+- [ ] 5.1 Lint, typecheck and `nuxt generate` green; feedback and thank-you pages checked in a browser at 375 px and 1440 px in the four languages

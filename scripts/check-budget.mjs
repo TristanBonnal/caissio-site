@@ -1,4 +1,4 @@
-// Checks the seo spec's "Performance budgets" JavaScript limit on the built output:
+// Checks the seo spec's "JavaScript budget" requirement on the built output:
 // the JavaScript a home page makes the browser download without any interaction
 // (entry module, module preloads and script prefetches) must stay under the budget, gzipped.
 import { readFile } from 'node:fs/promises'
