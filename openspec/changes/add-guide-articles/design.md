@@ -28,7 +28,8 @@ The FSRS article keeps the slug `fsrs-vs-sm-2` in Spanish and Portuguese.
 - Rejected: translating the French text — machine-literal copy, and the wrong search phrases per language.
 
 ### D2. Diagrams generated from FEN as SVG
-`scripts/render-diagram.mjs <fen> <out.svg> [--flip] [--arrow e2e4]` draws an 8 × 8 board with the palette's light and dark squares, coordinates, optional arrows, and the pieces from the piece set already shipped and credited for the app (copied once into `scripts/assets/pieces/`). Diagrams are written to `public/blog/diagrams/<slug>-<n>.svg` and used as Markdown images with alt and caption.
+`scripts/render-diagram.mjs <fen> <out.svg> [--flip] [--arrow e2e4]` draws an 8 × 8 board with the app's Harbor board colours, coordinates and optional arrows, all vector, and the pieces of Caïssio's own set. That set exists only as raster artwork (WebP up to 512 px in the app repo): it is copied once into `scripts/assets/pieces/` at 256 px, which keeps a 72-unit square sharp up to a 3.5× density, and each piece type used is embedded once in the SVG as a WebP data URI and placed with `<use>` (about 100 KB for a full position, lazy-loaded). Diagrams are written to `public/blog/diagrams/<slug>-<n>.svg` and used as Markdown images with alt and caption; a `ProseImg` override serves SVG images as they are, outside the image optimiser.
+- Rejected: a public-domain vector set (Rhosgfx, tried first) — sharp and light (about 6 KB gzipped) but off the app's look, which the maintainer rejected. An HTML board component with shared piece files — lighter across many diagrams, but a component and a markup format to maintain for a static figure.
 - Rejected: screenshots of lichess boards — third-party artwork and raster images. An interactive board component — JavaScript on article pages for a static figure, against the JS budget.
 
 ### D3. Where the app appears
@@ -42,4 +43,5 @@ Claims with numbers cite public sources (studies on spaced repetition, the FSRS 
 
 - [Advice that a strong player finds wrong] → each guide's chess content is checked against standard references (named in the task notes) and every move sequence is verified with a chess engine or library before its diagram is drawn.
 - [Twelve long texts cost review time] → outlines reviewed first; texts in one language reviewed and corrected before the three others are written from the same outline.
-- [Piece set license] → reuse only the set already credited in the legal notice; if its license does not cover the website, use a public-domain set and credit it.
+- [Piece set license] → the Caïssio set is the maintainer's own work, reserved to the app; the legal notice now reserves it to the app and its website.
+- [Diagram weight] → about 100 KB per full-position diagram (base64 WebP does not gzip); diagrams load lazily, below the article's first screen.

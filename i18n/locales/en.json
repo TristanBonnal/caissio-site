@@ -21,7 +21,8 @@
     "home": "Home",
     "skip": "Skip to content",
     "language": "Language",
-    "mainLabel": "Main navigation"
+    "mainLabel": "Main navigation",
+    "newTab": "(opens in a new tab)"
   },
   "cta": {
     "badgeAlt": "Get it on Google Play",
@@ -322,7 +323,7 @@
     "sourceTitle": "Source code",
     "sourceText": "Source code on request at {email}, for at least three years after each version.",
     "piecesTitle": "Piece sets",
-    "piecesText": "The \"Caïssio\" piece set is the work of {name}, all rights reserved, usable only as part of Caïssio. The other piece sets and boards are credited in the app, under Settings, About.",
+    "piecesText": "The \"Caïssio\" piece set, also used for the blog's board diagrams, is the work of {name}, all rights reserved, usable only in the Caïssio app and on this website. The other piece sets and boards are credited in the app, under Settings, About.",
     "trademarksTitle": "Trademarks",
     "privacyLink": "Privacy policy"
   },
