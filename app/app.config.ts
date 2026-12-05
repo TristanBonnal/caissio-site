@@ -1,8 +1,8 @@
 export default defineAppConfig({
   playStore: {
     packageName: 'fr.tristan.caissio',
-    // Temporary: true until the production release is approved on Google Play.
-    openTesting: true,
+    // true sends download links to the open testing opt-in page instead of the store listing.
+    openTesting: false,
   },
   pricing: {
     currency: 'EUR',
