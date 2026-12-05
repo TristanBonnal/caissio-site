@@ -1,5 +1,31 @@
 [
   {
+    "version": "1.0.12",
+    "date": "2026-12-05",
+    "notes": {
+      "fr": [
+        "Préparer un match compte les parties de ton niveau lichess, et chaque réponse s'affiche tout de suite",
+        "Une partie exportée par l'appli revient importée du bon côté",
+        "Correctifs trouvés en testant toute l'appli : analyse moteur, coupe d'un répertoire, entraînement des erreurs, lecteurs d'écran"
+      ],
+      "en": [
+        "Prepare a match counts the games at your lichess level, and every answer shows at once",
+        "A game exported by the app comes back imported on the right side",
+        "Fixes found testing the whole app: engine analysis, cutting a repertoire, error training, screen readers"
+      ],
+      "es": [
+        "Preparar una partida cuenta las partidas de tu nivel de lichess, y cada respuesta se muestra al instante",
+        "Una partida exportada por la app vuelve importada del lado correcto",
+        "Correcciones encontradas probando toda la app: análisis del motor, recortar un repertorio, entrenamiento de errores, lectores de pantalla"
+      ],
+      "pt-br": [
+        "Preparar uma partida conta as partidas do seu nível no lichess, e cada resposta aparece na hora",
+        "Uma partida exportada pelo app volta importada do lado certo",
+        "Correções encontradas testando o app inteiro: análise do motor, cortar um repertório, treino de erros, leitores de tela"
+      ]
+    }
+  },
+  {
     "version": "1.0.11",
     "date": "2026-12-02",
     "notes": {
