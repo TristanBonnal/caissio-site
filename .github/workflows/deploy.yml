@@ -77,7 +77,9 @@ jobs:
       # IndexNow (design D7 of seo-foundations): the page digests of the version still live,
       # compared with this release's once it is live. None on the first publication.
       - name: Digests of the live version
-        run: curl -fsS --max-time 20 -o previous-digests.json https://caissio.app/indexnow-digests.json || echo "No live digest file: every page will be submitted."
+        run: |
+          curl -fsS --max-time 20 -o previous-digests.json https://caissio.app/indexnow-digests.json \
+            || echo "No live digest file: every page will be submitted."
       - name: Deploy key
         env:
           DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
