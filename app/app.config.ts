@@ -1,7 +1,8 @@
 export default defineAppConfig({
   playStore: {
     packageName: 'fr.tristan.caissio',
-    baseUrl: 'https://play.google.com/store/apps/details',
+    // Temporary: true until the production release is approved on Google Play.
+    openTesting: true,
   },
   pricing: {
     currency: 'EUR',
