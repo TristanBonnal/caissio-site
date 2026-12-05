@@ -74,6 +74,12 @@ jobs:
         with:
           name: release
           path: release
+      # IndexNow (design D7 of seo-foundations): the page digests of the version still live,
+      # compared with this release's once it is live. None on the first publication.
+      - name: Digests of the live version
+        run: |
+          curl -fsS --max-time 20 -o previous-digests.json https://caissio.app/indexnow-digests.json \
+            || echo "No live digest file: every page will be submitted."
       - name: Deploy key
         env:
           DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
@@ -96,3 +102,7 @@ jobs:
           DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
           DEPLOY_PORT: ${{ secrets.DEPLOY_PORT }}
         run: ssh -i ~/.ssh/deploy_key -p "$DEPLOY_PORT" -o StrictHostKeyChecking=yes "deploy@$DEPLOY_HOST" activate "$GITHUB_SHA"
+      # Sends the new pages and those whose text changed; a failure only shows in the log.
+      - name: Notify IndexNow
+        continue-on-error: true
+        run: node scripts/indexnow.mjs submit previous-digests.json release/public/indexnow-digests.json

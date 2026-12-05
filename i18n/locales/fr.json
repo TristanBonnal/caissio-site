@@ -1,20 +1,23 @@
 {
   "meta": {
-    "homeTitle": "Caïssio : vos ouvertures d'échecs, sans trou de mémoire",
+    "homeTitle": "Apprendre ses ouvertures d'échecs, pour de bon",
     "homeDescription": "Apprenez votre répertoire d'ouvertures d'échecs par répétition espacée FSRS : variantes entières, Stockfish hors ligne, import PGN. Gratuit sur Android.",
     "privacyTitle": "Politique de confidentialité",
     "privacyDescription": "Caïssio ne demande aucun compte, n'envoie aucune donnée à son éditeur et ne contient ni publicité ni traceur. Détails de ce qui reste sur votre téléphone.",
     "legalTitle": "Mentions légales",
     "legalDescription": "Mentions légales de Caïssio et de caissio.app : éditeur, contact, licence GNU GPL v3, code source sur demande et crédits des jeux de pièces.",
-    "blogTitle": "Blog : apprendre ses ouvertures d'échecs",
-    "blogDescription": "Répétition espacée, mémorisation des ouvertures d'échecs, construction d'un répertoire : des articles de joueur à joueur, par l'auteur de Caïssio.",
+    "blogTitle": "Guides pour progresser aux échecs",
+    "blogDescription": "Apprendre ses ouvertures, analyser ses parties, organiser sa semaine : des guides de joueur à joueur pour progresser aux échecs, par l'auteur de Caïssio.",
     "notFoundTitle": "Page introuvable",
     "whatsNewTitle": "Nouveautés de Caïssio, version par version",
     "whatsNewDescription": "Ce que chaque version de Caïssio a apporté, de la plus récente à la plus ancienne : nouveaux répertoires, entraînement, import PGN et corrections.",
     "feedbackTitle": "Donner votre avis sur Caïssio",
     "feedbackDescription": "Un bug, une idée, une question sur Caïssio ? Écrivez à son auteur, sans compte ni captcha. Laissez votre e-mail si vous voulez une réponse.",
     "feedbackThanksTitle": "Message envoyé",
-    "feedbackThanksDescription": "Votre message est arrivé chez l'auteur de Caïssio."
+    "feedbackThanksDescription": "Votre message est arrivé chez l'auteur de Caïssio.",
+    "aboutTitle": "À propos de Caïssio et de son auteur",
+    "aboutDescription": "Qui fait Caïssio, pourquoi, et comment l'application fonctionne : répétition espacée FSRS-6, hors ligne, sans compte, licence GNU GPL v3.",
+    "organizationDescription": "Caïssio est une application Android gratuite pour apprendre ses ouvertures d'échecs par répétition espacée."
   },
   "nav": {
     "features": "Fonctionnalités",
@@ -331,7 +334,8 @@
     "blog": "Blog",
     "googlePlayTrademark": "Google Play et le logo Google Play sont des marques de Google LLC.",
     "whatsNew": "Nouveautés",
-    "feedback": "Donner votre avis"
+    "feedback": "Donner votre avis",
+    "about": "À propos"
   },
   "banner": {
     "text": "Ce site est disponible en français.",
@@ -358,8 +362,8 @@
     "privacyLink": "Politique de confidentialité"
   },
   "blog": {
-    "title": "Blog",
-    "intro": "Comment apprendre ses ouvertures, les garder en tête et les retrouver en partie.",
+    "title": "Guides pour progresser aux échecs",
+    "intro": "Ouvertures, analyse de parties, plan d'entraînement : des méthodes de joueur à joueur, à mettre en pratique dès votre prochaine partie.",
     "readingTime": "{minutes} min de lecture",
     "published": "Publié le {date}",
     "updated": "Mis à jour le {date}",
@@ -369,7 +373,9 @@
     "back": "Tous les articles",
     "ctaTitle": "Passez à la pratique avec Caïssio",
     "ctaText": "Apprenez votre répertoire avec FSRS et rejouez vos variantes entières, gratuitement sur Android.",
-    "breadcrumb": "Fil d'Ariane"
+    "breadcrumb": "Fil d'Ariane",
+    "by": "Par",
+    "keyPoints": "L'essentiel"
   },
   "notFound": {
     "title": "Cette page n'existe pas",
@@ -426,5 +432,11 @@
     "thanksText": "Votre message est arrivé chez l'auteur de Caïssio. Si vous avez laissé votre adresse, la réponse viendra par e-mail.",
     "thanksBack": "Retour à l'accueil",
     "honeypot": "Ne remplissez pas ce champ"
+  },
+  "about": {
+    "authorAnchor": "auteur",
+    "profiles": "Sur le web :",
+    "ctaTitle": "Essayez Caïssio",
+    "ctaText": "Gratuit sur Android, sans compte ni publicité."
   }
 }

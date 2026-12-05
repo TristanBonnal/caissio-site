@@ -2,6 +2,12 @@
 title: "How to learn a chess opening (and keep it)"
 description: "Pick few lines, know what each move is for, learn whole variations and review them at the right time: a method you can start using this week."
 date: "2026-12-04"
+takeaways:
+  - "Start small: one answer to 1.e4 and one to 1.d4 as Black, one first move as White, chosen by the positions you enjoy."
+  - "Know the idea behind each move and the middlegame plan: they bring you back into the line when memory fails."
+  - "Learn whole variations from move 1 and replay them from memory, rather than memorising isolated positions."
+  - "Review each line just before you would forget it: the next day, then at longer and longer intervals."
+  - "Test the line in games: every place where the game left your prep is the next thing to learn."
 translationKey: "guide-opening"
 ---
 

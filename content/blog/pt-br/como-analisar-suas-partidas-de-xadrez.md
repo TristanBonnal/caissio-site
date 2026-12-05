@@ -2,6 +2,12 @@
 title: "Como analisar suas partidas de xadrez"
 description: "Sozinho primeiro, depois os momentos críticos, a abertura, o motor e de uma a três lições: uma rotina de 20 minutos para aprender com cada partida."
 date: "2026-12-04"
+takeaways:
+  - "Guarde o método para as partidas que contam: partidas lentas, de clube e os blitz que deixaram uma dúvida concreta."
+  - "Repasse a partida primeiro sem o motor e anote o que você pensava, antes que ele diga qualquer coisa."
+  - "Marque os momentos críticos e depois veja onde a partida saiu da sua preparação, e por quê."
+  - "Só então ligue o motor e separe os veredictos: erros vistos, pontos cegos e falsos alarmes."
+  - "Termine anotando de uma a três lições por tema: são elas que decidem o que você vai treinar depois."
 translationKey: "guide-analysis"
 ---
 

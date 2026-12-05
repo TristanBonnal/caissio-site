@@ -2,6 +2,12 @@
 title: "How to analyse your chess games: a method"
 description: "Alone first, then the critical moments, the opening, the engine, and one to three lessons written down: a 20-minute routine to learn from every game."
 date: "2026-12-04"
+takeaways:
+  - "Keep the method for the games that count: slow games, club games, and the blitz games that left you with a specific doubt."
+  - "Replay the game alone first and write down what you were thinking, before the engine tells you anything."
+  - "Mark the critical moments, then check where the game left your opening prep, and why."
+  - "Only then switch on the engine, and sort its verdicts: mistakes seen, blind spots, false alarms."
+  - "Finish by writing down one to three lessons, by theme: they decide what you train next."
 translationKey: "guide-analysis"
 ---
 

@@ -8,6 +8,8 @@ const blogSchema = z.object({
   updated: z.string().optional(),
   cover: z.string().optional(),
   translationKey: z.string(),
+  // 3 to 5 key points answering the title, shown before the body (seo-foundations D4).
+  takeaways: z.array(z.string().max(160)).min(3).max(5),
 })
 
 const pageSchema = z.object({

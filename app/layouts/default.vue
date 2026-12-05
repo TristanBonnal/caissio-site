@@ -1,3 +1,18 @@
+<script setup lang="ts">
+const { t } = useI18n()
+const { playStore, app } = useAppConfig()
+
+// The site identity (nuxt.config.ts) gains, in the page language, its description and the
+// profiles of Caïssio itself (seo-foundations, design D6); merged into the node by its @id.
+useSchemaOrg([
+  defineOrganization({
+    '@id': 'https://caissio.app/#identity',
+    'description': t('meta.organizationDescription'),
+    'sameAs': [`https://play.google.com/store/apps/details?id=${playStore.packageName}`, ...app.profiles],
+  }),
+])
+</script>
+
 <template>
   <div class="flex min-h-dvh flex-col">
     <SiteHeader />

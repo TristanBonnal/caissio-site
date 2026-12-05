@@ -2,6 +2,12 @@
 title: "Cómo aprender una apertura de ajedrez"
 description: "Elegir pocas líneas, entender cada jugada, aprender variantes enteras y repasarlas en el momento justo: un método para aplicar desde esta semana."
 date: "2026-12-04"
+takeaways:
+  - "Empieza con poco: con negras, una respuesta a 1.e4 y otra a 1.d4; con blancas, una primera jugada, según las posiciones que te gustan."
+  - "Entiende la idea de cada jugada y el plan del medio juego: te devuelven a la línea cuando la memoria falla."
+  - "Aprende variantes enteras desde la primera jugada y repítelas de memoria, en lugar de posiciones sueltas."
+  - "Repasa cada línea justo antes de olvidarla: al día siguiente y luego con intervalos cada vez más largos."
+  - "Pruébala en partidas: cada punto donde la partida sale de tu preparación es lo próximo que debes aprender."
 translationKey: "guide-opening"
 ---
 

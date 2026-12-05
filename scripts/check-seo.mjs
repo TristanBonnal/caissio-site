@@ -1,0 +1,120 @@
+// Checks the seo spec on the built output (.output/public), page by page from the sitemaps:
+// titles, the home title's search phrase, x-default in the page and in the sitemap, and the
+// key points box of articles (seo-foundations).
+import { readFile } from 'node:fs/promises'
+import { fileURLToPath } from 'node:url'
+import { xDefaultHref } from '../app/utils/x-default.ts'
+
+export const TITLE_MAX = 60
+const BRAND = 'Caïssio'
+const HOME_PHRASE_WITHIN = 40
+const homePhrases = { 'fr': 'ouvertures d\'échecs', 'en': 'Chess Opening', 'es': 'aperturas de ajedrez', 'pt-br': 'aberturas de xadrez' }
+const localePrefixes = ['en', 'es', 'pt-br']
+
+function decodeEntities(text) {
+  const named = { amp: '&', lt: '<', gt: '>', quot: '"', apos: '\'', nbsp: ' ' }
+  return text.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (entity, code) => {
+    if (code[0] === '#') return String.fromCodePoint(code[1].toLowerCase() === 'x' ? Number.parseInt(code.slice(2), 16) : Number(code.slice(1)))
+    return named[code.toLowerCase()] ?? entity
+  })
+}
+
+function attribute(tag, name) {
+  const value = new RegExp(`\\s${name}="([^"]*)"`).exec(tag)?.[1]
+  return value === undefined ? undefined : decodeEntities(value)
+}
+
+function alternateLinks(tags) {
+  return tags
+    .filter(tag => attribute(tag, 'rel') === 'alternate' && attribute(tag, 'hreflang'))
+    .map(tag => ({ hreflang: attribute(tag, 'hreflang'), href: attribute(tag, 'href') }))
+}
+
+export function parseHead(html) {
+  const head = html.split(/<\/head>/i)[0]
+  const title = decodeEntities(/<title[^>]*>([^<]*)<\/title>/i.exec(head)?.[1] ?? '').trim()
+  return { title, alternates: alternateLinks(head.match(/<link\b[^>]*>/gi) ?? []) }
+}
+
+export function parseSitemap(xml) {
+  return (xml.match(/<url>[\s\S]*?<\/url>/g) ?? []).map(block => ({
+    loc: decodeEntities(/<loc>([^<]*)<\/loc>/.exec(block)[1].trim()),
+    alternates: alternateLinks(block.match(/<xhtml:link\b[^>]*>/g) ?? []),
+  }))
+}
+
+function pathLocale(path) {
+  return localePrefixes.find(prefix => path === `/${prefix}/` || path.startsWith(`/${prefix}/`)) ?? 'fr'
+}
+
+function pathBelowPrefix(path) {
+  const locale = pathLocale(path)
+  return locale === 'fr' ? path : path.slice(locale.length + 1)
+}
+
+function normalizeApostrophes(text) {
+  return text.replace(/[’ʼ]/g, '\'')
+}
+
+export function pageFaults(url, head, html) {
+  const faults = []
+  const path = new URL(url).pathname
+  const length = [...head.title].length
+  if (length > TITLE_MAX) faults.push(`title is ${length} characters, at most ${TITLE_MAX}`)
+  if (!head.title.endsWith(BRAND)) faults.push(`title does not end with "${BRAND}"`)
+
+  const below = pathBelowPrefix(path)
+  if (below === '/') {
+    const phrase = homePhrases[pathLocale(path)]
+    const index = normalizeApostrophes(head.title).indexOf(phrase)
+    if (index < 0 || index + phrase.length > HOME_PHRASE_WITHIN) {
+      faults.push(`home title lacks "${phrase}" within its first ${HOME_PHRASE_WITHIN} characters`)
+    }
+  }
+
+  const expected = xDefaultHref(head.alternates)
+  const declared = head.alternates.find(link => link.hreflang === 'x-default')?.href
+  if (expected && declared !== expected) faults.push(`x-default is ${declared ?? 'missing'}, expected ${expected}`)
+
+  if (/^\/blog\/[^/]+\/$/.test(below)) {
+    const box = /<section\b[^>]*\bdata-key-points\b[^>]*>([\s\S]*?)<\/section>/.exec(html)?.[1] ?? ''
+    if (!/<h2\b/.test(box) || !/<li\b/.test(box)) faults.push('article has no key points box')
+  }
+  return faults
+}
+
+export function sitemapFaults(entry, head) {
+  const inSitemap = entry.alternates.find(link => link.hreflang === 'x-default')?.href
+  const inPage = head.alternates.find(link => link.hreflang === 'x-default')?.href
+  return inSitemap === inPage ? [] : [`sitemap x-default is ${inSitemap ?? 'missing'}, the page declares ${inPage ?? 'none'}`]
+}
+
+async function main() {
+  const publicDirectory = fileURLToPath(new URL('../.output/public/', import.meta.url))
+  const index = await readFile(`${publicDirectory}sitemap_index.xml`, 'utf8')
+  const sitemapPaths = [...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => new URL(match[1].trim()).pathname)
+  const entries = (await Promise.all(sitemapPaths.map(async path => parseSitemap(await readFile(publicDirectory + path.slice(1), 'utf8'))))).flat()
+
+  const errors = []
+  const titles = new Map()
+  for (const entry of entries) {
+    const path = new URL(entry.loc).pathname
+    const html = await readFile(`${publicDirectory}${path.slice(1)}index.html`, 'utf8').catch(() => null)
+    if (html === null) {
+      errors.push(`${path}: in the sitemap but not built`)
+      continue
+    }
+    const head = parseHead(html)
+    if (titles.has(head.title)) errors.push(`${path}: same title as ${titles.get(head.title)}`)
+    titles.set(head.title, path)
+    errors.push(...[...pageFaults(entry.loc, head, html), ...sitemapFaults(entry, head)].map(fault => `${path}: ${fault}`))
+  }
+
+  if (errors.length) {
+    console.error(`SEO check failed (${errors.length}):\n${errors.map(error => `  - ${error}`).join('\n')}`)
+    process.exit(1)
+  }
+  console.log(`SEO check passed: ${entries.length} pages.`)
+}
+
+if (import.meta.main) await main()

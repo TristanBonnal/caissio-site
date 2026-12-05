@@ -1,6 +1,6 @@
 import { readFile, readdir } from 'node:fs/promises'
 import { join } from 'node:path'
-import { avoidedPhrases, isVoiceChecked, metaLengthFaults, articleLengthFaults } from './voice.mjs'
+import { avoidedPhrases, isVoiceChecked, metaLengthFaults, articleLengthFaults, takeawaysOf, takeawaysFaults } from './voice.mjs'
 
 const localesDir = 'i18n/locales'
 const contentDir = 'content'
@@ -85,6 +85,7 @@ for (const file of await markdownFiles(join(contentDir, 'blog'))) {
   const markdown = await readFile(file, 'utf8')
   const article = { title: frontmatterField(markdown, 'title'), description: frontmatterField(markdown, 'description') }
   errors.push(...articleLengthFaults(article).map(fault => `${file}: ${fault}`))
+  errors.push(...takeawaysFaults(takeawaysOf(markdown)).map(fault => `${file}: ${fault}`))
   for (const phrase of avoidedPhrases(markdown, avoidByLocale[locale] ?? [])) errors.push(`${file}: uses "${phrase}", avoided by the voice guide`)
 }
 

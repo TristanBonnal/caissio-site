@@ -2,6 +2,12 @@
 title: "Comment apprendre une ouverture aux échecs"
 description: "Choisir peu de lignes, comprendre chaque coup, apprendre des variantes entières et les réviser au bon moment : une méthode à appliquer dès cette semaine."
 date: "2026-12-04"
+takeaways:
+  - "Commencez petit : aux noirs, une réponse à 1.e4 et une à 1.d4 ; aux blancs, un premier coup, choisi selon les positions que vous aimez."
+  - "Comprenez l'idée de chaque coup et le plan du milieu de partie : ils vous ramènent dans la ligne quand la mémoire lâche."
+  - "Apprenez des variantes entières depuis le premier coup et rejouez-les de mémoire, plutôt que des positions isolées."
+  - "Révisez chaque ligne juste avant de l'oublier : le lendemain, puis à des intervalles de plus en plus longs."
+  - "Testez la ligne en partie : chaque endroit où la partie sort de votre prépa est la prochaine chose à apprendre."
 translationKey: "guide-opening"
 ---
 

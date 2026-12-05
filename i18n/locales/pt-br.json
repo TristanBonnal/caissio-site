@@ -1,20 +1,23 @@
 {
   "meta": {
-    "homeTitle": "Caïssio: aberturas de xadrez com repetição espaçada",
+    "homeTitle": "Treine suas aberturas de xadrez sem esquecer",
     "homeDescription": "Chega de dar branco: aprenda seu repertório de aberturas de xadrez com repetição espaçada FSRS, variantes inteiras e Stockfish offline. Grátis no Android.",
     "privacyTitle": "Política de privacidade",
     "privacyDescription": "O Caïssio não pede conta, não envia dados ao editor e não tem anúncios nem rastreadores. Veja o que fica no seu celular e o que nunca sai dele.",
     "legalTitle": "Informações legais",
     "legalDescription": "Aviso legal do Caïssio e do caissio.app: editor, contato, licença GNU GPL v3, código-fonte sob pedido e créditos dos conjuntos de peças.",
-    "blogTitle": "Blog: aprender aberturas de xadrez",
-    "blogDescription": "Repetição espaçada, memorização de aberturas de xadrez, montagem de repertório: artigos de enxadrista para enxadrista, pelo autor do Caïssio.",
+    "blogTitle": "Guias para melhorar no xadrez",
+    "blogDescription": "Aprender suas aberturas, analisar suas partidas, organizar seu treino: guias de enxadrista para enxadrista para melhorar no xadrez, pelo autor do Caïssio.",
     "notFoundTitle": "Página não encontrada",
     "whatsNewTitle": "Novidades do Caïssio, versão por versão",
     "whatsNewDescription": "O que cada versão do Caïssio trouxe, da mais recente à mais antiga: novos repertórios, treino, importação PGN e correções.",
     "feedbackTitle": "Mande sua opinião sobre o Caïssio",
     "feedbackDescription": "Um bug, uma ideia ou uma dúvida sobre o Caïssio? Escreva para o autor aqui, sem conta nem captcha. Deixe seu e-mail se quiser resposta.",
     "feedbackThanksTitle": "Mensagem enviada",
-    "feedbackThanksDescription": "Sua mensagem chegou ao autor do Caïssio."
+    "feedbackThanksDescription": "Sua mensagem chegou ao autor do Caïssio.",
+    "aboutTitle": "Sobre o Caïssio e seu autor",
+    "aboutDescription": "Quem faz o Caïssio, por quê e como o app funciona: repetição espaçada FSRS-6, offline, sem conta, sem dados enviados ao editor, licença GNU GPL v3.",
+    "organizationDescription": "O Caïssio é um app Android gratuito para aprender suas aberturas de xadrez com repetição espaçada."
   },
   "nav": {
     "features": "Recursos",
@@ -331,7 +334,8 @@
     "blog": "Blog",
     "googlePlayTrademark": "Google Play e o logotipo do Google Play são marcas da Google LLC.",
     "whatsNew": "Novidades",
-    "feedback": "Sua opinião"
+    "feedback": "Sua opinião",
+    "about": "Sobre"
   },
   "banner": {
     "text": "Este site está disponível em português.",
@@ -358,8 +362,8 @@
     "privacyLink": "Política de privacidade"
   },
   "blog": {
-    "title": "Blog",
-    "intro": "Como aprender suas aberturas, guardar tudo na cabeça e lembrar delas na hora da partida.",
+    "title": "Guias para melhorar no xadrez",
+    "intro": "Aberturas, análise de partidas, plano de treino: métodos de enxadrista para enxadrista, prontos para a sua próxima partida.",
     "readingTime": "{minutes} min de leitura",
     "published": "Publicado em {date}",
     "updated": "Atualizado em {date}",
@@ -369,7 +373,9 @@
     "back": "Todos os artigos",
     "ctaTitle": "Coloque em prática com o Caïssio",
     "ctaText": "Aprenda seu repertório com o FSRS e repita variantes inteiras, grátis no Android.",
-    "breadcrumb": "Trilha de navegação"
+    "breadcrumb": "Trilha de navegação",
+    "by": "Por",
+    "keyPoints": "O essencial"
   },
   "notFound": {
     "title": "Esta página não existe",
@@ -426,5 +432,11 @@
     "thanksText": "Sua mensagem chegou ao autor do Caïssio. Se você deixou seu e-mail, a resposta vai chegar por e-mail.",
     "thanksBack": "Voltar ao início",
     "honeypot": "Deixe este campo vazio"
+  },
+  "about": {
+    "authorAnchor": "autor",
+    "profiles": "Na web:",
+    "ctaTitle": "Experimente o Caïssio",
+    "ctaText": "Grátis no Android, sem conta e sem anúncios."
   }
 }

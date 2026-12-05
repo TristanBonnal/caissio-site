@@ -1,0 +1,41 @@
+# Tasks
+
+Apply after `seo-foundations`: the study uses its key points, author identity and IndexNow.
+
+## 1. Decisions with the maintainer
+
+- [ ] 1.1 Review with the maintainer the three questions, the definitions (D2), the rating bands and the 2,000-game threshold; record the outcome in design.md; verify each definition can be computed from a game's headers and moves alone
+
+## 2. Pipeline
+
+- [ ] 2.1 Write the reader tests first on fixture PGN (headers, the first 40 plies, comments and clocks skipped, a malformed game reported with its line); see them fail, implement the streaming reader; verify the tests pass
+- [ ] 2.2 Write the book and statistics tests first: book threshold, leaving move and side, transposition back into the book, same-level filter, Wilson interval, median and quartiles, thin cells, deterministic sample; see them fail, implement; verify the tests pass
+- [ ] 2.3 Write the command `npm run study:opening-depth -- <YYYY-MM>` (zstd stream, worker threads, aggregates written at the end) and document it in `README.md`; verify a run on a small month file from the lichess archive finishes and a second run produces the same file
+
+## 3. Run
+
+- [ ] 3.1 Run the study on the latest complete month; commit `content/data/opening-depth-<YYYY-MM>.json`; verify the number of games, the cells marked "too few games", and the sensitivity of the main finding to a book threshold of 25 and 100
+
+## 4. Charts and files
+
+- [ ] 4.1 Read the dataviz skill, then write the chart renderer (D5) with a test that the same aggregates give the same SVG; verify the three charts render in the light and dark themes and stay readable at 375 px
+- [ ] 4.2 Write the CSV export with its license header lines (D7) under `public/data/opening-depth/<YYYY-MM>/`; verify each file opens in a spreadsheet with its header lines and columns
+
+## 5. Article
+
+- [ ] 5.1 Make the article page add the `Dataset` data and the CSV links when the front matter names an aggregates file; verify the English study's JSON-LD holds the `Dataset` and the Schema.org validator reports no error
+- [ ] 5.2 Write the French study (key points, findings, charts with alt texts and tables, methods and limits, correlation stated, links to the guides and the opening pages); have the maintainer review it; verify `check:content` passes and every number matches the aggregates file
+- [ ] 5.3 Write the English, Spanish and Portuguese studies natively from the reviewed French; verify the same checks in each language
+
+## 6. Distribution
+
+- [ ] 6.1 Maintainer: publish the lichess blog post and the r/chess post (D8) after reading each place's rules, then the forum, club and newsletter messages; note the dates in the task; verify in Matomo, a week later, the referrers that brought readers
+
+## 7. Integration checks
+
+- [ ] 7.1 Lint, typecheck, `npm test`, `check:content`, `nuxt generate`, `check:budget` and `check:seo` green; the study checked in the four languages in a browser at 375 px and 1440 px, with JavaScript on and off: charts and tables shown, CSV links working, no console error, no horizontal overflow
+
+## Workflow follow-up
+
+- Archive the change before the feature commit, so specs and code land together.
+- Each year, rerun the study on a newer month for its new edition (data-studies spec).

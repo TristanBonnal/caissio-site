@@ -15,9 +15,11 @@
     "postinstall": "nuxt prepare",
     "check:sharpness": "node scripts/check-sharpness.mjs",
     "check:budget": "node scripts/check-budget.mjs",
+    "check:seo": "node scripts/check-seo.mjs",
     "check:host": "node scripts/check-host.mjs",
     "build:csp": "node scripts/build-csp.mjs",
-    "build:release": "npm run generate && npm run check:budget && npm run build:csp",
+    "build:indexnow": "node scripts/indexnow.mjs digests",
+    "build:release": "npm run generate && npm run check:budget && npm run check:seo && npm run build:indexnow && npm run build:csp",
     "test": "node --test scripts/*.test.mjs"
   },
   "dependencies": {

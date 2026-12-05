@@ -2,6 +2,12 @@
 title: "Como aprender uma abertura de xadrez"
 description: "Escolher poucas linhas, entender cada lance, aprender variantes inteiras e revisá-las na hora certa: um método para começar a usar nesta semana."
 date: "2026-12-04"
+takeaways:
+  - "Comece pequeno: de pretas, uma resposta para 1.e4 e outra para 1.d4; de brancas, um primeiro lance, escolhido pelas posições de que você gosta."
+  - "Entenda a ideia de cada lance e o plano do meio-jogo: eles trazem você de volta à linha quando a memória falha."
+  - "Aprenda variantes inteiras desde o primeiro lance e repita-as de memória, em vez de decorar posições soltas."
+  - "Revise cada linha logo antes de esquecê-la: no dia seguinte e depois em intervalos cada vez mais longos."
+  - "Teste a linha em partidas: cada ponto em que a partida sai da sua preparação é a próxima coisa a aprender."
 translationKey: "guide-opening"
 ---
 
