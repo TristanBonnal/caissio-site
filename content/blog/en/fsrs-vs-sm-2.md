@@ -2,6 +2,12 @@
 title: "FSRS vs SM-2: spaced repetition for chess openings"
 description: "SM-2 dates from 1987; FSRS learns from your reviews. What the public benchmark on 10,000 Anki users shows, and what it means for your chess openings."
 date: "2026-12-03"
+takeaways:
+  - "SM-2 spaces reviews with a fixed rule, the same for every learner, unchanged since 1987."
+  - "FSRS models your memory: for each move it estimates the probability that you still recall it, and adapts to your answers."
+  - "On the public benchmark of Anki reviews, FSRS predicts recall better than SM-2 for nearly every user."
+  - "Those data come from Anki cards, not chess moves, so Caïssio also tests FSRS-6 on simulated repertoires."
+  - "For a repertoire of hundreds of moves, FSRS has you review what you are about to forget, not what the calendar says."
 translationKey: "fsrs-vs-sm-2"
 ---
 

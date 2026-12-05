@@ -2,6 +2,12 @@
 title: "Cómo analizar tus partidas de ajedrez"
 description: "A solas primero, luego los momentos críticos, la apertura, el motor y de una a tres lecciones: una rutina de 20 minutos para aprender de cada partida."
 date: "2026-12-04"
+takeaways:
+  - "Guarda el método para las partidas que cuentan: partidas lentas, de club y los blitz que te dejaron una duda concreta."
+  - "Repasa primero la partida a solas y apunta lo que pensabas, antes de que el motor diga nada."
+  - "Marca los momentos críticos y luego mira dónde salió la partida de tu preparación, y por qué."
+  - "Solo entonces enciende el motor y clasifica sus veredictos: errores vistos, puntos ciegos y falsas alarmas."
+  - "Termina apuntando de una a tres lecciones por tema: deciden qué vas a entrenar después."
 translationKey: "guide-analysis"
 ---
 

@@ -11,8 +11,6 @@ usePageSeo({
   ogImageProps: { title: t('hero.title'), subtitle: t('hero.perks') },
 })
 
-useHead({ titleTemplate: null })
-
 function offer(name: string, price: number) {
   return { '@type': 'Offer', 'name': name, 'price': price.toFixed(2), 'priceCurrency': pricing.currency }
 }

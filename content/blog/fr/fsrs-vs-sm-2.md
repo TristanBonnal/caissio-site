@@ -2,6 +2,12 @@
 title: "FSRS ou SM-2 : répétition espacée et ouvertures"
 description: "SM-2 date de 1987, FSRS apprend de vos révisions. Ce que dit le benchmark public sur 10 000 utilisateurs d'Anki, et ce que ça change pour vos ouvertures."
 date: "2026-12-03"
+takeaways:
+  - "SM-2 espace les révisions selon une règle fixe, la même pour tous, inchangée depuis 1987."
+  - "FSRS modélise votre mémoire : pour chaque coup, il estime la probabilité que vous vous en souveniez et s'ajuste à vos réponses."
+  - "Sur le benchmark public des révisions Anki, FSRS prédit mieux que SM-2 pour la quasi-totalité des utilisateurs."
+  - "Ces données viennent de cartes Anki, pas de coups d'échecs : Caïssio teste donc aussi FSRS-6 sur des répertoires simulés."
+  - "Pour un répertoire de plusieurs centaines de coups, FSRS fait réviser ce que vous allez oublier, pas ce que dit le calendrier."
 translationKey: "fsrs-vs-sm-2"
 ---
 

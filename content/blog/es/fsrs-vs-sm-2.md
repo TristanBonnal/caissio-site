@@ -2,6 +2,12 @@
 title: "FSRS vs SM-2: repetición espaciada y aperturas"
 description: "SM-2 es de 1987; FSRS aprende de tus repasos. Lo que muestra el benchmark público con 10.000 usuarios de Anki, y lo que cambia para tus aperturas."
 date: "2026-12-03"
+takeaways:
+  - "SM-2 espacia los repasos con una regla fija, igual para todos, sin cambios desde 1987."
+  - "FSRS modela tu memoria: para cada jugada estima la probabilidad de que la recuerdes y se ajusta a tus respuestas."
+  - "En el benchmark público de repasos de Anki, FSRS predice mejor que SM-2 para casi todos los usuarios."
+  - "Esos datos vienen de tarjetas de Anki, no de jugadas de ajedrez: por eso Caïssio prueba también FSRS-6 con repertorios simulados."
+  - "Con un repertorio de cientos de jugadas, FSRS te hace repasar lo que estás a punto de olvidar, no lo que marca el calendario."
 translationKey: "fsrs-vs-sm-2"
 ---
 

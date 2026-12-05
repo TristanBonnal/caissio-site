@@ -32,9 +32,11 @@ npm run import:changelog               # importe les notes de version de l'app
 |---|---|---|
 | Textes du site (accueil, FAQ, menus, métadonnées) | `i18n/locales/{fr,en,es,pt-br}.json` | `docs/store-listing.md` |
 | Prix, essai, identifiant Play Store, éditeur, hébergeur | `app/app.config.ts` | écran Pro et écran À propos |
+| Profils publics de l'auteur (`publisher.profiles`) et de Caïssio (`app.profiles`), repris par la page À propos et le JSON-LD (`sameAs`) | `app/app.config.ts` | — |
+| Page À propos (`/a-propos/`, `/en/about/`, `/es/acerca-de/`, `/pt-br/sobre/`) : texte, section auteur dans `::author-section` | `content/pages/<langue>/about.md` ; chemins traduits dans `app/pages/about.vue` | `README.md` et `docs/store-listing.md` pour les faits sur l'app |
 | Liste des fonctionnalités, tableau Gratuit/Pro, captures associées | `app/utils/siteContent.ts` | quotas et fonctions Pro de l'app |
 | Politique de confidentialité | `content/pages/<langue>/privacy.md` | ancien `privacy.html` (dans `legacy/`) |
-| Articles de blog | `content/blog/<langue>/<slug>.md` | `docs/srs-simulation.md` pour l'article FSRS |
+| Articles de blog, dont leurs 3 à 5 points clés (`takeaways`) | `content/blog/<langue>/<slug>.md` | `docs/srs-simulation.md` pour l'article FSRS |
 | Captures d'écran | `public/screens/{fr,en,es,pt-br}/` | `docs/store/screens/<langue>/` (rendues depuis l'app par `tool/store_screens.sh`) via `npm run import:screens` |
 | Page Nouveautés (`/whats-new/`) | `app/data/changelog.json` | `lib/features/settings/changelog.dart` et `lib/core/l10n/app_{fr,en,es,pt}.arb` via `npm run import:changelog` |
 | Badges Google Play | `public/badges/` | — |

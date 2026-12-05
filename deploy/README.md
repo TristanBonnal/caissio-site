@@ -46,6 +46,12 @@ mod_evasive, if enabled, must allow a page visit's burst of requests (about 30):
 
 From then on, every push builds the site, and every push to `main` publishes it (`.github/workflows/deploy.yml`).
 
+## Search engine notification (IndexNow)
+
+Design: `openspec/changes/seo-foundations/design.md` (D7). The build writes `/indexnow-digests.json`: for each sitemap URL, a hash of the page's title, meta description and the text of its `main` element (`npm run build:indexnow`, part of `build:release`). Before uploading, the publish job fetches the live copy of that file; once the release is active, it sends the URLs that are new or whose digest changed to `https://api.indexnow.org/indexnow` in one request (`node scripts/indexnow.mjs submit <previous> <current>`), which Bing and the other IndexNow engines share. A commit that changes only styles or scripts sends nothing; without a live digest file (first publication), every page is sent once.
+
+The key is `INDEXNOW_KEY` in `scripts/indexnow.mjs`, and the engines check it at `https://caissio.app/<key>.txt` (`public/<key>.txt`): it is public by design. The step runs with `continue-on-error`: a refused or failed submission shows in the job's log (`IndexNow answered HTTP …`) and never fails or undoes the publication. HTTP 200 or 202 means accepted. To change the key, replace both the constant and the file in one commit. Submissions show in Bing Webmaster Tools, under IndexNow.
+
 ## Statistics (Matomo)
 
 Design: `openspec/changes/add-audience-measurement/design.md`. Matomo's interface is at `https://stats.caissio.app/`; the site sends its hits to `https://caissio.app/stats/matomo.php`, the only Matomo file reachable from `caissio.app`.

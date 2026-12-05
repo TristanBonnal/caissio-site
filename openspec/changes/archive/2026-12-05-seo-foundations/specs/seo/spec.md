@@ -41,7 +41,7 @@ Every page SHALL declare an absolute canonical URL on `https://caissio.app` with
 ## ADDED Requirements
 
 ### Requirement: Organization identity
-On every page, the JSON-LD `Organization` SHALL carry, besides its name, URL and logo, a one-sentence description in the page language and `sameAs` links to the Caïssio Play Store listing (`https://play.google.com/store/apps/details?id=fr.tristan.caissio`) and to each public profile of Caïssio or its maintainer listed on the About page.
+On every page, the JSON-LD `Organization` SHALL carry, besides its name, URL and logo, a one-sentence description in the page language and `sameAs` links to the Caïssio Play Store listing (`https://play.google.com/store/apps/details?id=fr.tristan.caissio`) and to each public profile of Caïssio itself; the maintainer's public profiles listed on the About page are the `sameAs` of his `Person`, not of the `Organization`.
 
 #### Scenario: Organization on an article
 - **WHEN** the JSON-LD of any English article is read

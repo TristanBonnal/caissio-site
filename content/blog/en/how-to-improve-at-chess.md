@@ -2,6 +2,12 @@
 title: "How to improve at chess: a weekly plan"
 description: "Games, tactics, openings, endgames, analysis: how to split your training time so that your games turn into lessons."
 date: "2026-12-04"
+takeaways:
+  - "Learn from games long enough to think, rapid or long club games, and analyse every one of them."
+  - "Do tactics a little every day: fifteen minutes daily beats two hours on Sunday."
+  - "Give openings a short, regular slot, mostly reviewing what you already know."
+  - "Learn the few endgames that come up in every club game, starting with king and pawn endings and the Lucena position."
+  - "Judge your progress over months, by the mistakes that disappear from your analyses, not by today's rating."
 translationKey: "guide-improve"
 ---
 

@@ -23,6 +23,7 @@ setI18nParams(Object.fromEntries(siteLocales
   .map(code => [code, { slug: translations.value![code]!.slice(1) }])))
 
 const articleUrl = `https://caissio.app${localePath(`/blog/${slug}`)}`
+const author = useAuthor()
 
 useSeoMeta({
   title: article.value.title,
@@ -45,12 +46,13 @@ useSchemaOrg([
     'datePublished': article.value.date,
     'dateModified': article.value.updated ?? article.value.date,
     'inLanguage': locale.value === 'pt-br' ? 'pt-BR' : locale.value,
-    'author': { '@type': 'Person', 'name': 'Tristan Bonnal' },
+    'author': { '@id': authorId },
   }),
+  author.person,
   defineBreadcrumb({
     itemListElement: [
       { name: 'Caïssio', item: localePath('/') },
-      { name: t('blog.title'), item: localePath('/blog') },
+      { name: t('nav.blog'), item: localePath('/blog') },
       { name: article.value.title, item: articleUrl },
     ],
   }),
@@ -69,11 +71,19 @@ useSchemaOrg([
       <h1 class="text-3xl leading-tight font-bold sm:text-5xl">{{ article.title }}</h1>
       <p class="mt-4 text-lg text-muted">{{ article.description }}</p>
       <p class="mt-4 text-sm text-muted">
-        <time :datetime="article.date">{{ t('blog.published', { date: formatDate(article.date) }) }}</time>
+        {{ t('blog.by') }} <NuxtLink :to="author.path" rel="author" class="font-semibold text-ink underline-offset-4 hover:underline">{{ author.name }}</NuxtLink>
+        · <time :datetime="article.date">{{ t('blog.published', { date: formatDate(article.date) }) }}</time>
         <template v-if="article.updated"> · {{ t('blog.updated', { date: formatDate(article.updated) }) }}</template>
         · {{ t('blog.readingTime', { minutes: readingMinutes(article.body) }) }}
       </p>
     </header>
+
+    <section data-key-points aria-labelledby="key-points-title" class="card mt-10 max-w-3xl p-6 sm:p-8">
+      <h2 id="key-points-title" class="font-display text-xl font-bold">{{ t('blog.keyPoints') }}</h2>
+      <ul class="mt-4 list-disc space-y-2 pl-5 marker:text-soft">
+        <li v-for="point in article.takeaways" :key="point">{{ point }}</li>
+      </ul>
+    </section>
 
     <ContentRenderer :value="article" class="prose-site mt-10" />
 

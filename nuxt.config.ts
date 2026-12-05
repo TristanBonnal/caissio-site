@@ -75,6 +75,8 @@ export default defineNuxtConfig({
     defaultLocale: 'fr',
     detectBrowserLanguage: false,
     trailingSlash: true,
+    // Pages with a translated path declare it in definePageMeta({ i18n: { paths } }) (seo-foundations D1).
+    customRoutes: 'meta',
     experimental: { strictSeo: true },
     // No <i18n-t> or v-t in the app, so vue-i18n's global components stay out of the bundle.
     // Keep the message compiler: messages fetched at runtime with placeholders ({date}) need it.

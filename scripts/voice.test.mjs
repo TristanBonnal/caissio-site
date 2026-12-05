@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
-import { avoidedPhrases, isVoiceChecked, metaLengthFaults, articleLengthFaults } from './voice.mjs'
+import { avoidedPhrases, isVoiceChecked, metaLengthFaults, articleLengthFaults, takeawaysOf, takeawaysFaults } from './voice.mjs'
 
 test('finds an avoided phrase whatever its case and accents', () => {
   assert.deepEqual(avoidedPhrases('Une méthode RÉVOLUTIONNAIRE pour vos ouvertures', ['révolutionnaire']), ['révolutionnaire'])
@@ -33,10 +33,9 @@ test('checks the voice of site copy but not of legal pages or alt texts', () => 
   }
 })
 
-test('counts a page title with the site name the template adds, except on the home page', () => {
-  const sixtyOne = 'x'.repeat(61)
-  assert.deepEqual(metaLengthFaults(new Map([['meta.homeTitle', 'x'.repeat(60)]])), [])
-  assert.deepEqual(metaLengthFaults(new Map([['meta.homeTitle', sixtyOne]])), ['meta.homeTitle: title is 61 characters, at most 60'])
+test('counts every page title with the site name the template adds, the home page\'s too', () => {
+  assert.deepEqual(metaLengthFaults(new Map([['meta.homeTitle', 'x'.repeat(50)]])), [])
+  assert.deepEqual(metaLengthFaults(new Map([['meta.homeTitle', 'x'.repeat(51)]])), ['meta.homeTitle: title is 61 characters with " | Caïssio", at most 60'])
   assert.deepEqual(metaLengthFaults(new Map([['meta.blogTitle', 'x'.repeat(50)]])), [])
   assert.deepEqual(metaLengthFaults(new Map([['meta.blogTitle', 'x'.repeat(51)]])), ['meta.blogTitle: title is 61 characters with " | Caïssio", at most 60'])
 })
@@ -64,4 +63,33 @@ test('the voice guide lists every avoided phrase of its language', async () => {
     assert.ok(section, `no section for ${locale}`)
     for (const phrase of phrases) assert.ok(section.includes(`"${phrase}"`), `${locale}: "${phrase}" missing from the guide`)
   }
+})
+
+const article = takeaways => `---
+title: "How to learn a chess opening"
+description: "A method."
+date: "2026-12-04"
+${takeaways}translationKey: "guide-opening"
+---
+
+Body.
+`
+
+test('reads the key points of an article\'s front matter', () => {
+  assert.deepEqual(takeawaysOf(article('takeaways:\n  - "Pick few lines: one answer to each."\n  - Learn whole variations.\n  - \'Review them at the right time.\'\n')), [
+    'Pick few lines: one answer to each.',
+    'Learn whole variations.',
+    'Review them at the right time.',
+  ])
+  assert.equal(takeawaysOf(article('')), undefined)
+})
+
+test('wants 3 to 5 key points of at most 160 characters', () => {
+  const point = 'x'.repeat(160)
+  assert.deepEqual(takeawaysFaults([point, point, point]), [])
+  assert.deepEqual(takeawaysFaults([point, point, point, point, point]), [])
+  assert.deepEqual(takeawaysFaults(undefined), ['no key points (takeaways), 3 to 5 expected'])
+  assert.deepEqual(takeawaysFaults([point, point]), ['2 key points, 3 to 5 expected'])
+  assert.deepEqual(takeawaysFaults([point, point, point, point, point, point]), ['6 key points, 3 to 5 expected'])
+  assert.deepEqual(takeawaysFaults([point, `${point}y`, point]), ['key point 2 is 161 characters, at most 160'])
 })

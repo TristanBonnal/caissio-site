@@ -18,7 +18,7 @@ These fixes are cheap while the site has 36 URLs, and the opening pages that fol
 - The blog listing presents itself as guides to improve at chess (openings, analysis, training plan), with an `h1` that names that subject instead of "Blog". Article URLs do not change.
 - Each article opens with a "L'essentiel" / "Key points" / "Lo esencial" / "O essencial" box of 3 to 5 one-sentence points that answer its title, and shows a byline naming its author with a link to the About page.
 - A new About page (`/a-propos/`, `/en/about/`, `/es/acerca-de/`, `/pt-br/sobre/`, one path per language) says in one sentence what Caïssio is, then who makes it and why, how it works (FSRS-6, offline, private, GPL), what it is not (not affiliated with lichess or Chess.com), and how to reach its author. The footer links to it.
-- Structured data names the people and places behind the site: the `Organization` gains a description and `sameAs` links (the Play Store listing and the maintainer's public profiles), each article's author links to the About page, and the About page is an `AboutPage`.
+- Structured data names the people and places behind the site: the `Organization` gains a description and `sameAs` links (the Play Store listing and Caïssio's own profiles; the maintainer's public profiles go to his `Person`), each article's author links to the About page, and the About page is an `AboutPage`.
 - A visitor whose language is none of the four gets the English version by default (`x-default`).
 - After each publication, the URLs whose content changed are sent to IndexNow, which Bing and other engines read. Google Search Console and Bing Webmaster Tools are set up by the maintainer, outside the repository.
 
