@@ -4,7 +4,7 @@ Apply after `seo-foundations`, `add-opening-pages`, `add-free-tools` and `publis
 
 ## 1. Decisions with the maintainer
 
-- [ ] 1.1 Confirm with the maintainer the language (German or another), the address form ("du"), and the German-speaking chess player who will review each batch (D1, D6); record the outcome in design.md; verify a reviewer is named before any German page is written
+- [x] 1.1 Confirm with the maintainer the language (German or another), the address form ("du"), and whether a German-speaking chess player reviews each batch (D1, D6); record the outcome in design.md; verify D6 states the review rule before any German page is written (2026-12-06: German, "du", no outside reviewer: German follows the same native-writing rules as the other languages, see D6)
 
 ## 2. A fifth locale in code
 
@@ -16,17 +16,17 @@ Apply after `seo-foundations`, `add-opening-pages`, `add-free-tools` and `publis
 
 ## 3. Voice and starter texts
 
-- [ ] 3.1 Write the German section of `docs/voice.md` (du, at least 20 chess terms, phrases to avoid, before/after examples) and the German avoid list in `content/voice-avoid.json`; have the reviewer read it; verify the editorial-voice scenario
+- [ ] 3.1 Write the German section of `docs/voice.md` (du, at least 20 chess terms, phrases to avoid, before/after examples) and the German avoid list in `content/voice-avoid.json`; verify the editorial-voice scenario
 - [ ] 3.2 Write the import tests first: a starter key missing from `i18n/starters-de.json` fails naming the key and `de`; a German key the app dropped is reported. See them fail, extend the import (D4); verify the tests pass
-- [ ] 3.3 Write `i18n/starters-de.json` (names, ideas, chapter names, notes) with the reviewer; verify the import passes and the German Caro-Kann advance section shows German letters and the German note
+- [ ] 3.3 Write `i18n/starters-de.json` (names, ideas, chapter names, notes); verify the import passes and the German Caro-Kann advance section shows German letters and the German note
 
 ## 4. Writing, in batches
 
-- [ ] 4.1 Batch 1: `de.json` strings, home page, privacy policy, Impressum, About, feedback; reviewed, then published; verify `check:content` and `check:seo` pass and the German home title holds "Schacheröffnungen" within 40 characters
-- [ ] 4.2 Batch 2: the three guides and the FSRS article, with their key points; reviewed, then published; verify `/de/blog/` lists four articles and the switcher on each lands on its translations
-- [ ] 4.3 Batch 3: the openings hub and the 12 opening pages; reviewed, then published; verify the opening content checks pass in German
-- [ ] 4.4 Batch 4: the tools page and the four tools' texts and quiz reasons; reviewed, then published; verify each tool works in German, including German piece letters in the finder
-- [ ] 4.5 Batch 5: the study; reviewed, then published; verify the study's number checks pass in German
+- [ ] 4.1 Batch 1: `de.json` strings, home page, privacy policy, Impressum, About, feedback; checked against the German voice section, then published; verify `check:content` and `check:seo` pass and the German home title holds "Schacheröffnungen" within 40 characters
+- [ ] 4.2 Batch 2: the three guides and the FSRS article, with their key points; checked against the German voice section, then published; verify `/de/blog/` lists four articles and the switcher on each lands on its translations
+- [ ] 4.3 Batch 3: the openings hub and the 12 opening pages; checked against the German voice section, then published; verify the opening content checks pass in German
+- [ ] 4.4 Batch 4: the tools page and the four tools' texts and quiz reasons; checked against the German voice section, then published; verify each tool works in German, including German piece letters in the finder
+- [ ] 4.5 Batch 5: the study; checked against the German voice section, then published; verify the study's number checks pass in German
 
 ## 5. Integration checks
 
