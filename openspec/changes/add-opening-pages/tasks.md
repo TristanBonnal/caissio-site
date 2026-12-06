@@ -26,7 +26,7 @@ Apply after `seo-foundations` is archived: this change uses its translated paths
 
 ## 4. Writing, in batches
 
-- [ ] 4.1 Write the 12 outlines (D8): idea, who it suits, each chapter's plans and usual mistake, 3 to 5 questions taken from each language's searches, sources for any number, the two related pages (D7), and the final slugs of `e4_others` and `open_games`; have the maintainer review them; verify each outline covers every imported chapter
+- [x] 4.1 Write the 12 outlines (D8): idea, who it suits, each chapter's plans and usual mistake, 3 to 5 questions taken from each language's searches, sources for any number, the two related pages (D7), and the final slugs of `e4_others` and `open_games`; have the maintainer review them; verify each outline covers every imported chapter
 - [ ] 4.2 Write the hub introductions in the four languages (150 to 300 words, linking to the guide on learning an opening); verify `check:content` passes and the hub lists the published pages in two groups
 - [ ] 4.3 Batch 1: Caro-Kann, London System, Italian Game. French first, reviewed by the maintainer, then English, Spanish and Portuguese natively; verify `check:content` passes, every move sequence in the prose is legal by `chess.js`, and the 12 pages render with their diagrams, questions, card and related links
 - [ ] 4.4 Batch 2: Sicilian Najdorf, French Defense, Queen's Gambit, with the same steps and checks as 4.3
