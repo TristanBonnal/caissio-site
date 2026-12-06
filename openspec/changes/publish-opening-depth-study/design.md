@@ -58,7 +58,7 @@ Positions are replayed with `chess.js` in worker threads, one per core. It runs 
 - Rejected: running in GitHub Actions — hours of compute and tens of GB of transfer on every build for figures that change once a year.
 
 ### D5. Charts as build-time SVG
-A renderer turns the aggregates into SVG charts in the site's palette, following the dataviz skill (read before the first chart). Each chart is placed in the article as an image with an alt text stating its finding, followed by a table of its numbers. The three charts are:
+A renderer turns the aggregates into SVG charts in the site's palette, following the dataviz skill (read before the first chart). Each chart is inlined in the prerendered article as an SVG with `role="img"`, its title and an alt text stating its finding as accessible name, followed by a table of its numbers. Inline rather than an `<img>` file, so that its colours follow the site's theme toggle as well as the system setting (CSS variables and `light-dark()`); the renderer also draws fixed light or dark colours for image files. Figures in the prose come from the same aggregates through an inline `:study-value` block, checked by `check:content`. The three charts are:
 - the move where games leave the book, by band, one line per speed;
 - the score of the player who leaves first, by band, with intervals;
 - the top openings per band.
