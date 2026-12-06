@@ -1,6 +1,7 @@
 import { readFile, readdir } from 'node:fs/promises'
 import { join } from 'node:path'
 import { hubIntroFaults, openingFaults } from './opening-content.mjs'
+import { studyFaults } from './study-content.mjs'
 import { toolFaults, toolsCoverageFaults } from './tool-content.mjs'
 import { avoidedPhrases, isVoiceChecked, metaLengthFaults, articleLengthFaults, takeawaysOf, takeawaysFaults } from './voice.mjs'
 
@@ -60,7 +61,7 @@ async function markdownFiles(directory) {
 
 for (const file of await markdownFiles(contentDir)) {
   if (!file.split('/').includes(referenceLocale)) continue
-  const text = (await readFile(file, 'utf8')).replace(/^---[\s\S]*?---/, '').replace(/```[\s\S]*?```/g, '').replace(/`[^`]*`/g, '').replace(/\]\([^)]*\)/g, ']')
+  const text = (await readFile(file, 'utf8')).replace(/^---[\s\S]*?---/, '').replace(/```[\s\S]*?```/g, '').replace(/`[^`]*`/g, '').replace(/\]\([^)]*\)/g, ']').replace(/:[a-z-]+\{[^}]*\}/g, '0')
   for (const fault of frenchTypographyFaults(text)) errors.push(`${file}: French typography: …${fault}…`)
 }
 
@@ -89,6 +90,12 @@ for (const file of await markdownFiles(join(contentDir, 'blog'))) {
   errors.push(...articleLengthFaults(article).map(fault => `${file}: ${fault}`))
   errors.push(...takeawaysFaults(takeawaysOf(markdown)).map(fault => `${file}: ${fault}`))
   for (const phrase of avoidedPhrases(markdown, avoidByLocale[locale] ?? [])) errors.push(`${file}: uses "${phrase}", avoided by the voice guide`)
+  const studyName = frontmatterField(markdown, 'study')
+  if (studyName) {
+    const study = await readFile(join(contentDir, 'data', `${studyName}.json`), 'utf8').then(JSON.parse).catch(() => null)
+    if (!study) errors.push(`${file}: no aggregates file content/data/${studyName}.json`)
+    else errors.push(...studyFaults({ file, markdown, study, locale }))
+  }
 }
 
 // Opening pages and the hub introductions (add-opening-pages).

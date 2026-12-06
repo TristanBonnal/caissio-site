@@ -1,0 +1,21 @@
+# License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit "Caïssio, caissio.app"
+# Source: lichess.org open database (CC0), https://database.lichess.org/
+# Month: 2026-11
+# Definitions: https://caissio.app/en/blog/when-do-chess-players-leave-opening-theory/#methods
+book_threshold,book_positions,rating_band,median_move,leaver_score_pct
+25,94409,under 1000,3,47.3
+25,94409,1000-1199,4,47.7
+25,94409,1200-1399,4,48.1
+25,94409,1400-1599,4,48.2
+25,94409,1600-1799,4,48.5
+25,94409,1800-1999,5,48.6
+25,94409,2000-2199,5,48.4
+25,94409,2200 and above,6,48.8
+100,22508,under 1000,3,47.6
+100,22508,1000-1199,3,48
+100,22508,1200-1399,4,48.3
+100,22508,1400-1599,4,48.4
+100,22508,1600-1799,4,48.7
+100,22508,1800-1999,4,48.8
+100,22508,2000-2199,5,48.7
+100,22508,2200 and above,5,49.2

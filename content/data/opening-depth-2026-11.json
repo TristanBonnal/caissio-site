@@ -1,0 +1,1213 @@
+{
+  "study": "opening-depth",
+  "month": "2026-11",
+  "source": "https://database.lichess.org/standard/lichess_db_standard_rated_2026-11.pgn.zst",
+  "sourceLicense": "CC0 1.0",
+  "definitions": {
+    "speeds": [
+      "blitz",
+      "rapid",
+      "classical"
+    ],
+    "minPlies": 20,
+    "bands": [
+      "under 1000",
+      "1000-1199",
+      "1200-1399",
+      "1400-1599",
+      "1600-1799",
+      "1800-1999",
+      "2000-2199",
+      "2200 and above"
+    ],
+    "sameLevelPoints": 100,
+    "book": {
+      "minRating": 2200,
+      "threshold": 50,
+      "plies": 40
+    },
+    "openingPlies": 40,
+    "thinCell": 2000,
+    "sampleEvery": 11
+  },
+  "counts": {
+    "gamesRead": 95146393,
+    "malformed": 0,
+    "kept": {
+      "blitz": 41097746,
+      "rapid": 15976730,
+      "classical": 583718,
+      "total": 57658194
+    },
+    "sampled": {
+      "blitz": 3738742,
+      "rapid": 1453421,
+      "classical": 53055,
+      "total": 5245218
+    },
+    "bookGames": 1575269,
+    "bookPositions": 45859
+  },
+  "leaving": {
+    "blitz": [
+      {
+        "band": "under 1000",
+        "n": 228676,
+        "q1": 2,
+        "median": 3,
+        "q3": 4,
+        "stillInBook": 0
+      },
+      {
+        "band": "1000-1199",
+        "n": 348474,
+        "q1": 3,
+        "median": 4,
+        "q3": 4,
+        "stillInBook": 0
+      },
+      {
+        "band": "1200-1399",
+        "n": 520248,
+        "q1": 3,
+        "median": 4,
+        "q3": 5,
+        "stillInBook": 0
+      },
+      {
+        "band": "1400-1599",
+        "n": 695470,
+        "q1": 3,
+        "median": 4,
+        "q3": 5,
+        "stillInBook": 0
+      },
+      {
+        "band": "1600-1799",
+        "n": 777127,
+        "q1": 3,
+        "median": 4,
+        "q3": 5,
+        "stillInBook": 0
+      },
+      {
+        "band": "1800-1999",
+        "n": 659871,
+        "q1": 3,
+        "median": 4,
+        "q3": 6,
+        "stillInBook": 0
+      },
+      {
+        "band": "2000-2199",
+        "n": 348670,
+        "q1": 4,
+        "median": 5,
+        "q3": 6,
+        "stillInBook": 0
+      },
+      {
+        "band": "2200 and above",
+        "n": 160206,
+        "q1": 4,
+        "median": 6,
+        "q3": 7,
+        "stillInBook": 0.1
+      }
+    ],
+    "rapid": [
+      {
+        "band": "under 1000",
+        "n": 170195,
+        "q1": 2,
+        "median": 3,
+        "q3": 4,
+        "stillInBook": 0
+      },
+      {
+        "band": "1000-1199",
+        "n": 195285,
+        "q1": 3,
+        "median": 4,
+        "q3": 4,
+        "stillInBook": 0
+      },
+      {
+        "band": "1200-1399",
+        "n": 256523,
+        "q1": 3,
+        "median": 4,
+        "q3": 5,
+        "stillInBook": 0
+      },
+      {
+        "band": "1400-1599",
+        "n": 297062,
+        "q1": 3,
+        "median": 4,
+        "q3": 5,
+        "stillInBook": 0
+      },
+      {
+        "band": "1600-1799",
+        "n": 270007,
+        "q1": 3,
+        "median": 4,
+        "q3": 5,
+        "stillInBook": 0
+      },
+      {
+        "band": "1800-1999",
+        "n": 181054,
+        "q1": 4,
+        "median": 4,
+        "q3": 6,
+        "stillInBook": 0
+      },
+      {
+        "band": "2000-2199",
+        "n": 66240,
+        "q1": 4,
+        "median": 5,
+        "q3": 6,
+        "stillInBook": 0
+      },
+      {
+        "band": "2200 and above",
+        "n": 17055,
+        "q1": 5,
+        "median": 6,
+        "q3": 8,
+        "stillInBook": 0.2
+      }
+    ],
+    "classical": [
+      {
+        "band": "under 1000",
+        "n": 1455,
+        "tooFew": true
+      },
+      {
+        "band": "1000-1199",
+        "n": 4122,
+        "q1": 2,
+        "median": 3,
+        "q3": 4,
+        "stillInBook": 0
+      },
+      {
+        "band": "1200-1399",
+        "n": 8612,
+        "q1": 3,
+        "median": 3,
+        "q3": 4,
+        "stillInBook": 0
+      },
+      {
+        "band": "1400-1599",
+        "n": 15923,
+        "q1": 3,
+        "median": 4,
+        "q3": 4,
+        "stillInBook": 0
+      },
+      {
+        "band": "1600-1799",
+        "n": 13064,
+        "q1": 3,
+        "median": 4,
+        "q3": 5,
+        "stillInBook": 0
+      },
+      {
+        "band": "1800-1999",
+        "n": 6891,
+        "q1": 4,
+        "median": 5,
+        "q3": 6,
+        "stillInBook": 0
+      },
+      {
+        "band": "2000-2199",
+        "n": 2160,
+        "q1": 4,
+        "median": 5,
+        "q3": 7,
+        "stillInBook": 0
+      },
+      {
+        "band": "2200 and above",
+        "n": 828,
+        "tooFew": true
+      }
+    ],
+    "all": [
+      {
+        "band": "under 1000",
+        "n": 400326,
+        "q1": 2,
+        "median": 3,
+        "q3": 4,
+        "stillInBook": 0
+      },
+      {
+        "band": "1000-1199",
+        "n": 547881,
+        "q1": 3,
+        "median": 4,
+        "q3": 4,
+        "stillInBook": 0
+      },
+      {
+        "band": "1200-1399",
+        "n": 785383,
+        "q1": 3,
+        "median": 4,
+        "q3": 5,
+        "stillInBook": 0
+      },
+      {
+        "band": "1400-1599",
+        "n": 1008455,
+        "q1": 3,
+        "median": 4,
+        "q3": 5,
+        "stillInBook": 0
+      },
+      {
+        "band": "1600-1799",
+        "n": 1060198,
+        "q1": 3,
+        "median": 4,
+        "q3": 5,
+        "stillInBook": 0
+      },
+      {
+        "band": "1800-1999",
+        "n": 847816,
+        "q1": 3,
+        "median": 4,
+        "q3": 6,
+        "stillInBook": 0
+      },
+      {
+        "band": "2000-2199",
+        "n": 417070,
+        "q1": 4,
+        "median": 5,
+        "q3": 6,
+        "stillInBook": 0
+      },
+      {
+        "band": "2200 and above",
+        "n": 178089,
+        "q1": 5,
+        "median": 6,
+        "q3": 8,
+        "stillInBook": 0.1
+      }
+    ]
+  },
+  "leaverScore": {
+    "blitz": [
+      {
+        "band": "under 1000",
+        "n": 176532,
+        "score": 47.7,
+        "low": 47.5,
+        "high": 47.9
+      },
+      {
+        "band": "1000-1199",
+        "n": 303587,
+        "score": 48.3,
+        "low": 48.1,
+        "high": 48.5
+      },
+      {
+        "band": "1200-1399",
+        "n": 466491,
+        "score": 48.7,
+        "low": 48.5,
+        "high": 48.8
+      },
+      {
+        "band": "1400-1599",
+        "n": 624867,
+        "score": 48.7,
+        "low": 48.5,
+        "high": 48.8
+      },
+      {
+        "band": "1600-1799",
+        "n": 683223,
+        "score": 48.9,
+        "low": 48.8,
+        "high": 49
+      },
+      {
+        "band": "1800-1999",
+        "n": 561278,
+        "score": 48.9,
+        "low": 48.8,
+        "high": 49
+      },
+      {
+        "band": "2000-2199",
+        "n": 282443,
+        "score": 48.6,
+        "low": 48.5,
+        "high": 48.8
+      },
+      {
+        "band": "2200 and above",
+        "n": 116299,
+        "score": 48.9,
+        "low": 48.7,
+        "high": 49.2
+      }
+    ],
+    "rapid": [
+      {
+        "band": "under 1000",
+        "n": 125732,
+        "score": 47.1,
+        "low": 46.8,
+        "high": 47.4
+      },
+      {
+        "band": "1000-1199",
+        "n": 160455,
+        "score": 46.9,
+        "low": 46.7,
+        "high": 47.1
+      },
+      {
+        "band": "1200-1399",
+        "n": 218653,
+        "score": 47.5,
+        "low": 47.3,
+        "high": 47.7
+      },
+      {
+        "band": "1400-1599",
+        "n": 255807,
+        "score": 47.8,
+        "low": 47.6,
+        "high": 48
+      },
+      {
+        "band": "1600-1799",
+        "n": 231631,
+        "score": 48.4,
+        "low": 48.2,
+        "high": 48.6
+      },
+      {
+        "band": "1800-1999",
+        "n": 148059,
+        "score": 48.4,
+        "low": 48.2,
+        "high": 48.7
+      },
+      {
+        "band": "2000-2199",
+        "n": 49259,
+        "score": 48.7,
+        "low": 48.3,
+        "high": 49.1
+      },
+      {
+        "band": "2200 and above",
+        "n": 10277,
+        "score": 48.7,
+        "low": 47.7,
+        "high": 49.6
+      }
+    ],
+    "classical": [
+      {
+        "band": "under 1000",
+        "n": 746,
+        "tooFew": true
+      },
+      {
+        "band": "1000-1199",
+        "n": 2621,
+        "score": 46.8,
+        "low": 44.9,
+        "high": 48.7
+      },
+      {
+        "band": "1200-1399",
+        "n": 6379,
+        "score": 46.9,
+        "low": 45.7,
+        "high": 48.1
+      },
+      {
+        "band": "1400-1599",
+        "n": 11756,
+        "score": 46.5,
+        "low": 45.6,
+        "high": 47.4
+      },
+      {
+        "band": "1600-1799",
+        "n": 10002,
+        "score": 47.6,
+        "low": 46.7,
+        "high": 48.6
+      },
+      {
+        "band": "1800-1999",
+        "n": 4477,
+        "score": 47.3,
+        "low": 45.8,
+        "high": 48.7
+      },
+      {
+        "band": "2000-2199",
+        "n": 1110,
+        "tooFew": true
+      },
+      {
+        "band": "2200 and above",
+        "n": 334,
+        "tooFew": true
+      }
+    ],
+    "all": [
+      {
+        "band": "under 1000",
+        "n": 303010,
+        "score": 47.4,
+        "low": 47.3,
+        "high": 47.6
+      },
+      {
+        "band": "1000-1199",
+        "n": 466663,
+        "score": 47.8,
+        "low": 47.7,
+        "high": 47.9
+      },
+      {
+        "band": "1200-1399",
+        "n": 691523,
+        "score": 48.3,
+        "low": 48.2,
+        "high": 48.4
+      },
+      {
+        "band": "1400-1599",
+        "n": 892430,
+        "score": 48.4,
+        "low": 48.3,
+        "high": 48.5
+      },
+      {
+        "band": "1600-1799",
+        "n": 924856,
+        "score": 48.8,
+        "low": 48.6,
+        "high": 48.9
+      },
+      {
+        "band": "1800-1999",
+        "n": 713814,
+        "score": 48.8,
+        "low": 48.7,
+        "high": 48.9
+      },
+      {
+        "band": "2000-2199",
+        "n": 332812,
+        "score": 48.6,
+        "low": 48.5,
+        "high": 48.8
+      },
+      {
+        "band": "2200 and above",
+        "n": 126910,
+        "score": 48.9,
+        "low": 48.7,
+        "high": 49.2
+      }
+    ]
+  },
+  "openings": [
+    {
+      "band": "under 1000",
+      "n": 400326,
+      "top": [
+        {
+          "name": "Queen's Pawn Game",
+          "n": 42042,
+          "share": 10.5,
+          "whiteScore": 51
+        },
+        {
+          "name": "King's Pawn Game",
+          "n": 41266,
+          "share": 10.3,
+          "whiteScore": 50.1
+        },
+        {
+          "name": "Scandinavian Defense",
+          "n": 23524,
+          "share": 5.9,
+          "whiteScore": 51.2
+        },
+        {
+          "name": "Italian Game",
+          "n": 22054,
+          "share": 5.5,
+          "whiteScore": 52.1
+        },
+        {
+          "name": "French Defense",
+          "n": 17478,
+          "share": 4.4,
+          "whiteScore": 50
+        },
+        {
+          "name": "Caro-Kann Defense",
+          "n": 14461,
+          "share": 3.6,
+          "whiteScore": 49.2
+        },
+        {
+          "name": "Four Knights Game",
+          "n": 13981,
+          "share": 3.5,
+          "whiteScore": 50.9
+        },
+        {
+          "name": "Petrov's Defense",
+          "n": 13498,
+          "share": 3.4,
+          "whiteScore": 55.5
+        },
+        {
+          "name": "Bishop's Opening",
+          "n": 13048,
+          "share": 3.3,
+          "whiteScore": 48.7
+        },
+        {
+          "name": "Sicilian Defense",
+          "n": 12587,
+          "share": 3.1,
+          "whiteScore": 48.5
+        }
+      ]
+    },
+    {
+      "band": "1000-1199",
+      "n": 547881,
+      "top": [
+        {
+          "name": "Queen's Pawn Game",
+          "n": 59320,
+          "share": 10.8,
+          "whiteScore": 52.4
+        },
+        {
+          "name": "Italian Game",
+          "n": 39273,
+          "share": 7.2,
+          "whiteScore": 51.6
+        },
+        {
+          "name": "King's Pawn Game",
+          "n": 36695,
+          "share": 6.7,
+          "whiteScore": 50.8
+        },
+        {
+          "name": "Scandinavian Defense",
+          "n": 33206,
+          "share": 6.1,
+          "whiteScore": 52
+        },
+        {
+          "name": "French Defense",
+          "n": 28817,
+          "share": 5.3,
+          "whiteScore": 49.9
+        },
+        {
+          "name": "Sicilian Defense",
+          "n": 27603,
+          "share": 5,
+          "whiteScore": 48.4
+        },
+        {
+          "name": "Caro-Kann Defense",
+          "n": 25525,
+          "share": 4.7,
+          "whiteScore": 49.3
+        },
+        {
+          "name": "Philidor Defense",
+          "n": 16738,
+          "share": 3.1,
+          "whiteScore": 52.4
+        },
+        {
+          "name": "Four Knights Game",
+          "n": 16318,
+          "share": 3,
+          "whiteScore": 51.2
+        },
+        {
+          "name": "Scotch Game",
+          "n": 15731,
+          "share": 2.9,
+          "whiteScore": 53.7
+        }
+      ]
+    },
+    {
+      "band": "1200-1399",
+      "n": 785383,
+      "top": [
+        {
+          "name": "Queen's Pawn Game",
+          "n": 82178,
+          "share": 10.5,
+          "whiteScore": 52.4
+        },
+        {
+          "name": "Italian Game",
+          "n": 54636,
+          "share": 7,
+          "whiteScore": 52
+        },
+        {
+          "name": "Sicilian Defense",
+          "n": 53186,
+          "share": 6.8,
+          "whiteScore": 48.6
+        },
+        {
+          "name": "French Defense",
+          "n": 46598,
+          "share": 5.9,
+          "whiteScore": 50
+        },
+        {
+          "name": "Scandinavian Defense",
+          "n": 44721,
+          "share": 5.7,
+          "whiteScore": 51.7
+        },
+        {
+          "name": "Caro-Kann Defense",
+          "n": 41562,
+          "share": 5.3,
+          "whiteScore": 49.5
+        },
+        {
+          "name": "King's Pawn Game",
+          "n": 36860,
+          "share": 4.7,
+          "whiteScore": 51.7
+        },
+        {
+          "name": "Philidor Defense",
+          "n": 25564,
+          "share": 3.3,
+          "whiteScore": 52.1
+        },
+        {
+          "name": "Scotch Game",
+          "n": 23675,
+          "share": 3,
+          "whiteScore": 54.9
+        },
+        {
+          "name": "Ruy Lopez",
+          "n": 20502,
+          "share": 2.6,
+          "whiteScore": 53.8
+        }
+      ]
+    },
+    {
+      "band": "1400-1599",
+      "n": 1008455,
+      "top": [
+        {
+          "name": "Queen's Pawn Game",
+          "n": 101265,
+          "share": 10,
+          "whiteScore": 51.7
+        },
+        {
+          "name": "Sicilian Defense",
+          "n": 88975,
+          "share": 8.8,
+          "whiteScore": 48.6
+        },
+        {
+          "name": "French Defense",
+          "n": 63903,
+          "share": 6.3,
+          "whiteScore": 49.4
+        },
+        {
+          "name": "Italian Game",
+          "n": 58565,
+          "share": 5.8,
+          "whiteScore": 51.5
+        },
+        {
+          "name": "Caro-Kann Defense",
+          "n": 57650,
+          "share": 5.7,
+          "whiteScore": 48.9
+        },
+        {
+          "name": "Scandinavian Defense",
+          "n": 55783,
+          "share": 5.5,
+          "whiteScore": 50.3
+        },
+        {
+          "name": "King's Pawn Game",
+          "n": 34543,
+          "share": 3.4,
+          "whiteScore": 50.9
+        },
+        {
+          "name": "Philidor Defense",
+          "n": 31844,
+          "share": 3.2,
+          "whiteScore": 51.7
+        },
+        {
+          "name": "Scotch Game",
+          "n": 29002,
+          "share": 2.9,
+          "whiteScore": 54.5
+        },
+        {
+          "name": "Queen's Gambit Declined",
+          "n": 25633,
+          "share": 2.5,
+          "whiteScore": 54.3
+        }
+      ]
+    },
+    {
+      "band": "1600-1799",
+      "n": 1060198,
+      "top": [
+        {
+          "name": "Sicilian Defense",
+          "n": 120171,
+          "share": 11.3,
+          "whiteScore": 49.8
+        },
+        {
+          "name": "Queen's Pawn Game",
+          "n": 98952,
+          "share": 9.3,
+          "whiteScore": 52.5
+        },
+        {
+          "name": "French Defense",
+          "n": 72895,
+          "share": 6.9,
+          "whiteScore": 49.9
+        },
+        {
+          "name": "Caro-Kann Defense",
+          "n": 64758,
+          "share": 6.1,
+          "whiteScore": 49.7
+        },
+        {
+          "name": "Scandinavian Defense",
+          "n": 57128,
+          "share": 5.4,
+          "whiteScore": 50.2
+        },
+        {
+          "name": "Italian Game",
+          "n": 50624,
+          "share": 4.8,
+          "whiteScore": 51.6
+        },
+        {
+          "name": "English Opening",
+          "n": 32237,
+          "share": 3,
+          "whiteScore": 52.9
+        },
+        {
+          "name": "Queen's Gambit Declined",
+          "n": 31914,
+          "share": 3,
+          "whiteScore": 54.7
+        },
+        {
+          "name": "Philidor Defense",
+          "n": 27961,
+          "share": 2.6,
+          "whiteScore": 53.1
+        },
+        {
+          "name": "Scotch Game",
+          "n": 25601,
+          "share": 2.4,
+          "whiteScore": 54.2
+        }
+      ]
+    },
+    {
+      "band": "1800-1999",
+      "n": 847816,
+      "top": [
+        {
+          "name": "Sicilian Defense",
+          "n": 118519,
+          "share": 14,
+          "whiteScore": 50.3
+        },
+        {
+          "name": "Queen's Pawn Game",
+          "n": 74245,
+          "share": 8.8,
+          "whiteScore": 52.6
+        },
+        {
+          "name": "French Defense",
+          "n": 60280,
+          "share": 7.1,
+          "whiteScore": 50.2
+        },
+        {
+          "name": "Caro-Kann Defense",
+          "n": 56080,
+          "share": 6.6,
+          "whiteScore": 50.5
+        },
+        {
+          "name": "Scandinavian Defense",
+          "n": 41407,
+          "share": 4.9,
+          "whiteScore": 50.7
+        },
+        {
+          "name": "English Opening",
+          "n": 31856,
+          "share": 3.8,
+          "whiteScore": 53.5
+        },
+        {
+          "name": "Italian Game",
+          "n": 30837,
+          "share": 3.6,
+          "whiteScore": 51.9
+        },
+        {
+          "name": "Queen's Gambit Declined",
+          "n": 28353,
+          "share": 3.3,
+          "whiteScore": 53.8
+        },
+        {
+          "name": "Indian Defense",
+          "n": 20954,
+          "share": 2.5,
+          "whiteScore": 50.9
+        },
+        {
+          "name": "Pirc Defense",
+          "n": 18056,
+          "share": 2.1,
+          "whiteScore": 50.7
+        }
+      ]
+    },
+    {
+      "band": "2000-2199",
+      "n": 417070,
+      "top": [
+        {
+          "name": "Sicilian Defense",
+          "n": 66018,
+          "share": 15.8,
+          "whiteScore": 51
+        },
+        {
+          "name": "Queen's Pawn Game",
+          "n": 30836,
+          "share": 7.4,
+          "whiteScore": 52.8
+        },
+        {
+          "name": "French Defense",
+          "n": 29668,
+          "share": 7.1,
+          "whiteScore": 51
+        },
+        {
+          "name": "Caro-Kann Defense",
+          "n": 28542,
+          "share": 6.8,
+          "whiteScore": 50.9
+        },
+        {
+          "name": "English Opening",
+          "n": 19292,
+          "share": 4.6,
+          "whiteScore": 53.8
+        },
+        {
+          "name": "Scandinavian Defense",
+          "n": 15717,
+          "share": 3.8,
+          "whiteScore": 50.8
+        },
+        {
+          "name": "Queen's Gambit Declined",
+          "n": 14915,
+          "share": 3.6,
+          "whiteScore": 54.3
+        },
+        {
+          "name": "Indian Defense",
+          "n": 13108,
+          "share": 3.1,
+          "whiteScore": 51.7
+        },
+        {
+          "name": "Italian Game",
+          "n": 11791,
+          "share": 2.8,
+          "whiteScore": 51.2
+        },
+        {
+          "name": "Zukertort Opening",
+          "n": 9789,
+          "share": 2.3,
+          "whiteScore": 53.5
+        }
+      ]
+    },
+    {
+      "band": "2200 and above",
+      "n": 178089,
+      "top": [
+        {
+          "name": "Sicilian Defense",
+          "n": 31323,
+          "share": 17.6,
+          "whiteScore": 52.6
+        },
+        {
+          "name": "French Defense",
+          "n": 12047,
+          "share": 6.8,
+          "whiteScore": 53
+        },
+        {
+          "name": "Caro-Kann Defense",
+          "n": 10916,
+          "share": 6.1,
+          "whiteScore": 52.4
+        },
+        {
+          "name": "English Opening",
+          "n": 10599,
+          "share": 6,
+          "whiteScore": 53.4
+        },
+        {
+          "name": "Queen's Pawn Game",
+          "n": 10448,
+          "share": 5.9,
+          "whiteScore": 51.2
+        },
+        {
+          "name": "Queen's Gambit Declined",
+          "n": 7304,
+          "share": 4.1,
+          "whiteScore": 52.5
+        },
+        {
+          "name": "Indian Defense",
+          "n": 5906,
+          "share": 3.3,
+          "whiteScore": 52.2
+        },
+        {
+          "name": "Ruy Lopez",
+          "n": 5765,
+          "share": 3.2,
+          "whiteScore": 53.4
+        },
+        {
+          "name": "King's Indian Defense",
+          "n": 5284,
+          "share": 3,
+          "whiteScore": 52.5
+        },
+        {
+          "name": "Zukertort Opening",
+          "n": 4968,
+          "share": 2.8,
+          "whiteScore": 53.4
+        }
+      ]
+    }
+  ],
+  "sensitivity": {
+    "25": {
+      "bookPositions": 94409,
+      "leavingMedian": [
+        {
+          "band": "under 1000",
+          "median": 3
+        },
+        {
+          "band": "1000-1199",
+          "median": 4
+        },
+        {
+          "band": "1200-1399",
+          "median": 4
+        },
+        {
+          "band": "1400-1599",
+          "median": 4
+        },
+        {
+          "band": "1600-1799",
+          "median": 4
+        },
+        {
+          "band": "1800-1999",
+          "median": 5
+        },
+        {
+          "band": "2000-2199",
+          "median": 5
+        },
+        {
+          "band": "2200 and above",
+          "median": 6
+        }
+      ],
+      "leaverScore": [
+        {
+          "band": "under 1000",
+          "score": 47.3
+        },
+        {
+          "band": "1000-1199",
+          "score": 47.7
+        },
+        {
+          "band": "1200-1399",
+          "score": 48.1
+        },
+        {
+          "band": "1400-1599",
+          "score": 48.2
+        },
+        {
+          "band": "1600-1799",
+          "score": 48.5
+        },
+        {
+          "band": "1800-1999",
+          "score": 48.6
+        },
+        {
+          "band": "2000-2199",
+          "score": 48.4
+        },
+        {
+          "band": "2200 and above",
+          "score": 48.8
+        }
+      ]
+    },
+    "100": {
+      "bookPositions": 22508,
+      "leavingMedian": [
+        {
+          "band": "under 1000",
+          "median": 3
+        },
+        {
+          "band": "1000-1199",
+          "median": 3
+        },
+        {
+          "band": "1200-1399",
+          "median": 4
+        },
+        {
+          "band": "1400-1599",
+          "median": 4
+        },
+        {
+          "band": "1600-1799",
+          "median": 4
+        },
+        {
+          "band": "1800-1999",
+          "median": 4
+        },
+        {
+          "band": "2000-2199",
+          "median": 5
+        },
+        {
+          "band": "2200 and above",
+          "median": 5
+        }
+      ],
+      "leaverScore": [
+        {
+          "band": "under 1000",
+          "score": 47.6
+        },
+        {
+          "band": "1000-1199",
+          "score": 48
+        },
+        {
+          "band": "1200-1399",
+          "score": 48.3
+        },
+        {
+          "band": "1400-1599",
+          "score": 48.4
+        },
+        {
+          "band": "1600-1799",
+          "score": 48.7
+        },
+        {
+          "band": "1800-1999",
+          "score": 48.8
+        },
+        {
+          "band": "2000-2199",
+          "score": 48.7
+        },
+        {
+          "band": "2200 and above",
+          "score": 49.2
+        }
+      ]
+    }
+  }
+}

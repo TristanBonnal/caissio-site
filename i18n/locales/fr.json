@@ -687,5 +687,75 @@
       "source": "Règlement FIDE des classements en vigueur au 1er mars 2024, modifié au 1er octobre 2025 : tables 8.1.1 et 8.1.2. Les variations sont additionnées, puis arrondies une fois.",
       "share": "L'adresse de cette page garde votre classement et vos parties : copiez-la pour partager le calcul."
     }
+  },
+  "study": {
+    "speeds": {
+      "blitz": "Blitz",
+      "rapid": "Rapide",
+      "classical": "Classique",
+      "all": "Toutes cadences"
+    },
+    "bandsShort": [
+      "<1000",
+      "1000",
+      "1200",
+      "1400",
+      "1600",
+      "1800",
+      "2000",
+      "2200+"
+    ],
+    "bands": [
+      "Moins de 1000",
+      "1000–1199",
+      "1200–1399",
+      "1400–1599",
+      "1600–1799",
+      "1800–1999",
+      "2000–2199",
+      "2200 et plus"
+    ],
+    "ratingAxis": "Classement moyen des deux joueurs",
+    "moveAxis": "Coup",
+    "scoreAxis": "Score de celui qui sort le premier",
+    "shareAxis": "Part des parties de la tranche",
+    "band": "Tranche de classement",
+    "games": "Parties",
+    "medianMove": "{speed}, coup médian (quartiles)",
+    "score": "Score",
+    "interval": "Intervalle à 95 %",
+    "mostPlayed": "Familles les plus jouées (part, score des Blancs)",
+    "tooFew": "trop peu de parties",
+    "tableCaption": "Les chiffres du graphique",
+    "downloads": "Télécharger les données",
+    "downloadsText": "Les chiffres agrégés de l’étude en fichiers CSV, sous licence CC BY 4.0. Réutilisez-les en citant Caïssio avec un lien vers cette page. Source, la base ouverte de lichess.org (CC0), {month}.",
+    "files": {
+      "leaving-the-book": "Coup de sortie du livre",
+      "leaver-score": "Score de celui qui sort le premier",
+      "openings": "Ouvertures les plus jouées par tranche",
+      "sensitivity": "Sensibilité au seuil du livre"
+    },
+    "datasetName": "Profondeur de théorie sur lichess, {month}",
+    "openings": {
+      "queen-s-pawn-game": "Partie du pion dame",
+      "king-s-pawn-game": "Partie du pion roi",
+      "scandinavian-defense": "Défense scandinave",
+      "italian-game": "Partie italienne",
+      "french-defense": "Défense française",
+      "caro-kann-defense": "Défense Caro-Kann",
+      "four-knights-game": "Partie des quatre cavaliers",
+      "petrov-s-defense": "Défense Petrov",
+      "bishop-s-opening": "Ouverture du fou",
+      "sicilian-defense": "Défense sicilienne",
+      "philidor-defense": "Défense Philidor",
+      "scotch-game": "Partie écossaise",
+      "ruy-lopez": "Partie espagnole",
+      "queen-s-gambit-declined": "Gambit Dame refusé",
+      "english-opening": "Partie anglaise",
+      "indian-defense": "Défense indienne",
+      "pirc-defense": "Défense Pirc",
+      "zukertort-opening": "Ouverture Zukertort",
+      "king-s-indian-defense": "Défense est-indienne"
+    }
   }
 }

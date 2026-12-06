@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import type { Ref } from 'vue'
 const { t, locale } = useI18n()
 const route = useRoute()
 const localePath = useLocalePath()
@@ -25,6 +26,14 @@ setI18nParams(Object.fromEntries(siteLocales
 const articleUrl = `https://caissio.app${localePath(`/blog/${slug}`)}`
 const author = useAuthor()
 
+// A study (publish-opening-depth-study D6): its aggregates feed the charts and the figures in
+// the text, its CSV files are listed after the article and described as a Dataset.
+const studyName = article.value.study
+const { data: study } = await useAsyncData(`study-${studyName ?? 'none'}`, () => (studyName ? loadStudy(studyName) : Promise.resolve(null)))
+if (studyName && !study.value) throw new Error(`No aggregates for the study ${studyName}`)
+provide(studyKey, study as Ref<Study>)
+const studyFiles = computed(() => (study.value ? studyCsvNames.map(name => ({ name, url: studyCsvUrl(study.value!, name) })) : []))
+
 useSeoMeta({
   title: article.value.title,
   description: article.value.description,
@@ -49,6 +58,26 @@ useSchemaOrg([
     'author': { '@id': authorId },
   }),
   author.person,
+  ...(study.value
+    ? [{
+        '@type': 'Dataset',
+        '@id': `${articleUrl}#dataset`,
+        'name': t('study.datasetName', { month: study.value.month }),
+        'description': article.value.description,
+        'url': articleUrl,
+        'inLanguage': locale.value === 'pt-br' ? 'pt-BR' : locale.value,
+        'license': 'https://creativecommons.org/licenses/by/4.0/',
+        'creator': { '@id': authorId },
+        'temporalCoverage': study.value.month,
+        'isBasedOn': 'https://database.lichess.org/',
+        'distribution': studyFiles.value.map(file => ({
+          '@type': 'DataDownload',
+          'name': t(`study.files.${file.name}`),
+          'encodingFormat': 'text/csv',
+          'contentUrl': `https://caissio.app${file.url}`,
+        })),
+      }]
+    : []),
   defineBreadcrumb({
     itemListElement: [
       { name: 'Caïssio', item: localePath('/') },
@@ -86,6 +115,17 @@ useSchemaOrg([
     </section>
 
     <ContentRenderer :value="article" class="prose-site mt-10" />
+
+    <section v-if="study" id="data" class="card mt-12 max-w-3xl p-6 sm:p-8" aria-labelledby="data-title">
+      <h2 id="data-title" class="font-display text-xl font-bold">{{ t('study.downloads') }}</h2>
+      <p class="mt-3 text-muted">{{ t('study.downloadsText', { month: study.month }) }}</p>
+      <ul class="mt-4 space-y-2">
+        <li v-for="file in studyFiles" :key="file.name">
+          <a :href="file.url" download class="font-semibold text-highlight underline underline-offset-4">{{ t(`study.files.${file.name}`) }}</a>
+          <span class="text-sm text-muted"> (CSV)</span>
+        </li>
+      </ul>
+    </section>
 
     <aside class="card mt-16 flex max-w-3xl flex-col items-start gap-4 p-6 sm:flex-row sm:items-center sm:p-8">
       <div class="flex-1">

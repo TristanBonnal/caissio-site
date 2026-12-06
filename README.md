@@ -66,3 +66,16 @@ Le même import réécrit ensuite `public/tools/openings.json`, les données du 
 Les règles des outils sont des modules purs testés par `node --test` : le quiz (`app/utils/quiz.ts`, table de règles revue avec le mainteneur, voir le design de `add-free-tools`), le plan d'entraînement (`app/utils/training-plan.ts`, d'après la semaine type du guide pour progresser), le calcul Elo (`app/utils/elo.ts`) et la lecture du finder (`app/utils/finder.ts`). Changer une réponse du quiz ou une règle du plan, c'est changer le module et ses tests, puis le texte de la page qui l'explique dans les quatre langues.
 
 **Chaque année, en janvier** : vérifier sur le [handbook FIDE](https://handbook.fide.com/) si une nouvelle édition du règlement des classements (chapitre B02) est entrée en vigueur. Le calculateur suit l'édition du 1er mars 2024 modifiée au 1er octobre 2025 (`fideEdition` dans `app/utils/elo.ts`). Si une nouvelle édition change les tables 8.1.1 et 8.1.2, la règle des 400 points ou les coefficients K, mettre à jour le module et ses tests, puis l'édition nommée dans les quatre pages `content/tools/<langue>/elo.md` et dans `tools.elo.source` des fichiers `i18n/locales/*.json`.
+
+## Étude sur la sortie de théorie
+
+L'étude « À quel coup sort-on de la théorie ? » se reconstruit depuis un mois de la [base ouverte de lichess](https://database.lichess.org/) (CC0) :
+
+```bash
+npm run study:opening-depth -- 2026-11                     # lit le mois en streaming depuis database.lichess.org
+npm run study:opening-depth -- 2026-11 --file <mois>.pgn.zst  # ou une copie locale du même fichier
+```
+
+Le script (`scripts/study/`, tests `node --test` dans le même dossier) lit le fichier pzstd bloc par bloc, sans rien écrire sur le disque, rejoue les parties dans un thread par cœur et n'écrit qu'à la fin `content/data/opening-depth-<mois>.json`, les agrégats d'où viennent tous les chiffres de l'article. Deux passes sur le même mois donnent le même fichier. Un mois complet (une trentaine de Go compressés) prend environ une heure sur 16 cœurs et quelques Go de mémoire ; rien ne tourne en CI. `--book-threshold` change le seuil du livre (50 par défaut) ; les seuils 25 et 100 sont toujours calculés dans `sensitivity`. Les définitions (filtres, livre, tranches, échantillon d'une partie sur 11, cellules de moins de 2 000 parties marquées « trop peu de parties ») sont dans le design de `publish-opening-depth-study` et dans la section méthode de l'article.
+
+**Chaque année** : relancer le script sur un mois plus récent, garder l'URL de l'article, mettre à jour sa date et son mois, et ajouter les nouveaux CSV à côté de ceux de l'édition précédente.

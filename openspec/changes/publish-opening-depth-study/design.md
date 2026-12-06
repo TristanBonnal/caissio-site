@@ -19,13 +19,13 @@
 ## Decisions
 
 ### D1. One month, streamed, with a fixed sample
-- **Source:** the latest complete month at run time, read straight from `database.lichess.org` through Node's zstd stream. Nothing is written to disk but the aggregates.
+- **Source:** the latest complete month at run time, read straight from `database.lichess.org`. The file is in the pzstd format (each zstd frame announced by a skippable frame, which Node's zstd stream refuses), so the script strips those and decompresses frame by frame. Nothing is written to disk but the aggregates.
 - **Games kept:**
   - rated blitz, rapid and classical, by the `Event` header (lichess's own categories);
   - both ratings present;
   - a normal result;
   - at least 10 moves.
-- **Sample:** every k-th kept game, with k fixed in the script, so the sample is the same on every run. k is chosen to keep about 5 million games.
+- **Sample:** the kept games whose game id hashes (FNV-1a) to a multiple of k, with k fixed in the script (11), so the sample is the same on every run whatever the order the worker threads finish in. k is chosen to keep about 5 million games.
 - Rejected: the lichess API — rate limits, and it answers per player or per position, not for a population.
 - Rejected: several months — more compute for little gain in precision at these sample sizes; one month also keeps the yearly edition comparable.
 
