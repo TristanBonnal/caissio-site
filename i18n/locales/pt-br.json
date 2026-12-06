@@ -17,7 +17,9 @@
     "feedbackThanksDescription": "Sua mensagem chegou ao autor do Caïssio.",
     "aboutTitle": "Sobre o Caïssio e seu autor",
     "aboutDescription": "Quem faz o Caïssio, por quê e como o app funciona: repetição espaçada FSRS-6, offline, sem conta, sem dados enviados ao editor, licença GNU GPL v3.",
-    "organizationDescription": "O Caïssio é um app Android gratuito para aprender suas aberturas de xadrez com repetição espaçada."
+    "organizationDescription": "O Caïssio é um app Android gratuito para aprender suas aberturas de xadrez com repetição espaçada.",
+    "openingsTitle": "Aberturas de xadrez: 12 repertórios explicados",
+    "openingsDescription": "Caro-Kann, Sistema Londres, Abertura Italiana e mais nove: as linhas, os planos e os erros comuns, com um repertório pronto para treinar."
   },
   "nav": {
     "features": "Recursos",
@@ -29,7 +31,8 @@
     "skip": "Ir para o conteúdo",
     "language": "Idioma",
     "mainLabel": "Navegação principal",
-    "newTab": "(abre em uma nova aba)"
+    "newTab": "(abre em uma nova aba)",
+    "openings": "Aberturas"
   },
   "theme": {
     "toDark": "Mudar para o tema escuro",
@@ -130,10 +133,9 @@
         "kicker": "Para começar",
         "title": "Doze repertórios prontos para jogar",
         "text": "Ainda não tem repertório? Escolha uma abertura clássica, com o nome no seu idioma, e faça sua primeira sessão em dois minutos.",
-        "bullets": [
-          "Brancas: Italiana, Ruy López, Sistema Londres, Gambito da Dama, Inglesa, 1.e4 contra o resto",
-          "Pretas: Caro-Kann, Siciliana Najdorf, Francesa, 1…e5, Gambito da Dama Recusado, Eslava"
-        ]
+        "white": "Brancas:",
+        "black": "Pretas:",
+        "hubLink": "Ver as 12 aberturas explicadas"
       },
       "explorer": {
         "kicker": "Explorar",
@@ -335,7 +337,8 @@
     "googlePlayTrademark": "Google Play e o logotipo do Google Play são marcas da Google LLC.",
     "whatsNew": "Novidades",
     "feedback": "Sua opinião",
-    "about": "Sobre"
+    "about": "Sobre",
+    "openings": "Aberturas"
   },
   "banner": {
     "text": "Este site está disponível em português.",
@@ -438,5 +441,27 @@
     "profiles": "Na web:",
     "ctaTitle": "Experimente o Caïssio",
     "ctaText": "Grátis no Android, sem conta e sem anúncios."
+  },
+  "openings": {
+    "white": "De brancas",
+    "black": "De pretas",
+    "chapters": "{count} capítulo | {count} capítulos",
+    "mainLine": "Linha principal",
+    "sideLines": "Outras linhas",
+    "notes": "As notas do Caïssio",
+    "diagramAlt": "{opening}, {chapter}: posição após {move}, {side} jogam",
+    "diagramAltStart": "{opening}, {chapter}: posição inicial",
+    "diagramCaption": "Posição após {move}.",
+    "whiteToMove": "as brancas",
+    "blackToMove": "as pretas",
+    "questions": "Perguntas frequentes",
+    "ctaTitle": "Treine este capítulo no Caïssio | Treine estes {count} capítulos no Caïssio",
+    "ctaPath": "No app, abra {repertoires}, toque em \"{action}\" e adicione {name} na tela {screen}.",
+    "ctaText": "O Caïssio faz você repetir cada linha de memória e a revisa logo antes de você esquecer. Grátis no Android.",
+    "related": "Leia também",
+    "hub": "Todas as aberturas",
+    "back": "Todas as aberturas",
+    "breadcrumb": "Trilha de navegação",
+    "hubEntryLink": "Ver a página {name}"
   }
 }

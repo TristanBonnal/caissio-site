@@ -1,9 +1,11 @@
 <script setup lang="ts">
 const props = withDefaults(defineProps<{
   placement: string
+  /** The key of the ready-made repertoire the badge is about (add-opening-pages D6). */
+  content?: string
   size?: 'md' | 'lg'
   trackVisibility?: boolean
-}>(), { size: 'md', trackVisibility: false })
+}>(), { content: undefined, size: 'md', trackVisibility: false })
 
 const { t, locale } = useI18n()
 const playStoreLink = usePlayStoreLink()
@@ -25,7 +27,7 @@ onBeforeUnmount(() => stopTracking?.())
 <template>
   <a
     ref="badge"
-    :href="playStoreLink(placement)"
+    :href="playStoreLink(placement, content)"
     class="play-badge inline-block shrink-0 rounded-xl"
     :style="{ width: `${widthPx}px` }"
   >

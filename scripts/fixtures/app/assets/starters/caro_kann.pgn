@@ -1,0 +1,11 @@
+[Event "Caro-Kann"]
+[ChapterName "advance"]
+[Orientation "black"]
+
+1. e4 c6 { note:caroC6 [%csl Gc8][%cal Gc6d5] } 2. d4 d5 3. e5 Bf5 { note:caroBf5 [%cal Ge7e6,Rf3e5] } 4. Nf3 (4. h4 h5 { note:caroH5 [%cal Rh4h5] } 5. Bd3 (5. c4 e6) Bxd3) 4... e6 5. Be2 c5 *
+
+[Event "Caro-Kann"]
+[ChapterName "exchange"]
+[Orientation "black"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. Bd3 Nc6 *

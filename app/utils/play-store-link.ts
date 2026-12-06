@@ -13,11 +13,14 @@ export interface PlayStoreTarget {
   openTesting: boolean
 }
 
-export function playStoreLink(target: PlayStoreTarget, locale: string, placement: string) {
+// content: the key of the ready-made repertoire a call to action is about, which the app reads
+// from the install referrer to suggest it (add-opening-pages D6).
+export function playStoreLink(target: PlayStoreTarget, locale: string, placement: string, content?: string) {
   const referrer = new URLSearchParams({
     utm_source: 'caissio.app',
     utm_medium: 'site',
     utm_campaign: placement,
+    ...(content ? { utm_content: content } : {}),
   }).toString()
   const hl = playStoreLanguages[locale] ?? 'en'
   if (target.openTesting) {

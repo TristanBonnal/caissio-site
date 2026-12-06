@@ -15,6 +15,7 @@ const route = useRoute()
       </div>
       <nav :aria-label="t('nav.mainLabel')">
         <ul class="space-y-2.5">
+          <li><NuxtLink :to="localePath('openings')" class="hover:underline">{{ t('footer.openings') }}</NuxtLink></li>
           <li><NuxtLink :to="localePath('/blog')" class="hover:underline">{{ t('footer.blog') }}</NuxtLink></li>
           <li><NuxtLink :to="localePath('/whats-new')" class="hover:underline">{{ t('footer.whatsNew') }}</NuxtLink></li>
           <li><NuxtLink :to="localePath('about')" class="hover:underline">{{ t('footer.about') }}</NuxtLink></li>

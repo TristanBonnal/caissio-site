@@ -17,10 +17,12 @@
     "feedbackThanksDescription": "Votre message est arrivé chez l'auteur de Caïssio.",
     "aboutTitle": "À propos de Caïssio et de son auteur",
     "aboutDescription": "Qui fait Caïssio, pourquoi, et comment l'application fonctionne : répétition espacée FSRS-6, hors ligne, sans compte, licence GNU GPL v3.",
-    "organizationDescription": "Caïssio est une application Android gratuite pour apprendre ses ouvertures d'échecs par répétition espacée."
+    "organizationDescription": "Caïssio est une application Android gratuite pour apprendre ses ouvertures d'échecs par répétition espacée.",
+    "openingsTitle": "Ouvertures d'échecs : 12 répertoires expliqués",
+    "openingsDescription": "Caro-Kann, système de Londres, partie italienne et neuf autres : les lignes, les plans et les erreurs courantes, avec un répertoire prêt à travailler."
   },
   "nav": {
-    "features": "Fonctionnalités",
+    "features": "Fonctions",
     "pricing": "Gratuit et Pro",
     "faq": "Questions",
     "blog": "Blog",
@@ -29,7 +31,8 @@
     "skip": "Aller au contenu",
     "language": "Langue",
     "mainLabel": "Navigation principale",
-    "newTab": "(s'ouvre dans un nouvel onglet)"
+    "newTab": "(s'ouvre dans un nouvel onglet)",
+    "openings": "Ouvertures"
   },
   "theme": {
     "toDark": "Passer en thème sombre",
@@ -130,10 +133,9 @@
         "kicker": "Pour démarrer",
         "title": "Douze répertoires prêts à jouer",
         "text": "Pas encore de répertoire ? Prenez une ouverture classique, nommée dans votre langue, et faites votre première séance en deux minutes.",
-        "bullets": [
-          "Blancs : Italienne, Espagnole, Système de Londres, Gambit Dame, Anglaise, 1.e4 contre le reste",
-          "Noirs : Caro-Kann, Sicilienne Najdorf, Française, 1…e5, Gambit Dame refusé, Slave"
-        ]
+        "white": "Blancs :",
+        "black": "Noirs :",
+        "hubLink": "Voir les 12 ouvertures expliquées"
       },
       "explorer": {
         "kicker": "Explorer",
@@ -335,7 +337,8 @@
     "googlePlayTrademark": "Google Play et le logo Google Play sont des marques de Google LLC.",
     "whatsNew": "Nouveautés",
     "feedback": "Donner votre avis",
-    "about": "À propos"
+    "about": "À propos",
+    "openings": "Ouvertures"
   },
   "banner": {
     "text": "Ce site est disponible en français.",
@@ -438,5 +441,27 @@
     "profiles": "Sur le web :",
     "ctaTitle": "Essayez Caïssio",
     "ctaText": "Gratuit sur Android, sans compte ni publicité."
+  },
+  "openings": {
+    "white": "Avec les Blancs",
+    "black": "Avec les Noirs",
+    "chapters": "{count} chapitre | {count} chapitres",
+    "mainLine": "Ligne principale",
+    "sideLines": "Autres lignes",
+    "notes": "Les notes de Caïssio",
+    "diagramAlt": "{opening}, {chapter} : position après {move}, {side} au trait",
+    "diagramAltStart": "{opening}, {chapter} : position de départ",
+    "diagramCaption": "Position après {move}.",
+    "whiteToMove": "les Blancs",
+    "blackToMove": "les Noirs",
+    "questions": "Questions fréquentes",
+    "ctaTitle": "Entraînez ce chapitre dans Caïssio | Entraînez ces {count} chapitres dans Caïssio",
+    "ctaPath": "Dans l'app, ouvrez {repertoires}, touchez « {action} », puis ajoutez {name} sur l'écran {screen}.",
+    "ctaText": "Caïssio vous fait rejouer chaque ligne de mémoire et la révise juste avant que vous l'oubliiez. Gratuit sur Android.",
+    "related": "À lire ensuite",
+    "hub": "Toutes les ouvertures",
+    "back": "Toutes les ouvertures",
+    "breadcrumb": "Fil d'Ariane",
+    "hubEntryLink": "Voir la page {name}"
   }
 }

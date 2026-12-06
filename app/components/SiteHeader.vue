@@ -24,12 +24,13 @@ onBeforeUnmount(() => window.removeEventListener('scroll', updateScrolled))
         <AppLogo />
       </NuxtLink>
       <nav :aria-label="t('nav.mainLabel')" class="hidden lg:block">
-        <ul class="flex items-center gap-1 font-display text-[15px] font-medium">
-          <li><NuxtLink :to="`${localePath('/')}#features`" class="rounded-button px-3 py-2 hover:bg-tint">{{ t('nav.features') }}</NuxtLink></li>
-          <li><NuxtLink :to="`${localePath('/')}#pricing`" class="rounded-button px-3 py-2 hover:bg-tint">{{ t('nav.pricing') }}</NuxtLink></li>
-          <li><NuxtLink :to="`${localePath('/')}#faq`" class="rounded-button px-3 py-2 hover:bg-tint">{{ t('nav.faq') }}</NuxtLink></li>
-          <li><NuxtLink :to="localePath('/blog')" class="rounded-button px-3 py-2 hover:bg-tint">{{ t('nav.blog') }}</NuxtLink></li>
-          <li><NuxtLink :to="localePath('/whats-new')" class="rounded-button px-3 py-2 hover:bg-tint">{{ t('nav.whatsNew') }}</NuxtLink></li>
+        <ul class="flex items-center font-display text-[15px] font-medium *:whitespace-nowrap">
+          <li><NuxtLink :to="`${localePath('/')}#features`" class="rounded-button px-2 py-2 hover:bg-tint">{{ t('nav.features') }}</NuxtLink></li>
+          <li><NuxtLink :to="`${localePath('/')}#pricing`" class="rounded-button px-2 py-2 hover:bg-tint">{{ t('nav.pricing') }}</NuxtLink></li>
+          <li><NuxtLink :to="`${localePath('/')}#faq`" class="rounded-button px-2 py-2 hover:bg-tint">{{ t('nav.faq') }}</NuxtLink></li>
+          <li><NuxtLink :to="localePath('openings')" class="rounded-button px-2 py-2 hover:bg-tint">{{ t('nav.openings') }}</NuxtLink></li>
+          <li><NuxtLink :to="localePath('/blog')" class="rounded-button px-2 py-2 hover:bg-tint">{{ t('nav.blog') }}</NuxtLink></li>
+          <li><NuxtLink :to="localePath('/whats-new')" class="rounded-button px-2 py-2 hover:bg-tint">{{ t('nav.whatsNew') }}</NuxtLink></li>
         </ul>
       </nav>
       <ThemeToggle />

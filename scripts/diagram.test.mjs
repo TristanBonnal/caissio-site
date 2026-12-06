@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import sharp from 'sharp'
-import { renderDiagram, parseArrow, parseArgs, loadPieces, boardColors } from './diagram.mjs'
+import { renderDiagram, renderThumbnail, parseArrow, parseArgs, parseShapes, loadPieces, boardColors } from './diagram.mjs'
 
 const ruyLopez = 'r1bqkbnr/pppp1ppp/2n5/1B2p3/4P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3'
 const pieces = await loadPieces()
@@ -18,9 +18,9 @@ test('parses an arrow into board squares', () => {
 })
 
 test('reads the command line', () => {
-  assert.deepEqual(parseArgs([ruyLopez, 'out.svg']), { fen: ruyLopez, out: 'out.svg', flip: false, arrows: [] })
+  assert.deepEqual(parseArgs([ruyLopez, 'out.svg']), { fen: ruyLopez, out: 'out.svg', flip: false, arrows: [], highlights: [] })
   assert.deepEqual(parseArgs([ruyLopez, 'out.svg', '--flip', '--arrow', 'a7a6', '--arrow', 'b5c6']), {
-    fen: ruyLopez, out: 'out.svg', flip: true, arrows: [{ from: 'a7', to: 'a6' }, { from: 'b5', to: 'c6' }],
+    fen: ruyLopez, out: 'out.svg', flip: true, arrows: [{ from: 'a7', to: 'a6' }, { from: 'b5', to: 'c6' }], highlights: [],
   })
   assert.throws(() => parseArgs([ruyLopez]), /usage/i)
   assert.throws(() => parseArgs([ruyLopez, 'out.svg', '--arrow']), /arrow/)
@@ -102,4 +102,58 @@ test('draws an arrow from the centre of one square towards the centre of another
 
   const flipped = renderDiagram({ fen: ruyLopez, flip: true, arrows: [{ from: 'a7', to: 'a6' }], pieces })
   assert.match(flipped, /<g data-arrow="a7a6"[^>]*><line x1="540" y1="468"/)
+})
+
+const caroAdvance = 'rn1qkbnr/pp3ppp/4p3/2ppPb2/3P4/5N2/PPP1BPPP/RNBQK2R w KQkq - 0 6'
+
+test('reads arrows and highlighted squares from the app\'s comment codes', () => {
+  assert.deepEqual(parseShapes('{ note:caroC6 [%csl Gc8][%cal Gc6d5,Rf3e5] }'), {
+    arrows: [{ from: 'c6', to: 'd5', color: 'G' }, { from: 'f3', to: 'e5', color: 'R' }],
+    highlights: [{ square: 'c8', color: 'G' }],
+  })
+  assert.deepEqual(parseShapes('{ note:caroTwoKnights }'), { arrows: [], highlights: [] })
+  assert.deepEqual(parseShapes('[%csl Rd4,Gd5]').highlights, [{ square: 'd4', color: 'R' }, { square: 'd5', color: 'G' }])
+  assert.throws(() => parseShapes('[%cal Xc6d5]'), /Xc6d5/)
+  assert.throws(() => parseShapes('[%csl Gc9]'), /Gc9/)
+})
+
+test('draws a red arrow in the alert colour and the others in ink, as the app does', () => {
+  assert.notEqual(boardColors.alert, boardColors.arrow)
+  const svg = renderDiagram({ fen: caroAdvance, arrows: [{ from: 'c5', to: 'd4', color: 'G' }, { from: 'f3', to: 'e5', color: 'R' }, { from: 'a7', to: 'a6' }], pieces })
+  const colour = name => svg.match(new RegExp(`<g data-arrow="${name}"[^>]*><line [^>]*stroke="([^"]+)"`))?.[1]
+  assert.equal(colour('c5d4'), boardColors.arrow)
+  assert.equal(colour('f3e5'), boardColors.alert)
+  assert.equal(colour('a7a6'), boardColors.arrow)
+})
+
+test('rings a highlighted square, above the pieces, from either side', () => {
+  const svg = renderDiagram({ fen: caroAdvance, highlights: [{ square: 'c8', color: 'G' }, { square: 'd4', color: 'R' }], pieces })
+  const ring = name => svg.match(new RegExp(`<circle data-highlight="${name}" cx="([\\d.]+)" cy="([\\d.]+)" r="[\\d.]+" fill="none" stroke="([^"]+)"`))
+  assert.deepEqual(ring('c8').slice(1), ['180', '36', boardColors.arrow])
+  assert.deepEqual(ring('d4').slice(1), ['252', '324', boardColors.alert])
+  assert.ok(svg.indexOf('data-highlight') > svg.lastIndexOf('data-piece'), 'rings are drawn above the pieces')
+
+  const flipped = renderDiagram({ fen: caroAdvance, flip: true, highlights: [{ square: 'c8', color: 'G' }], pieces })
+  assert.deepEqual(flipped.match(/<circle data-highlight="c8" cx="([\d.]+)" cy="([\d.]+)"/).slice(1), ['396', '540'])
+})
+
+test('reads coloured arrows and rings on the command line', () => {
+  assert.deepEqual(parseArgs([caroAdvance, 'out.svg', '--arrow', 'Rf3e5', '--square', 'Gc8']), {
+    fen: caroAdvance, out: 'out.svg', flip: false, arrows: [{ from: 'f3', to: 'e5', color: 'R' }], highlights: [{ square: 'c8', color: 'G' }],
+  })
+  assert.throws(() => parseArgs([caroAdvance, 'out.svg', '--square', 'c9']), /square/)
+})
+
+test('renders a light raster thumbnail with its pieces and no coordinates', async () => {
+  const png = await renderThumbnail({ fen: caroAdvance, flip: true, pieces, width: 480 })
+  const image = sharp(png)
+  const { width, height, format } = await image.metadata()
+  assert.deepEqual([format, width, height], ['png', 480, 480])
+  // e8 holds the black king seen from Black: its square is not a plain board colour.
+  const { data } = await sharp(png).extract({ left: 3 * 60, top: 7 * 60, width: 60, height: 60 }).greyscale().raw().toBuffer({ resolveWithObject: true })
+  const shades = new Set(data)
+  assert.ok(shades.size > 20, `the king is drawn on e8 (${shades.size} shades)`)
+  // c8, empty and on the bottom row where its file label would sit, is one plain colour.
+  const labelled = await sharp(png).extract({ left: 5 * 60, top: 7 * 60, width: 60, height: 60 }).greyscale().raw().toBuffer()
+  assert.equal(new Set(labelled).size, 1, 'no coordinate drawn on c8')
 })

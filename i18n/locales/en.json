@@ -17,7 +17,9 @@
     "feedbackThanksDescription": "Your message has reached the author of Caïssio.",
     "aboutTitle": "About Caïssio and its author",
     "aboutDescription": "Who makes Caïssio, why, and how the app works: FSRS-6 spaced repetition, offline use, no account, no data sent to its publisher, GNU GPL v3 license.",
-    "organizationDescription": "Caïssio is a free Android app to learn your chess openings with spaced repetition."
+    "organizationDescription": "Caïssio is a free Android app to learn your chess openings with spaced repetition.",
+    "openingsTitle": "Chess openings: 12 repertoires explained",
+    "openingsDescription": "Caro-Kann, London System, Italian Game and nine more: the lines, the plans and the usual mistakes, with a ready-made repertoire to train."
   },
   "nav": {
     "features": "Features",
@@ -29,7 +31,8 @@
     "skip": "Skip to content",
     "language": "Language",
     "mainLabel": "Main navigation",
-    "newTab": "(opens in a new tab)"
+    "newTab": "(opens in a new tab)",
+    "openings": "Openings"
   },
   "theme": {
     "toDark": "Switch to the dark theme",
@@ -130,10 +133,9 @@
         "kicker": "To get started",
         "title": "Twelve repertoires, ready to play",
         "text": "No repertoire yet? Pick a classic opening, named in your language, and do your first session in two minutes.",
-        "bullets": [
-          "White: Italian Game, Ruy Lopez, London System, Queen's Gambit, English Opening, 1.e4 against the rest",
-          "Black: Caro-Kann, Sicilian Najdorf, French Defense, 1…e5, Queen's Gambit Declined, Slav Defense"
-        ]
+        "white": "White:",
+        "black": "Black:",
+        "hubLink": "See the 12 openings explained"
       },
       "explorer": {
         "kicker": "Explore",
@@ -335,7 +337,8 @@
     "googlePlayTrademark": "Google Play and the Google Play logo are trademarks of Google LLC.",
     "whatsNew": "What's new",
     "feedback": "Feedback",
-    "about": "About"
+    "about": "About",
+    "openings": "Openings"
   },
   "banner": {
     "text": "This site is available in English.",
@@ -438,5 +441,27 @@
     "profiles": "Online:",
     "ctaTitle": "Try Caïssio",
     "ctaText": "Free on Android, no account and no ads."
+  },
+  "openings": {
+    "white": "With White",
+    "black": "With Black",
+    "chapters": "{count} chapter | {count} chapters",
+    "mainLine": "Main line",
+    "sideLines": "Other lines",
+    "notes": "Caïssio's notes",
+    "diagramAlt": "{opening}, {chapter}: position after {move}, {side} to move",
+    "diagramAltStart": "{opening}, {chapter}: starting position",
+    "diagramCaption": "Position after {move}.",
+    "whiteToMove": "White",
+    "blackToMove": "Black",
+    "questions": "Common questions",
+    "ctaTitle": "Train this chapter in Caïssio | Train these {count} chapters in Caïssio",
+    "ctaPath": "In the app, open {repertoires}, tap \"{action}\", then add {name} on the {screen} screen.",
+    "ctaText": "Caïssio has you replay each line from memory and reviews it just before you would forget it. Free on Android.",
+    "related": "Read next",
+    "hub": "All openings",
+    "back": "All openings",
+    "breadcrumb": "Breadcrumb",
+    "hubEntryLink": "Read the {name} page"
   }
 }

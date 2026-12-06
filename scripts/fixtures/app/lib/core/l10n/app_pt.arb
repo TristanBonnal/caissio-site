@@ -1,0 +1,16 @@
+{
+  "@@locale": "pt",
+  "repertoiresTitle": "Repertórios",
+  "startersAction": "Começar de um repertório pronto",
+  "startersTitle": "Repertórios prontos",
+  "starterCaroKann": "Caro-Kann",
+  "starterCaroKannHint": "...c6 apoia d5.",
+  "starterChapterAdvance": "Variante do avanço",
+  "starterChapterExchange": "Variante das trocas",
+  "starterNoteCaroC6": "c6 prepara d5.",
+  "starterNoteCaroBf5": "O bispo sai antes de ...e6.",
+  "starterNoteCaroH5": "h5 trava h4.",
+  "@starterCaroKann": {
+    "description": "ignored"
+  }
+}

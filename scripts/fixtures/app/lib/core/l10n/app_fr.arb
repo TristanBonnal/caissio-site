@@ -1,0 +1,16 @@
+{
+  "@@locale": "fr",
+  "repertoiresTitle": "Répertoires",
+  "startersAction": "Partir d'un répertoire prêt",
+  "startersTitle": "Répertoires prêts",
+  "starterCaroKann": "Caro-Kann",
+  "starterCaroKannHint": "...c6 soutient d5.",
+  "starterChapterAdvance": "Variante d'avance",
+  "starterChapterExchange": "Variante d'échange",
+  "starterNoteCaroC6": "c6 prépare d5.",
+  "starterNoteCaroBf5": "Le fou sort avant ...e6, qui l'enfermerait.",
+  "starterNoteCaroH5": "h5 bloque h4.",
+  "@starterCaroKann": {
+    "description": "ignored"
+  }
+}

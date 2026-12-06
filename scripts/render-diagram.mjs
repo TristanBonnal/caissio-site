@@ -1,11 +1,11 @@
-// Usage: npm run diagram -- "<fen>" public/blog/diagrams/<slug>-<n>.svg [--flip] [--arrow e2e4]...
+// Usage: npm run diagram -- "<fen>" public/blog/diagrams/<slug>-<n>.svg [--flip] [--arrow [G|R]e2e4]... [--square Gc8]...
 import { mkdir, writeFile } from 'node:fs/promises'
 import { dirname } from 'node:path'
 import { loadPieces, parseArgs, renderDiagram } from './diagram.mjs'
 
 try {
-  const { fen, out, flip, arrows } = parseArgs(process.argv.slice(2))
-  const svg = renderDiagram({ fen, flip, arrows, pieces: await loadPieces() })
+  const { fen, out, flip, arrows, highlights } = parseArgs(process.argv.slice(2))
+  const svg = renderDiagram({ fen, flip, arrows, highlights, pieces: await loadPieces() })
   await mkdir(dirname(out), { recursive: true })
   await writeFile(out, svg)
   const side = fen.split(' ')[1] === 'b' ? 'Black' : 'White'

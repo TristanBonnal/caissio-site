@@ -26,3 +26,23 @@ test('links to the open testing opt-in page while the production release waits',
 test('measures presses on the open testing link like on the store link', () => {
   assert.equal(playStorePlacement(playStoreLink({ ...store, openTesting: true }, 'en', 'sticky')), 'sticky')
 })
+
+test('names the repertoire a call to action is about in the referrer content', () => {
+  const url = new URL(playStoreLink(store, 'en', 'opening-slav', 'slav'))
+  assert.equal(url.searchParams.get('referrer'), 'utm_source=caissio.app&utm_medium=site&utm_campaign=opening-slav&utm_content=slav')
+  const french = new URL(playStoreLink(store, 'fr', 'opening-caro-kann', 'caro_kann'))
+  assert.equal(french.searchParams.get('hl'), 'fr')
+  const referrer = new URLSearchParams(french.searchParams.get('referrer'))
+  assert.equal(referrer.get('utm_campaign'), 'opening-caro-kann')
+  assert.equal(referrer.get('utm_content'), 'caro_kann')
+})
+
+test('adds no content to other placements', () => {
+  const referrer = new URLSearchParams(new URL(playStoreLink(store, 'en', 'hero')).searchParams.get('referrer'))
+  assert.equal(referrer.has('utm_content'), false)
+})
+
+test('keeps the content on the open testing link', () => {
+  const url = new URL(playStoreLink({ ...store, openTesting: true }, 'en', 'opening-slav', 'slav'))
+  assert.equal(new URLSearchParams(url.searchParams.get('referrer')).get('utm_content'), 'slav')
+})
