@@ -1,5 +1,6 @@
 import { readFile, readdir } from 'node:fs/promises'
 import { join } from 'node:path'
+import { hubIntroFaults, openingFaults } from './opening-content.mjs'
 import { avoidedPhrases, isVoiceChecked, metaLengthFaults, articleLengthFaults, takeawaysOf, takeawaysFaults } from './voice.mjs'
 
 const localesDir = 'i18n/locales'
@@ -87,6 +88,25 @@ for (const file of await markdownFiles(join(contentDir, 'blog'))) {
   errors.push(...articleLengthFaults(article).map(fault => `${file}: ${fault}`))
   errors.push(...takeawaysFaults(takeawaysOf(markdown)).map(fault => `${file}: ${fault}`))
   for (const phrase of avoidedPhrases(markdown, avoidByLocale[locale] ?? [])) errors.push(`${file}: uses "${phrase}", avoided by the voice guide`)
+}
+
+// Opening pages and the hub introductions (add-opening-pages).
+const starters = JSON.parse(await readFile('app/data/starters.json', 'utf8'))
+const starterKeys = new Set(starters.repertoires.map(repertoire => repertoire.key))
+for (const file of await markdownFiles(join(contentDir, 'openings'))) {
+  const locale = file.split('/').at(-2)
+  const markdown = await readFile(file, 'utf8')
+  const page = { title: frontmatterField(markdown, 'title'), description: frontmatterField(markdown, 'description') }
+  errors.push(...articleLengthFaults(page).map(fault => `${file}: ${fault}`))
+  errors.push(...takeawaysFaults(takeawaysOf(markdown)).map(fault => `${file}: ${fault}`))
+  errors.push(...openingFaults({ file, markdown, starters, keys: starterKeys }))
+  for (const phrase of avoidedPhrases(markdown, avoidByLocale[locale] ?? [])) errors.push(`${file}: uses "${phrase}", avoided by the voice guide`)
+}
+for (const locale of Object.keys(messagesByLocale)) {
+  const file = join(contentDir, 'pages', locale, 'openings.md')
+  const markdown = await readFile(file, 'utf8').catch(() => null)
+  if (markdown === null) errors.push(`${file}: missing, the openings hub has no introduction in ${locale}`)
+  else errors.push(...hubIntroFaults(file, markdown))
 }
 
 const changelogFile = process.env.CHANGELOG_FILE ?? 'app/data/changelog.json'

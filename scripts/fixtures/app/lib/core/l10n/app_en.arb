@@ -1,0 +1,16 @@
+{
+  "@@locale": "en",
+  "repertoiresTitle": "Repertoires",
+  "startersAction": "Start from a ready-made repertoire",
+  "startersTitle": "Ready-made repertoires",
+  "starterCaroKann": "Caro-Kann",
+  "starterCaroKannHint": "...c6 backs d5.",
+  "starterChapterAdvance": "Advance Variation",
+  "starterChapterExchange": "Exchange Variation",
+  "starterNoteCaroC6": "c6 prepares d5.",
+  "starterNoteCaroBf5": "The bishop comes out before ...e6 would shut it in.",
+  "starterNoteCaroH5": "h5 stops h4.",
+  "@starterCaroKann": {
+    "description": "ignored"
+  }
+}

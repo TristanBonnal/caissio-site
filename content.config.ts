@@ -12,6 +12,21 @@ const blogSchema = z.object({
   takeaways: z.array(z.string().max(160)).min(3).max(5),
 })
 
+// An opening page (add-opening-pages D2): its prose in Markdown, with one
+// ::opening-chapter block per chapter of the app's repertoire `key`.
+const openingSchema = z.object({
+  title: z.string(),
+  description: z.string(),
+  date: z.string(),
+  updated: z.string().optional(),
+  // The repertoire's key in the app (app/data/starters.json), shared by the four translations.
+  key: z.string(),
+  takeaways: z.array(z.string().max(160)).min(3).max(5),
+  faq: z.array(z.object({ q: z.string(), a: z.string() })).min(3).max(5),
+  // 2 or 3 other repertoire keys (D7).
+  related: z.array(z.string()).min(2).max(3),
+})
+
 const pageSchema = z.object({
   title: z.string(),
   updated: z.string(),
@@ -19,6 +34,10 @@ const pageSchema = z.object({
 
 function blogCollection(locale: string) {
   return defineCollection({ type: 'page', source: { include: `blog/${locale}/*.md`, prefix: '' }, schema: blogSchema })
+}
+
+function openingsCollection(locale: string) {
+  return defineCollection({ type: 'page', source: { include: `openings/${locale}/*.md`, prefix: '' }, schema: openingSchema })
 }
 
 function pagesCollection(locale: string) {
@@ -31,6 +50,10 @@ export default defineContentConfig({
     blog_en: blogCollection('en'),
     blog_es: blogCollection('es'),
     blog_pt_br: blogCollection('pt-br'),
+    openings_fr: openingsCollection('fr'),
+    openings_en: openingsCollection('en'),
+    openings_es: openingsCollection('es'),
+    openings_pt_br: openingsCollection('pt-br'),
     pages_fr: pagesCollection('fr'),
     pages_en: pagesCollection('en'),
     pages_es: pagesCollection('es'),

@@ -1,0 +1,16 @@
+{
+  "@@locale": "es",
+  "repertoiresTitle": "Repertorios",
+  "startersAction": "Partir de un repertorio listo",
+  "startersTitle": "Repertorios listos",
+  "starterCaroKann": "Caro-Kann",
+  "starterCaroKannHint": "...c6 apoya d5.",
+  "starterChapterAdvance": "Variante del avance",
+  "starterChapterExchange": "Variante del cambio",
+  "starterNoteCaroC6": "c6 prepara d5.",
+  "starterNoteCaroBf5": "El alfil sale antes de ...e6.",
+  "starterNoteCaroH5": "h5 frena h4.",
+  "@starterCaroKann": {
+    "description": "ignored"
+  }
+}

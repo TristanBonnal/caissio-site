@@ -7,6 +7,7 @@
     "check:content": "node scripts/check-content.mjs",
     "import:screens": "node scripts/import-screens.mjs",
     "import:changelog": "node scripts/import-changelog.mjs",
+    "import:starters": "node scripts/import-starters.mjs",
     "diagram": "node scripts/render-diagram.mjs",
     "generate": "npm run check:content && nuxt generate",
     "preview": "npm run generate && serve .output/public -l 4173",

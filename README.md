@@ -24,6 +24,7 @@ npm run typecheck
 npm run check:content  # clés de traduction manquantes, typographie française, notes de version
 npm run import:screens -- ../caissio   # copie les captures du dépôt de l'app (tool/store_screens.sh l'appelle)
 npm run import:changelog               # importe les notes de version de l'app
+npm run import:starters                # importe les répertoires prêts de l'app (lignes, noms, notes, flèches)
 ```
 
 ## Où vit le contenu
@@ -39,6 +40,8 @@ npm run import:changelog               # importe les notes de version de l'app
 | Articles de blog, dont leurs 3 à 5 points clés (`takeaways`) | `content/blog/<langue>/<slug>.md` | `docs/srs-simulation.md` pour l'article FSRS |
 | Captures d'écran | `public/screens/{fr,en,es,pt-br}/` | `docs/store/screens/<langue>/` (rendues depuis l'app par `tool/store_screens.sh`) via `npm run import:screens` |
 | Page Nouveautés (`/whats-new/`) | `app/data/changelog.json` | `lib/features/settings/changelog.dart` et `lib/core/l10n/app_{fr,en,es,pt}.arb` via `npm run import:changelog` |
+| Pages d'ouvertures : lignes, noms des chapitres, notes, flèches, idée en une ligne | `app/data/starters.json` | `assets/starters/*.pgn`, `lib/core/chess/starter_repertoires.dart`, `lib/features/repertoires/starter_repertoires_screen.dart` et `lib/core/l10n/app_{fr,en,es,pt}.arb` via `npm run import:starters` |
+| Coups qui définissent chaque ouverture (diagramme du hub) | `definingMoves` dans `scripts/starters.mjs` | — |
 | Badges Google Play | `public/badges/` | — |
 
 Un article traduit garde le même `translationKey` dans chaque langue ; le sélecteur de langue et les balises hreflang ne pointent que vers les traductions existantes, sinon vers le blog de la langue.
@@ -48,3 +51,7 @@ Un article traduit garde le même `translationKey` dans chaque langue ; le séle
 ## Nouveautés
 
 À chaque nouvelle version de l'app, lancer `npm run import:changelog`, vérifier le diff de `app/data/changelog.json`, puis commiter et publier. Le script lit le dépôt de l'app dans `CAISSIO_APP_DIR` (par défaut `../caissio`), par exemple `CAISSIO_APP_DIR=~/dev/caissio npm run import:changelog`. Il échoue si une version n'a pas ses notes dans une des quatre langues ; `npm run check:content` refuse aussi une version sans notes dans une langue.
+
+## Répertoires prêts
+
+Quand les répertoires prêts de l'app changent (lignes, chapitres, notes ou flèches), lancer `npm run import:starters`, relire le diff de `app/data/starters.json` (les chapitres dont la ligne ou les notes ont changé sont ceux dont le paragraphe est à relire), puis commiter. Comme l'import des nouveautés, le script lit le dépôt de l'app dans `CAISSIO_APP_DIR` (par défaut `../caissio`). Il rejoue chaque ligne avec `chess.js` et échoue, en nommant le fichier et la clé, sur un coup illégal ou un nom de chapitre ou une note sans texte dans une des quatre langues.

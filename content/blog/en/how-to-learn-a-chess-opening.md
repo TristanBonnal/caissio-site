@@ -21,6 +21,8 @@ A repertoire that holds up in games starts small. As Black, one answer to 1.e4 a
 
 Choose by the positions you enjoy, not by what is fashionable this month. If you like open positions and attacking chances, 1.e4 e5 as Black will take you there more often than a closed defence. If you would rather manoeuvre, a stable structure like the Queen's Gambit Declined will suit you better. An opening that does not fit your style is quickly forgotten: you never know what to do with the positions it gives you.
 
+To compare before you choose, our [opening pages](/en/openings/) cover twelve classic repertoires, six for White and six for Black, each with its idea, its lines and the kind of player it suits.
+
 Then let your games set the depth, not the books. Learn the moves your opponents actually play at your level first. A side line fifteen moves deep in a masters database can wait. The reply you meet three times a week in blitz cannot.
 
 ## 2. Know what each move is for

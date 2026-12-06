@@ -1,0 +1,107 @@
+# opening-pages Specification
+
+## Purpose
+
+Give each ready-made repertoire of the app a page that players searching for that opening find and can learn from, built from the app's own lines, and lead them to train it in Caïssio.
+
+## Requirements
+
+### Requirement: Openings hub
+The site SHALL publish an openings hub at `/ouvertures/`, `/en/openings/`, `/es/aperturas/` and `/pt-br/aberturas/`, linked as translations, with one `h1`, an introduction of 150 to 300 words on choosing an opening that links to the guide on learning an opening, and the 12 ready-made repertoires in two groups: White openings and Black openings.
+
+#### Scenario: Hub in Spanish
+- **WHEN** a visitor opens `/es/aperturas/`
+- **THEN** they see a group of six White openings and a group of six Black openings, each linking to a page under `/es/aperturas/`
+
+#### Scenario: Groups follow the app
+- **WHEN** the hub renders in any language
+- **THEN** Italian Game, Ruy Lopez, London System, Queen's Gambit, English Opening and "1.e4: Alapin and Advance" are under White, and Caro-Kann, Sicilian Najdorf, French Defense, Open Games (1…e5), Queen's Gambit Declined and Slav Defense are under Black, each under its name in the page language as the app names it
+
+### Requirement: Hub entries
+Each hub entry SHALL show the repertoire's name in the page language, its one-line idea as the app states it, the number of chapters, and a diagram of the position after the opening's defining moves, and SHALL link to the opening page.
+
+#### Scenario: Caro-Kann entry in English
+- **WHEN** the English hub renders
+- **THEN** the Caro-Kann entry shows "...c6 backs d5; the c8 bishop comes out before ...e6, then ...c5 hits d4.", "5 chapters" and the position after 1.e4 c6
+
+### Requirement: Opening page URL
+Each ready-made repertoire SHALL have a page under the hub with a slug in the page language, linked to its three translations, so that the language switcher leads to the same opening; its `title` SHALL contain the opening's name as written in that language.
+
+#### Scenario: Italian Game in Portuguese
+- **WHEN** a visitor on `/en/openings/italian-game/` picks Português
+- **THEN** they land on `/pt-br/aberturas/abertura-italiana/`, whose title contains "Abertura Italiana"
+
+### Requirement: Opening page structure
+An opening page SHALL show, in this order: the opening's name in an `h1`, a key points box of 3 to 5 points, who the opening suits and its main idea, one section per chapter of the app's repertoire in the app's order, 3 to 5 questions with their answers, the call-to-action card, and links to related pages.
+
+#### Scenario: Caro-Kann chapters
+- **WHEN** a visitor opens `/en/openings/caro-kann-defense/`
+- **THEN** it has five chapter sections, titled as the app titles the Caro-Kann chapters in English, in the app's order
+
+#### Scenario: Questions readable without JavaScript
+- **GIVEN** JavaScript is disabled
+- **WHEN** a visitor opens an opening page
+- **THEN** every question and its answer are in the page
+
+### Requirement: Chapter section
+Each chapter section SHALL show the chapter's name as an `h2`, its main line with move numbers and the page language's piece letters (fr R D T F C, en K Q R B N, es R D T A C, pt-BR R D T B C), a diagram of its key position, the app's notes on the chapter's moves, the side lines the chapter covers, and a written paragraph on the plans and the usual mistake in that line.
+
+#### Scenario: Advance variation in French
+- **WHEN** the French Caro-Kann page renders its "Variante d'avance" section
+- **THEN** its main line starts "1.e4 c6 2.d4 d5 3.e5 Ff5" and the section contains the app's note "Le fou sort avant ...e6, qui l'enfermerait."
+
+### Requirement: Lines from the app
+Every line, chapter name, note, arrow and highlight on the hub and opening pages SHALL come from the app repo's ready-made repertoires as last imported. The import SHALL fail and name the file and the item when a line is illegal, or a chapter name or note has no text in one of the four languages.
+
+#### Scenario: Line changed in the app
+- **GIVEN** the app's London System gains a side line
+- **WHEN** the import runs and the site is rebuilt
+- **THEN** the London System pages in all four languages list that side line
+
+#### Scenario: Note missing in Spanish
+- **GIVEN** an app note key with French, English and Portuguese text but no Spanish text
+- **WHEN** the import runs
+- **THEN** it fails and names the key and the language
+
+### Requirement: Written text kept in step
+Each opening page's written text SHALL cover exactly the chapters of the imported repertoire: when an import adds or removes a chapter, the content check SHALL fail, naming the page and the chapter, until its written paragraph is added or removed.
+
+#### Scenario: New chapter in the app
+- **GIVEN** the app's Slav repertoire gains a fifth chapter
+- **WHEN** the import runs and the content check follows
+- **THEN** the check fails naming the four Slav pages and the new chapter
+
+### Requirement: Opening page text
+Each opening page SHALL be written natively in its language from one outline per opening, run 800 to 1,500 words, follow the voice guide and its avoid list, cite a source for every number, and make no claim about the app that the app repo does not support.
+
+#### Scenario: Length check
+- **WHEN** the content check runs
+- **THEN** it fails, naming the page, for any opening page under 800 or over 1,500 words of written text
+
+### Requirement: Opening call to action
+After the questions, each opening page SHALL show a card inviting the reader to train the repertoire's chapters in Caïssio, stating the number of chapters and where to find the repertoire in the app with the app's own labels in the page language, and a Google Play badge with campaign `opening-<key>` (the repertoire's key in kebab case) and content `<app key>` (the repertoire's key in the app, which the app reads to suggest it).
+
+#### Scenario: French Caro-Kann card
+- **WHEN** a visitor taps the badge of the card on the French Caro-Kann page
+- **THEN** Google Play opens with `hl=fr` and a referrer whose campaign is `opening-caro-kann` and whose content is `caro_kann`, and the card names the app's "Répertoires prêts" screen
+
+### Requirement: Opening diagrams
+Diagrams on the hub and opening pages SHALL follow the blog's board diagram rules (vector board, Caïssio's pieces, sharp up to 3×, alt text and caption), be seen from the repertoire's side, and draw the arrows and highlighted squares the app shows at that move, in the app's colors.
+
+#### Scenario: Diagram from Black's side
+- **WHEN** a Caro-Kann chapter diagram renders
+- **THEN** Black is at the bottom, its alt text names the opening, the chapter and the side to move, and the app's arrows at that move are drawn
+
+### Requirement: Opening structured data
+The hub SHALL carry JSON-LD for a `CollectionPage` with an `ItemList` of the 12 opening pages; each opening page SHALL carry an `Article` whose author is the maintainer's `Person`, a `BreadcrumbList` (Caïssio, the hub, the opening) and `Question` items matching its visible questions.
+
+#### Scenario: Breadcrumb of the French Slav page
+- **WHEN** the JSON-LD of `/ouvertures/defense-slave/` is read
+- **THEN** its breadcrumb lists Caïssio, the French hub `/ouvertures/` and the Slav page, in that order
+
+### Requirement: Related links
+Each opening page SHALL link to the hub, to the guide on learning an opening, and to at least two other opening pages in the same language, chosen because a player of this opening is likely to need them (the other side's repertoire against the same first move, or an opening sharing its structure).
+
+#### Scenario: Caro-Kann related pages
+- **WHEN** the English Caro-Kann page renders
+- **THEN** it links to `/en/openings/`, to the English guide on learning an opening, and to at least two other English opening pages

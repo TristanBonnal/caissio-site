@@ -76,7 +76,7 @@ The blog SHALL publish, in French, English, Spanish and Portuguese, three guides
 - **THEN** it lists the three guides and the FSRS article in that language
 
 ### Requirement: Guide article form
-Each guide SHALL run 1,000 to 2,000 words, have a slug in its language, show at least one board diagram where a position is discussed, link to the two other guides and to the FSRS article in the same language, and end with the Play Store card.
+Each guide SHALL run 1,000 to 2,000 words, have a slug in its language, show at least one board diagram where a position is discussed, link to the two other guides and to the FSRS article in the same language, and end with the Play Store card. The guide on learning an opening SHALL also link to the openings hub in its language, where it discusses choosing lines.
 
 #### Scenario: Spanish opening guide
 - **WHEN** a visitor opens `/es/blog/como-aprender-una-apertura-de-ajedrez/`
@@ -86,6 +86,10 @@ Each guide SHALL run 1,000 to 2,000 words, have a slug in its language, show at 
 - **GIVEN** a visitor reading the English analysis guide
 - **WHEN** they switch to Portuguese
 - **THEN** they land on the Portuguese analysis guide, not on the blog listing
+
+#### Scenario: Opening guide leads to the hub
+- **WHEN** a visitor reads the French guide on learning an opening
+- **THEN** its section on choosing lines links to `/ouvertures/`
 
 ### Requirement: Board diagrams
 Diagrams SHALL be images generated from a FEN position by a project script, with Caïssio's own piece set (credited in the legal notice), the board's colors from the app's Harbor board, an alt text naming the position and the side to move, and a caption; the board, coordinates and arrows SHALL be vector, and the pieces SHALL stay sharp up to a 3× screen density.
