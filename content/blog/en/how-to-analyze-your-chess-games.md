@@ -48,6 +48,8 @@ Mark the moves you think were mistakes, and say why for each one. Suggest the mo
 
 Before the middlegame, one simple question: where did the game leave your prep? Either your opponent deviated, or you forgot. The two call for different fixes.
 
+If you don't know the name of the line, paste the game's moves into our [opening name finder](/en/tools/opening-name-finder/): it gives the name and ECO code of the last known position, so you know which line to look up.
+
 A classic example, from White's side: 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nd4.
 
 ![Italian Game after 1.e4 e5 2.Nf3 Nc6 3.Bc4 Nd4, White to move. An arrow shows the tempting capture 4.Nxe5.](/blog/diagrams/how-to-analyze-your-chess-games-1.svg){width="576" height="576" loading="lazy"}

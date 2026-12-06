@@ -4,5 +4,5 @@ export function usePlayStoreLink() {
   const { locale } = useI18n()
   const { playStore } = useAppConfig()
 
-  return (placement: string, content?: string) => playStoreLink(playStore, locale.value, placement, content)
+  return (placement: string, content?: string | readonly string[]) => playStoreLink(playStore, locale.value, placement, content)
 }

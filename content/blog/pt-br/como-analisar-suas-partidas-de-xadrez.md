@@ -48,6 +48,8 @@ Marque os lances que você acha que foram erros, e diga por quê em cada um. Sug
 
 Antes do meio-jogo, uma pergunta simples: onde a partida saiu da sua preparação? Ou o adversário desviou, ou você esqueceu. Cada caso se resolve de um jeito.
 
+Se você não sabe o nome da linha, cole os lances da partida na nossa ferramenta [o nome da abertura](/pt-br/ferramentas/nome-da-abertura/): ela dá o nome e o código ECO da última posição conhecida, e você sabe qual linha revisar.
+
 Um exemplo clássico, de brancas: 1.e4 e5 2.Cf3 Cc6 3.Bc4 Cd4.
 
 ![Abertura Italiana depois de 1.e4 e5 2.Cf3 Cc6 3.Bc4 Cd4, brancas jogam. Uma seta indica a captura tentadora 4.Cxe5.](/blog/diagrams/como-analisar-suas-partidas-de-xadrez-1.svg){width="576" height="576" loading="lazy"}

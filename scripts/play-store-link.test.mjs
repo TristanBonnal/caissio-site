@@ -46,3 +46,15 @@ test('keeps the content on the open testing link', () => {
   const url = new URL(playStoreLink({ ...store, openTesting: true }, 'en', 'opening-slav', 'slav'))
   assert.equal(new URLSearchParams(url.searchParams.get('referrer')).get('utm_content'), 'slav')
 })
+
+test('joins several repertoire keys into the referrer content, in order', () => {
+  const url = new URL(playStoreLink(store, 'en', 'tool-quiz', ['london', 'caro_kann', 'slav']))
+  const referrer = new URLSearchParams(url.searchParams.get('referrer'))
+  assert.equal(referrer.get('utm_campaign'), 'tool-quiz')
+  assert.equal(referrer.get('utm_content'), 'london,caro_kann,slav')
+})
+
+test('adds no content for an empty list of keys', () => {
+  const referrer = new URLSearchParams(new URL(playStoreLink(store, 'en', 'tool-quiz', [])).searchParams.get('referrer'))
+  assert.equal(referrer.has('utm_content'), false)
+})

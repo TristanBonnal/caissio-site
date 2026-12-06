@@ -19,7 +19,9 @@
     "aboutDescription": "Who makes Caïssio, why, and how the app works: FSRS-6 spaced repetition, offline use, no account, no data sent to its publisher, GNU GPL v3 license.",
     "organizationDescription": "Caïssio is a free Android app to learn your chess openings with spaced repetition.",
     "openingsTitle": "Chess openings: 12 repertoires explained",
-    "openingsDescription": "Caro-Kann, London System, Italian Game and nine more: the lines, the plans and the usual mistakes, with a ready-made repertoire to train."
+    "openingsDescription": "Caro-Kann, London System, Italian Game and nine more: the lines, the plans and the usual mistakes, with a ready-made repertoire to train.",
+    "toolsTitle": "Free chess tools: openings, training, Elo",
+    "toolsDescription": "Which opening to play, what an opening is called, a training week, your Elo change: four free tools that run in your browser, no sign-up."
   },
   "nav": {
     "features": "Features",
@@ -338,7 +340,8 @@
     "whatsNew": "What's new",
     "feedback": "Feedback",
     "about": "About",
-    "openings": "Openings"
+    "openings": "Openings",
+    "tools": "Free tools"
   },
   "banner": {
     "text": "This site is available in English.",
@@ -463,5 +466,226 @@
     "back": "All openings",
     "breadcrumb": "Breadcrumb",
     "hubEntryLink": "Read the {name} page"
+  },
+  "tools": {
+    "title": "Free chess tools",
+    "back": "All tools",
+    "breadcrumb": "Breadcrumb",
+    "questions": "Common questions",
+    "needsJs": "This tool runs in your browser and needs JavaScript. Turn it on to use the tool; the explanation below reads fine without it.",
+    "cta": {
+      "quiz": {
+        "title": "Train your new repertoire in Caïssio",
+        "text": "Each recommended opening is a ready-made repertoire in the app. Caïssio has you replay its lines from memory, just before you would forget them. Free on Android."
+      },
+      "finder": {
+        "title": "Found the name? Now remember the line",
+        "text": "Caïssio has you replay your lines from memory and brings each one back just before you'd forget it. Free on Android."
+      },
+      "plan": {
+        "title": "The opening slot, done in a few minutes",
+        "text": "Caïssio's daily session groups the moves you're due to review into as few whole lines as possible. Free on Android."
+      },
+      "elo": {
+        "title": "Points lost in the opening count too",
+        "text": "Caïssio keeps your repertoire fresh, so the line you prepared is still there on move 9. Free on Android."
+      }
+    },
+    "quiz": {
+      "questions": {
+        "first": {
+          "label": "Which first move do you like with White?",
+          "answers": {
+            "e4": "1.e4",
+            "d4": "1.d4",
+            "flank": "1.c4 or 1.Nf3",
+            "unsure": "Not sure yet"
+          }
+        },
+        "style": {
+          "label": "Which positions do you enjoy?",
+          "answers": {
+            "sharp": "Sharp, with attacks on both sides",
+            "quiet": "Quiet, with a clear plan",
+            "any": "No preference"
+          }
+        },
+        "theory": {
+          "label": "How much time a week can you give to opening theory?",
+          "answers": {
+            "under1": "Under 1 hour",
+            "1to3": "1 to 3 hours",
+            "3plus": "3 hours or more"
+          }
+        },
+        "rating": {
+          "label": "What's your rating?",
+          "answers": {
+            "under1200": "Under 1200",
+            "1200to1599": "1200 to 1599",
+            "1600to1999": "1600 to 1999",
+            "2000plus": "2000 or more"
+          }
+        },
+        "control": {
+          "label": "Which time control do you play most?",
+          "answers": {
+            "blitz": "Bullet or blitz",
+            "rapid": "Rapid",
+            "classical": "Classical"
+          }
+        },
+        "e4": {
+          "label": "Against 1.e4, what kind of game do you want?",
+          "answers": {
+            "imbalance": "An unbalanced fight",
+            "solid": "A solid position",
+            "chain": "Attacking White's pawn chain",
+            "open": "An open game with quick development"
+          }
+        },
+        "d4": {
+          "label": "And against 1.d4?",
+          "answers": {
+            "solid": "Solid, with little theory",
+            "classical": "The classical main lines",
+            "any": "No preference"
+          }
+        }
+      },
+      "remaining": "{count} question left | {count} questions left",
+      "resultTitle": "Your repertoire",
+      "slots": {
+        "white": "With White",
+        "whiteOthers": "With White, against the other replies to 1.e4",
+        "e4": "With Black, against 1.e4",
+        "d4": "With Black, against 1.d4"
+      },
+      "reasons": {
+        "whiteLondon": "You like 1.d4 and want a plan you can play on autopilot: the London sets up the same way against almost everything, so a small theory budget or a fast clock costs you little.",
+        "whiteQueensGambit": "You like 1.d4 and have time to learn: the Queen's Gambit fights for the centre from move 2 and leads to the classical positions that teach the most.",
+        "whiteRuyLopez": "With 1.e4, time for theory and no hurry to attack, the Ruy Lopez gives you long manoeuvring games where the pressure builds slowly.",
+        "whiteItalian": "With 1.e4, the Italian Game gets your pieces out fast towards f7, with clear plans and less theory than the Ruy Lopez.",
+        "whiteEnglish": "You like 1.c4 or 1.Nf3: the English Opening keeps that first move, with flexible positions where understanding counts more than memorised lines.",
+        "whiteUnsureItalian": "Below 1600, open games with quick development teach the most: the Italian Game gets your pieces out towards f7, with plans you'll find on your own.",
+        "whiteUnsureLondon": "From 1600 up, a system you can play against everything saves your theory time for Black: the London sets up the same way against almost every reply.",
+        "whiteOthers": "Your White repertoire answers 1...e5. Against the Sicilian, the French, the Caro-Kann and the rest, this one gives you the Alapin and the Advance, so 1.e4 is covered everywhere.",
+        "e4Sicilian": "You want an unbalanced fight and you have the time: the Najdorf is the sharpest answer to 1.e4, and every game is a fight for a win with Black.",
+        "e4OpenGamesSharp": "You want a fight without a mountain of theory: 1...e5 leads to open positions where tactics come early, with fewer main lines than the Sicilian's.",
+        "e4CaroKann": "You want a solid position: the Caro-Kann gives you a sound pawn structure and a light-squared bishop that comes out before ...e6.",
+        "e4French": "You like hitting a pawn chain: in the French, ...c5 and ...f6 attack White's centre from the side, with a clear plan in every line.",
+        "e4OpenGames": "You like open games: 1...e5 develops quickly and teaches the classical ideas, against the Italian, the Ruy Lopez and the Scotch.",
+        "d4Slav": "The Slav holds d5 with ...c6 and gets the light-squared bishop out before ...e6: a sound centre, and the same plan against most White systems.",
+        "d4Qgd": "You want the classical main lines: the Queen's Gambit Declined is one of Black's most solid answers, with plans that have held for a century.",
+        "d4SlavLittleTheory": "With little time for theory, the Slav gives you a sound centre and a simple plan, ...Bf5 then ...e6, that works against most White systems.",
+        "d4QgdDefault": "The Queen's Gambit Declined holds the centre with ...e6, then frees the game with ...c5: solid, and worth every minute of theory."
+      },
+      "openPage": "Read the {name} page",
+      "ctaTitle": "Train these repertoires in Caïssio",
+      "ctaText": "Each one is a ready-made repertoire in the app, chapter by chapter. Free on Android.",
+      "share": "Your answers are in this page's address: copy it to share the result.",
+      "restart": "Start again"
+    },
+    "finder": {
+      "label": "Moves, PGN or FEN",
+      "hint": "For example 1.e4 c6 2.d4 d5 3.e5. Piece letters in English; tags and comments in a PGN are skipped.",
+      "placeholder": "1.e4 c6 2.d4 d5 3.e5",
+      "submit": "Name this opening",
+      "searching": "Searching…",
+      "white": "White",
+      "black": "Black",
+      "errors": {
+        "empty": "Enter moves, a PGN or a FEN.",
+        "fen": "This FEN doesn't describe a legal position.",
+        "illegal": "Move {number} for {side}, {move}, is illegal.",
+        "unavailable": "The opening list didn't load. Check your connection and try again."
+      },
+      "eco": "ECO code",
+      "englishName": "English name",
+      "unnamed": "No name for this position",
+      "unnamedText": "This line isn't in the lichess opening list from its first move. Check the first moves.",
+      "inRepertoire": "This line is in Caïssio's ready-made {name} repertoire.",
+      "openPage": "Read the {name} page",
+      "source": "Names and codes: the lichess opening list (CC0).",
+      "boardAlt": "The position the line reaches, {side} to move",
+      "boardCaption": "{side} to move."
+    },
+    "plan": {
+      "hoursLabel": "Hours a week",
+      "hoursOption": "{hours} hour | {hours} hours",
+      "daysLabel": "Days a week you can train",
+      "title": "Your week: {time} hour | Your week: {time} hours",
+      "subtitle": "Over {days} days, built on the guide's sample week.",
+      "caption": "Training plan for the week",
+      "day": "Day",
+      "what": "What",
+      "howLong": "How long",
+      "days": {
+        "mon": "Monday",
+        "tue": "Tuesday",
+        "wed": "Wednesday",
+        "thu": "Thursday",
+        "fri": "Friday",
+        "sat": "Saturday",
+        "sun": "Sunday"
+      },
+      "activities": {
+        "tactics": "Tactics",
+        "openingReview": "opening review",
+        "openingNew": "a new opening line, if your games asked for one",
+        "endgame": "One endgame position, learnt and replayed",
+        "game": "One rapid or long game, then its analysis | {count} rapid or long games, each followed by its analysis",
+        "analysis": "Analysis of your games"
+      },
+      "then": ", then ",
+      "minutes": "{minutes} min",
+      "hours": "{hours} h",
+      "hoursMinutes": "{hours} h {minutes}",
+      "total": "Total",
+      "print": "Print the plan",
+      "share": "This page's address keeps your hours and days: copy it to share the plan.",
+      "source": "From the guide on how to improve at chess: tactics and analysis first, openings as short reviews, one endgame position a week."
+    },
+    "elo": {
+      "ratingLabel": "Your FIDE rating",
+      "ratingHint": "A whole number from {min} to {max}.",
+      "kLabel": "Development coefficient K",
+      "kRules": {
+        "k40": "K = 40: new to the rating list, until you have completed 30 games; or until the end of the year you turn 18, while rated under 2300.",
+        "k20": "K = 20: rated under 2400.",
+        "k10": "K = 10: once your published rating has reached 2400, even if it drops below later."
+      },
+      "kHelp": "Find my K",
+      "conditions": {
+        "fewerThan30Games": "I have completed fewer than 30 rated games",
+        "under18": "I turn 18 this year or later",
+        "reached2400": "My published rating has reached 2400"
+      },
+      "gamesLabel": "Your games",
+      "opponentLabel": "Opponent {number}",
+      "resultLabel": "Result {number}",
+      "results": {
+        "win": "Win",
+        "draw": "Draw",
+        "loss": "Loss"
+      },
+      "removeGame": "Remove game {number}",
+      "addGame": "Add a game",
+      "resultTitle": "Rating change",
+      "incomplete": "Enter your rating and at least one opponent's, from {min} to {max}.",
+      "change": "Change",
+      "newRating": "New rating",
+      "score": "Score",
+      "performance": "Performance",
+      "kLowered": "With {games} games, K × games would pass 700: K is {k} instead of {from} for this list.",
+      "tableCaption": "Expected score and change for each game",
+      "opponent": "Opponent",
+      "result": "Result",
+      "expected": "Expected",
+      "gameChange": "Change",
+      "total": "Total",
+      "source": "FIDE Rating Regulations effective 1 March 2024, amended 1 October 2025: tables 8.1.1 and 8.1.2. Changes are added up, then rounded once.",
+      "share": "This page's address keeps your rating and games: copy it to share the calculation."
+    }
   }
 }

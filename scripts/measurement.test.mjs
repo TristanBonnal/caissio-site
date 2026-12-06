@@ -106,3 +106,10 @@ test('a press carries the page view\'s language, so Matomo counts it in the same
   assert.equal(press.get('lang'), 'en')
   assert.equal(press.get('lang'), view.get('lang'))
 })
+
+test('a tool page is recorded without the answers its query holds (add-free-tools D6)', () => {
+  const tool = { url: 'https://caissio.app/en/tools/which-chess-opening-to-play/?a=e4.sharp.3h.1600.rapid.solid.classical', title: 'Quiz', lang: 'en' }
+  assert.equal(params(pageViewHitUrl(tool)).query.get('url'), 'https://caissio.app/en/tools/which-chess-opening-to-play/')
+  assert.equal(params(playStorePressHitUrl(tool, 'tool-quiz')).query.get('url'), 'https://caissio.app/en/tools/which-chess-opening-to-play/')
+  assert.doesNotMatch(pageViewHitUrl(tool), /e4\.sharp/)
+})

@@ -82,7 +82,7 @@ Para uns trinta minutos por dia durante a semana e duas partidas longas no fim d
 | Sábado | Uma partida rápida ou clássica, depois a análise | cerca de 1 h |
 | Domingo | Uma partida rápida ou clássica, depois a análise | cerca de 1 h |
 
-Menos tempo? Divida tudo por dois e mantenha as proporções: tática e análise primeiro, aberturas como revisão curta, um final de vez em quando. Mais tempo? Acrescente partidas longas, não linhas de abertura.
+Menos tempo? Divida tudo por dois e mantenha as proporções: tática e análise primeiro, aberturas como revisão curta, um final de vez em quando. Mais tempo? Acrescente partidas longas, não linhas de abertura. Nosso [plano de treino](/pt-br/ferramentas/plano-de-treino/) gratuito faz a conta por você: informe suas horas e seus dias, e ele ajusta esta semana, pronta para imprimir.
 
 ## Medir em meses, não em dias
 

@@ -117,7 +117,7 @@ The page SHALL answer at least: is it free, what Pro adds and costs, is my data 
 - **THEN** the answer says that synced lichess and chess.com games (correspondence excluded) count for moves already learnt, and that this is free
 
 ### Requirement: Footer
-The footer SHALL show the logo, the Play Store badge, the language switcher, links to the openings hub, the blog, the What's new page, the About page, the feedback page, the privacy policy and the legal notice, the copyright line, and the sentence "Caïssio is not affiliated with lichess.org or Chess.com" localized.
+The footer SHALL show the logo, the Play Store badge, the language switcher, links to the openings hub, the tools page, the blog, the What's new page, the About page, the feedback page, the privacy policy and the legal notice, the copyright line, and the sentence "Caïssio is not affiliated with lichess.org or Chess.com" localized.
 
 #### Scenario: Not-affiliated mention
 - **WHEN** any page renders
@@ -138,6 +138,10 @@ The footer SHALL show the logo, the Play Store badge, the language switcher, lin
 #### Scenario: Openings link
 - **WHEN** any page renders in Portuguese
 - **THEN** its footer links to `/pt-br/aberturas/`
+
+#### Scenario: Tools link
+- **WHEN** any page renders in Spanish
+- **THEN** its footer links to `/es/herramientas/`
 
 ### Requirement: Header menu
 On screens 1024 px wide or more, the header SHALL show a menu linking, in this order, to the features, the Free/Pro comparison, the FAQ, the openings hub, the blog and the What's new page, in the visitor's language.

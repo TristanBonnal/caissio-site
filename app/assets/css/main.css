@@ -127,6 +127,49 @@
     box-shadow: var(--shadow-low);
   }
 
+  /* Form fields of the free tools (add-free-tools), as on the feedback form. */
+  .field-label {
+    @apply block font-display font-semibold;
+  }
+
+  .field-hint {
+    @apply mt-1 text-[0.9375rem] text-muted;
+  }
+
+  .field-input {
+    @apply block min-h-11 w-full rounded-button bg-canvas px-3.5 py-2.5 text-ink;
+    border: 1px solid var(--c-line);
+  }
+
+  .field-input[aria-invalid='true'] {
+    border: 2px solid var(--c-highlight);
+  }
+
+  .field-choice {
+    @apply inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-button bg-canvas py-2 pr-4 pl-3;
+    border: 1px solid var(--c-line);
+  }
+
+  .field-choice:has(input:checked) {
+    @apply bg-surface font-semibold;
+    border-color: var(--c-ink);
+  }
+
+  .field-choice:has(input:focus-visible) {
+    outline: 2px solid var(--c-ink);
+    outline-offset: 2px;
+  }
+
+  .field-choice input {
+    @apply h-[1.125rem] w-[1.125rem];
+    accent-color: var(--c-primary);
+  }
+
+  .button-quiet {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-button px-4 py-2 font-display font-semibold text-ink;
+    border: 1px solid var(--c-line);
+  }
+
   .pill {
     @apply inline-flex items-center rounded-full bg-tint px-2.5 py-0.5 font-display text-xs font-semibold text-on-tint;
   }

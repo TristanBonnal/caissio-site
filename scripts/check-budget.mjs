@@ -1,12 +1,19 @@
-// Checks the seo spec's "JavaScript budget" requirement on the built output:
-// the JavaScript a home page makes the browser download without any interaction
-// (entry module, module preloads and script prefetches) must stay under the budget, gzipped.
+// Checks the seo spec's "JavaScript budget" requirement on the built output, and the free-tools
+// spec's "Tools JavaScript budget": the JavaScript a home page or a tool page makes the browser
+// download without any interaction (entry module, module preloads and script prefetches) must
+// stay under the budget, gzipped.
 import { readFile } from 'node:fs/promises'
 import { gzipSync } from 'node:zlib'
 import { fileURLToPath } from 'node:url'
 
 const publicDirectory = fileURLToPath(new URL('../.output/public/', import.meta.url))
 const homePages = ['index.html', 'en/index.html', 'es/index.html', 'pt-br/index.html']
+const toolPages = [
+  'outils', 'outils/quelle-ouverture-jouer', 'outils/nom-d-une-ouverture', 'outils/plan-d-entrainement', 'outils/calcul-elo',
+  'en/tools', 'en/tools/which-chess-opening-to-play', 'en/tools/opening-name-finder', 'en/tools/chess-training-plan', 'en/tools/elo-calculator',
+  'es/herramientas', 'es/herramientas/que-apertura-jugar', 'es/herramientas/nombre-de-una-apertura', 'es/herramientas/plan-de-entrenamiento', 'es/herramientas/calculadora-elo',
+  'pt-br/ferramentas', 'pt-br/ferramentas/qual-abertura-jogar', 'pt-br/ferramentas/nome-da-abertura', 'pt-br/ferramentas/plano-de-treino', 'pt-br/ferramentas/calculadora-elo',
+].map(path => `${path}/index.html`)
 const budgetBytes = 180 * 1024
 
 function scriptUrls(html) {
@@ -24,7 +31,7 @@ function scriptUrls(html) {
 }
 
 let failed = false
-for (const page of homePages) {
+for (const page of [...homePages, ...toolPages]) {
   const html = await readFile(publicDirectory + page, 'utf8')
   let total = 0
   for (const url of scriptUrls(html)) {

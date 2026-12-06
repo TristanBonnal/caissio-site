@@ -82,7 +82,7 @@ Pour une trentaine de minutes par jour en semaine et deux parties longues le wee
 | Samedi | Une partie rapide ou longue, puis son analyse | 1 h environ |
 | Dimanche | Une partie rapide ou longue, puis son analyse | 1 h environ |
 
-Moins de temps ? Divisez tout par deux et gardez les proportions : la tactique et l'analyse d'abord, les ouvertures en révision courte, une finale de temps en temps. Plus de temps ? Ajoutez des parties longues, pas des lignes d'ouverture.
+Moins de temps ? Divisez tout par deux et gardez les proportions : la tactique et l'analyse d'abord, les ouvertures en révision courte, une finale de temps en temps. Plus de temps ? Ajoutez des parties longues, pas des lignes d'ouverture. Notre [plan d'entraînement](/outils/plan-d-entrainement/) gratuit fait le calcul pour vous : donnez-lui vos heures et vos jours, il adapte cette semaine et vous la donne prête à imprimer.
 
 ## Mesurer sur des mois, pas sur des jours
 

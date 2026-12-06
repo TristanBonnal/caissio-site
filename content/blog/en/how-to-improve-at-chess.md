@@ -82,7 +82,7 @@ For about thirty minutes a day on weekdays and two long games at the weekend:
 | Saturday | One rapid or long game, then its analysis | about 1 h |
 | Sunday | One rapid or long game, then its analysis | about 1 h |
 
-Less time? Halve everything and keep the proportions: tactics and analysis first, openings as a short review, an endgame now and then. More time? Add long games, not opening lines.
+Less time? Halve everything and keep the proportions: tactics and analysis first, openings as a short review, an endgame now and then. More time? Add long games, not opening lines. Our free [training plan](/en/tools/chess-training-plan/) does the sums for you: give it your hours and your days, and it fits this week to them, ready to print.
 
 ## Measure over months, not days
 

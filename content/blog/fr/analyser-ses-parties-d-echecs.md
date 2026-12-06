@@ -48,6 +48,8 @@ Marquez les coups que vous jugez mauvais, et pour chacun, dites pourquoi. Propos
 
 Avant le milieu de partie, une question simple : où la partie est-elle sortie de votre prépa ? Soit l'adversaire a dévié, soit vous avez oublié. Les deux ne se traitent pas pareil.
 
+Si vous ne connaissez pas le nom de la ligne, collez les coups de la partie dans notre outil pour trouver [le nom d'une ouverture](/outils/nom-d-une-ouverture/) : il donne le nom et le code ECO de la dernière position connue, et vous savez quelle ligne revoir.
+
 Un exemple classique, côté blancs : 1.e4 e5 2.Cf3 Cc6 3.Fc4 Cd4.
 
 ![Partie italienne après 1.e4 e5 2.Cf3 Cc6 3.Fc4 Cd4, trait aux blancs. Une flèche indique la prise tentante 4.Cxe5.](/blog/diagrams/analyser-ses-parties-d-echecs-1.svg){width="576" height="576" loading="lazy"}
