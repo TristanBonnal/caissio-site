@@ -60,6 +60,8 @@ useSeoMeta({
 defineOgImage('Card', { title: page.value.title, subtitle: 'caissio.app' })
 
 useSchemaOrg([
+  // FAQPage, as on the home page, so the Question items hang from the page they are read on.
+  defineWebPage({ '@type': ['WebPage', 'FAQPage'] }),
   defineArticle({
     'headline': page.value.title,
     'description': page.value.description,

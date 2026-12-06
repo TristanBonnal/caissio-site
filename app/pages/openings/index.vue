@@ -4,6 +4,7 @@ definePageMeta({
 })
 
 const { t, locale } = useI18n()
+const localePath = useLocalePath()
 
 const [{ data: intro }, openings] = await Promise.all([
   useAsyncData(`openings-intro-${locale.value}`, () => queryCollection(pageCollectionFor(locale.value)).path('/openings').first()),
@@ -17,9 +18,11 @@ const groups = computed(() => (['white', 'black'] as const)
   .filter(group => group.entries.length))
 
 usePageSeo({ title: t('meta.openingsTitle'), description: t('meta.openingsDescription') })
+const itemListId = `https://caissio.app${localePath('openings')}#openings`
 useSchemaOrg([
-  defineWebPage({ '@type': 'CollectionPage' }),
+  defineWebPage({ '@type': 'CollectionPage', 'mainEntity': { '@id': itemListId } }),
   defineItemList({
+    '@id': itemListId,
     itemListElement: published.value.map((entry, index) => ({
       '@type': 'ListItem',
       'position': index + 1,
