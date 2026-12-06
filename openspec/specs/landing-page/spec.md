@@ -55,11 +55,15 @@ A Google Play download button SHALL be reachable without scrolling at every scro
 - **THEN** the download button is visible in the header or the floating bar
 
 ### Requirement: Trust strip
-The trust strip SHALL state facts only, each checked against the app repo: FSRS-6 scheduling, 12 ready-made repertoires, offline Stockfish, 4 languages, no account and no tracker. It SHALL NOT show ratings, download counts or reviews until real ones exist.
+The trust strip SHALL state facts only, each checked against the app repo: FSRS-6 scheduling, 12 ready-made repertoires, offline Stockfish, 4 languages, and no account and no tracker in the app, worded so that the "no tracker" fact clearly concerns the app. It SHALL NOT show ratings, download counts or reviews until real ones exist.
 
 #### Scenario: No invented social proof
 - **WHEN** the trust strip renders
 - **THEN** it shows no star rating, review quote or install count
+
+#### Scenario: App, not site
+- **WHEN** the French trust strip renders
+- **THEN** its "0" fact reads as the app having no account, ads or tracker
 
 ### Requirement: Feature sections
 The page SHALL present these features, each with a benefit title, at most 3 short sentences or 4 bullets, and a real app screenshot where a capture of that screen exists (an icon card otherwise, never a fake screen): FSRS training on whole variations; synced games counting as reviews; learning by demo then from memory; repertoire and PGN/lichess import; 12 ready-made repertoires; explorer and offline Stockfish; game sync and error training; memory stats; 16 themes; offline and private.
