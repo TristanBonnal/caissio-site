@@ -19,13 +19,13 @@
 ## Decisions
 
 ### D1. One month, streamed, with a fixed sample
-- **Source:** the latest complete month at run time, read straight from `database.lichess.org` through Node's zstd stream. Nothing is written to disk but the aggregates.
+- **Source:** the latest complete month at run time, read straight from `database.lichess.org`. The file is in the pzstd format (each zstd frame announced by a skippable frame, which Node's zstd stream refuses), so the script strips those and decompresses frame by frame. Nothing is written to disk but the aggregates.
 - **Games kept:**
   - rated blitz, rapid and classical, by the `Event` header (lichess's own categories);
   - both ratings present;
   - a normal result;
   - at least 10 moves.
-- **Sample:** every k-th kept game, with k fixed in the script, so the sample is the same on every run. k is chosen to keep about 5 million games.
+- **Sample:** the kept games whose game id hashes (FNV-1a) to a multiple of k, with k fixed in the script (11), so the sample is the same on every run whatever the order the worker threads finish in. k is chosen to keep about 5 million games.
 - Rejected: the lichess API — rate limits, and it answers per player or per position, not for a population.
 - Rejected: several months — more compute for little gain in precision at these sample sizes; one month also keeps the yearly edition comparable.
 
@@ -58,7 +58,7 @@ Positions are replayed with `chess.js` in worker threads, one per core. It runs 
 - Rejected: running in GitHub Actions — hours of compute and tens of GB of transfer on every build for figures that change once a year.
 
 ### D5. Charts as build-time SVG
-A renderer turns the aggregates into SVG charts in the site's palette, following the dataviz skill (read before the first chart). Each chart is placed in the article as an image with an alt text stating its finding, followed by a table of its numbers. The three charts are:
+A renderer turns the aggregates into SVG charts in the site's palette, following the dataviz skill (read before the first chart). Each chart is inlined in the prerendered article as an SVG with `role="img"`, its title and an alt text stating its finding as accessible name, followed by a table of its numbers. Inline rather than an `<img>` file, so that its colours follow the site's theme toggle as well as the system setting (CSS variables and `light-dark()`); the renderer also draws fixed light or dark colours for image files. Figures in the prose come from the same aggregates through an inline `:study-value` block, checked by `check:content`. The three charts are:
 - the move where games leave the book, by band, one line per speed;
 - the score of the player who leaves first, by band, with intervals;
 - the top openings per band.

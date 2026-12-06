@@ -687,5 +687,75 @@
       "source": "Reglamento de rating de la FIDE en vigor desde el 1 de marzo de 2024, modificado el 1 de octubre de 2025: tablas 8.1.1 y 8.1.2. Los cambios se suman y se redondean una sola vez.",
       "share": "La dirección de esta página guarda tu Elo y tus partidas: cópiala para compartir el cálculo."
     }
+  },
+  "study": {
+    "speeds": {
+      "blitz": "Blitz",
+      "rapid": "Rápidas",
+      "classical": "Clásicas",
+      "all": "Todos los ritmos"
+    },
+    "bandsShort": [
+      "<1000",
+      "1000",
+      "1200",
+      "1400",
+      "1600",
+      "1800",
+      "2000",
+      "2200+"
+    ],
+    "bands": [
+      "Menos de 1000",
+      "1000–1199",
+      "1200–1399",
+      "1400–1599",
+      "1600–1799",
+      "1800–1999",
+      "2000–2199",
+      "2200 o más"
+    ],
+    "ratingAxis": "Elo medio de los dos jugadores",
+    "moveAxis": "Jugada",
+    "scoreAxis": "Puntuación de quien sale primero",
+    "shareAxis": "Parte de las partidas del tramo",
+    "band": "Tramo de Elo",
+    "games": "Partidas",
+    "medianMove": "{speed}: jugada mediana (cuartiles)",
+    "score": "Puntuación",
+    "interval": "Intervalo al 95 %",
+    "mostPlayed": "Familias más jugadas (parte, puntuación de las blancas)",
+    "tooFew": "muy pocas partidas",
+    "tableCaption": "Las cifras del gráfico",
+    "downloads": "Descargar los datos",
+    "downloadsText": "Las cifras agregadas del estudio en archivos CSV, con licencia CC BY 4.0: reutilízalas citando a Caïssio con un enlace a esta página. Fuente: base abierta de lichess.org (CC0), {month}.",
+    "files": {
+      "leaving-the-book": "Jugada en que se sale del libro",
+      "leaver-score": "Puntuación de quien sale primero",
+      "openings": "Aperturas más jugadas por tramo",
+      "sensitivity": "Sensibilidad al umbral del libro"
+    },
+    "datasetName": "Profundidad de teoría en lichess, {month}",
+    "openings": {
+      "queen-s-pawn-game": "Apertura de peón de dama",
+      "king-s-pawn-game": "Apertura de peón de rey",
+      "scandinavian-defense": "Defensa escandinava",
+      "italian-game": "Apertura italiana",
+      "french-defense": "Defensa francesa",
+      "caro-kann-defense": "Defensa Caro-Kann",
+      "four-knights-game": "Apertura de los cuatro caballos",
+      "petrov-s-defense": "Defensa Petrov",
+      "bishop-s-opening": "Apertura de alfil",
+      "sicilian-defense": "Defensa siciliana",
+      "philidor-defense": "Defensa Philidor",
+      "scotch-game": "Apertura escocesa",
+      "ruy-lopez": "Apertura española",
+      "queen-s-gambit-declined": "Gambito de dama rehusado",
+      "english-opening": "Apertura inglesa",
+      "indian-defense": "Defensa india",
+      "pirc-defense": "Defensa Pirc",
+      "zukertort-opening": "Apertura Zukertort",
+      "king-s-indian-defense": "Defensa india de rey"
+    }
   }
 }

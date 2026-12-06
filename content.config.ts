@@ -10,6 +10,8 @@ const blogSchema = z.object({
   translationKey: z.string(),
   // 3 to 5 key points answering the title, shown before the body (seo-foundations D4).
   takeaways: z.array(z.string().max(160)).min(3).max(5),
+  // A study (publish-opening-depth-study D6): its aggregates file in content/data/, without .json.
+  study: z.string().optional(),
 })
 
 // An opening page (add-opening-pages D2): its prose in Markdown, with one

@@ -1,0 +1,37 @@
+# License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit "Caïssio, caissio.app"
+# Source: lichess.org open database (CC0), https://database.lichess.org/
+# Month: 2026-11
+# Definitions: https://caissio.app/en/blog/when-do-chess-players-leave-opening-theory/#methods
+speed,rating_band,games,q1_move,median_move,q3_move,still_in_book_pct,note
+blitz,under 1000,228676,2,3,4,0,
+blitz,1000-1199,348474,3,4,4,0,
+blitz,1200-1399,520248,3,4,5,0,
+blitz,1400-1599,695470,3,4,5,0,
+blitz,1600-1799,777127,3,4,5,0,
+blitz,1800-1999,659871,3,4,6,0,
+blitz,2000-2199,348670,4,5,6,0,
+blitz,2200 and above,160206,4,6,7,0.1,
+rapid,under 1000,170195,2,3,4,0,
+rapid,1000-1199,195285,3,4,4,0,
+rapid,1200-1399,256523,3,4,5,0,
+rapid,1400-1599,297062,3,4,5,0,
+rapid,1600-1799,270007,3,4,5,0,
+rapid,1800-1999,181054,4,4,6,0,
+rapid,2000-2199,66240,4,5,6,0,
+rapid,2200 and above,17055,5,6,8,0.2,
+classical,under 1000,1455,,,,,too few games
+classical,1000-1199,4122,2,3,4,0,
+classical,1200-1399,8612,3,3,4,0,
+classical,1400-1599,15923,3,4,4,0,
+classical,1600-1799,13064,3,4,5,0,
+classical,1800-1999,6891,4,5,6,0,
+classical,2000-2199,2160,4,5,7,0,
+classical,2200 and above,828,,,,,too few games
+all,under 1000,400326,2,3,4,0,
+all,1000-1199,547881,3,4,4,0,
+all,1200-1399,785383,3,4,5,0,
+all,1400-1599,1008455,3,4,5,0,
+all,1600-1799,1060198,3,4,5,0,
+all,1800-1999,847816,3,4,6,0,
+all,2000-2199,417070,4,5,6,0,
+all,2200 and above,178089,5,6,8,0.1,

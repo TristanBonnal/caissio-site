@@ -687,5 +687,75 @@
       "source": "FIDE Rating Regulations effective 1 March 2024, amended 1 October 2025: tables 8.1.1 and 8.1.2. Changes are added up, then rounded once.",
       "share": "This page's address keeps your rating and games: copy it to share the calculation."
     }
+  },
+  "study": {
+    "speeds": {
+      "blitz": "Blitz",
+      "rapid": "Rapid",
+      "classical": "Classical",
+      "all": "All speeds"
+    },
+    "bandsShort": [
+      "<1000",
+      "1000",
+      "1200",
+      "1400",
+      "1600",
+      "1800",
+      "2000",
+      "2200+"
+    ],
+    "bands": [
+      "Under 1000",
+      "1000–1199",
+      "1200–1399",
+      "1400–1599",
+      "1600–1799",
+      "1800–1999",
+      "2000–2199",
+      "2200 and above"
+    ],
+    "ratingAxis": "Average rating of the two players",
+    "moveAxis": "Move",
+    "scoreAxis": "Score of the player who leaves first",
+    "shareAxis": "Share of the band’s games",
+    "band": "Rating band",
+    "games": "Games",
+    "medianMove": "{speed}: median move (quartiles)",
+    "score": "Score",
+    "interval": "95 % interval",
+    "mostPlayed": "Most played families (share, White’s score)",
+    "tooFew": "too few games",
+    "tableCaption": "The numbers of the chart",
+    "downloads": "Download the data",
+    "downloadsText": "The aggregated figures of the study as CSV files, under the CC BY 4.0 license: reuse them with a credit to Caïssio and a link to this page. Source: lichess.org open database (CC0), {month}.",
+    "files": {
+      "leaving-the-book": "Move where games leave the book",
+      "leaver-score": "Score of the player who leaves first",
+      "openings": "Most played openings by band",
+      "sensitivity": "Sensitivity to the book threshold"
+    },
+    "datasetName": "Opening depth on lichess, {month}",
+    "openings": {
+      "queen-s-pawn-game": "Queen's Pawn Game",
+      "king-s-pawn-game": "King's Pawn Game",
+      "scandinavian-defense": "Scandinavian Defense",
+      "italian-game": "Italian Game",
+      "french-defense": "French Defense",
+      "caro-kann-defense": "Caro-Kann Defense",
+      "four-knights-game": "Four Knights Game",
+      "petrov-s-defense": "Petrov's Defense",
+      "bishop-s-opening": "Bishop's Opening",
+      "sicilian-defense": "Sicilian Defense",
+      "philidor-defense": "Philidor Defense",
+      "scotch-game": "Scotch Game",
+      "ruy-lopez": "Ruy Lopez",
+      "queen-s-gambit-declined": "Queen's Gambit Declined",
+      "english-opening": "English Opening",
+      "indian-defense": "Indian Defense",
+      "pirc-defense": "Pirc Defense",
+      "zukertort-opening": "Zukertort Opening",
+      "king-s-indian-defense": "King's Indian Defense"
+    }
   }
 }

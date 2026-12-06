@@ -1,0 +1,36 @@
+[Event "Rated Blitz game"]
+[Site "https://lichess.org/game/aaaaaaaa"]
+[Result "1-0"]
+[WhiteElo "1510"]
+[BlackElo "1490"]
+[TimeControl "180+0"]
+[Termination "Normal"]
+
+1. e4 { [%clk 0:03:00] } 1... e5 { [%clk 0:03:00] } 2. Nf3?! { [%eval 0.2] [%clk 0:02:58] } 2... Nc6 $6 { [%clk 0:02:57] } 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 d6 8. c3 O-O 9. h3 Nb8 10. d4 Nbd7 11. c4 c6 12. cxb5 axb5 13. Nc3 Bb7 14. Bg5 b4 15. Nb1 h6 16. Bh4 c5 17. dxe5 Nxe4 18. Bxe7 Qxe7 19. exd6 Qf6 20. Nbd2 Nxd6 21. Nc4 Nxc4 1-0
+
+[Event "Rated Rapid tournament https://lichess.org/tournament/xyz"]
+[Site "https://lichess.org/game/bbbbbbbb"]
+[Result "1/2-1/2"]
+[WhiteElo "2250"]
+[BlackElo "?"]
+[TimeControl "600+5"]
+[Termination "Normal"]
+
+1. d4 d5 (1... Nf6 2. c4) 2. c4 1/2-1/2
+
+[Event "Rated Blitz game"]
+[Site "https://lichess.org/game/cccccccc"]
+[Result "0-1"
+[WhiteElo "1200"]
+
+1. e4 e5 0-1
+
+[Event "Rapid swiss https://lichess.org/swiss/abc"]
+[Site "https://lichess.org/game/dddddddd"]
+[Result "0-1"]
+[WhiteElo "1800"]
+[BlackElo "1810"]
+[TimeControl "600+0"]
+[Termination "Time forfeit"]
+
+1. c4 e5 2. Nc3 Nf6 0-1

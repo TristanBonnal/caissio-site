@@ -1,0 +1,85 @@
+# License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit "Caïssio, caissio.app"
+# Source: lichess.org open database (CC0), https://database.lichess.org/
+# Month: 2026-11
+# Definitions: https://caissio.app/en/blog/when-do-chess-players-leave-opening-theory/#methods
+rating_band,band_games,opening_family,games,share_pct,white_score_pct
+under 1000,400326,Queen's Pawn Game,42042,10.5,51
+under 1000,400326,King's Pawn Game,41266,10.3,50.1
+under 1000,400326,Scandinavian Defense,23524,5.9,51.2
+under 1000,400326,Italian Game,22054,5.5,52.1
+under 1000,400326,French Defense,17478,4.4,50
+under 1000,400326,Caro-Kann Defense,14461,3.6,49.2
+under 1000,400326,Four Knights Game,13981,3.5,50.9
+under 1000,400326,Petrov's Defense,13498,3.4,55.5
+under 1000,400326,Bishop's Opening,13048,3.3,48.7
+under 1000,400326,Sicilian Defense,12587,3.1,48.5
+1000-1199,547881,Queen's Pawn Game,59320,10.8,52.4
+1000-1199,547881,Italian Game,39273,7.2,51.6
+1000-1199,547881,King's Pawn Game,36695,6.7,50.8
+1000-1199,547881,Scandinavian Defense,33206,6.1,52
+1000-1199,547881,French Defense,28817,5.3,49.9
+1000-1199,547881,Sicilian Defense,27603,5,48.4
+1000-1199,547881,Caro-Kann Defense,25525,4.7,49.3
+1000-1199,547881,Philidor Defense,16738,3.1,52.4
+1000-1199,547881,Four Knights Game,16318,3,51.2
+1000-1199,547881,Scotch Game,15731,2.9,53.7
+1200-1399,785383,Queen's Pawn Game,82178,10.5,52.4
+1200-1399,785383,Italian Game,54636,7,52
+1200-1399,785383,Sicilian Defense,53186,6.8,48.6
+1200-1399,785383,French Defense,46598,5.9,50
+1200-1399,785383,Scandinavian Defense,44721,5.7,51.7
+1200-1399,785383,Caro-Kann Defense,41562,5.3,49.5
+1200-1399,785383,King's Pawn Game,36860,4.7,51.7
+1200-1399,785383,Philidor Defense,25564,3.3,52.1
+1200-1399,785383,Scotch Game,23675,3,54.9
+1200-1399,785383,Ruy Lopez,20502,2.6,53.8
+1400-1599,1008455,Queen's Pawn Game,101265,10,51.7
+1400-1599,1008455,Sicilian Defense,88975,8.8,48.6
+1400-1599,1008455,French Defense,63903,6.3,49.4
+1400-1599,1008455,Italian Game,58565,5.8,51.5
+1400-1599,1008455,Caro-Kann Defense,57650,5.7,48.9
+1400-1599,1008455,Scandinavian Defense,55783,5.5,50.3
+1400-1599,1008455,King's Pawn Game,34543,3.4,50.9
+1400-1599,1008455,Philidor Defense,31844,3.2,51.7
+1400-1599,1008455,Scotch Game,29002,2.9,54.5
+1400-1599,1008455,Queen's Gambit Declined,25633,2.5,54.3
+1600-1799,1060198,Sicilian Defense,120171,11.3,49.8
+1600-1799,1060198,Queen's Pawn Game,98952,9.3,52.5
+1600-1799,1060198,French Defense,72895,6.9,49.9
+1600-1799,1060198,Caro-Kann Defense,64758,6.1,49.7
+1600-1799,1060198,Scandinavian Defense,57128,5.4,50.2
+1600-1799,1060198,Italian Game,50624,4.8,51.6
+1600-1799,1060198,English Opening,32237,3,52.9
+1600-1799,1060198,Queen's Gambit Declined,31914,3,54.7
+1600-1799,1060198,Philidor Defense,27961,2.6,53.1
+1600-1799,1060198,Scotch Game,25601,2.4,54.2
+1800-1999,847816,Sicilian Defense,118519,14,50.3
+1800-1999,847816,Queen's Pawn Game,74245,8.8,52.6
+1800-1999,847816,French Defense,60280,7.1,50.2
+1800-1999,847816,Caro-Kann Defense,56080,6.6,50.5
+1800-1999,847816,Scandinavian Defense,41407,4.9,50.7
+1800-1999,847816,English Opening,31856,3.8,53.5
+1800-1999,847816,Italian Game,30837,3.6,51.9
+1800-1999,847816,Queen's Gambit Declined,28353,3.3,53.8
+1800-1999,847816,Indian Defense,20954,2.5,50.9
+1800-1999,847816,Pirc Defense,18056,2.1,50.7
+2000-2199,417070,Sicilian Defense,66018,15.8,51
+2000-2199,417070,Queen's Pawn Game,30836,7.4,52.8
+2000-2199,417070,French Defense,29668,7.1,51
+2000-2199,417070,Caro-Kann Defense,28542,6.8,50.9
+2000-2199,417070,English Opening,19292,4.6,53.8
+2000-2199,417070,Scandinavian Defense,15717,3.8,50.8
+2000-2199,417070,Queen's Gambit Declined,14915,3.6,54.3
+2000-2199,417070,Indian Defense,13108,3.1,51.7
+2000-2199,417070,Italian Game,11791,2.8,51.2
+2000-2199,417070,Zukertort Opening,9789,2.3,53.5
+2200 and above,178089,Sicilian Defense,31323,17.6,52.6
+2200 and above,178089,French Defense,12047,6.8,53
+2200 and above,178089,Caro-Kann Defense,10916,6.1,52.4
+2200 and above,178089,English Opening,10599,6,53.4
+2200 and above,178089,Queen's Pawn Game,10448,5.9,51.2
+2200 and above,178089,Queen's Gambit Declined,7304,4.1,52.5
+2200 and above,178089,Indian Defense,5906,3.3,52.2
+2200 and above,178089,Ruy Lopez,5765,3.2,53.4
+2200 and above,178089,King's Indian Defense,5284,3,52.5
+2200 and above,178089,Zukertort Opening,4968,2.8,53.4
