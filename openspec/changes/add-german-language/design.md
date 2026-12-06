@@ -20,7 +20,7 @@
 ## Decisions
 
 ### D1. German as the fifth language
-German is proposed for its large club scene and for the absence of German content among the app's competitors (app repo competitor review). The maintainer confirms in task 1.1.
+German is proposed for its large club scene and for the absence of German content among the app's competitors (app repo competitor review). Confirmed by the maintainer on 2026-12-06 (task 1.1).
 - Rejected: Italian, Dutch, Polish — smaller chess audiences; possible next languages once German shows results.
 - Rejected: Russian — Google Play payments are suspended in Russia, so the Pro plans cannot be bought there.
 - Rejected: Hindi — players in India mostly search chess in English, which the site already covers.
@@ -56,22 +56,22 @@ Same-path pages keep their path (`/de/legal/`, `/de/privacy/`, `/de/feedback/`).
 - What's new declares its four locales only, so no German route is generated. German footer and header links point to `/en/whats-new/`.
 - Rejected: a German What's new page with English notes — a German page with English content.
 
-### D6. Native writing and a German reviewer
-- **Voice guide:** its German section comes first (address "du", 20 or more terms, avoid list, examples); the maintainer confirms "du" in task 1.1.
+### D6. Native writing, no outside reviewer
+- **Voice guide:** its German section comes first (address "du", 20 or more terms, avoid list, examples); "du" confirmed by the maintainer on 2026-12-06 (task 1.1).
 - **Writing order:** in batches, from the most visited down:
   1. home page, legal pages and About;
   2. guides and FSRS article;
   3. opening pages;
   4. tools;
   5. study.
-- **Review:** a German-speaking chess player, found by the maintainer, reviews each batch before publication.
+- **No outside review (decided on 2026-12-06):** German is held to the same rules as the other languages, with no reviewer: written natively in natural German and in the words German chess players use, following the German voice section, never a literal rendering of the French; each batch is checked against the voice guide's German term list and avoid list before publication.
 - **Facts:** German texts keep the facts of the French ones; no German-only claims.
-- Rejected: publishing without a German reviewer — the maintainer cannot judge German chess prose, and errors there undo the native-writing promise.
+- Rejected: a German-speaking reviewer for each batch — the maintainer chose on 2026-12-06 to publish German under the same rules as the other languages, none of which has an outside reviewer.
 
 ## Risks / Trade-offs
 
 - [German visitors leave because the app is not in German] → the notice sets expectations before the store; campaign clicks from `/de/` measure it; a German app becomes its own app change if the numbers justify it.
-- [No German reviewer found] → German stops at the voice guide and the home page until one is found; nothing else is published unreviewed.
+- [German prose errors without a native reviewer] → the German voice section fixes the terms and the phrases to avoid, the avoid list is checked by `check:content`, and a German reader's feedback through the feedback form is fixed in the next batch.
 - [Every later change now writes five languages] → about a quarter more writing per change; stated in `README.md` and in the voice guide.
 - [Play Store page shows another language for `hl=de`] → expected without a German listing; the notice already says the app is not in German.
 
@@ -81,4 +81,4 @@ Additive: `/de/` pages appear batch by batch. Until a batch ships, its pages are
 
 ## Open Questions
 
-None that changes the plan: the language, the address form and the reviewer are confirmed in task 1.1. A different language keeps this design with its own values.
+None. Task 1.1 (2026-12-06): German confirmed, address form "du", no outside reviewer (D6).

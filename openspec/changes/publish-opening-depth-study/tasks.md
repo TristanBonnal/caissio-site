@@ -4,7 +4,7 @@ Apply after `seo-foundations`: the study uses its key points, author identity an
 
 ## 1. Decisions with the maintainer
 
-- [ ] 1.1 Review with the maintainer the three questions, the definitions (D2), the rating bands and the 2,000-game threshold; record the outcome in design.md; verify each definition can be computed from a game's headers and moves alone
+- [x] 1.1 Review with the maintainer the three questions, the definitions (D2), the rating bands and the 2,000-game threshold; record the outcome in design.md; verify each definition can be computed from a game's headers and moves alone (2026-12-06: the three questions, the definitions of D2, the 200-point bands, "same level" at 100 points and the 2,000-game threshold confirmed unchanged; each is computed from headers and moves alone)
 
 ## 2. Pipeline
 

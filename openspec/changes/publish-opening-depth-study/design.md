@@ -100,4 +100,5 @@ Additive: one article in four languages and its CSV files. Rollback: revert; the
 
 ## Open Questions
 
+- Task 1.1 (2026-12-06): the maintainer confirmed the three questions, the book (50 games between players rated 2200 or more), the 200-point bands, "same level" at 100 points and the 2,000-game threshold as written.
 - The month used, fixed at run time as the latest complete month; it changes figures, not the plan.
