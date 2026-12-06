@@ -23,13 +23,13 @@ Apply after `seo-foundations`: the study uses its key points, author identity an
 
 ## 5. Article
 
-- [ ] 5.1 Make the article page add the `Dataset` data and the CSV links when the front matter names an aggregates file; verify the English study's JSON-LD holds the `Dataset` and the Schema.org validator reports no error
+- [x] 5.1 Make the article page add the `Dataset` data and the CSV links when the front matter names an aggregates file; verify the English study's JSON-LD holds the `Dataset` and the Schema.org validator reports no error (2026-12-06: deployed with PR #32; validator.schema.org on the live English study: 0 errors, 0 warnings, Dataset and DataDownload detected)
 - [x] 5.2 Write the French study (key points, findings, charts with alt texts and tables, methods and limits, correlation stated, links to the guides and the opening pages); have the maintainer review it; verify `check:content` passes and every number matches the aggregates file (2026-12-06: French study reviewed and approved by the maintainer; every figure in the text is a :study-value read from the aggregates, the key point numbers are checked against them by check:content)
 - [x] 5.3 Write the English, Spanish and Portuguese studies natively from the reviewed French; verify the same checks in each language (2026-12-06: written natively in English, Spanish and Portuguese from the reviewed French; check:content passes in each, with every figure a :study-value and the key point numbers found in the aggregates)
 
 ## 6. Distribution
 
-- [ ] 6.1 Maintainer: publish the lichess blog post and the r/chess post (D8) after reading each place's rules, then the forum, club and newsletter messages; note the dates in the task; verify in Matomo, a week later, the referrers that brought readers
+- [ ] 6.1 Maintainer: publish the lichess blog post and the r/chess post (D8) after reading each place's rules, then the forum, club and newsletter messages; note the dates in the task; verify in Matomo, a week later, the referrers that brought readers (left open at archiving on 2026-12-06, the maintainer's to do)
 
 ## 7. Integration checks
 
