@@ -42,4 +42,4 @@ None.
 - Depends on every change before it in the plan (`seo-foundations`, `add-opening-pages`, `add-free-tools`, `publish-opening-depth-study`): German covers what they publish. A change applied after this one writes German too.
 - New: `i18n/locales/de.json`; German Markdown for every article, page, opening and tool; `i18n/starters-de.json` (starter names, ideas, chapter names, notes); the official German Google Play badge; a German section in `docs/voice.md` and German phrases in `content/voice-avoid.json`.
 - Changed: `nuxt.config.ts` (locale), the feedback service's accepted languages and its German thank-you page, the content checks (fifth language), the starter import (German file), the What's new links on German pages.
-- Writing load: about 40 pages and articles to write natively in German, reviewed by a German-speaking chess player.
+- Writing load: about 40 pages and articles to write natively in German under the same rules as the other languages.
