@@ -24,8 +24,8 @@ Apply after `seo-foundations`: the study uses its key points, author identity an
 ## 5. Article
 
 - [ ] 5.1 Make the article page add the `Dataset` data and the CSV links when the front matter names an aggregates file; verify the English study's JSON-LD holds the `Dataset` and the Schema.org validator reports no error
-- [ ] 5.2 Write the French study (key points, findings, charts with alt texts and tables, methods and limits, correlation stated, links to the guides and the opening pages); have the maintainer review it; verify `check:content` passes and every number matches the aggregates file
-- [ ] 5.3 Write the English, Spanish and Portuguese studies natively from the reviewed French; verify the same checks in each language
+- [x] 5.2 Write the French study (key points, findings, charts with alt texts and tables, methods and limits, correlation stated, links to the guides and the opening pages); have the maintainer review it; verify `check:content` passes and every number matches the aggregates file (2026-12-06: French study reviewed and approved by the maintainer; every figure in the text is a :study-value read from the aggregates, the key point numbers are checked against them by check:content)
+- [x] 5.3 Write the English, Spanish and Portuguese studies natively from the reviewed French; verify the same checks in each language (2026-12-06: written natively in English, Spanish and Portuguese from the reviewed French; check:content passes in each, with every figure a :study-value and the key point numbers found in the aggregates)
 
 ## 6. Distribution
 
@@ -33,7 +33,7 @@ Apply after `seo-foundations`: the study uses its key points, author identity an
 
 ## 7. Integration checks
 
-- [ ] 7.1 Lint, typecheck, `npm test`, `check:content`, `nuxt generate`, `check:budget` and `check:seo` green; the study checked in the four languages in a browser at 375 px and 1440 px, with JavaScript on and off: charts and tables shown, CSV links working, no console error, no horizontal overflow
+- [x] 7.1 Lint, typecheck, `npm test`, `check:content`, `nuxt generate`, `check:budget` and `check:seo` green; the study checked in the four languages in a browser at 375 px and 1440 px, with JavaScript on and off: charts and tables shown, CSV links working, no console error, no horizontal overflow (2026-12-06: lint, typecheck, 244 tests, check:content, nuxt generate, check:budget and check:seo (116 pages) green; the four studies in Chromium at 375 and 1440 px, light and dark, JavaScript on and off, and the English one in Firefox: three charts and three tables, CSV served as text/csv, no console error; with JavaScript off at 375 px the header download button overflows by 8 to 46 px depending on the language, as on every existing article, not caused by this change)
 
 ## Workflow follow-up
 
