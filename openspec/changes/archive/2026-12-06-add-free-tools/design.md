@@ -114,6 +114,44 @@ The Play Store link builder takes a list of repertoire keys for `utm_content`, j
 
 Additive. Publish the tools page with the four tools at once, so the page never lists a tool that does not exist. Rollback: revert; nothing persists in visitors' browsers.
 
-## Open Questions
+## Review outcome (task 1.1, 2026-12-06)
 
-- The final quiz rule table (D2), checked by the maintainer in task 1.1; it changes recommendations, not the structure.
+Reviewed with the maintainer:
+- **D1:** the slugs and the tools page paths are kept as proposed.
+- **D1, in the build:** the four tools share one page, `app/pages/tools/[tool].vue`, with the slugs in `app/utils/tools.ts`; an unknown slug is a 404. Four route records instead of sixteen keep the router that every page loads small: the home page stays under its 180 KB budget (179.6 KB, against 178.3 KB on `main`).
+- **D5:** the FIDE Rating Regulations effective 1 March 2024, as amended effective 1 October 2025 (a difference over 400 points counts as 400 only for players rated below 2650); K = 40 for a new player until 30 games and for a player under 18 rated below 2300, K = 20 below 2400, K = 10 once 2400 is reached. The exact text is checked in the FIDE handbook when the tests are written.
+- **D2:** the final rule table. Every recommendation is one of the 12 repertoire keys of `app/data/starters.json`.
+
+Questions and answers:
+
+| # | Question | Answers |
+|---|---|---|
+| 1 | First move liked with White | 1.e4 · 1.d4 · 1.c4 or 1.Nf3 · not sure |
+| 2 | Positions | sharp · quiet · no preference |
+| 3 | Time for theory per week | under 1 hour · 1 to 3 hours · 3 hours or more |
+| 4 | Rating | under 1200 · 1200 to 1599 · 1600 to 1999 · 2000 or more |
+| 5 | Time control | bullet or blitz · rapid · classical |
+| 6 | Answer wanted to 1.e4 | imbalance · solid · attack the pawn chain · open classical play |
+| 7 | Answer wanted to 1.d4 | solid with little theory · classical · no preference |
+
+Rules, the first match wins:
+
+| Side | Rule | Key |
+|---|---|---|
+| White | 1.d4, and under 1 hour of theory, quiet positions, or bullet or blitz | `london` |
+| White | 1.d4 otherwise | `queens_gambit` |
+| White | 1.e4, 3 hours or more of theory, positions not sharp | `ruy_lopez` |
+| White | 1.e4 otherwise | `italian` |
+| White | 1.c4 or 1.Nf3 | `english` |
+| White | not sure, rated under 1600 | `italian` |
+| White | not sure, rated 1600 or more | `london` |
+| White | the White key is `italian` or `ruy_lopez` (1...e5 only) | adds `e4_others` |
+| Against 1.e4 | imbalance, 3 hours or more of theory | `sicilian` |
+| Against 1.e4 | imbalance otherwise | `open_games` |
+| Against 1.e4 | solid | `caro_kann` |
+| Against 1.e4 | attack the pawn chain | `french` |
+| Against 1.e4 | open classical play | `open_games` |
+| Against 1.d4 | solid with little theory | `slav` |
+| Against 1.d4 | classical | `queens_gambit_declined` |
+| Against 1.d4 | no preference, under 1 hour of theory | `slav` |
+| Against 1.d4 | no preference otherwise | `queens_gambit_declined` |

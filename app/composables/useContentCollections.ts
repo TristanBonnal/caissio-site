@@ -19,6 +19,13 @@ const openingCollections = {
   'pt-br': 'openings_pt_br',
 } as const
 
+const toolCollections = {
+  'fr': 'tools_fr',
+  'en': 'tools_en',
+  'es': 'tools_es',
+  'pt-br': 'tools_pt_br',
+} as const
+
 export type SiteLocale = keyof typeof blogCollections
 
 export function isSiteLocale(code: string): code is SiteLocale {
@@ -31,6 +38,10 @@ export function blogCollectionFor(locale: string) {
 
 export function openingCollectionFor(locale: string) {
   return openingCollections[isSiteLocale(locale) ? locale : 'fr']
+}
+
+export function toolCollectionFor(locale: string) {
+  return toolCollections[isSiteLocale(locale) ? locale : 'fr']
 }
 
 export function pageCollectionFor(locale: string) {

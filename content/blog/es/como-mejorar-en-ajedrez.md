@@ -82,7 +82,7 @@ Para una media hora al día entre semana y dos partidas largas el fin de semana:
 | Sábado | Una partida rápida o clásica, luego su análisis | 1 h aprox. |
 | Domingo | Una partida rápida o clásica, luego su análisis | 1 h aprox. |
 
-¿Menos tiempo? Divide todo entre dos y mantén las proporciones: la táctica y el análisis primero, las aperturas como repaso corto, un final de vez en cuando. ¿Más tiempo? Añade partidas largas, no líneas de apertura.
+¿Menos tiempo? Divide todo entre dos y mantén las proporciones: la táctica y el análisis primero, las aperturas como repaso corto, un final de vez en cuando. ¿Más tiempo? Añade partidas largas, no líneas de apertura. Nuestro [plan de entrenamiento](/es/herramientas/plan-de-entrenamiento/) gratuito hace la cuenta por ti: dale tus horas y tus días, y ajusta esta semana, lista para imprimir.
 
 ## Medir en meses, no en días
 

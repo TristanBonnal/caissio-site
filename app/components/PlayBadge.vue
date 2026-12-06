@@ -1,8 +1,8 @@
 <script setup lang="ts">
 const props = withDefaults(defineProps<{
   placement: string
-  /** The key of the ready-made repertoire the badge is about (add-opening-pages D6). */
-  content?: string
+  /** The key, or keys, of the ready-made repertoires the badge is about (add-opening-pages D6, add-free-tools D7). */
+  content?: string | readonly string[]
   size?: 'md' | 'lg'
   trackVisibility?: boolean
 }>(), { content: undefined, size: 'md', trackVisibility: false })

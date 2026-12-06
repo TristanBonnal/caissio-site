@@ -1,6 +1,7 @@
 import { readFile, readdir } from 'node:fs/promises'
 import { join } from 'node:path'
 import { hubIntroFaults, openingFaults } from './opening-content.mjs'
+import { toolFaults, toolsCoverageFaults } from './tool-content.mjs'
 import { avoidedPhrases, isVoiceChecked, metaLengthFaults, articleLengthFaults, takeawaysOf, takeawaysFaults } from './voice.mjs'
 
 const localesDir = 'i18n/locales'
@@ -107,6 +108,24 @@ for (const locale of Object.keys(messagesByLocale)) {
   const markdown = await readFile(file, 'utf8').catch(() => null)
   if (markdown === null) errors.push(`${file}: missing, the openings hub has no introduction in ${locale}`)
   else errors.push(...hubIntroFaults(file, markdown))
+}
+
+// Tool pages and the tools page introduction (add-free-tools).
+const toolKeys = ['quiz', 'finder', 'plan', 'elo']
+const presentTools = {}
+for (const file of await markdownFiles(join(contentDir, 'tools'))) {
+  const locale = file.split('/').at(-2)
+  const markdown = await readFile(file, 'utf8')
+  ;(presentTools[locale] ??= []).push(file.split('/').at(-1).replace(/\.md$/, ''))
+  errors.push(...toolFaults(file, markdown))
+  for (const phrase of avoidedPhrases(markdown, avoidByLocale[locale] ?? [])) errors.push(`${file}: uses "${phrase}", avoided by the voice guide`)
+}
+errors.push(...toolsCoverageFaults(presentTools, Object.keys(messagesByLocale), toolKeys))
+for (const locale of Object.keys(messagesByLocale)) {
+  const file = join(contentDir, 'pages', locale, 'tools.md')
+  const markdown = await readFile(file, 'utf8').catch(() => null)
+  if (markdown === null) errors.push(`${file}: missing, the tools page has no introduction in ${locale}`)
+  else for (const phrase of avoidedPhrases(markdown, avoidByLocale[locale] ?? [])) errors.push(`${file}: uses "${phrase}", avoided by the voice guide`)
 }
 
 const changelogFile = process.env.CHANGELOG_FILE ?? 'app/data/changelog.json'

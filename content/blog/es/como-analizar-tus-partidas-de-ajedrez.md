@@ -48,6 +48,8 @@ Marca las jugadas que crees que fueron errores, y explica por qué en cada una. 
 
 Antes del medio juego, una pregunta sencilla: ¿dónde salió la partida de tu preparación? O tu rival se desvió, o tú lo olvidaste. Cada caso se arregla de forma distinta.
 
+Si no sabes el nombre de la línea, pega las jugadas de la partida en nuestra herramienta [el nombre de una apertura](/es/herramientas/nombre-de-una-apertura/): da el nombre y el código ECO de la última posición conocida, y así sabes qué línea revisar.
+
 Un ejemplo clásico, con blancas: 1.e4 e5 2.Cf3 Cc6 3.Ac4 Cd4.
 
 ![Apertura italiana después de 1.e4 e5 2.Cf3 Cc6 3.Ac4 Cd4, juegan las blancas. Una flecha indica la captura tentadora 4.Cxe5.](/blog/diagrams/como-analizar-tus-partidas-de-ajedrez-1.svg){width="576" height="576" loading="lazy"}

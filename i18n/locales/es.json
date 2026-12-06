@@ -19,7 +19,9 @@
     "aboutDescription": "Quién hace Caïssio, por qué y cómo funciona la app: repetición espaciada FSRS-6, sin conexión, sin cuenta, sin enviar datos al editor, licencia GNU GPL v3.",
     "organizationDescription": "Caïssio es una app Android gratuita para aprender tus aperturas de ajedrez con repetición espaciada.",
     "openingsTitle": "Aperturas de ajedrez: 12 repertorios explicados",
-    "openingsDescription": "Caro-Kann, Sistema Londres, Apertura Italiana y nueve más: las líneas, los planes y los errores habituales, con un repertorio listo para entrenar."
+    "openingsDescription": "Caro-Kann, Sistema Londres, Apertura Italiana y nueve más: las líneas, los planes y los errores habituales, con un repertorio listo para entrenar.",
+    "toolsTitle": "Herramientas de ajedrez gratis: aperturas, Elo",
+    "toolsDescription": "Qué apertura jugar, cómo se llama una apertura, una semana de entrenamiento, tu cambio de Elo: cuatro herramientas gratis en tu navegador, sin cuenta."
   },
   "nav": {
     "features": "Funciones",
@@ -338,7 +340,8 @@
     "whatsNew": "Novedades",
     "feedback": "Opinión",
     "about": "Acerca de",
-    "openings": "Aperturas"
+    "openings": "Aperturas",
+    "tools": "Herramientas gratis"
   },
   "banner": {
     "text": "Este sitio está disponible en español.",
@@ -463,5 +466,226 @@
     "back": "Todas las aperturas",
     "breadcrumb": "Ruta de navegación",
     "hubEntryLink": "Ver la página {name}"
+  },
+  "tools": {
+    "title": "Herramientas de ajedrez gratis",
+    "back": "Todas las herramientas",
+    "breadcrumb": "Ruta de navegación",
+    "questions": "Preguntas frecuentes",
+    "needsJs": "Esta herramienta funciona en tu navegador y necesita JavaScript. Actívalo para usarla; la explicación de abajo se lee igual sin él.",
+    "cta": {
+      "quiz": {
+        "title": "Entrena tu nuevo repertorio en Caïssio",
+        "text": "Cada apertura recomendada es un repertorio listo en la app. Caïssio te hace repetir sus líneas de memoria, justo antes de que las olvides. Gratis en Android."
+      },
+      "finder": {
+        "title": "¿Ya tienes el nombre? Ahora recuerda la línea",
+        "text": "Caïssio te hace repetir tus líneas de memoria y vuelve a cada una justo antes de que la olvides. Gratis en Android."
+      },
+      "plan": {
+        "title": "El rato de aperturas, en pocos minutos",
+        "text": "La sesión diaria de Caïssio agrupa las jugadas que te toca repasar en el menor número posible de variantes enteras. Gratis en Android."
+      },
+      "elo": {
+        "title": "Los puntos perdidos en la apertura también cuentan",
+        "text": "Caïssio mantiene fresco tu repertorio: la línea que preparaste sigue ahí en la jugada 9. Gratis en Android."
+      }
+    },
+    "quiz": {
+      "questions": {
+        "first": {
+          "label": "¿Qué primera jugada te gusta con blancas?",
+          "answers": {
+            "e4": "1.e4",
+            "d4": "1.d4",
+            "flank": "1.c4 o 1.Cf3",
+            "unsure": "Todavía no lo sé"
+          }
+        },
+        "style": {
+          "label": "¿Qué posiciones te gustan?",
+          "answers": {
+            "sharp": "Agudas, con ataques en los dos flancos",
+            "quiet": "Tranquilas, con un plan claro",
+            "any": "Me da igual"
+          }
+        },
+        "theory": {
+          "label": "¿Cuánto tiempo a la semana puedes dedicar a la teoría?",
+          "answers": {
+            "under1": "Menos de 1 hora",
+            "1to3": "De 1 a 3 horas",
+            "3plus": "3 horas o más"
+          }
+        },
+        "rating": {
+          "label": "¿Cuál es tu Elo?",
+          "answers": {
+            "under1200": "Menos de 1200",
+            "1200to1599": "De 1200 a 1599",
+            "1600to1999": "De 1600 a 1999",
+            "2000plus": "2000 o más"
+          }
+        },
+        "control": {
+          "label": "¿A qué ritmo juegas más?",
+          "answers": {
+            "blitz": "Bala o blitz",
+            "rapid": "Rápidas",
+            "classical": "Clásicas"
+          }
+        },
+        "e4": {
+          "label": "Contra 1.e4, ¿qué tipo de partida quieres?",
+          "answers": {
+            "imbalance": "Una lucha desequilibrada",
+            "solid": "Una posición sólida",
+            "chain": "Atacar la cadena de peones blanca",
+            "open": "Un juego abierto, de desarrollo rápido"
+          }
+        },
+        "d4": {
+          "label": "¿Y contra 1.d4?",
+          "answers": {
+            "solid": "Sólida, con poca teoría",
+            "classical": "Las grandes líneas clásicas",
+            "any": "Me da igual"
+          }
+        }
+      },
+      "remaining": "Queda {count} pregunta | Quedan {count} preguntas",
+      "resultTitle": "Tu repertorio",
+      "slots": {
+        "white": "Con blancas",
+        "whiteOthers": "Con blancas, contra las otras respuestas a 1.e4",
+        "e4": "Con negras, contra 1.e4",
+        "d4": "Con negras, contra 1.d4"
+      },
+      "reasons": {
+        "whiteLondon": "Te gusta 1.d4 y quieres un plan que casi se juegue solo: el Londres se monta igual contra casi todo, así que poca teoría o un reloj rápido te cuestan poco.",
+        "whiteQueensGambit": "Te gusta 1.d4 y tienes tiempo para aprender: el Gambito de dama lucha por el centro desde la jugada 2 y lleva a las posiciones clásicas, las que más enseñan.",
+        "whiteRuyLopez": "Con 1.e4, tiempo para la teoría y sin prisa por atacar, la Española te da partidas largas de maniobra donde la presión sube poco a poco.",
+        "whiteItalian": "Con 1.e4, la Italiana saca tus piezas rápido hacia f7, con planes claros y menos teoría que la Española.",
+        "whiteEnglish": "Te gusta 1.c4 o 1.Cf3: la Inglesa conserva esa primera jugada, con posiciones flexibles donde entender cuenta más que memorizar líneas.",
+        "whiteUnsureItalian": "Por debajo de 1600, las partidas abiertas de desarrollo rápido son las que más enseñan: la Italiana saca tus piezas hacia f7, con planes que encontrarás solo.",
+        "whiteUnsureLondon": "Desde 1600, un sistema que se juega contra todo te guarda el tiempo de teoría para las negras: el Londres se monta igual contra casi todas las respuestas.",
+        "whiteOthers": "Tu repertorio con blancas responde a 1...e5. Contra la Siciliana, la Francesa, la Caro-Kann y el resto, este te da la Alapin y el avance: 1.e4 queda cubierta en todas partes.",
+        "e4Sicilian": "Quieres una lucha desequilibrada y tienes tiempo: la Najdorf es la respuesta más aguda a 1.e4, y cada partida se juega para ganar con negras.",
+        "e4OpenGamesSharp": "Quieres pelea sin una montaña de teoría: 1...e5 lleva a posiciones abiertas donde la táctica llega pronto, con menos líneas principales que la Siciliana.",
+        "e4CaroKann": "Quieres una posición sólida: la Caro-Kann te da una estructura de peones sana y un alfil de casillas blancas que sale antes de ...e6.",
+        "e4French": "Te gusta golpear una cadena de peones: en la Francesa, ...c5 y ...f6 atacan el centro blanco por el lado, con un plan claro en cada línea.",
+        "e4OpenGames": "Te gusta el juego abierto: 1...e5 desarrolla rápido y enseña las ideas clásicas, contra la Italiana, la Española y la Escocesa.",
+        "d4Slav": "La Eslava sostiene d5 con ...c6 y saca el alfil de casillas blancas antes de ...e6: un centro sano y el mismo plan contra la mayoría de los sistemas blancos.",
+        "d4Qgd": "Quieres las grandes líneas clásicas: el Gambito de dama rehusado es una de las respuestas más sólidas de las negras, con planes que aguantan desde hace un siglo.",
+        "d4SlavLittleTheory": "Con poco tiempo para la teoría, la Eslava te da un centro sano y un plan sencillo, ...Af5 y luego ...e6, que funciona contra la mayoría de los sistemas blancos.",
+        "d4QgdDefault": "El Gambito de dama rehusado sostiene el centro con ...e6 y luego libera el juego con ...c5: sólido, y cada minuto de teoría vale la pena."
+      },
+      "openPage": "Leer la página {name}",
+      "ctaTitle": "Entrena estos repertorios en Caïssio",
+      "ctaText": "Cada uno es un repertorio listo en la app, capítulo por capítulo. Gratis en Android.",
+      "share": "Tus respuestas están en la dirección de esta página: cópiala para compartir el resultado.",
+      "restart": "Volver a empezar"
+    },
+    "finder": {
+      "label": "Jugadas, PGN o FEN",
+      "hint": "Por ejemplo 1.e4 c6 2.d4 d5 3.e5. Letras de las piezas en español (R, D, T, A, C) o en inglés; las cabeceras y los comentarios de un PGN se ignoran.",
+      "placeholder": "1.e4 c6 2.d4 d5 3.e5",
+      "submit": "Buscar el nombre",
+      "searching": "Buscando…",
+      "white": "las blancas",
+      "black": "las negras",
+      "errors": {
+        "empty": "Escribe jugadas, un PGN o un FEN.",
+        "fen": "Este FEN no describe una posición legal.",
+        "illegal": "La jugada {number} de {side}, {move}, es ilegal.",
+        "unavailable": "La lista de aperturas no se ha cargado. Revisa tu conexión y vuelve a intentarlo."
+      },
+      "eco": "Código ECO",
+      "englishName": "Nombre en inglés",
+      "unnamed": "Esta posición no tiene nombre",
+      "unnamedText": "Esta línea no está en la lista de aperturas de lichess desde su primera jugada. Revisa las primeras jugadas.",
+      "inRepertoire": "Esta línea forma parte del repertorio listo {name} de Caïssio.",
+      "openPage": "Leer la página {name}",
+      "source": "Nombres y códigos: lista de aperturas de lichess (CC0).",
+      "boardAlt": "La posición a la que llega la línea, juegan {side}",
+      "boardCaption": "Juegan {side}."
+    },
+    "plan": {
+      "hoursLabel": "Horas a la semana",
+      "hoursOption": "{hours} hora | {hours} horas",
+      "daysLabel": "Días a la semana para entrenar",
+      "title": "Tu semana: {time} hora | Tu semana: {time} horas",
+      "subtitle": "En {days} días, a partir de la semana tipo de la guía.",
+      "caption": "Plan de entrenamiento de la semana",
+      "day": "Día",
+      "what": "Qué",
+      "howLong": "Cuánto",
+      "days": {
+        "mon": "Lunes",
+        "tue": "Martes",
+        "wed": "Miércoles",
+        "thu": "Jueves",
+        "fri": "Viernes",
+        "sat": "Sábado",
+        "sun": "Domingo"
+      },
+      "activities": {
+        "tactics": "Táctica",
+        "openingReview": "repaso de aperturas",
+        "openingNew": "una línea nueva si tus partidas la pidieron",
+        "endgame": "Una posición de final, aprendida y repetida",
+        "game": "Una partida rápida o larga, y luego su análisis | {count} partidas rápidas o largas, cada una con su análisis",
+        "analysis": "Análisis de tus partidas"
+      },
+      "then": ", y luego ",
+      "minutes": "{minutes} min",
+      "hours": "{hours} h",
+      "hoursMinutes": "{hours} h {minutes}",
+      "total": "Total",
+      "print": "Imprimir el plan",
+      "share": "La dirección de esta página guarda tus horas y tus días: cópiala para compartir el plan.",
+      "source": "Según la guía para mejorar en ajedrez: táctica y análisis primero, aperturas en repasos cortos, una posición de final por semana."
+    },
+    "elo": {
+      "ratingLabel": "Tu Elo FIDE",
+      "ratingHint": "Un número entero de {min} a {max}.",
+      "kLabel": "Coeficiente de desarrollo K",
+      "kRules": {
+        "k40": "K = 40: nuevo en la lista, hasta completar 30 partidas; o hasta el final del año en que cumples 18, mientras tu Elo siga por debajo de 2300.",
+        "k20": "K = 20: Elo por debajo de 2400.",
+        "k10": "K = 10: en cuanto tu Elo publicado ha llegado a 2400, aunque luego baje."
+      },
+      "kHelp": "Encontrar mi K",
+      "conditions": {
+        "fewerThan30Games": "He completado menos de 30 partidas valederas",
+        "under18": "Cumplo 18 este año o más tarde",
+        "reached2400": "Mi Elo publicado ha llegado a 2400"
+      },
+      "gamesLabel": "Tus partidas",
+      "opponentLabel": "Rival {number}",
+      "resultLabel": "Resultado {number}",
+      "results": {
+        "win": "Victoria",
+        "draw": "Tablas",
+        "loss": "Derrota"
+      },
+      "removeGame": "Quitar la partida {number}",
+      "addGame": "Añadir una partida",
+      "resultTitle": "Cambio de Elo",
+      "incomplete": "Escribe tu Elo y al menos el de un rival, de {min} a {max}.",
+      "change": "Cambio",
+      "newRating": "Nuevo Elo",
+      "score": "Puntuación",
+      "performance": "Performance",
+      "kLowered": "Con {games} partidas, K × partidas pasaría de 700: K es {k} en vez de {from} para esta lista.",
+      "tableCaption": "Puntuación esperada y cambio de cada partida",
+      "opponent": "Rival",
+      "result": "Resultado",
+      "expected": "Esperado",
+      "gameChange": "Cambio",
+      "total": "Total",
+      "source": "Reglamento de rating de la FIDE en vigor desde el 1 de marzo de 2024, modificado el 1 de octubre de 2025: tablas 8.1.1 y 8.1.2. Los cambios se suman y se redondean una sola vez.",
+      "share": "La dirección de esta página guarda tu Elo y tus partidas: cópiala para compartir el cálculo."
+    }
   }
 }

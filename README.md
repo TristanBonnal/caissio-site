@@ -24,7 +24,8 @@ npm run typecheck
 npm run check:content  # clés de traduction manquantes, typographie française, notes de version
 npm run import:screens -- ../caissio   # copie les captures du dépôt de l'app (tool/store_screens.sh l'appelle)
 npm run import:changelog               # importe les notes de version de l'app
-npm run import:starters                # importe les répertoires prêts de l'app (lignes, noms, notes, flèches)
+npm run import:starters                # importe les répertoires prêts de l'app (lignes, noms, notes, flèches), puis les données du finder
+npm run import:openings                # données du finder d'ouvertures seules (public/tools/openings.json)
 ```
 
 ## Où vit le contenu
@@ -41,7 +42,9 @@ npm run import:starters                # importe les répertoires prêts de l'ap
 | Captures d'écran | `public/screens/{fr,en,es,pt-br}/` | `docs/store/screens/<langue>/` (rendues depuis l'app par `tool/store_screens.sh`) via `npm run import:screens` |
 | Page Nouveautés (`/whats-new/`) | `app/data/changelog.json` | `lib/features/settings/changelog.dart` et `lib/core/l10n/app_{fr,en,es,pt}.arb` via `npm run import:changelog` |
 | Pages d'ouvertures : lignes, noms des chapitres, notes, flèches, idée en une ligne | `app/data/starters.json` | `assets/starters/*.pgn`, `lib/core/chess/starter_repertoires.dart`, `lib/features/repertoires/starter_repertoires_screen.dart` et `lib/core/l10n/app_{fr,en,es,pt}.arb` via `npm run import:starters` |
-| Coups qui définissent chaque ouverture (diagramme du hub) | `definingMoves` dans `scripts/starters.mjs` | — |
+| Outils gratuits (`/outils/`, `/en/tools/`, `/es/herramientas/`, `/pt-br/ferramentas/`) : texte de chaque outil, questions | `content/tools/<langue>/{quiz,finder,plan,elo}.md` ; introduction dans `content/pages/<langue>/tools.md` ; chemins traduits dans `app/pages/tools/index.vue` et `app/utils/tools.ts` ; règles dans `app/utils/{quiz,training-plan,elo}.ts` | — |
+| Finder d'ouvertures : noms par position (lichess chess-openings, CC0), noms traduits, positions des répertoires prêts | `public/tools/openings.json` | `assets/openings/openings.tsv` et `assets/openings/starter_names.tsv` via `npm run import:starters` (ou `import:openings`) |
+| Coups qui définissent chaque ouverture (diagramme du hub, répertoire d'une position du finder) | `definingMoves` dans `scripts/starters.mjs` | — |
 | Badges Google Play | `public/badges/` | — |
 
 Un article traduit garde le même `translationKey` dans chaque langue ; le sélecteur de langue et les balises hreflang ne pointent que vers les traductions existantes, sinon vers le blog de la langue.
@@ -55,3 +58,11 @@ Un article traduit garde le même `translationKey` dans chaque langue ; le séle
 ## Répertoires prêts
 
 Quand les répertoires prêts de l'app changent (lignes, chapitres, notes ou flèches), lancer `npm run import:starters`, relire le diff de `app/data/starters.json` (les chapitres dont la ligne ou les notes ont changé sont ceux dont le paragraphe est à relire), puis commiter. Comme l'import des nouveautés, le script lit le dépôt de l'app dans `CAISSIO_APP_DIR` (par défaut `../caissio`). Il rejoue chaque ligne avec `chess.js` et échoue, en nommant le fichier et la clé, sur un coup illégal ou un nom de chapitre ou une note sans texte dans une des quatre langues.
+
+Le même import réécrit ensuite `public/tools/openings.json`, les données du finder d'ouvertures : le nom et le code ECO de chaque position nommée de la liste de l'app, les noms traduits par l'app, et pour chaque position d'une ligne d'un répertoire prêt la clé de ce répertoire (celui dont la ligne suit le plus loin les `definingMoves`). Il échoue si le fichier dépasse 150 Ko compressé.
+
+## Outils gratuits
+
+Les règles des outils sont des modules purs testés par `node --test` : le quiz (`app/utils/quiz.ts`, table de règles revue avec le mainteneur, voir le design de `add-free-tools`), le plan d'entraînement (`app/utils/training-plan.ts`, d'après la semaine type du guide pour progresser), le calcul Elo (`app/utils/elo.ts`) et la lecture du finder (`app/utils/finder.ts`). Changer une réponse du quiz ou une règle du plan, c'est changer le module et ses tests, puis le texte de la page qui l'explique dans les quatre langues.
+
+**Chaque année, en janvier** : vérifier sur le [handbook FIDE](https://handbook.fide.com/) si une nouvelle édition du règlement des classements (chapitre B02) est entrée en vigueur. Le calculateur suit l'édition du 1er mars 2024 modifiée au 1er octobre 2025 (`fideEdition` dans `app/utils/elo.ts`). Si une nouvelle édition change les tables 8.1.1 et 8.1.2, la règle des 400 points ou les coefficients K, mettre à jour le module et ses tests, puis l'édition nommée dans les quatre pages `content/tools/<langue>/elo.md` et dans `tools.elo.source` des fichiers `i18n/locales/*.json`.

@@ -19,7 +19,9 @@
     "aboutDescription": "Qui fait Caïssio, pourquoi, et comment l'application fonctionne : répétition espacée FSRS-6, hors ligne, sans compte, licence GNU GPL v3.",
     "organizationDescription": "Caïssio est une application Android gratuite pour apprendre ses ouvertures d'échecs par répétition espacée.",
     "openingsTitle": "Ouvertures d'échecs : 12 répertoires expliqués",
-    "openingsDescription": "Caro-Kann, système de Londres, partie italienne et neuf autres : les lignes, les plans et les erreurs courantes, avec un répertoire prêt à travailler."
+    "openingsDescription": "Caro-Kann, système de Londres, partie italienne et neuf autres : les lignes, les plans et les erreurs courantes, avec un répertoire prêt à travailler.",
+    "toolsTitle": "Outils d'échecs gratuits : ouvertures, Elo",
+    "toolsDescription": "Quelle ouverture jouer, le nom d'une ouverture, une semaine d'entraînement, votre gain Elo : quatre outils gratuits, dans le navigateur, sans compte."
   },
   "nav": {
     "features": "Fonctionnalités",
@@ -338,7 +340,8 @@
     "whatsNew": "Nouveautés",
     "feedback": "Donner votre avis",
     "about": "À propos",
-    "openings": "Ouvertures"
+    "openings": "Ouvertures",
+    "tools": "Outils gratuits"
   },
   "banner": {
     "text": "Ce site est disponible en français.",
@@ -463,5 +466,226 @@
     "back": "Toutes les ouvertures",
     "breadcrumb": "Fil d'Ariane",
     "hubEntryLink": "Voir la page {name}"
+  },
+  "tools": {
+    "title": "Outils d'échecs gratuits",
+    "back": "Tous les outils",
+    "breadcrumb": "Fil d'Ariane",
+    "questions": "Questions fréquentes",
+    "needsJs": "Cet outil tourne dans votre navigateur et a besoin de JavaScript. Activez-le pour vous en servir ; l'explication plus bas se lit sans.",
+    "cta": {
+      "quiz": {
+        "title": "Travaillez votre nouveau répertoire dans Caïssio",
+        "text": "Chaque ouverture conseillée est un répertoire prêt dans l'app. Caïssio vous fait rejouer ses lignes de mémoire, juste avant que vous les oubliiez. Gratuit sur Android."
+      },
+      "finder": {
+        "title": "Le nom, vous l’avez. Reste à retenir la ligne",
+        "text": "Caïssio vous fait rejouer vos lignes de mémoire et ramène chacune juste avant que vous l'oubliiez. Gratuit sur Android."
+      },
+      "plan": {
+        "title": "Le créneau ouvertures, en quelques minutes",
+        "text": "La séance du jour de Caïssio regroupe les coups à revoir en aussi peu de variantes entières que possible. Gratuit sur Android."
+      },
+      "elo": {
+        "title": "Les points perdus dans l'ouverture comptent aussi",
+        "text": "Caïssio garde votre prépa fraîche : la ligne préparée est encore là au 9e coup. Gratuit sur Android."
+      }
+    },
+    "quiz": {
+      "questions": {
+        "first": {
+          "label": "Quel premier coup aimez-vous avec les Blancs ?",
+          "answers": {
+            "e4": "1.e4",
+            "d4": "1.d4",
+            "flank": "1.c4 ou 1.Cf3",
+            "unsure": "Je ne sais pas encore"
+          }
+        },
+        "style": {
+          "label": "Quelles positions aimez-vous ?",
+          "answers": {
+            "sharp": "Tranchantes, avec des attaques des deux côtés",
+            "quiet": "Calmes, avec un plan clair",
+            "any": "Pas de préférence"
+          }
+        },
+        "theory": {
+          "label": "Combien de temps par semaine pour la théorie des ouvertures ?",
+          "answers": {
+            "under1": "Moins d'une heure",
+            "1to3": "1 à 3 heures",
+            "3plus": "3 heures ou plus"
+          }
+        },
+        "rating": {
+          "label": "Quel est votre classement ?",
+          "answers": {
+            "under1200": "Moins de 1200",
+            "1200to1599": "1200 à 1599",
+            "1600to1999": "1600 à 1999",
+            "2000plus": "2000 ou plus"
+          }
+        },
+        "control": {
+          "label": "Quelle cadence jouez-vous le plus ?",
+          "answers": {
+            "blitz": "Bullet ou blitz",
+            "rapid": "Rapide",
+            "classical": "Partie longue"
+          }
+        },
+        "e4": {
+          "label": "Contre 1.e4, quelle partie voulez-vous ?",
+          "answers": {
+            "imbalance": "Une lutte déséquilibrée",
+            "solid": "Une position solide",
+            "chain": "Attaquer la chaîne de pions blanche",
+            "open": "Un jeu ouvert, au développement rapide"
+          }
+        },
+        "d4": {
+          "label": "Et contre 1.d4 ?",
+          "answers": {
+            "solid": "Solide, avec peu de théorie",
+            "classical": "Les grandes lignes classiques",
+            "any": "Pas de préférence"
+          }
+        }
+      },
+      "remaining": "Encore {count} question | Encore {count} questions",
+      "resultTitle": "Votre répertoire",
+      "slots": {
+        "white": "Avec les Blancs",
+        "whiteOthers": "Avec les Blancs, contre les autres réponses à 1.e4",
+        "e4": "Avec les Noirs, contre 1.e4",
+        "d4": "Avec les Noirs, contre 1.d4"
+      },
+      "reasons": {
+        "whiteLondon": "Vous aimez 1.d4 et voulez un plan qui se joue presque seul : le Londres se met en place de la même façon contre presque tout, donc peu de théorie ou une pendule rapide vous coûtent peu.",
+        "whiteQueensGambit": "Vous aimez 1.d4 et avez du temps pour apprendre : le Gambit Dame se bat pour le centre dès le 2e coup et mène aux positions classiques, celles qui apprennent le plus.",
+        "whiteRuyLopez": "Avec 1.e4, du temps pour la théorie et pas d'urgence à attaquer, la Partie espagnole vous donne de longues parties de manœuvre où la pression monte lentement.",
+        "whiteItalian": "Avec 1.e4, la Partie italienne sort vos pièces vite vers f7, avec des plans clairs et moins de théorie que l'Espagnole.",
+        "whiteEnglish": "Vous aimez 1.c4 ou 1.Cf3 : la Partie anglaise garde ce premier coup, avec des positions souples où la compréhension compte plus que les lignes apprises par cœur.",
+        "whiteUnsureItalian": "Sous 1600, les parties ouvertes au développement rapide sont celles qui apprennent le plus : la Partie italienne sort vos pièces vers f7, avec des plans que vous trouverez seul.",
+        "whiteUnsureLondon": "À partir de 1600, un système qui se joue contre tout garde votre temps de théorie pour les Noirs : le Londres se met en place de la même façon contre presque toutes les réponses.",
+        "whiteOthers": "Votre répertoire Blancs répond à 1…e5. Contre la Sicilienne, la Française, la Caro-Kann et le reste, celui-ci vous donne l'Alapin et l'avance : 1.e4 est couvert partout.",
+        "e4Sicilian": "Vous voulez une lutte déséquilibrée et vous avez le temps : la Najdorf est la réponse la plus tranchante à 1.e4, et chaque partie se joue pour gagner avec les Noirs.",
+        "e4OpenGamesSharp": "Vous voulez du combat sans une montagne de théorie : 1…e5 mène à des positions ouvertes où la tactique arrive tôt, avec moins de lignes principales que la Sicilienne.",
+        "e4CaroKann": "Vous voulez une position solide : la Caro-Kann donne une structure de pions saine et un fou de cases blanches qui sort avant …e6.",
+        "e4French": "Vous aimez frapper une chaîne de pions : dans la Française, …c5 et …f6 attaquent le centre blanc par le côté, avec un plan clair dans chaque ligne.",
+        "e4OpenGames": "Vous aimez le jeu ouvert : 1…e5 se développe vite et apprend les idées classiques, contre l'Italienne, l'Espagnole et l'Écossaise.",
+        "d4Slav": "La Slave tient d5 par …c6 et sort le fou de cases blanches avant …e6 : un centre sain, et le même plan contre la plupart des systèmes blancs.",
+        "d4Qgd": "Vous voulez les grandes lignes classiques : le Gambit Dame refusé est l'une des réponses les plus solides des Noirs, avec des plans qui tiennent depuis un siècle.",
+        "d4SlavLittleTheory": "Avec peu de temps pour la théorie, la Slave vous donne un centre sain et un plan simple, …Ff5 puis …e6, qui marche contre la plupart des systèmes blancs.",
+        "d4QgdDefault": "Le Gambit Dame refusé tient le centre par …e6, puis libère le jeu par …c5 : solide, et chaque minute de théorie y est bien placée."
+      },
+      "openPage": "Lire la page {name}",
+      "ctaTitle": "Travaillez ces répertoires dans Caïssio",
+      "ctaText": "Chacun est un répertoire prêt dans l'app, chapitre par chapitre. Gratuit sur Android.",
+      "share": "Vos réponses sont dans l'adresse de cette page : copiez-la pour partager le résultat.",
+      "restart": "Recommencer"
+    },
+    "finder": {
+      "label": "Coups, PGN ou FEN",
+      "hint": "Par exemple 1.e4 c6 2.d4 d5 3.e5. Lettres des pièces en français (R, D, T, F, C) ou en anglais ; les en-têtes et commentaires d’un PGN sont ignorés.",
+      "placeholder": "1.e4 c6 2.d4 d5 3.e5",
+      "submit": "Trouver le nom",
+      "searching": "Recherche…",
+      "white": "les Blancs",
+      "black": "les Noirs",
+      "errors": {
+        "empty": "Saisissez des coups, un PGN ou une FEN.",
+        "fen": "Cette FEN ne décrit pas une position légale.",
+        "illegal": "Le coup {number} pour {side}, {move}, est illégal.",
+        "unavailable": "La liste des ouvertures n'a pas pu se charger. Vérifiez votre connexion et réessayez."
+      },
+      "eco": "Code ECO",
+      "englishName": "Nom anglais",
+      "unnamed": "Pas de nom pour cette position",
+      "unnamedText": "Cette ligne n'est pas dans la liste d'ouvertures de lichess dès son premier coup. Vérifiez les premiers coups.",
+      "inRepertoire": "Cette ligne fait partie du répertoire prêt {name} de Caïssio.",
+      "openPage": "Lire la page {name}",
+      "source": "Noms et codes : liste d'ouvertures de lichess (CC0).",
+      "boardAlt": "La position atteinte par la ligne, trait aux {side}",
+      "boardCaption": "Trait aux {side}."
+    },
+    "plan": {
+      "hoursLabel": "Heures par semaine",
+      "hoursOption": "{hours} heure | {hours} heures",
+      "daysLabel": "Jours par semaine pour s'entraîner",
+      "title": "Votre semaine : {time} heure | Votre semaine : {time} heures",
+      "subtitle": "Sur {days} jours, à partir de la semaine type du guide.",
+      "caption": "Plan d'entraînement de la semaine",
+      "day": "Jour",
+      "what": "Quoi",
+      "howLong": "Durée",
+      "days": {
+        "mon": "Lundi",
+        "tue": "Mardi",
+        "wed": "Mercredi",
+        "thu": "Jeudi",
+        "fri": "Vendredi",
+        "sat": "Samedi",
+        "sun": "Dimanche"
+      },
+      "activities": {
+        "tactics": "Tactique",
+        "openingReview": "révision des ouvertures",
+        "openingNew": "une nouvelle ligne si vos parties en ont réclamé une",
+        "endgame": "Une position de finale, apprise et rejouée",
+        "game": "Une partie rapide ou longue, puis son analyse | {count} parties rapides ou longues, chacune suivie de son analyse",
+        "analysis": "Analyse de vos parties"
+      },
+      "then": ", puis ",
+      "minutes": "{minutes} min",
+      "hours": "{hours} h",
+      "hoursMinutes": "{hours} h {minutes}",
+      "total": "Total",
+      "print": "Imprimer le plan",
+      "share": "L'adresse de cette page garde vos heures et vos jours : copiez-la pour partager le plan.",
+      "source": "D'après le guide pour progresser aux échecs : tactique et analyse d'abord, ouvertures en courtes révisions, une position de finale par semaine."
+    },
+    "elo": {
+      "ratingLabel": "Votre classement FIDE",
+      "ratingHint": "Un nombre entier de {min} à {max}.",
+      "kLabel": "Coefficient de développement K",
+      "kRules": {
+        "k40": "K = 40 : nouveau joueur, jusqu'à 30 parties terminées ; ou jusqu'à la fin de l'année de vos 18 ans, tant que votre classement reste sous 2300.",
+        "k20": "K = 20 : classement sous 2400.",
+        "k10": "K = 10 : dès que votre classement publié a atteint 2400, même s’il redescend ensuite."
+      },
+      "kHelp": "Trouver mon K",
+      "conditions": {
+        "fewerThan30Games": "J'ai terminé moins de 30 parties classées",
+        "under18": "J'ai 18 ans cette année ou plus tard",
+        "reached2400": "Mon classement publié a atteint 2400"
+      },
+      "gamesLabel": "Vos parties",
+      "opponentLabel": "Adversaire {number}",
+      "resultLabel": "Résultat {number}",
+      "results": {
+        "win": "Victoire",
+        "draw": "Nulle",
+        "loss": "Défaite"
+      },
+      "removeGame": "Retirer la partie {number}",
+      "addGame": "Ajouter une partie",
+      "resultTitle": "Variation du classement",
+      "incomplete": "Saisissez votre classement et au moins celui d'un adversaire, de {min} à {max}.",
+      "change": "Variation",
+      "newRating": "Nouveau classement",
+      "score": "Score",
+      "performance": "Performance",
+      "kLowered": "Avec {games} parties, K × parties dépasserait 700 : K vaut {k} au lieu de {from} pour cette liste.",
+      "tableCaption": "Score attendu et variation pour chaque partie",
+      "opponent": "Adversaire",
+      "result": "Résultat",
+      "expected": "Attendu",
+      "gameChange": "Variation",
+      "total": "Total",
+      "source": "Règlement FIDE des classements en vigueur au 1er mars 2024, modifié au 1er octobre 2025 : tables 8.1.1 et 8.1.2. Les variations sont additionnées, puis arrondies une fois.",
+      "share": "L'adresse de cette page garde votre classement et vos parties : copiez-la pour partager le calcul."
+    }
   }
 }
