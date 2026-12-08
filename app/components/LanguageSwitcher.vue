@@ -30,7 +30,7 @@ watch(() => route.fullPath, () => menu.value?.removeAttribute('open'))
       class="flex h-10 cursor-pointer list-none items-center gap-1.5 rounded-button px-3 font-display text-sm font-semibold text-ink hover:bg-tint"
       :aria-label="t('nav.language')"
     >
-      <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.8 3.8 5.8 3.8 9s-1.3 6.2-3.8 9c-2.5-2.8-3.8-5.8-3.8-9S9.5 5.8 12 3Z" /></svg>
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5 max-sm:hidden" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.8 3.8 5.8 3.8 9s-1.3 6.2-3.8 9c-2.5-2.8-3.8-5.8-3.8-9S9.5 5.8 12 3Z" /></svg>
       <span class="uppercase">{{ locale === 'pt-br' ? 'pt' : locale }}</span>
     </summary>
     <ul class="card absolute right-0 z-50 mt-2 w-44 p-1.5" style="box-shadow: var(--shadow-raised)">
