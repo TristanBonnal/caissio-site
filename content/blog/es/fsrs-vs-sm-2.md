@@ -81,3 +81,5 @@ En la práctica, en Caïssio:
 ## En resumen
 
 SM-2 sigue siendo una regla buena y sencilla. FSRS es un modelo: en cada momento estima la probabilidad de que recuerdes una jugada, y se adapta a tu memoria. Con datos públicos, predice mejor que SM-2 para casi todos los usuarios. Para un repertorio de varios cientos de jugadas, es la diferencia entre repasar lo que dice el calendario y repasar lo que de verdad estás a punto de olvidar.
+
+Las dos aproximaciones están en las apps de aperturas: nuestra comparativa [¿Qué app usar para aprender aperturas?](/es/blog/apps-para-aprender-aperturas-de-ajedrez/) indica cómo planifican los repasos cinco de ellas.

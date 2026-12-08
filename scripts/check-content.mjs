@@ -1,6 +1,7 @@
 import { readFile, readdir } from 'node:fs/promises'
 import { join } from 'node:path'
 import { hubIntroFaults, openingFaults } from './opening-content.mjs'
+import { staleComparisonWarning } from './comparison-content.mjs'
 import { studyFaults } from './study-content.mjs'
 import { toolFaults, toolsCoverageFaults } from './tool-content.mjs'
 import { missingKeyFaults, typographyFaults, typographyLocales } from './locale-checks.mjs'
@@ -21,6 +22,9 @@ function flattenKeys(value, prefix = '') {
 }
 
 const errors = []
+// Warnings are printed without failing the check. CONTENT_CHECK_TODAY (YYYY-MM-DD) simulates the build date.
+const warnings = []
+const today = process.env.CONTENT_CHECK_TODAY ? new Date(`${process.env.CONTENT_CHECK_TODAY}T12:00:00Z`) : new Date()
 const localeFiles = (await readdir(localesDir)).filter(file => file.endsWith('.json'))
 const messagesByLocale = Object.fromEntries(await Promise.all(localeFiles.map(async file => [
   file.replace('.json', ''),
@@ -79,6 +83,8 @@ for (const file of await markdownFiles(join(contentDir, 'blog'))) {
   errors.push(...articleLengthFaults(article).map(fault => `${file}: ${fault}`))
   errors.push(...takeawaysFaults(takeawaysOf(markdown)).map(fault => `${file}: ${fault}`))
   for (const phrase of avoidedPhrases(markdown, avoidByLocale[locale] ?? [])) errors.push(`${file}: uses "${phrase}", avoided by the voice guide`)
+  const staleWarning = staleComparisonWarning({ file, markdown, today })
+  if (staleWarning) warnings.push(staleWarning)
   const studyName = frontmatterField(markdown, 'study')
   if (studyName) {
     const study = await readFile(join(contentDir, 'data', `${studyName}.json`), 'utf8').then(JSON.parse).catch(() => null)
@@ -138,6 +144,9 @@ for (const [index, release] of changelog.entries()) {
   }
 }
 
+if (warnings.length) {
+  console.warn(`Content check warnings (${warnings.length}):\n${warnings.map(warning => `  - ${warning}`).join('\n')}`)
+}
 if (errors.length) {
   console.error(`Content check failed (${errors.length}):\n${errors.map(error => `  - ${error}`).join('\n')}`)
   process.exit(1)

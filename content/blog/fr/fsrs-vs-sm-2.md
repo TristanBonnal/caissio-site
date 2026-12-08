@@ -81,3 +81,5 @@ Concrètement, dans Caïssio :
 ## En résumé
 
 SM-2 reste une bonne règle simple. FSRS est un modèle : il estime à chaque instant la probabilité que vous retrouviez un coup, et il s'ajuste à votre mémoire. Sur les données publiques, il prédit mieux que SM-2 pour la quasi-totalité des utilisateurs. Pour un répertoire de plusieurs centaines de coups, c'est la différence entre réviser au hasard du calendrier et réviser ce que vous êtes vraiment sur le point d'oublier.
+
+Ces deux approches se retrouvent dans les applis d'ouvertures : notre comparatif [Quelle appli pour apprendre ses ouvertures ?](/blog/applis-pour-apprendre-ses-ouvertures/) indique, pour cinq d'entre elles, comment chacune planifie les révisions.

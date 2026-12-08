@@ -75,6 +75,8 @@ La mémoire oublie vite au début, puis plus lentement à chaque révision réus
 
 Reste à savoir quand tombe ce « juste avant d'oublier » pour chaque coup. C'est le travail d'un algorithme de planification comme FSRS ; nous comparons les deux grandes approches dans [FSRS ou SM-2 : répétition espacée et ouvertures](/blog/fsrs-vs-sm-2/).
 
+Pour choisir l'appli qui fera ce travail, notre comparatif [Quelle appli pour apprendre ses ouvertures ?](/blog/applis-pour-apprendre-ses-ouvertures/) met cinq applis côte à côte, Caïssio compris, sur les mêmes critères.
+
 C'est ce que fait Caïssio : chaque coup de votre répertoire a sa propre mémoire FSRS, et la séance du jour regroupe les coups à réviser en un minimum de variantes, que vous rejouez entières, comme en partie. Douze répertoires prêts à l'emploi, dont l'Espagnole et le Gambit Dame, permettent de commencer sans tout saisir à la main.
 
 ## 6. Tester en partie, puis boucher les trous
