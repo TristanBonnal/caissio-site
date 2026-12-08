@@ -34,7 +34,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', updateScrolled))
 <template>
   <header class="site-header sticky top-0 z-40" :class="{ 'is-scrolled': isScrolled }">
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-3 focus:rounded-button focus:bg-card focus:px-4 focus:py-2">{{ t('nav.skip') }}</a>
-    <div class="container-site flex h-16 items-center gap-1 sm:gap-3">
+    <div class="container-site flex h-16 items-center gap-1 max-[359px]:px-4 sm:gap-3">
       <NuxtLink :to="localePath('/')" class="mr-auto rounded-xl" :aria-label="`Caïssio, ${t('nav.home')}`">
         <AppLogo />
       </NuxtLink>
@@ -47,9 +47,10 @@ onBeforeUnmount(() => window.removeEventListener('scroll', updateScrolled))
       </nav>
       <ThemeToggle />
       <LanguageSwitcher />
-      <a :href="playStoreLink('header')" class="header-download button-primary text-sm" :title="showsAppLanguages ? t('cta.appLanguages') : undefined">
-        <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19h14" /></svg>
-        {{ t('cta.download') }}
+      <!-- Below 480 px the label would push the row past the screen: icon only, the label stays for screen readers. -->
+      <a :href="playStoreLink('header')" class="header-download button-primary min-h-10 text-sm max-[479px]:px-3" :title="showsAppLanguages ? t('cta.appLanguages') : undefined">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19h14" /></svg>
+        <span class="max-[479px]:sr-only">{{ t('cta.download') }}</span>
       </a>
       <button
         type="button"

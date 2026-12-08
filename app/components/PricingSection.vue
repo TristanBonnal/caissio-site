@@ -38,15 +38,15 @@ function cellLabel(rowId: string, column: 'free' | 'pro', cell: PlanCell) {
       <table class="w-full border-collapse text-left">
         <thead>
           <tr class="border-b border-line font-display">
-            <th scope="col" class="px-4 py-4 text-sm font-semibold text-muted sm:px-6">{{ t('pricing.feature') }}</th>
-            <th scope="col" class="w-[24%] px-2 py-4 text-center text-base font-bold sm:w-[22%]">{{ t('pricing.free') }}</th>
-            <th scope="col" class="w-[24%] bg-tint px-2 py-4 text-center text-base font-bold sm:w-[22%]">{{ t('pricing.pro') }}</th>
+            <th scope="col" class="px-4 py-4 text-sm font-semibold text-muted max-[379px]:px-3 sm:px-6">{{ t('pricing.feature') }}</th>
+            <th scope="col" class="w-[24%] px-2 py-4 text-center text-base font-bold max-[379px]:px-1 sm:w-[22%]">{{ t('pricing.free') }}</th>
+            <th scope="col" class="w-[24%] bg-tint px-2 py-4 text-center text-base font-bold max-[379px]:px-1 sm:w-[22%]">{{ t('pricing.pro') }}</th>
           </tr>
         </thead>
         <tbody>
           <tr v-for="(row, rowIndex) in comparisonRows" :key="row.id" class="border-b border-line last:border-b-0">
-            <th scope="row" class="px-4 py-3.5 text-[15px] font-normal sm:px-6">{{ t(`pricing.rows.${row.id}.label`) }}</th>
-            <td v-for="column in (['free', 'pro'] as const)" :key="column" class="px-2 py-3.5 text-center text-sm" :class="{ 'bg-tint/60': column === 'pro' }">
+            <th scope="row" class="px-4 py-3.5 text-[15px] font-normal max-[379px]:px-3 max-[379px]:text-sm sm:px-6">{{ t(`pricing.rows.${row.id}.label`) }}</th>
+            <td v-for="column in (['free', 'pro'] as const)" :key="column" class="px-2 py-3.5 text-center text-sm max-[379px]:px-1" :class="{ 'bg-tint/60': column === 'pro' }">
               <span v-if="row[column] === 'text'" class="font-display text-xs font-semibold sm:text-sm">{{ cellLabel(row.id, column, row[column]) }}</span>
               <template v-else>
                 <svg v-if="row[column] === 'included'" aria-hidden="true" viewBox="0 0 24 24" class="mx-auto h-5 w-5 text-highlight" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path class="drawn-check" pathLength="1" :style="{ '--check-index': rowIndex }" d="m5 12 4.5 4.5L19 7" /></svg>

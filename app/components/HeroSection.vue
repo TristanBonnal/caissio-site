@@ -34,7 +34,7 @@ onMounted(() => {
   <section ref="hero" class="hero relative" aria-labelledby="hero-title">
     <div class="hero-glow" aria-hidden="true" />
     <div class="container-site grid items-center gap-12 pt-8 pb-16 md:grid-cols-[1.15fr_1fr] md:pt-16 lg:gap-16 lg:pb-24">
-      <div class="hero-copy">
+      <div class="hero-copy min-w-0">
         <p class="pill mb-5 gap-1.5 px-3 py-1 text-[13px]">
           <span class="h-1.5 w-1.5 rounded-full bg-soft" aria-hidden="true" />
           {{ t('hero.eyebrow') }}
