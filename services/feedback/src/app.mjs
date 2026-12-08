@@ -1,6 +1,7 @@
 // HTTP handler of the feedback service (design D1, D2): Apache proxies /api/feedback to it.
 // JSON requests come from the page's script; form posts come from browsers without JavaScript.
 import { checkToken, issueToken } from './token.mjs'
+import { spamReason } from './spam.mjs'
 import { validateFeedback } from './validate.mjs'
 import { errorPage, localePrefix } from './pages.mjs'
 
@@ -94,9 +95,15 @@ export function createHandler({ store, deliver, secret, limiter, now = Date.now,
       log('feedback: dropped a message, hidden field filled')
       return answer(response, json, locale, { kind: 'ok' })
     }
+    // The page sends only once it holds a token: a message without one was posted straight here.
     const timing = checkToken(secret, fields.loadedAt, time)
-    if (timing === 'tooFast' || timing === 'invalid') {
-      log(`feedback: dropped a message, ${timing === 'tooFast' ? 'sent too fast' : 'forged load time'}`)
+    if (timing !== 'ok') {
+      log(`feedback: dropped a message, ${{ missing: 'no load time', tooFast: 'sent too fast', invalid: 'forged load time' }[timing]}`)
+      return answer(response, json, locale, { kind: 'ok' })
+    }
+    const spam = spamReason(result.value)
+    if (spam) {
+      log(`feedback: dropped a message, ${spam}`)
       return answer(response, json, locale, { kind: 'ok' })
     }
 
