@@ -1,6 +1,6 @@
 <script setup lang="ts">
 definePageMeta({
-  i18n: { paths: { 'fr': '/ouvertures', 'en': '/openings', 'es': '/aperturas', 'pt-br': '/aberturas' } },
+  i18n: { paths: { 'fr': '/ouvertures', 'en': '/openings', 'es': '/aperturas', 'pt-br': '/aberturas', 'de': '/eroeffnungen' } },
 })
 
 const { t, locale } = useI18n()

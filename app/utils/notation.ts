@@ -5,6 +5,7 @@ const pieceLetters: Record<string, Record<string, string>> = {
   'fr': { K: 'R', Q: 'D', R: 'T', B: 'F', N: 'C' },
   'es': { K: 'R', Q: 'D', R: 'T', B: 'A', N: 'C' },
   'pt-br': { K: 'R', Q: 'D', R: 'T', B: 'B', N: 'C' },
+  'de': { K: 'K', Q: 'D', R: 'T', B: 'L', N: 'S' },
 }
 
 /** A SAN move with the piece letters of [locale]; English letters for any other. */

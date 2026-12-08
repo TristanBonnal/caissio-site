@@ -65,6 +65,22 @@ const copy = {
       locale: 'o idioma da página é desconhecido.',
     },
   },
+  'de': {
+    lang: 'de',
+    title: 'Nachricht nicht gesendet',
+    invalid: 'Deine Nachricht wurde nicht gesendet:',
+    rateLimited: 'Du hast in dieser Stunde schon 5 Nachrichten geschickt. Versuch es etwas später noch einmal.',
+    unavailable: contact => `Deine Nachricht konnte nicht gesendet werden: Der Dienst antwortet nicht. Schreib uns an ${contact}.`,
+    back: 'Zurück zum Formular',
+    errors: {
+      kind: 'wähle ein Thema.',
+      required: 'schreib deine Nachricht.',
+      tooShort: 'die Nachricht braucht mindestens 10 Zeichen.',
+      tooLong: 'die Nachricht darf höchstens 2.000 Zeichen haben.',
+      email: 'die E-Mail-Adresse ist ungültig.',
+      locale: 'die Sprache der Seite ist unbekannt.',
+    },
+  },
 }
 
 const escape = value => value.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])

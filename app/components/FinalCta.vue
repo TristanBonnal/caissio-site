@@ -11,7 +11,7 @@ usePointerSprings(finalCard)
       <h2 id="final-title" class="mx-auto max-w-2xl text-3xl font-bold text-[#fbf2eb] sm:text-[2.6rem] sm:leading-tight">{{ t('final.title') }}</h2>
       <p class="mx-auto mt-4 max-w-xl text-lg text-[#e9d7cb]">{{ t('final.text') }}</p>
       <div class="mt-8 flex justify-center">
-        <PlayBadge placement="final" size="lg" track-visibility />
+        <PlayBadge placement="final" size="lg" track-visibility on-dark />
       </div>
     </div>
   </section>

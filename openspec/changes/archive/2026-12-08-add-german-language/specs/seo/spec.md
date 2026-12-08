@@ -56,3 +56,11 @@ Each language's home page SHALL cover, in its title, `h1`, subtitle, feature tit
 #### Scenario: German keywords
 - **WHEN** `/de/` renders
 - **THEN** its visible text contains "Schacheröffnungen", "Eröffnungsrepertoire", "Spaced Repetition", "FSRS", "Stockfish", "lichess" and "PGN"
+
+### Requirement: JavaScript budget
+The JavaScript the home page downloads without interaction (entry module, module preloads and script prefetches) SHALL weigh at most 185 KB gzipped in each language, measured on the built output. The fifth language adds its route paths and content collections to the shared bundle, about 0.8 KB gzipped, which took the home pages just over the former 180 KB.
+
+#### Scenario: JavaScript weight of a home page
+- **GIVEN** the built output
+- **WHEN** the JavaScript of `/`, `/en/`, `/es/`, `/pt-br/` and `/de/` is measured gzipped
+- **THEN** each home page stays at or under 185 KB

@@ -1,16 +1,26 @@
 // Usage: npm run import:starters (CAISSIO_APP_DIR, default ../caissio): rewrites
-// app/data/starters.json from the app's ready-made repertoires, and their board
+// app/data/starters.json from the app's ready-made repertoires, with the site's own
+// translations for languages the app lacks (i18n/starters-<locale>.json), and their board
 // diagrams in public/openings/diagrams/.
-import { mkdir, readdir, rm, writeFile } from 'node:fs/promises'
+import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import { dirname, join, resolve } from 'node:path'
 import { loadPieces, renderDiagram, renderThumbnail } from './diagram.mjs'
-import { buildStarters, definingMoves, diagramDir, diagramsOf, readAppSources, thumbnailDir } from './starters.mjs'
+import { buildStarters, definingMoves, diagramDir, diagramsOf, droppedSiteKeys, readAppSources, thumbnailDir } from './starters.mjs'
 
 const appRepo = resolve(process.env.CAISSIO_APP_DIR ?? '../caissio')
 const outputFile = resolve('app/data/starters.json')
 const publicDir = resolve('public')
 // The hub shows thumbnails about 240 px wide: twice that for 2x screens.
 const thumbnailWidth = 480
+const siteTextsDir = resolve('i18n')
+
+async function readSiteTexts() {
+  const files = (await readdir(siteTextsDir)).filter(file => /^starters-[\w-]+\.json$/.test(file))
+  return Object.fromEntries(await Promise.all(files.map(async file => [
+    file.replace(/^starters-|\.json$/g, ''),
+    JSON.parse(await readFile(join(siteTextsDir, file), 'utf8')),
+  ])))
+}
 
 // Empties [folder] of its [extension] files, so a chapter the app drops leaves none behind.
 async function clear(folder, extension) {
@@ -19,7 +29,11 @@ async function clear(folder, extension) {
 }
 
 try {
-  const starters = buildStarters(await readAppSources(appRepo), { definingMoves })
+  const sources = await readAppSources(appRepo)
+  const siteTexts = await readSiteTexts()
+  const starters = buildStarters(sources, { definingMoves, siteTexts })
+  const dropped = droppedSiteKeys(sources, siteTexts)
+  if (dropped.length) console.warn(`Site translations the app no longer has (remove them):\n${dropped.map(key => `  - ${key}`).join('\n')}`)
   await mkdir(dirname(outputFile), { recursive: true })
   await writeFile(outputFile, `${JSON.stringify(starters, null, 2)}\n`)
   const chapters = starters.repertoires.reduce((sum, repertoire) => sum + repertoire.chapters.length, 0)

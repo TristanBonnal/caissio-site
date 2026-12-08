@@ -5,12 +5,15 @@ const props = withDefaults(defineProps<{
   content?: string | readonly string[]
   size?: 'md' | 'lg'
   trackVisibility?: boolean
-}>(), { content: undefined, size: 'md', trackVisibility: false })
+  /** On a dark card: the app languages note takes a light tone. */
+  onDark?: boolean
+}>(), { content: undefined, size: 'md', trackVisibility: false, onDark: false })
 
 const { t, locale } = useI18n()
 const playStoreLink = usePlayStoreLink()
 const badgeElement = useTemplateRef<HTMLElement>('badge')
 const { trackDownloadAnchor } = useDownloadAnchors()
+const showsAppLanguages = useAppLanguagesNote()
 
 const heightPx = computed(() => (props.size === 'lg' ? 64 : 52))
 const widthPx = computed(() => Math.round(heightPx.value * 646 / 250))
@@ -25,23 +28,26 @@ onBeforeUnmount(() => stopTracking?.())
 </script>
 
 <template>
-  <a
-    ref="badge"
-    :href="playStoreLink(placement, content)"
-    class="play-badge inline-block shrink-0 rounded-xl"
-    :style="{ width: `${widthPx}px` }"
-  >
-    <NuxtImg
-      :src="`/badges/google-play-${locale}.png`"
-      :alt="t('cta.badgeAlt')"
-      :width="widthPx"
-      :height="heightPx"
-      :sizes="`${widthPx}px`"
-      densities="x1 x2"
-      format="webp"
-      class="block h-auto w-full"
-    />
-  </a>
+  <span class="inline-flex shrink-0 flex-col gap-2" :class="onDark ? 'items-center text-center' : 'items-start text-left'">
+    <a
+      ref="badge"
+      :href="playStoreLink(placement, content)"
+      class="play-badge inline-block shrink-0 rounded-xl"
+      :style="{ width: `${widthPx}px` }"
+    >
+      <NuxtImg
+        :src="`/badges/google-play-${locale}.png`"
+        :alt="t('cta.badgeAlt')"
+        :width="widthPx"
+        :height="heightPx"
+        :sizes="`${widthPx}px`"
+        densities="x1 x2"
+        format="webp"
+        class="block h-auto w-full"
+      />
+    </a>
+    <span v-if="showsAppLanguages" class="max-w-64 text-sm" :class="onDark ? 'text-[#e9d7cb]' : 'text-muted'">{{ t('cta.appLanguages') }}</span>
+  </span>
 </template>
 
 <style scoped>

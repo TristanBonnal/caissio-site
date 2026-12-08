@@ -3,6 +3,7 @@ const dateLocales: Record<string, string> = {
   'en': 'en-GB',
   'es': 'es-ES',
   'pt-br': 'pt-BR',
+  'de': 'de-DE',
 }
 
 const euroPriceLocales: Record<string, string> = {
@@ -10,6 +11,7 @@ const euroPriceLocales: Record<string, string> = {
   'en': 'en-IE',
   'es': 'es-ES',
   'pt-br': 'pt-PT',
+  'de': 'de-DE',
 }
 
 export function useFormat() {

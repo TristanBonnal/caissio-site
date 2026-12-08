@@ -2,6 +2,8 @@
 const { t } = useI18n()
 const localePath = useLocalePath()
 const playStoreLink = usePlayStoreLink()
+const whatsNewPath = useWhatsNewPath()
+const showsAppLanguages = useAppLanguagesNote()
 const isScrolled = ref(false)
 
 function updateScrolled() {
@@ -30,12 +32,12 @@ onBeforeUnmount(() => window.removeEventListener('scroll', updateScrolled))
           <li><NuxtLink :to="`${localePath('/')}#faq`" class="rounded-button px-2 py-2 hover:bg-tint">{{ t('nav.faq') }}</NuxtLink></li>
           <li><NuxtLink :to="localePath('openings')" class="rounded-button px-2 py-2 hover:bg-tint">{{ t('nav.openings') }}</NuxtLink></li>
           <li><NuxtLink :to="localePath('/blog')" class="rounded-button px-2 py-2 hover:bg-tint">{{ t('nav.blog') }}</NuxtLink></li>
-          <li><NuxtLink :to="localePath('/whats-new')" class="rounded-button px-2 py-2 hover:bg-tint">{{ t('nav.whatsNew') }}</NuxtLink></li>
+          <li><NuxtLink :to="whatsNewPath" class="rounded-button px-2 py-2 hover:bg-tint">{{ t('nav.whatsNew') }}</NuxtLink></li>
         </ul>
       </nav>
       <ThemeToggle />
       <LanguageSwitcher />
-      <a :href="playStoreLink('header')" class="header-download button-primary text-sm">
+      <a :href="playStoreLink('header')" class="header-download button-primary text-sm" :title="showsAppLanguages ? t('cta.appLanguages') : undefined">
         <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19h14" /></svg>
         {{ t('cta.download') }}
       </a>

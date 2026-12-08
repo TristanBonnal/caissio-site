@@ -1,6 +1,6 @@
 <script setup lang="ts">
 const dismissedStorageKey = 'caissio.languageBanner.dismissed'
-const browserLanguagePrefixes: Array<[string, SiteLocale]> = [['en', 'en'], ['es', 'es'], ['pt', 'pt-br']]
+const browserLanguagePrefixes: Array<[string, SiteLocale]> = [['en', 'en'], ['es', 'es'], ['pt', 'pt-br'], ['de', 'de']]
 
 const nuxtApp = useNuxtApp()
 const { t } = useI18n()

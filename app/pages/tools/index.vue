@@ -2,7 +2,7 @@
 import { toolKeys, toolSlug } from '~/utils/tools'
 
 definePageMeta({
-  i18n: { paths: { 'fr': '/outils', 'en': '/tools', 'es': '/herramientas', 'pt-br': '/ferramentas' } },
+  i18n: { paths: { 'fr': '/outils', 'en': '/tools', 'es': '/herramientas', 'pt-br': '/ferramentas', 'de': '/tools' } },
 })
 
 const { t, locale } = useI18n()

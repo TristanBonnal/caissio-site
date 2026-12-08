@@ -3,11 +3,12 @@ import { join } from 'node:path'
 import { hubIntroFaults, openingFaults } from './opening-content.mjs'
 import { studyFaults } from './study-content.mjs'
 import { toolFaults, toolsCoverageFaults } from './tool-content.mjs'
+import { missingKeyFaults, typographyFaults, typographyLocales } from './locale-checks.mjs'
+import { siteLocaleByAppLocale } from './starters.mjs'
 import { avoidedPhrases, isVoiceChecked, metaLengthFaults, articleLengthFaults, takeawaysOf, takeawaysFaults } from './voice.mjs'
 
 const localesDir = 'i18n/locales'
 const contentDir = 'content'
-const referenceLocale = 'fr'
 
 function flattenKeys(value, prefix = '') {
   if (Array.isArray(value)) {
@@ -19,15 +20,6 @@ function flattenKeys(value, prefix = '') {
   return [[prefix, value]]
 }
 
-function frenchTypographyFaults(text) {
-  const faults = []
-  const withoutUrls = text.replace(/https?:\/\/\S+/g, '')
-  for (const match of withoutUrls.matchAll(/ ([:;!?»])|« /g)) {
-    faults.push(withoutUrls.slice(Math.max(0, match.index - 20), match.index + 3))
-  }
-  return faults
-}
-
 const errors = []
 const localeFiles = (await readdir(localesDir)).filter(file => file.endsWith('.json'))
 const messagesByLocale = Object.fromEntries(await Promise.all(localeFiles.map(async file => [
@@ -36,17 +28,12 @@ const messagesByLocale = Object.fromEntries(await Promise.all(localeFiles.map(as
 ])))
 
 const allKeys = new Set(Object.values(messagesByLocale).flatMap(messages => [...messages.keys()]))
-for (const [locale, messages] of Object.entries(messagesByLocale)) {
-  for (const key of allKeys) {
-    if (!messages.has(key)) errors.push(`${locale}: missing key "${key}"`)
-    else if (typeof messages.get(key) === 'string' && messages.get(key).trim() === '') errors.push(`${locale}: empty key "${key}"`)
-  }
-}
+errors.push(...missingKeyFaults(messagesByLocale))
 
-for (const [key, value] of messagesByLocale[referenceLocale]) {
-  if (typeof value !== 'string') continue
-  for (const fault of frenchTypographyFaults(value)) {
-    errors.push(`${referenceLocale}: French typography in "${key}": …${fault}…`)
+for (const locale of typographyLocales) {
+  for (const [key, value] of messagesByLocale[locale] ?? []) {
+    if (typeof value !== 'string') continue
+    for (const fault of typographyFaults(locale, value)) errors.push(`${locale}: typography in "${key}": …${fault}…`)
   }
 }
 
@@ -60,9 +47,10 @@ async function markdownFiles(directory) {
 }
 
 for (const file of await markdownFiles(contentDir)) {
-  if (!file.split('/').includes(referenceLocale)) continue
-  const text = (await readFile(file, 'utf8')).replace(/^---[\s\S]*?---/, '').replace(/```[\s\S]*?```/g, '').replace(/`[^`]*`/g, '').replace(/\]\([^)]*\)/g, ']').replace(/:[a-z-]+\{[^}]*\}/g, '0')
-  for (const fault of frenchTypographyFaults(text)) errors.push(`${file}: French typography: …${fault}…`)
+  const locale = typographyLocales.find(code => file.split('/').includes(code))
+  if (!locale) continue
+  const text = (await readFile(file, 'utf8')).replace(/^---[\s\S]*?---/, '').replace(/```[\s\S]*?```/g, '').replace(/`[^`]*`/g, '').replace(/\]\([^)]*\)/g, ']').replace(/:[a-z-]+\{[^}]*\}/g, '0').replace(/\{[^}]*\}/g, '').replace(/<[^>]+>/g, '')
+  for (const fault of typographyFaults(locale, text)) errors.push(`${file}: typography: …${fault}…`)
 }
 
 const avoidByLocale = JSON.parse(await readFile(join(contentDir, 'voice-avoid.json'), 'utf8'))
@@ -143,7 +131,7 @@ for (const [index, release] of changelog.entries()) {
   seenVersions.add(release.version)
   const previous = changelog[index - 1]
   if (previous && previous.date < release.date) errors.push(`${changelogFile}: version ${release.version} is newer than ${previous.version} listed above it`)
-  for (const locale of Object.keys(messagesByLocale)) {
+  for (const locale of Object.values(siteLocaleByAppLocale)) {
     const points = (release.notes?.[locale] ?? []).filter(point => typeof point === 'string' && point.trim() !== '')
     if (points.length === 0) errors.push(`${changelogFile}: version ${release.version} has no notes in ${locale}`)
   }

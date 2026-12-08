@@ -6,6 +6,7 @@ const { t } = useI18n()
 const { pricing } = useAppConfig()
 const { formatPrice } = useFormat()
 const playStoreLink = usePlayStoreLink()
+const showsAppLanguages = useAppLanguagesNote()
 
 const plans = computed(() => [
   {
@@ -86,6 +87,7 @@ function cellLabel(rowId: string, column: 'free' | 'pro', cell: PlanCell) {
       </li>
     </ul>
     <p class="mx-auto mt-6 max-w-2xl text-center text-sm text-muted">{{ t('pricing.note') }}</p>
+    <p v-if="showsAppLanguages" class="mx-auto mt-2 max-w-2xl text-center text-sm text-muted">{{ t('cta.appLanguages') }}</p>
   </section>
 </template>
 

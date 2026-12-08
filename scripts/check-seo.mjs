@@ -8,8 +8,8 @@ import { xDefaultHref } from '../app/utils/x-default.ts'
 export const TITLE_MAX = 60
 const BRAND = 'Caïssio'
 const HOME_PHRASE_WITHIN = 40
-const homePhrases = { 'fr': 'ouvertures d\'échecs', 'en': 'Chess Opening', 'es': 'aperturas de ajedrez', 'pt-br': 'aberturas de xadrez' }
-const localePrefixes = ['en', 'es', 'pt-br']
+const homePhrases = { 'fr': 'ouvertures d\'échecs', 'en': 'Chess Opening', 'es': 'aperturas de ajedrez', 'pt-br': 'aberturas de xadrez', 'de': 'Schacheröffnungen' }
+const localePrefixes = ['en', 'es', 'pt-br', 'de']
 
 function decodeEntities(text) {
   const named = { amp: '&', lt: '<', gt: '>', quot: '"', apos: '\'', nbsp: ' ' }

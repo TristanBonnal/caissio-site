@@ -1,6 +1,11 @@
 <script setup lang="ts">
 import changelog from '~/data/changelog.json'
 
+// The app ships notes in four languages: no German page (add-german-language D5).
+definePageMeta({
+  i18n: { locales: ['fr', 'en', 'es', 'pt-br'] },
+})
+
 type SiteLocale = keyof (typeof changelog)[number]['notes']
 
 const { t, locale } = useI18n()

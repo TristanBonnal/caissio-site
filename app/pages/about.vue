@@ -1,6 +1,6 @@
 <script setup lang="ts">
 definePageMeta({
-  i18n: { paths: { 'fr': '/a-propos', 'en': '/about', 'es': '/acerca-de', 'pt-br': '/sobre' } },
+  i18n: { paths: { 'fr': '/a-propos', 'en': '/about', 'es': '/acerca-de', 'pt-br': '/sobre', 'de': '/ueber' } },
 })
 
 const { t, locale } = useI18n()

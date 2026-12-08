@@ -1,0 +1,762 @@
+{
+  "meta": {
+    "homeTitle": "Schacheröffnungen lernen mit Spaced Repetition",
+    "homeDescription": "Schluss mit dem Blackout im 9. Zug: Lerne dein Eröffnungsrepertoire mit FSRS, ganze Varianten, Stockfish offline, PGN-Import. Gratis für Android.",
+    "privacyTitle": "Datenschutzerklärung",
+    "privacyDescription": "Caïssio verlangt kein Konto, schickt dem Herausgeber keine Daten und hat weder Werbung noch Tracker. Was auf deinem Handy bleibt und was es nie verlässt.",
+    "legalTitle": "Impressum",
+    "legalDescription": "Impressum von Caïssio und caissio.app: Herausgeber, Kontakt, die Lizenz GNU GPL v3, Quellcode auf Anfrage und die Urheber der Figurensätze.",
+    "blogTitle": "Besser Schach spielen: Eröffnungen, Analyse",
+    "blogDescription": "Eröffnungen lernen, eigene Partien analysieren, die Trainingswoche planen: Ratgeber von einem Vereinsspieler für andere, vom Autor von Caïssio.",
+    "notFoundTitle": "Seite nicht gefunden",
+    "whatsNewTitle": "Neuigkeiten in Caïssio, Version für Version",
+    "whatsNewDescription": "Was jede Version von Caïssio gebracht hat, die neueste zuerst: neue Repertoires, Training, PGN-Import und Fehlerbehebungen.",
+    "feedbackTitle": "Feedback zu Caïssio senden",
+    "feedbackDescription": "Einen Fehler gefunden, eine Idee oder eine Frage zu Caïssio? Schreib dem Autor hier, ohne Konto und ohne Captcha. Mit E-Mail bekommst du eine Antwort.",
+    "feedbackThanksTitle": "Nachricht gesendet",
+    "feedbackThanksDescription": "Deine Nachricht ist beim Autor von Caïssio angekommen.",
+    "aboutTitle": "Über Caïssio und seinen Autor",
+    "aboutDescription": "Wer Caïssio macht, warum, und wie die App funktioniert: FSRS-6, offline, ohne Konto, keine Daten an den Herausgeber, Lizenz GNU GPL v3.",
+    "organizationDescription": "Caïssio ist eine kostenlose Android-App, mit der du deine Schacheröffnungen per Spaced Repetition lernst.",
+    "openingsTitle": "Schacheröffnungen: 12 Repertoires erklärt",
+    "openingsDescription": "Caro-Kann, Londoner System, Italienisch und neun weitere: die Abspiele, die Pläne und die typischen Fehler, mit einem fertigen Repertoire zum Trainieren.",
+    "toolsTitle": "Kostenlose Schach-Tools: Eröffnung, Training, Elo",
+    "toolsDescription": "Welche Eröffnung spielen, wie eine Eröffnung heißt, eine Trainingswoche, deine Elo-Änderung: vier kostenlose Tools im Browser, ohne Anmeldung."
+  },
+  "nav": {
+    "features": "Funktionen",
+    "pricing": "Gratis und Pro",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "whatsNew": "Neuigkeiten",
+    "home": "Startseite",
+    "skip": "Zum Inhalt springen",
+    "language": "Sprache",
+    "mainLabel": "Hauptnavigation",
+    "newTab": "(öffnet in einem neuen Tab)",
+    "openings": "Eröffnungen"
+  },
+  "theme": {
+    "toDark": "Zum dunklen Design wechseln",
+    "toLight": "Zum hellen Design wechseln"
+  },
+  "cta": {
+    "badgeAlt": "Jetzt bei Google Play",
+    "download": "Herunterladen",
+    "downloadLong": "Caïssio herunterladen",
+    "stickyText": "Caïssio, gratis für Android",
+    "appLanguages": "Die App gibt es auf Englisch, Französisch, Spanisch und Portugiesisch."
+  },
+  "hero": {
+    "eyebrow": "Eröffnungstrainer für Schach",
+    "title": "Lerne deine Schacheröffnungen und hab sie am Brett parat",
+    "subtitle": "Dein Gegner läuft in deine Vorbereitung, und im 9. Zug ist alles weg. Caïssio lässt dich ganze Varianten nachspielen, kurz bevor sie dir entgleiten, mit Spaced Repetition nach FSRS.",
+    "perks": "Gratis · Ohne Konto · Ohne Werbung · Offline",
+    "phoneAlt": "Trainingsbildschirm von Caïssio: 11 Varianten zu lernen, 53 zu wiederholen, schwierige Varianten und schwierige Züge",
+    "floatMemory": "Gedächtnis",
+    "floatMemoryValue": "90 %",
+    "floatStreak": "Tage in Folge",
+    "floatStreakValue": "11"
+  },
+  "trust": {
+    "label": "Caïssio auf einen Blick",
+    "items": [
+      {
+        "value": "FSRS-6",
+        "label": "Spaced Repetition, getestet an Hunderten Millionen Wiederholungen"
+      },
+      {
+        "value": "12",
+        "label": "fertige Repertoires zum Loslegen"
+      },
+      {
+        "value": "Stockfish",
+        "label": "eingebaut, auch offline"
+      },
+      {
+        "value": "4",
+        "label": "App-Sprachen: Englisch, Französisch, Spanisch, Portugiesisch"
+      },
+      {
+        "value": "0",
+        "label": "Konten, Werbung oder Tracker in der App"
+      }
+    ]
+  },
+  "features": {
+    "title": "Von der Vorbereitung ans Brett",
+    "subtitle": "Importiere deine Abspiele, lerne sie, wiederhole sie. Wenn dein Gegner hineinläuft, spielst du deine Buchzüge, ohne Zeit auf der Uhr zu verbrennen.",
+    "proTag": "Pro",
+    "items": {
+      "training": {
+        "kicker": "Tägliches Training",
+        "title": "Jeden Tag die Züge, die du gerade vergessen würdest",
+        "text": "FSRS erkennt die Züge, die dir zu entgleiten drohen, und Caïssio fasst sie in möglichst wenigen Varianten zusammen. Du spielst das ganze Abspiel nach, Zug für Zug, wie gegen einen Gegner. Keine Einzelstellungen ohne Zusammenhang.",
+        "bullets": [
+          "Eine tägliche Sitzung, berechnet von FSRS-6",
+          "Die ganze Variante, ab dem Schlüsselzug",
+          "Rückmeldung per Bild, Ton und Vibration"
+        ],
+        "alt": "Trainingsbildschirm: Varianten zum Lernen und Wiederholen, letzte und schwierige Varianten"
+      },
+      "gamesSchedule": {
+        "kicker": "Deine Partien zählen",
+        "title": "Deine Partien übernehmen einen Teil der Wiederholung",
+        "text": "Gestern Abend im Blitz dein Caro-Kann aufs Brett gebracht? Synchronisiere deine Partien von lichess und chess.com: Jeder Repertoirezug, den du gefunden hast, zählt als wiederholt, und seine nächste Wiederholung rückt weiter nach hinten. Der Zug, bei dem du aus dem Buch gefallen bist, kommt schon in der nächsten Sitzung wieder.",
+        "bullets": [
+          "In Partien gefundene Züge zählen als Wiederholung",
+          "Wo du dein Repertoire verlassen hast, geht zurück ins Training",
+          "In der Gratisversion enthalten"
+        ]
+      },
+      "learning": {
+        "kicker": "Lernen",
+        "title": "Ein neues Abspiel, einmal gezeigt, dann aus dem Kopf gespielt",
+        "text": "Caïssio zeigt dir die Variante einmal, dann spielst du sie aus dem Gedächtnis nach. Du kennst eine spielbare Alternative, etwa 3.Sc3 statt 3.Sd2? Trag sie ein: Sie wird als leichter Fehler akzeptiert, nicht als falsch gewertet.",
+        "bullets": [
+          "Eine Vorführung, dann Nachspielen ohne Hilfe",
+          "Notizen, Pfeile und Symbole auf dem Brett",
+          "Ein Schlüsselzug markiert, wo das Training beginnt: kein Aufsagen von 1.e4 e5 2.Sf3",
+          "Hilfe nach Wunsch: Die Notiz eines Zugs erscheint in den ersten 4 Tagen, bevor du ihn spielst"
+        ],
+        "alt": "Lernbildschirm: ein Brett mit einem Pfeil, der den zu spielenden Zug zeigt"
+      },
+      "repertoire": {
+        "kicker": "Dein Repertoire",
+        "title": "Deine Vorbereitung mit Weiß und Schwarz, Kapitel für Kapitel",
+        "text": "Deine Abspiele liegen schon in einer lichess-Studie oder einer PGN-Datei? Übernimm sie so, wie sie sind, oder baue das Repertoire Zug für Zug auf. Die Studie nach einem Turnier geändert? Aktualisiere das Repertoire aus der Quellstudie.",
+        "bullets": [
+          "Import aus PGN und lichess-Studien, Export",
+          "Kapitel, Varianten, Notizen und Pfeile",
+          "Gedächtnisquote für jedes Repertoire"
+        ],
+        "alt": "Repertoire-Bildschirm: drei Repertoires mit ihren Kapiteln, Varianten und Zügen zum Wiederholen"
+      },
+      "starters": {
+        "kicker": "Zum Einstieg",
+        "title": "Zwölf Repertoires, fertig zum Spielen",
+        "text": "Noch kein Repertoire? Wähle eine klassische Eröffnung und mach deine erste Sitzung in zwei Minuten.",
+        "white": "Weiß:",
+        "black": "Schwarz:",
+        "hubLink": "Die 12 Eröffnungen erklärt"
+      },
+      "explorer": {
+        "kicker": "Erkunden",
+        "title": "Deine ganze Theorie in einem Baum",
+        "text": "Dein Damengambit und deine Englische Eröffnung treffen sich per Zugumstellung? Der Baum führt sie zusammen. Prüfe deine Züge mit dem lichess-Explorer, der Meisterdatenbank und deinen eigenen Partien.",
+        "bullets": [
+          "Ein einziger Baum, Zugumstellungen zusammengeführt",
+          "Stockfish eingebaut und offline: Bewertung und beste Abspiele",
+          "Repertoire-Check durch Stockfish und die lichess-Statistik",
+          "Aus jeder Stellung gegen Stockfish weiterspielen"
+        ],
+        "alt": "Repertoire-Baum eines Caro-Kann mit seinen Kapiteln und Varianten"
+      },
+      "games": {
+        "kicker": "Deine Partien",
+        "title": "Wo deine Vorbereitung gerissen ist, Partie für Partie",
+        "text": "Gestern Abend im Blitz: Dein Gegner spielt dein Abspiel, und im 8. Zug bist du davon abgekommen. Synchronisiere deine Partien von lichess und chess.com, und Caïssio findet, wo du deine Vorbereitung verlassen hast. Analysiere sie erst blind, dann mit der Engine.",
+        "bullets": [
+          "Synchronisierte Partien von lichess und chess.com oder Brettpartien, Zug für Zug eingegeben, aus einer PGN oder per Link",
+          "Blindanalyse, dann mit Stockfish, Partie für Partie oder nach Turnier",
+          "In Partien vergessene Züge, zum erneuten Training",
+          "Fehler nach Motiv sortiert (hängende Figur, Gabel, Turmendspiel…) und Training dieser Stellungen"
+        ],
+        "alt": "Partieanalyse: Bewertung, Genauigkeit und Fehler nach Partiephase"
+      },
+      "stats": {
+        "kicker": "Statistik",
+        "title": "Dein Gedächtnis, gemessen statt geschätzt",
+        "text": "Wie viel von deinem Najdorf sitzt wirklich? Caïssio misst, was du tatsächlich behältst, und passt FSRS an dein Gedächtnis an, nicht an einen Durchschnitt.",
+        "bullets": [
+          "Tatsächliche Behaltensquote und anstehende Wiederholungen",
+          "Deine Partien im Vergleich mit deinem Repertoire",
+          "Vorbereitung: die Abspiele, die auf deinem Niveau gespielt werden"
+        ],
+        "alt": "Statistikbildschirm: Gedächtnis bei 90 %, eine Behaltenskurve und die Aufteilung der Züge"
+      },
+      "themes": {
+        "kicker": "Gemütlich",
+        "title": "16 Designs, sanft oder aus Milchglas",
+        "text": "Für die Sitzung spät am Abend oder die beim Morgenkaffee: 9 sanfte Designs mit weichen Schatten und 7 Milchglas-Designs mit durchscheinenden Karten, jeweils hell oder dunkel. Dazu viele Bretter und Figurensätze, eine tägliche Erinnerung und ein Widget für den Startbildschirm.",
+        "bullets": [
+          "4 Designs gratis, 12 weitere mit Pro",
+          "Alle Bretter und Figurensätze",
+          "Tägliche Erinnerung und Widget"
+        ],
+        "alt": "Drei Bildschirme von Caïssio in verschiedenen hellen und dunklen Designs"
+      },
+      "private": {
+        "kicker": "Offline und privat",
+        "title": "Deine Daten bleiben auf deinem Handy",
+        "text": "Wiederhole dein Caro-Kann im Zug ohne Empfang. Kein Konto, keine Werbung, keine Tracker; lichess und chess.com werden nur kontaktiert, wenn du sie nutzt.",
+        "bullets": [
+          "Funktioniert komplett offline",
+          "Sicherung und Wiederherstellung in eine Datei, die dir gehört",
+          "Keine Daten an den Herausgeber"
+        ]
+      }
+    },
+    "illustration": {
+      "offline": "Offline",
+      "noTracker": "Keine Tracker",
+      "onDevice": "Auf deinem Handy",
+      "noAds": "Keine Werbung",
+      "synced": "Synchronisiert",
+      "reviewed": "Wiederholt",
+      "backToTraining": "Zu trainieren"
+    }
+  },
+  "pricing": {
+    "title": "Das tägliche Training bleibt gratis",
+    "subtitle": "Caïssio Pro hebt die Tageslimits auf und öffnet die erweiterten Modi und Statistiken: schwierige Züge, Turniervorbereitung, die Übersicht deiner Fehler.",
+    "feature": "Funktion",
+    "free": "Gratis",
+    "pro": "Pro",
+    "included": "Enthalten",
+    "notIncluded": "Nicht enthalten",
+    "rows": {
+      "daily": {
+        "label": "Tägliches Wiederholen und Lernen",
+        "free": "100 gelernte und 100 wiederholte Züge pro Tag",
+        "pro": "Unbegrenzt"
+      },
+      "recent": {
+        "label": "Letzte Varianten"
+      },
+      "repertoires": {
+        "label": "Repertoires, Import aus PGN und lichess, Export"
+      },
+      "starters": {
+        "label": "12 fertige Repertoires"
+      },
+      "explorer": {
+        "label": "Explorer und Stockfish offline"
+      },
+      "games": {
+        "label": "Partien synchronisieren und analysieren"
+      },
+      "gamesSchedule": {
+        "label": "Deine Partien zählen als Wiederholung"
+      },
+      "learningStats": {
+        "label": "Lernstatistik"
+      },
+      "boards": {
+        "label": "Alle Bretter und Figurensätze"
+      },
+      "themes": {
+        "label": "App-Designs",
+        "free": "4",
+        "pro": "16"
+      },
+      "hard": {
+        "label": "Schwierige Varianten und Züge"
+      },
+      "forgotten": {
+        "label": "In Partien vergessene Züge"
+      },
+      "preparation": {
+        "label": "Vorbereitung auf die Abspiele, die auf deinem Niveau gespielt werden"
+      },
+      "gameStats": {
+        "label": "Partiestatistik"
+      },
+      "summary": {
+        "label": "Übersicht der Analysen und Training deiner Fehler"
+      },
+      "audit": {
+        "label": "Repertoire-Check durch Stockfish"
+      },
+      "sparring": {
+        "label": "Gegen Stockfish spielen"
+      }
+    },
+    "plansTitle": "Drei Wege zu Pro",
+    "yearly": "Jährlich",
+    "monthly": "Monatlich",
+    "lifetime": "Dauerhaft",
+    "perYear": "pro Jahr",
+    "perMonth": "pro Monat",
+    "once": "einmalig",
+    "monthlyEquivalent": "also {price} pro Monat",
+    "trial": "7 Tage gratis",
+    "saving": "−{percent} %",
+    "recommended": "Empfohlen",
+    "planCta": "Bei Google Play testen",
+    "note": "Preise in Euro inklusive MwSt.; in deinem Land können sie abweichen. Bezahlung und Kündigung laufen über Google Play."
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "items": [
+      {
+        "q": "Ist Caïssio kostenlos?",
+        "a": "Ja. Ein Repertoire aufbauen, es lernen und täglich wiederholen ist gratis, bis zu 100 gelernte und 100 wiederholte Züge pro Tag, ohne Werbung. Caïssio Pro hebt diese Limits auf und bringt erweiterte Modi und Statistiken."
+      },
+      {
+        "q": "Was kostet Caïssio Pro?",
+        "a": "3,99 € im Monat, 19,99 € im Jahr mit 7 Tagen gratis zum Testen, oder einmalig 49,99 € für immer. In deinem Land können die Preise abweichen; alles läuft über Google Play."
+      },
+      {
+        "q": "Bleiben meine Daten privat?",
+        "a": "Ja. Caïssio verlangt kein Konto und schickt dem Herausgeber nichts. Deine Repertoires, Partien und Statistiken bleiben auf deinem Handy; eine Sicherung ist eine Datei, die du aufbewahrst, wo du willst."
+      },
+      {
+        "q": "Funktioniert die App offline?",
+        "a": "Ja. Training, der Baum deiner Eröffnungen und Stockfish funktionieren offline, im Zug genauso wie im Turniersaal. Nur der lichess-Explorer, der Studienimport und die Partiesynchronisierung brauchen Internet."
+      },
+      {
+        "q": "Gibt es eine Version für iOS oder das Web?",
+        "a": "Noch nicht: Caïssio gibt es für Android, über Google Play."
+      },
+      {
+        "q": "Wie werden lichess und chess.com genutzt?",
+        "a": "Nur wenn du es willst: eine optionale lichess-Anmeldung, um deine Studien zu importieren, deine Partien zu synchronisieren und den Explorer zu nutzen; ein chess.com-Benutzername, um deine öffentlichen Partien abzurufen. Caïssio ist nicht mit lichess.org oder Chess.com verbunden."
+      },
+      {
+        "q": "Kann ich mein bestehendes Repertoire importieren?",
+        "a": "Ja: Füge eine PGN ein, öffne eine Datei oder importiere eine lichess-Studie, die du später aus der Quelle aktualisieren kannst. Ein PGN-Export ist auch dabei."
+      },
+      {
+        "q": "Zählen meine Partien für meine Wiederholungen?",
+        "a": "Ja, und das gratis. In deinen synchronisierten Partien von lichess und chess.com (ohne Fernschach) zählt jeder Zug eines Abspiels, das du schon gelernt hast: Ein gefundener Zug zählt als gelungene Wiederholung, und ein Zug, bei dem du dein Repertoire verlassen hast, geht zurück ins Training."
+      },
+      {
+        "q": "In welchen Sprachen gibt es Caïssio?",
+        "a": "Die App gibt es auf Englisch, Französisch, Spanisch und brasilianischem Portugiesisch, noch nicht auf Deutsch. Sie übernimmt die Sprache deines Handys, wenn es eine davon ist, sonst wählst du sie in den Einstellungen."
+      }
+    ]
+  },
+  "final": {
+    "title": "Wenn sie das nächste Mal dein Abspiel spielen, weißt du, wie es weitergeht",
+    "text": "Installiere Caïssio, wähle ein fertiges Repertoire oder importiere dein eigenes: Deine erste Sitzung dauert zwei Minuten."
+  },
+  "footer": {
+    "tagline": "Deine Schacheröffnungen, gelernt für immer.",
+    "notAffiliated": "Caïssio ist nicht mit lichess.org oder Chess.com verbunden.",
+    "privacy": "Datenschutz",
+    "legal": "Impressum",
+    "blog": "Blog",
+    "googlePlayTrademark": "Google Play und das Google Play-Logo sind Marken von Google LLC.",
+    "whatsNew": "Neuigkeiten (Englisch)",
+    "feedback": "Feedback",
+    "about": "Über Caïssio",
+    "openings": "Eröffnungen",
+    "tools": "Kostenlose Tools"
+  },
+  "banner": {
+    "text": "Diese Seite gibt es auch auf Deutsch.",
+    "go": "Auf Deutsch lesen",
+    "dismiss": "Schließen"
+  },
+  "legal": {
+    "title": "Impressum",
+    "publisherTitle": "Herausgeber",
+    "publisherText": "Die Website caissio.app und die App Caïssio werden von {name} als Privatperson herausgegeben.",
+    "directorTitle": "Verantwortlich für den Inhalt",
+    "contactTitle": "Kontakt",
+    "contactText": "Per E-Mail:",
+    "hostTitle": "Hosting",
+    "hostPhone": "Telefon:",
+    "licenseTitle": "Lizenz der App",
+    "licenseText": "Caïssio wird unter der GNU GPL Version 3 verbreitet, die eine Weitergabe zu ihren Bedingungen erlaubt, ohne jede Gewährleistung.",
+    "licenseLink": "Die Lizenz lesen",
+    "sourceTitle": "Quellcode",
+    "sourceText": "Quellcode auf Anfrage an {email}, für mindestens drei Jahre nach jeder Version.",
+    "piecesTitle": "Figurensätze",
+    "piecesText": "Der Figurensatz „Caïssio“, auch für die Brettdiagramme des Blogs verwendet, ist ein Werk von {name}, alle Rechte vorbehalten, nutzbar nur in der App Caïssio und auf dieser Website. Die anderen Figurensätze und Bretter werden in der App unter Einstellungen, Über, genannt.",
+    "trademarksTitle": "Marken",
+    "privacyLink": "Datenschutzerklärung"
+  },
+  "blog": {
+    "title": "Besser Schach spielen: die Ratgeber",
+    "intro": "Eröffnungen, Partieanalyse, ein Trainingsplan: Methoden von einem Vereinsspieler für andere, bereit für deine nächste Partie.",
+    "readingTime": "{minutes} Min. Lesezeit",
+    "published": "Veröffentlicht am {date}",
+    "updated": "Aktualisiert am {date}",
+    "empty": "Die ersten Artikel auf Deutsch kommen bald.",
+    "emptyLink": "Die Artikel auf Englisch lesen",
+    "more": "Weiterlesen",
+    "back": "Alle Artikel",
+    "ctaTitle": "Setz es mit Caïssio in die Praxis um",
+    "ctaText": "Lerne dein Repertoire mit FSRS und spiele ganze Varianten nach, gratis für Android.",
+    "breadcrumb": "Brotkrümelnavigation",
+    "by": "Von",
+    "keyPoints": "Das Wichtigste"
+  },
+  "notFound": {
+    "title": "Diese Seite gibt es nicht",
+    "text": "Unmöglicher Zug: Dieser Link ist veraltet oder die Adresse falsch eingegeben.",
+    "home": "Zurück zur Startseite"
+  },
+  "page": {
+    "updated": "Zuletzt aktualisiert: {date}"
+  },
+  "measurement": {
+    "label": "Reichweitenmessung auf dieser Website",
+    "on": "an",
+    "off": "auf diesem Gerät aus",
+    "browserRefuses": "Dein Browser bittet darum, nicht verfolgt zu werden, also wird nichts gemessen.",
+    "noScript": "JavaScript ist aus, also wird nichts gemessen."
+  },
+  "whatsNew": {
+    "title": "Neuigkeiten",
+    "intro": "Was jede Version der App gebracht hat, die neueste zuerst, so wie Caïssio es dir nach einem Update zeigt.",
+    "version": "Version {version}",
+    "latest": "Neueste Version",
+    "ctaTitle": "Probier die neueste Version",
+    "ctaText": "Caïssio ist gratis für Android, ohne Konto und ohne Werbung."
+  },
+  "feedback": {
+    "title": "Feedback",
+    "intro": "Ein Fehler mitten in der Wiederholung, eine Idee fürs Training, eine Frage zu deinem Repertoire? Schreib es hier. Es geht direkt an den Autor von Caïssio.",
+    "kindLegend": "Worum geht es?",
+    "kinds": {
+      "bug": "Ein Fehler",
+      "idea": "Eine Idee",
+      "question": "Eine Frage",
+      "other": "Etwas anderes"
+    },
+    "messageLabel": "Deine Nachricht",
+    "messageHint": "10 bis 2.000 Zeichen. Bei einem Fehler: Was hast du gemacht, und was ist passiert?",
+    "emailLabel": "Deine E-Mail (optional)",
+    "emailHint": "Nur um dir zu antworten. Ohne sie gibt es keinen Weg, dir zu antworten.",
+    "send": "Senden",
+    "sending": "Wird gesendet…",
+    "privacyText": "Wir erhalten das Thema, die Nachricht, deine E-Mail, wenn du sie angibst, die Sprache und die Seite, von der du kommst. Sie dienen nur dazu, deine Nachricht zu lesen und zu beantworten, werden dem Herausgeber per E-Mail geschickt und nach 12 Monaten vom Server gelöscht.",
+    "privacyLink": "Datenschutzerklärung",
+    "errors": {
+      "kindRequired": "Wähle ein Thema.",
+      "messageRequired": "Schreib deine Nachricht.",
+      "messageTooShort": "Die Nachricht braucht mindestens 10 Zeichen.",
+      "messageTooLong": "Die Nachricht darf höchstens 2.000 Zeichen haben.",
+      "emailInvalid": "Diese E-Mail-Adresse ist ungültig. Prüf sie oder lass das Feld leer."
+    },
+    "errorSummary": "Deine Nachricht wurde nicht gesendet: Prüf die markierten Felder.",
+    "rateLimited": "Du hast in dieser Stunde schon 5 Nachrichten geschickt. Versuch es etwas später noch einmal.",
+    "unavailable": "Deine Nachricht konnte nicht gesendet werden: Der Dienst antwortet nicht. Schreib uns an",
+    "thanksTitle": "Nachricht angekommen, danke",
+    "thanksText": "Deine Nachricht ist beim Autor von Caïssio angekommen. Wenn du deine E-Mail angegeben hast, kommt die Antwort per E-Mail.",
+    "thanksBack": "Zurück zur Startseite",
+    "honeypot": "Dieses Feld leer lassen"
+  },
+  "about": {
+    "authorAnchor": "autor",
+    "profiles": "Online:",
+    "ctaTitle": "Probier Caïssio aus",
+    "ctaText": "Gratis für Android, ohne Konto und ohne Werbung."
+  },
+  "openings": {
+    "white": "Mit Weiß",
+    "black": "Mit Schwarz",
+    "chapters": "{count} Kapitel | {count} Kapitel",
+    "mainLine": "Hauptabspiel",
+    "sideLines": "Weitere Abspiele",
+    "notes": "Die Notizen von Caïssio",
+    "diagramAlt": "{opening}, {chapter}: Stellung nach {move}, {side} am Zug",
+    "diagramAltStart": "{opening}, {chapter}: Ausgangsstellung",
+    "diagramCaption": "Stellung nach {move}.",
+    "whiteToMove": "Weiß",
+    "blackToMove": "Schwarz",
+    "questions": "Häufige Fragen",
+    "ctaTitle": "Trainiere dieses Kapitel in Caïssio | Trainiere diese {count} Kapitel in Caïssio",
+    "ctaPath": "Auf einem deutschen Handy zeigt sich die App auf Englisch: Öffne {repertoires}, tippe auf „{action}“ und füge dann auf dem Bildschirm „{screen}“ {name} hinzu.",
+    "ctaText": "Caïssio lässt dich jedes Abspiel aus dem Gedächtnis nachspielen und wiederholt es, kurz bevor du es vergessen würdest. Gratis für Android.",
+    "related": "Weiterlesen",
+    "hub": "Alle Eröffnungen",
+    "back": "Alle Eröffnungen",
+    "breadcrumb": "Brotkrümelnavigation",
+    "hubEntryLink": "Zur Seite {name}"
+  },
+  "tools": {
+    "title": "Kostenlose Schach-Tools",
+    "back": "Alle Tools",
+    "breadcrumb": "Brotkrümelnavigation",
+    "questions": "Häufige Fragen",
+    "needsJs": "Dieses Tool läuft in deinem Browser und braucht JavaScript. Schalte es ein, um das Tool zu nutzen; die Erklärung unten lässt sich auch ohne lesen.",
+    "cta": {
+      "quiz": {
+        "title": "Trainiere dein neues Repertoire in Caïssio",
+        "text": "Jede empfohlene Eröffnung ist ein fertiges Repertoire in der App. Caïssio lässt dich ihre Abspiele aus dem Gedächtnis nachspielen, kurz bevor du sie vergessen würdest. Gratis für Android."
+      },
+      "finder": {
+        "title": "Den Namen gefunden? Jetzt merk dir das Abspiel",
+        "text": "Caïssio lässt dich deine Abspiele aus dem Gedächtnis nachspielen und bringt jedes zurück, kurz bevor du es vergessen würdest. Gratis für Android."
+      },
+      "plan": {
+        "title": "Der Eröffnungsteil, erledigt in ein paar Minuten",
+        "text": "Die tägliche Sitzung von Caïssio fasst die Züge, die zur Wiederholung anstehen, in möglichst wenigen ganzen Abspielen zusammen. Gratis für Android."
+      },
+      "elo": {
+        "title": "In der Eröffnung verlorene Punkte zählen auch",
+        "text": "Caïssio hält dein Repertoire frisch, damit das vorbereitete Abspiel im 9. Zug noch da ist. Gratis für Android."
+      }
+    },
+    "quiz": {
+      "questions": {
+        "first": {
+          "label": "Welchen ersten Zug spielst du gern mit Weiß?",
+          "answers": {
+            "e4": "1.e4",
+            "d4": "1.d4",
+            "flank": "1.c4 oder 1.Sf3",
+            "unsure": "Noch unsicher"
+          }
+        },
+        "style": {
+          "label": "Welche Stellungen magst du?",
+          "answers": {
+            "sharp": "Scharf, mit Angriffen auf beiden Seiten",
+            "quiet": "Ruhig, mit einem klaren Plan",
+            "any": "Egal"
+          }
+        },
+        "theory": {
+          "label": "Wie viel Zeit pro Woche hast du für Eröffnungstheorie?",
+          "answers": {
+            "under1": "Unter 1 Stunde",
+            "1to3": "1 bis 3 Stunden",
+            "3plus": "3 Stunden oder mehr"
+          }
+        },
+        "rating": {
+          "label": "Wie hoch ist deine Wertung?",
+          "answers": {
+            "under1200": "Unter 1200",
+            "1200to1599": "1200 bis 1599",
+            "1600to1999": "1600 bis 1999",
+            "2000plus": "2000 oder mehr"
+          }
+        },
+        "control": {
+          "label": "Welche Bedenkzeit spielst du am meisten?",
+          "answers": {
+            "blitz": "Bullet oder Blitz",
+            "rapid": "Schnellschach",
+            "classical": "Klassisch"
+          }
+        },
+        "e4": {
+          "label": "Welche Art Partie willst du gegen 1.e4?",
+          "answers": {
+            "imbalance": "Einen unausgeglichenen Kampf",
+            "solid": "Eine solide Stellung",
+            "chain": "Die weiße Bauernkette angreifen",
+            "open": "Offenes Spiel mit schneller Entwicklung"
+          }
+        },
+        "d4": {
+          "label": "Und gegen 1.d4?",
+          "answers": {
+            "solid": "Solide, mit wenig Theorie",
+            "classical": "Die klassischen Hauptabspiele",
+            "any": "Egal"
+          }
+        }
+      },
+      "remaining": "Noch {count} Frage | Noch {count} Fragen",
+      "resultTitle": "Dein Repertoire",
+      "slots": {
+        "white": "Mit Weiß",
+        "whiteOthers": "Mit Weiß, gegen die anderen Antworten auf 1.e4",
+        "e4": "Mit Schwarz, gegen 1.e4",
+        "d4": "Mit Schwarz, gegen 1.d4"
+      },
+      "reasons": {
+        "whiteLondon": "Du magst 1.d4 und willst einen Plan, den du fast im Schlaf spielst: Das Londoner System baut sich gegen fast alles gleich auf, also kosten dich wenig Theoriezeit oder eine schnelle Uhr kaum etwas.",
+        "whiteQueensGambit": "Du magst 1.d4 und hast Zeit zum Lernen: Das Damengambit kämpft ab dem zweiten Zug ums Zentrum und führt zu den klassischen Stellungen, aus denen man am meisten lernt.",
+        "whiteRuyLopez": "Mit 1.e4, Zeit für Theorie und ohne Eile beim Angriff bringt dir die Spanische Partie lange Manövrierpartien, in denen der Druck langsam wächst.",
+        "whiteItalian": "Mit 1.e4 bringt die Italienische Partie deine Figuren schnell Richtung f7, mit klaren Plänen und weniger Theorie als Spanisch.",
+        "whiteEnglish": "Du magst 1.c4 oder 1.Sf3: Die Englische Eröffnung behält diesen ersten Zug, mit flexiblen Stellungen, in denen Verständnis mehr zählt als auswendig gelernte Abspiele.",
+        "whiteUnsureItalian": "Unter 1600 lernst du am meisten aus offenen Spielen mit schneller Entwicklung: Die Italienische Partie bringt deine Figuren Richtung f7, mit Plänen, die du selbst findest.",
+        "whiteUnsureLondon": "Ab 1600 spart dir ein System gegen alles deine Theoriezeit für Schwarz: Das Londoner System baut sich gegen fast jede Antwort gleich auf.",
+        "whiteOthers": "Dein Weiß-Repertoire beantwortet 1...e5. Gegen Sizilianisch, Französisch, Caro-Kann und den Rest bringt dir dieses Alapin und den Vorstoß, damit 1.e4 überall abgedeckt ist.",
+        "e4Sicilian": "Du willst einen unausgeglichenen Kampf und hast die Zeit: Najdorf ist die schärfste Antwort auf 1.e4, und jede Partie ist ein Kampf um den Sieg mit Schwarz.",
+        "e4OpenGamesSharp": "Du willst Kampf ohne einen Berg Theorie: 1...e5 führt zu offenen Stellungen mit früher Taktik und weniger Hauptabspielen als Sizilianisch.",
+        "e4CaroKann": "Du willst eine solide Stellung: Caro-Kann gibt dir eine gesunde Bauernstruktur und einen weißfeldrigen Läufer, der vor ...e6 herauskommt.",
+        "e4French": "Du greifst gern eine Bauernkette an: In der Französischen Verteidigung greifen ...c5 und ...f6 das weiße Zentrum von der Seite an, mit einem klaren Plan in jedem Abspiel.",
+        "e4OpenGames": "Du magst offene Spiele: 1...e5 entwickelt schnell und lehrt die klassischen Ideen, gegen Italienisch, Spanisch und Schottisch.",
+        "d4Slav": "Slawisch hält d5 mit ...c6 und bringt den weißfeldrigen Läufer vor ...e6 heraus: ein gesundes Zentrum und derselbe Plan gegen die meisten weißen Systeme.",
+        "d4Qgd": "Du willst die klassischen Hauptabspiele: Das Abgelehnte Damengambit ist eine der solidesten Antworten für Schwarz, mit Plänen, die seit einem Jahrhundert halten.",
+        "d4SlavLittleTheory": "Mit wenig Zeit für Theorie gibt dir Slawisch ein gesundes Zentrum und einen einfachen Plan, ...Lf5 und dann ...e6, der gegen die meisten weißen Systeme funktioniert.",
+        "d4QgdDefault": "Das Abgelehnte Damengambit hält das Zentrum mit ...e6 und befreit das Spiel dann mit ...c5: solide und jede Minute Theorie wert."
+      },
+      "openPage": "Zur Seite {name}",
+      "ctaTitle": "Trainiere diese Repertoires in Caïssio",
+      "ctaText": "Jedes ist ein fertiges Repertoire in der App, Kapitel für Kapitel. Gratis für Android.",
+      "share": "Deine Antworten stehen in der Adresse dieser Seite: Kopier sie, um das Ergebnis zu teilen.",
+      "restart": "Neu starten"
+    },
+    "finder": {
+      "label": "Züge, PGN oder FEN",
+      "hint": "Zum Beispiel 1.e4 c6 2.d4 d5 3.e5. Figurenbuchstaben auf Deutsch (K, D, T, L, S) oder Englisch; Tags und Kommentare einer PGN werden übersprungen.",
+      "placeholder": "1.e4 c6 2.d4 d5 3.e5",
+      "submit": "Eröffnung benennen",
+      "searching": "Suche läuft…",
+      "white": "Weiß",
+      "black": "Schwarz",
+      "errors": {
+        "empty": "Gib Züge, eine PGN oder eine FEN ein.",
+        "fen": "Diese FEN beschreibt keine legale Stellung.",
+        "illegal": "Zug {number} von {side}, {move}, ist nicht möglich.",
+        "unavailable": "Die Eröffnungsliste wurde nicht geladen. Prüf deine Verbindung und versuch es noch einmal."
+      },
+      "eco": "ECO-Code",
+      "englishName": "Englischer Name",
+      "unnamed": "Kein Name für diese Stellung",
+      "unnamedText": "Dieses Abspiel steht ab seinem ersten Zug nicht in der Eröffnungsliste von lichess. Prüf die ersten Züge.",
+      "inRepertoire": "Dieses Abspiel steht im fertigen Repertoire {name} von Caïssio.",
+      "openPage": "Zur Seite {name}",
+      "source": "Namen und Codes: die Eröffnungsliste von lichess (CC0).",
+      "boardAlt": "Die Stellung, die das Abspiel erreicht, {side} am Zug",
+      "boardCaption": "{side} am Zug."
+    },
+    "plan": {
+      "hoursLabel": "Stunden pro Woche",
+      "hoursOption": "{hours} Stunde | {hours} Stunden",
+      "daysLabel": "Trainingstage pro Woche",
+      "title": "Deine Woche: {time} Stunde | Deine Woche: {time} Stunden",
+      "subtitle": "Auf {days} Tage verteilt, nach der Beispielwoche aus dem Ratgeber.",
+      "caption": "Trainingsplan für die Woche",
+      "day": "Tag",
+      "what": "Was",
+      "howLong": "Wie lange",
+      "days": {
+        "mon": "Montag",
+        "tue": "Dienstag",
+        "wed": "Mittwoch",
+        "thu": "Donnerstag",
+        "fri": "Freitag",
+        "sat": "Samstag",
+        "sun": "Sonntag"
+      },
+      "activities": {
+        "tactics": "Taktik",
+        "openingReview": "Eröffnungswiederholung",
+        "openingNew": "ein neues Eröffnungsabspiel, wenn deine Partien danach verlangt haben",
+        "endgame": "Eine Endspielstellung, gelernt und nachgespielt",
+        "game": "Eine Schnellschach- oder Langpartie, danach ihre Analyse | {count} Schnellschach- oder Langpartien, jede mit anschließender Analyse",
+        "analysis": "Analyse deiner Partien"
+      },
+      "then": ", dann ",
+      "minutes": "{minutes} Min.",
+      "hours": "{hours} Std.",
+      "hoursMinutes": "{hours} Std. {minutes} Min.",
+      "total": "Gesamt",
+      "print": "Plan drucken",
+      "share": "Die Adresse dieser Seite speichert deine Stunden und Tage: Kopier sie, um den Plan zu teilen.",
+      "source": "Nach dem Ratgeber, wie man besser Schach spielt: Taktik und Analyse zuerst, Eröffnungen als kurze Wiederholungen, eine Endspielstellung pro Woche."
+    },
+    "elo": {
+      "ratingLabel": "Deine FIDE-Elo",
+      "ratingHint": "Eine ganze Zahl von {min} bis {max}.",
+      "kLabel": "Entwicklungskoeffizient K",
+      "kRules": {
+        "k40": "K = 40: neu auf der Elo-Liste, bis du 30 Partien abgeschlossen hast; oder bis zum Ende des Jahres, in dem du 18 wirst, solange deine Elo unter 2300 liegt.",
+        "k20": "K = 20: Elo unter 2400.",
+        "k10": "K = 10: sobald deine veröffentlichte Elo 2400 erreicht hat, auch wenn sie später wieder darunter fällt."
+      },
+      "kHelp": "Mein K finden",
+      "conditions": {
+        "fewerThan30Games": "Ich habe weniger als 30 gewertete Partien abgeschlossen",
+        "under18": "Ich werde dieses Jahr oder später 18",
+        "reached2400": "Meine veröffentlichte Elo hat 2400 erreicht"
+      },
+      "gamesLabel": "Deine Partien",
+      "opponentLabel": "Gegner {number}",
+      "resultLabel": "Ergebnis {number}",
+      "results": {
+        "win": "Sieg",
+        "draw": "Remis",
+        "loss": "Niederlage"
+      },
+      "removeGame": "Partie {number} entfernen",
+      "addGame": "Partie hinzufügen",
+      "resultTitle": "Elo-Änderung",
+      "incomplete": "Gib deine Elo und die mindestens eines Gegners ein, von {min} bis {max}.",
+      "change": "Änderung",
+      "newRating": "Neue Elo",
+      "score": "Punkte",
+      "performance": "Performance",
+      "kLowered": "Bei {games} Partien läge K × Partien über 700: K ist für diese Liste {k} statt {from}.",
+      "tableCaption": "Erwartete Punkte und Änderung für jede Partie",
+      "opponent": "Gegner",
+      "result": "Ergebnis",
+      "expected": "Erwartet",
+      "gameChange": "Änderung",
+      "total": "Gesamt",
+      "source": "FIDE Rating Regulations, gültig ab 1. März 2024, geändert zum 1. Oktober 2025: Tabellen 8.1.1 und 8.1.2. Die Änderungen werden addiert und erst dann einmal gerundet.",
+      "share": "Die Adresse dieser Seite speichert deine Elo und deine Partien: Kopier sie, um die Rechnung zu teilen."
+    }
+  },
+  "study": {
+    "speeds": {
+      "blitz": "Blitz",
+      "rapid": "Schnellschach",
+      "classical": "Klassisch",
+      "all": "Alle Bedenkzeiten"
+    },
+    "bandsShort": [
+      "<1000",
+      "1000",
+      "1200",
+      "1400",
+      "1600",
+      "1800",
+      "2000",
+      "2200+"
+    ],
+    "bands": [
+      "Unter 1000",
+      "1000–1199",
+      "1200–1399",
+      "1400–1599",
+      "1600–1799",
+      "1800–1999",
+      "2000–2199",
+      "2200 und mehr"
+    ],
+    "ratingAxis": "Durchschnittswertung der beiden Spieler",
+    "moveAxis": "Zug",
+    "scoreAxis": "Punkte des Spielers, der zuerst abweicht",
+    "shareAxis": "Anteil an den Partien der Gruppe",
+    "band": "Wertungsgruppe",
+    "games": "Partien",
+    "medianMove": "{speed}: Median-Zug (Quartile)",
+    "score": "Punkte",
+    "interval": "95-%-Intervall",
+    "mostPlayed": "Meistgespielte Familien (Anteil, Punkte von Weiß)",
+    "tooFew": "zu wenige Partien",
+    "tableCaption": "Die Zahlen der Grafik",
+    "downloads": "Die Daten herunterladen",
+    "downloadsText": "Die aggregierten Zahlen der Studie als CSV-Dateien, unter der Lizenz CC BY 4.0: Nutze sie mit Nennung von Caïssio und einem Link auf diese Seite. Quelle: offene Datenbank von lichess.org (CC0), {month}.",
+    "files": {
+      "leaving-the-book": "Zug, in dem die Partien das Buch verlassen",
+      "leaver-score": "Punkte des Spielers, der zuerst abweicht",
+      "openings": "Meistgespielte Eröffnungen nach Gruppe",
+      "sensitivity": "Empfindlichkeit gegenüber der Buchschwelle"
+    },
+    "datasetName": "Eröffnungstiefe auf lichess, {month}",
+    "openings": {
+      "queen-s-pawn-game": "Damenbauernspiel",
+      "king-s-pawn-game": "Königsbauernspiel",
+      "scandinavian-defense": "Skandinavische Verteidigung",
+      "italian-game": "Italienische Partie",
+      "french-defense": "Französische Verteidigung",
+      "caro-kann-defense": "Caro-Kann-Verteidigung",
+      "four-knights-game": "Vierspringerspiel",
+      "petrov-s-defense": "Russische Verteidigung",
+      "bishop-s-opening": "Läuferspiel",
+      "sicilian-defense": "Sizilianische Verteidigung",
+      "philidor-defense": "Philidor-Verteidigung",
+      "scotch-game": "Schottische Partie",
+      "ruy-lopez": "Spanische Partie",
+      "queen-s-gambit-declined": "Abgelehntes Damengambit",
+      "english-opening": "Englische Eröffnung",
+      "indian-defense": "Indische Verteidigung",
+      "pirc-defense": "Pirc-Verteidigung",
+      "zukertort-opening": "Zukertort-Eröffnung",
+      "king-s-indian-defense": "Königsindische Verteidigung"
+    }
+  }
+}

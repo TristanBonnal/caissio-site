@@ -84,7 +84,7 @@ const sideToMove = computed(() => found.value?.fen.split(' ')[1] === 'w' ? 'whit
 
     <section v-if="found" class="mt-10 grid gap-8 border-t border-line pt-8 md:grid-cols-[minmax(0,1fr)_minmax(0,22rem)]" aria-labelledby="finder-result-title">
       <div>
-        <h2 id="finder-result-title" ref="resultHeading" tabindex="-1" class="text-2xl font-bold focus:outline-none">
+        <h2 id="finder-result-title" ref="resultHeading" tabindex="-1" class="text-2xl font-bold focus:outline-none" :lang="found.name && !found.localName && locale !== 'en' ? 'en' : undefined">
           {{ found.name ? (found.localName ?? found.name) : t('tools.finder.unnamed') }}
         </h2>
         <dl v-if="found.name" class="mt-4 space-y-2">

@@ -26,6 +26,7 @@ const toEnglish: Record<string, Record<string, string>> = {
   'fr': { R: 'K', D: 'Q', T: 'R', F: 'B', C: 'N' },
   'es': { R: 'K', D: 'Q', T: 'R', A: 'B', C: 'N' },
   'pt-br': { R: 'K', D: 'Q', T: 'R', B: 'B', C: 'N' },
+  'de': { K: 'K', D: 'Q', T: 'R', L: 'B', S: 'N' },
 }
 
 const fenPattern = /^\S+\/\S+\s+[wb]\s+\S+\s+\S+\s+\d+\s+\d+$/

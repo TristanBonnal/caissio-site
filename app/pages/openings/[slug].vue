@@ -2,7 +2,7 @@
 import type { Opening } from '~/utils/openings'
 
 definePageMeta({
-  i18n: { paths: { 'fr': '/ouvertures/[slug]', 'en': '/openings/[slug]', 'es': '/aperturas/[slug]', 'pt-br': '/aberturas/[slug]' } },
+  i18n: { paths: { 'fr': '/ouvertures/[slug]', 'en': '/openings/[slug]', 'es': '/aperturas/[slug]', 'pt-br': '/aberturas/[slug]', 'de': '/eroeffnungen/[slug]' } },
 })
 
 const { t, locale } = useI18n()
@@ -18,7 +18,7 @@ if (!page.value) {
   throw createError({ statusCode: 404, statusMessage: 'Not found', fatal: true })
 }
 
-const { data } = await useFetch<{ opening: Opening, labels: Record<'repertoiresTitle' | 'startersAction' | 'startersTitle', string> }>(
+const { data } = await useFetch<{ opening: Opening, labels: Record<'repertoiresTitle' | 'startersAction' | 'startersTitle', string>, appName: string }>(
   `/api/openings/${locale.value}/${page.value.key}`,
   { key: `opening-data-${locale.value}-${page.value.key}` },
 )
@@ -121,7 +121,7 @@ useSchemaOrg([
       <div class="flex-1">
         <p class="font-display text-xl font-bold">{{ t('openings.ctaTitle', opening.chapters.length) }}</p>
         <p class="mt-2 text-muted">{{ t('openings.ctaText') }}</p>
-        <p class="mt-2 text-muted">{{ t('openings.ctaPath', { repertoires: data.labels.repertoiresTitle, action: data.labels.startersAction, name: opening.name, screen: data.labels.startersTitle }) }}</p>
+        <p class="mt-2 text-muted">{{ t('openings.ctaPath', { repertoires: data.labels.repertoiresTitle, action: data.labels.startersAction, name: data.appName, screen: data.labels.startersTitle }) }}</p>
       </div>
       <PlayBadge :placement="openingCampaign(opening.key)" :content="opening.key" track-visibility />
     </aside>

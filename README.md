@@ -1,6 +1,6 @@
 # caissio.app
 
-Site vitrine de [Caïssio](https://play.google.com/store/apps/details?id=fr.tristan.caissio), l'application Android d'entraînement aux ouvertures d'échecs. Site statique en quatre langues : français (`/`), anglais (`/en/`), espagnol (`/es/`), portugais du Brésil (`/pt-br/`).
+Site vitrine de [Caïssio](https://play.google.com/store/apps/details?id=fr.tristan.caissio), l'application Android d'entraînement aux ouvertures d'échecs. Site statique en cinq langues : français (`/`), anglais (`/en/`), espagnol (`/es/`), portugais du Brésil (`/pt-br/`), allemand (`/de/`). L'app n'existe qu'en quatre langues : les pages allemandes le disent à côté de chaque bouton Google Play, citent les libellés anglais de l'app et renvoient les Nouveautés vers `/en/whats-new/`.
 
 ## Stack
 
@@ -32,17 +32,17 @@ npm run import:openings                # données du finder d'ouvertures seules 
 
 | Contenu | Fichier | Reflète, dans le dépôt de l'app |
 |---|---|---|
-| Textes du site (accueil, FAQ, menus, métadonnées) | `i18n/locales/{fr,en,es,pt-br}.json` | `docs/store-listing.md` |
+| Textes du site (accueil, FAQ, menus, métadonnées) | `i18n/locales/{fr,en,es,pt-br,de}.json` | `docs/store-listing.md` |
 | Prix, essai, identifiant Play Store, éditeur, hébergeur | `app/app.config.ts` | écran Pro et écran À propos |
 | Profils publics de l'auteur (`publisher.profiles`) et de Caïssio (`app.profiles`), repris par la page À propos et le JSON-LD (`sameAs`) | `app/app.config.ts` | — |
-| Page À propos (`/a-propos/`, `/en/about/`, `/es/acerca-de/`, `/pt-br/sobre/`) : texte, section auteur dans `::author-section` | `content/pages/<langue>/about.md` ; chemins traduits dans `app/pages/about.vue` | `README.md` et `docs/store-listing.md` pour les faits sur l'app |
+| Page À propos (`/a-propos/`, `/en/about/`, `/es/acerca-de/`, `/pt-br/sobre/`, `/de/ueber/`) : texte, section auteur dans `::author-section` | `content/pages/<langue>/about.md` ; chemins traduits dans `app/pages/about.vue` | `README.md` et `docs/store-listing.md` pour les faits sur l'app |
 | Liste des fonctionnalités, tableau Gratuit/Pro, captures associées | `app/utils/siteContent.ts` | quotas et fonctions Pro de l'app |
 | Politique de confidentialité | `content/pages/<langue>/privacy.md` | ancien `privacy.html` (dans `legacy/`) |
 | Articles de blog, dont leurs 3 à 5 points clés (`takeaways`) | `content/blog/<langue>/<slug>.md` | `docs/srs-simulation.md` pour l'article FSRS |
-| Captures d'écran | `public/screens/{fr,en,es,pt-br}/` | `docs/store/screens/<langue>/` (rendues depuis l'app par `tool/store_screens.sh`) via `npm run import:screens` |
+| Captures d'écran | `public/screens/{fr,en,es,pt-br}/` | `docs/store/screens/<langue>/` (rendues depuis l'app par `tool/store_screens.sh`) via `npm run import:screens` ; les pages allemandes montrent les captures anglaises |
 | Page Nouveautés (`/whats-new/`) | `app/data/changelog.json` | `lib/features/settings/changelog.dart` et `lib/core/l10n/app_{fr,en,es,pt}.arb` via `npm run import:changelog` |
 | Pages d'ouvertures : lignes, noms des chapitres, notes, flèches, idée en une ligne | `app/data/starters.json` | `assets/starters/*.pgn`, `lib/core/chess/starter_repertoires.dart`, `lib/features/repertoires/starter_repertoires_screen.dart` et `lib/core/l10n/app_{fr,en,es,pt}.arb` via `npm run import:starters` |
-| Outils gratuits (`/outils/`, `/en/tools/`, `/es/herramientas/`, `/pt-br/ferramentas/`) : texte de chaque outil, questions | `content/tools/<langue>/{quiz,finder,plan,elo}.md` ; introduction dans `content/pages/<langue>/tools.md` ; chemins traduits dans `app/pages/tools/index.vue` et `app/utils/tools.ts` ; règles dans `app/utils/{quiz,training-plan,elo}.ts` | — |
+| Outils gratuits (`/outils/`, `/en/tools/`, `/es/herramientas/`, `/pt-br/ferramentas/`, `/de/tools/`) : texte de chaque outil, questions | `content/tools/<langue>/{quiz,finder,plan,elo}.md` ; introduction dans `content/pages/<langue>/tools.md` ; chemins traduits dans `app/pages/tools/index.vue` et `app/utils/tools.ts` ; règles dans `app/utils/{quiz,training-plan,elo}.ts` | — |
 | Finder d'ouvertures : noms par position (lichess chess-openings, CC0), noms traduits, positions des répertoires prêts | `public/tools/openings.json` | `assets/openings/openings.tsv` et `assets/openings/starter_names.tsv` via `npm run import:starters` (ou `import:openings`) |
 | Coups qui définissent chaque ouverture (diagramme du hub, répertoire d'une position du finder) | `definingMoves` dans `scripts/starters.mjs` | — |
 | Badges Google Play | `public/badges/` | — |
@@ -57,15 +57,15 @@ Un article traduit garde le même `translationKey` dans chaque langue ; le séle
 
 ## Répertoires prêts
 
-Quand les répertoires prêts de l'app changent (lignes, chapitres, notes ou flèches), lancer `npm run import:starters`, relire le diff de `app/data/starters.json` (les chapitres dont la ligne ou les notes ont changé sont ceux dont le paragraphe est à relire), puis commiter. Comme l'import des nouveautés, le script lit le dépôt de l'app dans `CAISSIO_APP_DIR` (par défaut `../caissio`). Il rejoue chaque ligne avec `chess.js` et échoue, en nommant le fichier et la clé, sur un coup illégal ou un nom de chapitre ou une note sans texte dans une des quatre langues.
+Quand les répertoires prêts de l'app changent (lignes, chapitres, notes ou flèches), lancer `npm run import:starters`, relire le diff de `app/data/starters.json` (les chapitres dont la ligne ou les notes ont changé sont ceux dont le paragraphe est à relire), puis commiter. Comme l'import des nouveautés, le script lit le dépôt de l'app dans `CAISSIO_APP_DIR` (par défaut `../caissio`). Il rejoue chaque ligne avec `chess.js` et échoue, en nommant le fichier et la clé, sur un coup illégal ou un nom de chapitre ou une note sans texte dans une des quatre langues de l'app. Les textes allemands viennent de `i18n/starters-de.json`, maintenu à la main : l'import échoue si une clé y manque et signale les clés que l'app a retirées.
 
 Le même import réécrit ensuite `public/tools/openings.json`, les données du finder d'ouvertures : le nom et le code ECO de chaque position nommée de la liste de l'app, les noms traduits par l'app, et pour chaque position d'une ligne d'un répertoire prêt la clé de ce répertoire (celui dont la ligne suit le plus loin les `definingMoves`). Il échoue si le fichier dépasse 150 Ko compressé.
 
 ## Outils gratuits
 
-Les règles des outils sont des modules purs testés par `node --test` : le quiz (`app/utils/quiz.ts`, table de règles revue avec le mainteneur, voir le design de `add-free-tools`), le plan d'entraînement (`app/utils/training-plan.ts`, d'après la semaine type du guide pour progresser), le calcul Elo (`app/utils/elo.ts`) et la lecture du finder (`app/utils/finder.ts`). Changer une réponse du quiz ou une règle du plan, c'est changer le module et ses tests, puis le texte de la page qui l'explique dans les quatre langues.
+Les règles des outils sont des modules purs testés par `node --test` : le quiz (`app/utils/quiz.ts`, table de règles revue avec le mainteneur, voir le design de `add-free-tools`), le plan d'entraînement (`app/utils/training-plan.ts`, d'après la semaine type du guide pour progresser), le calcul Elo (`app/utils/elo.ts`) et la lecture du finder (`app/utils/finder.ts`). Changer une réponse du quiz ou une règle du plan, c'est changer le module et ses tests, puis le texte de la page qui l'explique dans les cinq langues.
 
-**Chaque année, en janvier** : vérifier sur le [handbook FIDE](https://handbook.fide.com/) si une nouvelle édition du règlement des classements (chapitre B02) est entrée en vigueur. Le calculateur suit l'édition du 1er mars 2024 modifiée au 1er octobre 2025 (`fideEdition` dans `app/utils/elo.ts`). Si une nouvelle édition change les tables 8.1.1 et 8.1.2, la règle des 400 points ou les coefficients K, mettre à jour le module et ses tests, puis l'édition nommée dans les quatre pages `content/tools/<langue>/elo.md` et dans `tools.elo.source` des fichiers `i18n/locales/*.json`.
+**Chaque année, en janvier** : vérifier sur le [handbook FIDE](https://handbook.fide.com/) si une nouvelle édition du règlement des classements (chapitre B02) est entrée en vigueur. Le calculateur suit l'édition du 1er mars 2024 modifiée au 1er octobre 2025 (`fideEdition` dans `app/utils/elo.ts`). Si une nouvelle édition change les tables 8.1.1 et 8.1.2, la règle des 400 points ou les coefficients K, mettre à jour le module et ses tests, puis l'édition nommée dans les cinq pages `content/tools/<langue>/elo.md` et dans `tools.elo.source` des fichiers `i18n/locales/*.json`.
 
 ## Étude sur la sortie de théorie
 

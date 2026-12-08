@@ -1,5 +1,5 @@
 // Checks the fields of a feedback message (feedback spec, "Feedback page").
-export const locales = ['fr', 'en', 'es', 'pt-br']
+export const locales = ['fr', 'en', 'es', 'pt-br', 'de']
 export const kinds = ['bug', 'idea', 'question', 'other']
 export const messageLength = { min: 10, max: 2000 }
 

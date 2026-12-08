@@ -1,10 +1,19 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { fileURLToPath } from 'node:url'
-import { buildStarters, diagramsOf, readAppSources } from './starters.mjs'
+import { readFile } from 'node:fs/promises'
+import { buildStarters, diagramsOf, droppedSiteKeys, readAppSources } from './starters.mjs'
 
 const fixtureDir = fileURLToPath(new URL('./fixtures/app/', import.meta.url))
 const sources = await readAppSources(fixtureDir)
+const german = JSON.parse(await readFile(new URL('./fixtures/starters-de.json', import.meta.url), 'utf8'))
+const siteTexts = { de: german }
+
+function withoutGermanKey(key) {
+  const texts = { ...german }
+  delete texts[key]
+  return { de: texts }
+}
 
 function withPgn(pgn) {
   return { ...sources, pgnByFile: { ...sources.pgnByFile, caro_kann: pgn } }
@@ -143,4 +152,26 @@ test('records where each diagram is served', () => {
   assert.equal(caro.diagram.src, '/openings/diagrams/caro-kann.svg')
   assert.equal(caro.diagram.thumbnail, '/openings/thumbnails/caro-kann.png')
   assert.equal(caro.chapters[1].diagram.src, '/openings/diagrams/caro-kann-exchange.svg')
+})
+
+test('adds the German texts kept in the site to every name, chapter, note and label', () => {
+  const { labels, notes, repertoires: [caro] } = buildStarters(sources, { siteTexts })
+  assert.deepEqual(Object.keys(caro.name), ['fr', 'en', 'es', 'pt-br', 'de'])
+  assert.equal(caro.idea.de, '...c6 stützt d5.')
+  assert.equal(caro.chapters[0].name.de, 'Vorstoßvariante')
+  assert.equal(notes.caroBf5.de, 'Der Läufer kommt heraus, bevor ...e6 ihn einsperrt.')
+  assert.equal(labels.startersTitle.de, 'Fertige Repertoires')
+})
+
+test('fails on a note missing from the German translation, naming the key and de', () => {
+  assert.throws(() => buildStarters(sources, { siteTexts: withoutGermanKey('starterNoteCaroH5') }), (error) => {
+    assert.match(error.message, /starterNoteCaroH5/)
+    assert.match(error.message, /\bde\b/)
+    return true
+  })
+})
+
+test('reports German keys the app no longer has', () => {
+  assert.deepEqual(droppedSiteKeys(sources, siteTexts), [])
+  assert.deepEqual(droppedSiteKeys(sources, { de: { ...german, starterNoteCaroOld: 'Alt.' } }), ['de: starterNoteCaroOld'])
 })

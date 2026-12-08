@@ -3,6 +3,7 @@ const { t } = useI18n()
 const localePath = useLocalePath()
 const { publisher } = useAppConfig()
 const route = useRoute()
+const whatsNewPath = useWhatsNewPath()
 </script>
 
 <template>
@@ -18,7 +19,7 @@ const route = useRoute()
           <li><NuxtLink :to="localePath('openings')" class="hover:underline">{{ t('footer.openings') }}</NuxtLink></li>
           <li><NuxtLink :to="localePath('tools')" class="hover:underline">{{ t('footer.tools') }}</NuxtLink></li>
           <li><NuxtLink :to="localePath('/blog')" class="hover:underline">{{ t('footer.blog') }}</NuxtLink></li>
-          <li><NuxtLink :to="localePath('/whats-new')" class="hover:underline">{{ t('footer.whatsNew') }}</NuxtLink></li>
+          <li><NuxtLink :to="whatsNewPath" class="hover:underline">{{ t('footer.whatsNew') }}</NuxtLink></li>
           <li><NuxtLink :to="localePath('about')" class="hover:underline">{{ t('footer.about') }}</NuxtLink></li>
           <li><NuxtLink :to="{ path: localePath('/feedback'), query: { from: route.path } }" class="hover:underline">{{ t('footer.feedback') }}</NuxtLink></li>
           <li><NuxtLink :to="localePath('/privacy')" class="hover:underline">{{ t('footer.privacy') }}</NuxtLink></li>

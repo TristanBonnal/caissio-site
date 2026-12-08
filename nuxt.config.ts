@@ -86,6 +86,7 @@ export default defineNuxtConfig({
       { code: 'en', language: 'en', name: 'English', file: 'en.json' },
       { code: 'es', language: 'es', name: 'Español', file: 'es.json' },
       { code: 'pt-br', language: 'pt-BR', name: 'Português', file: 'pt-br.json' },
+      { code: 'de', language: 'de', name: 'Deutsch', file: 'de.json' },
     ],
   },
 
@@ -137,7 +138,7 @@ export default defineNuxtConfig({
   nitro: {
     prerender: {
       crawlLinks: true,
-      routes: ['/', '/en/', '/es/', '/pt-br/', '/sitemap.xml', '/robots.txt'],
+      routes: ['/', '/en/', '/es/', '/pt-br/', '/de/', '/sitemap.xml', '/robots.txt'],
       failOnError: true,
     },
   },
