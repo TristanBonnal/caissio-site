@@ -8,10 +8,11 @@ How caissio.app sounds, in each language. It applies to every site text: home pa
 - **Situations, not features**: build each text on a moment of a real game (the opponent walks into your line, the move you prepared and forgot at move 9, last night's blitz, the rook endgame you misplayed), then say what Caïssio does about it.
 - **Short sentences**: most under 20 words. One idea per sentence. A question is allowed when the reader would ask it.
 - **Vocabulary**: use the glossary of the language. Jargon stays at what a player knows after a few months of online play; FAQ answers stay plain.
-- **Write natively**: start from the message map (what the reader must take away, the facts, the keyword), never from another language's sentence. Idioms, situations and chess names are those of the language (3.Nc3 in English, 3.Cc3 in French, Spanish and Portuguese).
+- **Write natively**: start from the message map (what the reader must take away, the facts, the keyword), never from another language's sentence. Idioms, situations and chess names are those of the language (3.Nc3 in English, 3.Cc3 in French, Spanish and Portuguese, 3.Sc3 in German).
+- **Five languages**: every new page or article is written in French, English, Spanish, Portuguese and German, each natively. What's new is the exception: it follows the app, which ships notes in four languages.
 - **Facts**: every feature, number and Free/Pro rule comes from the app repo (`README.md`, `docs/store-listing.md`, `openspec/specs/pro-subscription/spec.md`). A situation illustrates a feature; it never adds one. lichess and chess.com are services the app connects to, nothing more, and the "not affiliated" mention stays.
 - **Lengths**: meta titles at most 60 characters once the template adds " | Caïssio", the home title included (it starts with the search phrase, the brand comes last), meta descriptions and article descriptions at most 155.
-- **Key points**: every article lists 3 to 5 key points in its front matter (`takeaways:`, then one `  - "…"` line per point, after `date`), shown in the "L'essentiel" / "Key points" / "Lo esencial" / "O essencial" box before the body. Each is one sentence of at most 160 characters, written natively in the article's language; together they answer the question of the title, so a reader who stops there leaves with the method. No figure without its source in the body, no teaser ("find out how…").
+- **Key points**: every article lists 3 to 5 key points in its front matter (`takeaways:`, then one `  - "…"` line per point, after `date`), shown in the "L'essentiel" / "Key points" / "Lo esencial" / "O essencial" / "Das Wichtigste" box before the body. Each is one sentence of at most 160 characters, written natively in the article's language; together they answer the question of the title, so a reader who stops there leaves with the method. No figure without its source in the body, no teaser ("find out how…").
 - **Checked by script**: `npm run check:content` fails on a phrase of the language's avoid list (`content/voice-avoid.json`, whole words, case and accents ignored), on a title or description over its length, and on an article whose key points are missing, fewer than 3, more than 5 or over 160 characters. Everything else is review against this guide. When review finds a new cliché, add it to both the JSON list and this guide.
 
 ## Français (fr)
@@ -199,3 +200,52 @@ How caissio.app sounds, in each language. It applies to every site text: home pa
 | Tudo para lembrar do seu repertório | Da preparação ao tabuleiro |
 | Aprenda suas aberturas de xadrez e nunca mais as esqueça | Aprenda suas aberturas de xadrez e não dê branco na partida |
 | O link pode ser antigo ou o endereço pode estar errado. | Lance ilegal: este link é antigo ou o endereço está errado. |
+
+## Deutsch (de)
+
+**Address**: « du », always, lower case (« du », « dein », « dir »), as German chess clubs and online chess speak. Never « Sie »; the check cannot tell « Sie » from « sie » (she, they), so review catches it. Opening names as German players say them (die Spanische Partie, Sizilianisch, das Damengambit, die Französische Verteidigung, das Londoner System), algebraic notation with German letters (K, D, T, L, S: 3.Sc3, Lb5, Dxd5). The app itself is in English, French, Spanish and Portuguese: German pages never suggest a German app, and every Play Store call to action carries the line that says so.
+
+**Register**: ein Vereinsspieler, der mit einem anderen nach der Runde redet. Kurze Sätze, konkrete Züge, keine Werbesprache. German typography: quotation marks „…“, no space before « : ; ? ! », a thin space or none in « z. B. », numbers with a dot for thousands and a comma for decimals (1.250, 6,8 %). Anglicisms German players use are fine (Blitz, Engine, Rating), marketing anglicisms are not.
+
+**Glossary**
+
+| Term | Meaning | When to use it |
+|---|---|---|
+| Vorbereitung | the lines you prepared | the reader's own repertoire: « deine Vorbereitung » |
+| Theorie | known opening moves | « deine ganze Theorie », « aus der Theorie fallen » |
+| Abspiel | a sequence of moves in an opening | everyday word for a line: « im Hauptabspiel » |
+| Variante | a branch of an opening | the app's object (« ganze Varianten ») |
+| Buchzug | a known theory move | « deine Buchzüge » |
+| raus aus dem Buch | past known moves | where the opponent or the reader deviates |
+| Schlüsselzug | where training starts | the app's term |
+| Blackout, Brett vor dem Kopf | blanking on a move | the core situation: « im 9. Zug ist alles weg » |
+| Zugumstellung | same position by another move order | the tree that merges lines |
+| Patzer | a blunder | mistakes, informal |
+| einstellen | to blunder a piece away | « eine Figur einstellen » |
+| hängende Figur | an undefended piece | mistakes by theme |
+| Gabel | a fork | mistakes by theme |
+| Fesselung | a pin | tactics |
+| Endspiel | endgame | « Turmendspiel » |
+| Bedenkzeit | time control | Blitz, Schnellschach, klassisch |
+| Blitz | 3 to 5 minute games | « gestern Abend im Blitz » |
+| Schnellschach | rapid games | time controls |
+| Langpartie | classical game | tournament situations |
+| Zeitnot | time trouble | sparingly |
+| Uhr | the clock | « Zeit auf der Uhr verbrennen » |
+| Repertoire | the openings you play | keyword, everywhere |
+| Eröffnungsrepertoire | opening repertoire | keyword, home page and titles |
+| Schacheröffnungen | chess openings | keyword, titles and hero |
+| Engine | Stockfish, once named | analysis, « blind, ohne Engine » |
+| Elo, DWZ | rating | who the app is for; DWZ only for German club play |
+| Gegner | the opponent | everyday word |
+| am Brett | in a real game | « am Brett parat haben » |
+
+**Avoid**: "revolutionär", "revolutionäre", "revolutionieren", "ultimativ", "ultimative", "ultimativen", "game changer", "gamechanger", "nächstes level", "nächste level", "auf ein neues level", "mühelos", "innovativ", "innovative", "bahnbrechend", "bahnbrechende", "mit nur einem klick", "mit einem klick", "entdecke", "entdecken sie", "einzigartiges erlebnis", "worauf wartest du noch", "unverzichtbar", "leistungsstark", "leistungsstarke", "nutzererlebnis".
+
+**Before / after**
+
+| Before | After |
+|---|---|
+| Alles, um dein Repertoire zu behalten | Von der Vorbereitung ans Brett |
+| Caïssio lässt dich die ganzen Varianten deines Repertoires wiederholen, kurz bevor du sie vergessen würdest, dank FSRS-Spaced-Repetition. | Dein Gegner läuft in deine Vorbereitung, und im 9. Zug ist alles weg. Caïssio lässt dich ganze Varianten nachspielen, kurz bevor sie dir entgleiten, mit Spaced Repetition nach FSRS. |
+| Der Link ist vielleicht veraltet oder die Adresse falsch eingegeben. | Unmöglicher Zug: Dieser Link ist veraltet oder die Adresse falsch eingegeben. |

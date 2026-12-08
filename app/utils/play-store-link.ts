@@ -5,6 +5,7 @@ const playStoreLanguages: Record<string, string> = {
   'en': 'en',
   'es': 'es',
   'pt-br': 'pt-BR',
+  'de': 'de',
 }
 
 export interface PlayStoreTarget {

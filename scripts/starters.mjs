@@ -46,14 +46,37 @@ function parseSwitch(source, functionName) {
     .map(([, key, value, arbKey]) => [key ?? value, arbKey]))
 }
 
-function textsOf(arbByLocale, arbKey, context) {
-  return Object.fromEntries(Object.entries(siteLocaleByAppLocale).map(([appLocale, siteLocale]) => {
+// siteTexts: the languages the site has and the app lacks (add-german-language D4), each a
+// map of the app's ARB keys to the site's own translation (i18n/starters-<locale>.json).
+function textsOf(arbByLocale, siteTexts, arbKey, context) {
+  const appTexts = Object.entries(siteLocaleByAppLocale).map(([appLocale, siteLocale]) => {
     const text = arbByLocale[appLocale]?.[arbKey]
     if (typeof text !== 'string' || text.trim() === '') {
       throw new Error(`Missing "${arbKey}" (${context}) in the ${siteLocale} ARB file (app_${appLocale}.arb)`)
     }
     return [siteLocale, text]
-  }))
+  })
+  const siteOnlyTexts = Object.entries(siteTexts).map(([siteLocale, texts]) => {
+    const text = texts[arbKey]
+    if (typeof text !== 'string' || text.trim() === '') {
+      throw new Error(`Missing "${arbKey}" (${context}) in the ${siteLocale} site translation (i18n/starters-${siteLocale}.json)`)
+    }
+    return [siteLocale, text]
+  })
+  return Object.fromEntries([...appTexts, ...siteOnlyTexts])
+}
+
+// Every ARB key the app maps a ready-made repertoire text to.
+function appTextKeys(screenSource) {
+  const switches = ['starterName', 'starterHint', 'starterNote', 'starterChapterName']
+  return new Set([...labelKeys, ...switches.flatMap(name => Object.values(parseSwitch(screenSource, name)))])
+}
+
+/** The keys of the site's own translations that the app no longer has, as "<locale>: <key>". */
+export function droppedSiteKeys({ screenSource }, siteTexts) {
+  const keys = appTextKeys(screenSource)
+  return Object.entries(siteTexts).flatMap(([siteLocale, texts]) =>
+    Object.keys(texts).filter(key => !keys.has(key)).map(key => `${siteLocale}: ${key}`))
 }
 
 // A comment's note key and shapes: `{ note:caroC6 [%csl Gc8][%cal Gc6d5] }`.
@@ -150,7 +173,8 @@ const kebab = text => text.replace(/_/g, '-').replace(/([a-z\d])([A-Z])/g, '$1-$
 
 const hasShapes = move => Boolean(move.arrows || move.highlights)
 
-export function buildStarters({ enumSource, screenSource, pgnByFile, arbByLocale }, { definingMoves = {} } = {}) {
+export function buildStarters({ enumSource, screenSource, pgnByFile, arbByLocale }, { definingMoves = {}, siteTexts = {} } = {}) {
+  const texts = (arbKey, context) => textsOf(arbByLocale, siteTexts, arbKey, context)
   const nameKeys = parseSwitch(screenSource, 'starterName')
   const hintKeys = parseSwitch(screenSource, 'starterHint')
   const noteKeys = parseSwitch(screenSource, 'starterNote')
@@ -171,13 +195,13 @@ export function buildStarters({ enumSource, screenSource, pgnByFile, arbByLocale
       for (const move of [...main.moves, ...sideLines.flatMap(line => line.moves)]) {
         if (!move.note || notes[move.note]) continue
         if (!noteKeys[move.note]) throw new Error(`${where}: the app has no text for the note key "${move.note}"`)
-        notes[move.note] = textsOf(arbByLocale, noteKeys[move.note], `${where}, note ${move.note}`)
+        notes[move.note] = texts(noteKeys[move.note], `${where}, note ${move.note}`)
       }
       const shaped = main.moves.findLastIndex(hasShapes)
       const diagramPly = shaped === -1 ? main.moves.length : shaped + 1
       const chapter = {
         key,
-        name: textsOf(arbByLocale, chapterKeys[key], where),
+        name: texts(chapterKeys[key], where),
         moves: main.moves,
         sideLines: sideLines.map(({ parent, ply, moves }) => ({ parent, ply, moves })),
         diagram: { ply: diagramPly, fen: main.fens[diagramPly], src: `${diagramDir}/${kebab(file)}-${kebab(key)}.svg` },
@@ -203,14 +227,14 @@ export function buildStarters({ enumSource, screenSource, pgnByFile, arbByLocale
     return {
       key: file,
       side,
-      name: textsOf(arbByLocale, nameKeys[name], `${file}.pgn, name`),
-      idea: textsOf(arbByLocale, hintKeys[name], `${file}.pgn, idea`),
+      name: texts(nameKeys[name], `${file}.pgn, name`),
+      idea: texts(hintKeys[name], `${file}.pgn, idea`),
       diagram: { ...diagram, src: `${diagramDir}/${kebab(file)}.svg`, thumbnail: `${thumbnailDir}/${kebab(file)}.png` },
       chapters,
     }
   })
 
-  const labels = Object.fromEntries(labelKeys.map(key => [key, textsOf(arbByLocale, key, 'app label')]))
+  const labels = Object.fromEntries(labelKeys.map(key => [key, texts(key, 'app label')]))
   return { labels, notes, repertoires }
 }
 

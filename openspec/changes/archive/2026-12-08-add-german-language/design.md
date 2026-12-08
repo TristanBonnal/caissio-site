@@ -55,6 +55,7 @@ Same-path pages keep their path (`/de/legal/`, `/de/privacy/`, `/de/feedback/`).
 - The language banner on `/` proposes German to German browsers.
 - What's new declares its four locales only, so no German route is generated. German footer and header links point to `/en/whats-new/`.
 - Rejected: a German What's new page with English notes — a German page with English content.
+- The home page JavaScript budget goes from 180 to 185 KB gzipped (2026-12-08, maintainer's choice): German adds its route paths and content collections to the shared bundle, about 0.8 KB, which took the four existing home pages to 180.4 KB. Tool pages keep their 180 KB budget.
 
 ### D6. Native writing, no outside reviewer
 - **Voice guide:** its German section comes first (address "du", 20 or more terms, avoid list, examples); "du" confirmed by the maintainer on 2026-12-06 (task 1.1).

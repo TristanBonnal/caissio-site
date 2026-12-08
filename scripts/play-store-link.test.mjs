@@ -13,8 +13,12 @@ test('links to the store listing with the locale and the install referrer', () =
   assert.equal(new URLSearchParams(url.searchParams.get('referrer')).get('utm_campaign'), 'hero')
 })
 
+test('opens the store in German from German pages', () => {
+  assert.equal(new URL(playStoreLink(store, 'de', 'hero')).searchParams.get('hl'), 'de')
+})
+
 test('falls back to English for an unknown locale', () => {
-  assert.equal(new URL(playStoreLink(store, 'de', 'hero')).searchParams.get('hl'), 'en')
+  assert.equal(new URL(playStoreLink(store, 'it', 'hero')).searchParams.get('hl'), 'en')
 })
 
 test('links to the open testing opt-in page while the production release waits', () => {

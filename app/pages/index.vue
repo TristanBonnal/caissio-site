@@ -23,7 +23,7 @@ useSchemaOrg([
     'description': t('meta.homeDescription'),
     'operatingSystem': 'Android',
     'applicationCategory': 'EducationalApplication',
-    'inLanguage': ['fr', 'en', 'es', 'pt-BR'],
+    'inLanguage': ['fr', 'en', 'es', 'pt-BR', 'de'],
     'downloadUrl': playStoreLink('schema'),
     'installUrl': playStoreLink('schema'),
     'image': 'https://caissio.app/logo-512.png',

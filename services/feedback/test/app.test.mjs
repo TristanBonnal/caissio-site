@@ -88,12 +88,12 @@ test('an invalid JSON message gets 400 with the error of each field', async (t) 
 test('a form sent without JavaScript is redirected to the thank-you page of its language', async (t) => {
   const app = await start()
   t.after(app.close)
-  for (const [locale, path] of [['fr', '/feedback/thanks/'], ['en', '/en/feedback/thanks/'], ['es', '/es/feedback/thanks/'], ['pt-br', '/pt-br/feedback/thanks/']]) {
+  for (const [locale, path] of [['fr', '/feedback/thanks/'], ['en', '/en/feedback/thanks/'], ['es', '/es/feedback/thanks/'], ['pt-br', '/pt-br/feedback/thanks/'], ['de', '/de/feedback/thanks/']]) {
     const response = await postForm(app.base, { ...message, locale, website: '' }, { 'x-forwarded-for': `198.51.100.${locale.length}` })
     assert.equal(response.status, 303, locale)
     assert.equal(response.headers.get('location'), path)
   }
-  assert.equal(app.stored.length, 4)
+  assert.equal(app.stored.length, 5)
 })
 
 test('an invalid form sent without JavaScript gets a page in its language with a way back', async (t) => {
@@ -106,6 +106,17 @@ test('an invalid form sent without JavaScript gets a page in its language with a
   assert.match(html, /<html lang="es">/)
   assert.match(html, /href="\/es\/feedback\/"/)
   assert.match(html, /10 caracteres/)
+})
+
+test('an invalid German form gets a German page with a way back', async (t) => {
+  const app = await start()
+  t.after(app.close)
+  const response = await postForm(app.base, { ...message, locale: 'de', message: 'kurz' })
+  assert.equal(response.status, 400)
+  const html = await response.text()
+  assert.match(html, /<html lang="de">/)
+  assert.match(html, /href="\/de\/feedback\/"/)
+  assert.match(html, /10 Zeichen/)
 })
 
 test('a filled hidden field gets the normal answer, and nothing is stored or sent', async (t) => {

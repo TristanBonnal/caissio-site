@@ -7,14 +7,16 @@ import { gzipSync } from 'node:zlib'
 import { fileURLToPath } from 'node:url'
 
 const publicDirectory = fileURLToPath(new URL('../.output/public/', import.meta.url))
-const homePages = ['index.html', 'en/index.html', 'es/index.html', 'pt-br/index.html']
+const homePages = ['index.html', 'en/index.html', 'es/index.html', 'pt-br/index.html', 'de/index.html']
 const toolPages = [
   'outils', 'outils/quelle-ouverture-jouer', 'outils/nom-d-une-ouverture', 'outils/plan-d-entrainement', 'outils/calcul-elo',
   'en/tools', 'en/tools/which-chess-opening-to-play', 'en/tools/opening-name-finder', 'en/tools/chess-training-plan', 'en/tools/elo-calculator',
   'es/herramientas', 'es/herramientas/que-apertura-jugar', 'es/herramientas/nombre-de-una-apertura', 'es/herramientas/plan-de-entrenamiento', 'es/herramientas/calculadora-elo',
   'pt-br/ferramentas', 'pt-br/ferramentas/qual-abertura-jogar', 'pt-br/ferramentas/nome-da-abertura', 'pt-br/ferramentas/plano-de-treino', 'pt-br/ferramentas/calculadora-elo',
+  'de/tools', 'de/tools/welche-eroeffnung-spielen', 'de/tools/eroeffnung-finden', 'de/tools/trainingsplan', 'de/tools/elo-rechner',
 ].map(path => `${path}/index.html`)
-const budgetBytes = 180 * 1024
+const homeBudgetBytes = 185 * 1024
+const toolBudgetBytes = 180 * 1024
 
 function scriptUrls(html) {
   const urls = new Set()
@@ -31,7 +33,9 @@ function scriptUrls(html) {
 }
 
 let failed = false
-for (const page of [...homePages, ...toolPages]) {
+const budgets = [...homePages.map(page => [page, homeBudgetBytes]), ...toolPages.map(page => [page, toolBudgetBytes])]
+
+for (const [page, budgetBytes] of budgets) {
   const html = await readFile(publicDirectory + page, 'utf8')
   let total = 0
   for (const url of scriptUrls(html)) {

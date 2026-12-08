@@ -46,11 +46,11 @@ test('an e-mail address must be one plain address', () => {
   assert.equal(validateFeedback({ ...valid, email: 'joueur.club+caissio@exemple.fr' }).ok, true)
 })
 
-test('the language must be one of the site\'s four', () => {
-  for (const locale of ['fr', 'en', 'es', 'pt-br']) {
+test('the language must be one of the site\'s five', () => {
+  for (const locale of ['fr', 'en', 'es', 'pt-br', 'de']) {
     assert.equal(validateFeedback({ ...valid, locale }).ok, true, locale)
   }
-  assert.deepEqual(validateFeedback({ ...valid, locale: 'de' }).errors, { locale: 'invalid' })
+  assert.deepEqual(validateFeedback({ ...valid, locale: 'it' }).errors, { locale: 'invalid' })
 })
 
 test('the source page is kept only when it is a path of the site', () => {

@@ -19,6 +19,12 @@ test('reads moves with the page language\'s letters', () => {
   assert.equal(sansOf(readLine('1.e4 e5 2.Cf3 Cc6 3.Fc4 Fc5 4.c3 Cf6 5.d4 exd4 6.cxd4 Fb4+ 7.Rf1', 'fr')).split(' ').at(-1), 'Kf1')
 })
 
+test('in German, S is the knight, L the bishop and D the queen', () => {
+  assert.equal(sansOf(readLine('1.e4 e5 2.Sf3 Sc6 3.Lb5 a6 4.La4 Sf6 5.O-O Le7 6.Te1', 'de')), 'e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1')
+  assert.equal(sansOf(readLine('1.e4 d5 2.exd5 Dxd5 3.Sc3 Da5 4.d4 Sf6 5.Ld2 c6 6.Lc4 Lf5 7.Kf1', 'de')).split(' ').at(-1), 'Kf1')
+  assert.equal(sansOf(readLine('1.e4 e5 2.Nf3 Nc6 3.Bb5', 'de')), 'e4 e5 Nf3 Nc6 Bb5')
+})
+
 test('in Spanish, R is the king and T the rook', () => {
   assert.equal(sansOf(readLine('1.e4 e5 2.Re2', 'es')), 'e4 e5 Ke2')
   assert.equal(sansOf(readLine('1.h4 a5 2.Th3', 'es')), 'h4 a5 Rh3')

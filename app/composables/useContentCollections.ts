@@ -3,6 +3,7 @@ const blogCollections = {
   'en': 'blog_en',
   'es': 'blog_es',
   'pt-br': 'blog_pt_br',
+  'de': 'blog_de',
 } as const
 
 const pageCollections = {
@@ -10,6 +11,7 @@ const pageCollections = {
   'en': 'pages_en',
   'es': 'pages_es',
   'pt-br': 'pages_pt_br',
+  'de': 'pages_de',
 } as const
 
 const openingCollections = {
@@ -17,6 +19,7 @@ const openingCollections = {
   'en': 'openings_en',
   'es': 'openings_es',
   'pt-br': 'openings_pt_br',
+  'de': 'openings_de',
 } as const
 
 const toolCollections = {
@@ -24,6 +27,7 @@ const toolCollections = {
   'en': 'tools_en',
   'es': 'tools_es',
   'pt-br': 'tools_pt_br',
+  'de': 'tools_de',
 } as const
 
 export type SiteLocale = keyof typeof blogCollections

@@ -11,7 +11,7 @@ function page({ title, alternates = {}, body = '' }) {
   return `<!DOCTYPE html><html><head><title>${title}</title>${links}</head><body>${body}</body></html>`
 }
 
-const homeAlternates = { 'x-default': '/en/', 'fr': '/', 'en': '/en/', 'es': '/es/', 'pt-BR': '/pt-br/' }
+const homeAlternates = { 'x-default': '/en/', 'fr': '/', 'en': '/en/', 'es': '/es/', 'pt-BR': '/pt-br/', 'de': '/de/' }
 const keyPoints = '<section data-key-points><h2>Key points</h2><ul><li>One.</li><li>Two.</li><li>Three.</li></ul></section>'
 
 test('reads the title, decoding entities, and the alternates whatever the attribute order', () => {
@@ -46,6 +46,10 @@ test('wants the home title to hold its language\'s search phrase within 40 chara
   assert.deepEqual(pageFaults(`${site}/es/`, parseHead(spanish), spanish), [])
   const portuguese = page({ title: 'Repetição espaçada para xadrez | Caïssio', alternates: homeAlternates })
   assert.deepEqual(pageFaults(`${site}/pt-br/`, parseHead(portuguese), portuguese), ['home title lacks "aberturas de xadrez" within its first 40 characters'])
+  const german = page({ title: 'Schacheröffnungen lernen mit Spaced Repetition | Caïssio', alternates: homeAlternates })
+  assert.deepEqual(pageFaults(`${site}/de/`, parseHead(german), german), [])
+  const germanLate = page({ title: 'Spaced Repetition für deine Schacheröffnungen | Caïssio', alternates: homeAlternates })
+  assert.deepEqual(pageFaults(`${site}/de/`, parseHead(germanLate), germanLate), ['home title lacks "Schacheröffnungen" within its first 40 characters'])
 })
 
 test('wants x-default on the English version when there is one, on the French one otherwise', () => {

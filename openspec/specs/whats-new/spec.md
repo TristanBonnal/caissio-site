@@ -7,7 +7,7 @@ Show the app's versions and what each brought, in the visitor's language, from t
 ## Requirements
 
 ### Requirement: What's new page
-Each language SHALL have a page at `/whats-new/` under its prefix, titled "Nouveautés", "What's new", "Novedades" or "Novidades", listing every imported version newest first, each with its version number, its release date in the language's date format and its points as a list; the newest version SHALL be marked as the latest, and the page SHALL end with a Play Store call to action (campaign `whats-new`).
+Each language whose notes the app ships (French, English, Spanish, Portuguese) SHALL have a page at `/whats-new/` under its prefix, titled "Nouveautés", "What's new", "Novedades" or "Novidades", listing every imported version newest first, each with its version number, its release date in the language's date format and its points as a list; the newest version SHALL be marked as the latest, and the page SHALL end with a Play Store call to action (campaign `whats-new`).
 
 #### Scenario: Latest version on top
 - **WHEN** a visitor opens `/whats-new/`
@@ -29,3 +29,10 @@ The page's versions, dates and points SHALL be the ones the app shows in its own
 - **GIVEN** an imported version whose Spanish notes are empty
 - **WHEN** the content check runs
 - **THEN** it fails and names the version and the language
+
+### Requirement: No German What's new
+The site SHALL publish no What's new page in German, since the app ships no German notes; links to What's new on German pages SHALL lead to the English page.
+
+#### Scenario: From a German page
+- **WHEN** a visitor follows the What's new link in the footer of `/de/`
+- **THEN** they land on `/en/whats-new/`, and `/de/whats-new/` answers 404

@@ -2,6 +2,7 @@
 const { t } = useI18n()
 const playStoreLink = usePlayStoreLink()
 const { isAnyAnchorVisible } = useDownloadAnchors()
+const showsAppLanguages = useAppLanguagesNote()
 const isReady = ref(false)
 
 onMounted(() => {
@@ -17,7 +18,8 @@ const isShown = computed(() => isReady.value && !isAnyAnchorVisible.value)
 <template>
   <div class="sticky-bar md:hidden" :class="{ 'is-shown': isShown }" :aria-hidden="!isShown" :inert="!isShown">
     <div class="sticky-bar-inner flex items-center gap-3 rounded-card bg-card px-4 py-2.5">
-      <AppLogo class="sticky-logo" />
+      <AppLogo v-if="!showsAppLanguages" class="sticky-logo" />
+      <span v-else class="text-xs leading-snug text-muted">{{ t('cta.appLanguages') }}</span>
       <span class="sr-only">{{ t('cta.stickyText') }}</span>
       <a :href="playStoreLink('sticky')" class="button-primary ml-auto text-sm">
         <svg aria-hidden="true" viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19h14" /></svg>

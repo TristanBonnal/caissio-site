@@ -9,6 +9,7 @@ const NUMBER = {
   'fr': { pattern: /\d{1,3}(?:[\u202F\u00A0 ]\d{3})+(?:,\d+)?|\d+(?:,\d+)?/g, group: /[\u202F\u00A0 ]/g, decimal: ',' },
   'es': { pattern: /\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?/g, group: /\./g, decimal: ',' },
   'pt-br': { pattern: /\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?/g, group: /\./g, decimal: ',' },
+  'de': { pattern: /\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d+(?:,\d+)?/g, group: /\./g, decimal: ',' },
 }
 
 const valueAt = (study, path) => path.split('.').reduce((value, part) => (value && typeof value === 'object' ? value[part] : undefined), study)

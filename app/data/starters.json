@@ -4,19 +4,22 @@
       "fr": "Répertoires",
       "en": "Repertoires",
       "es": "Repertorios",
-      "pt-br": "Repertórios"
+      "pt-br": "Repertórios",
+      "de": "Repertoires"
     },
     "startersAction": {
       "fr": "Partir d'un répertoire prêt",
       "en": "Start from a ready-made repertoire",
       "es": "Empezar con un repertorio listo",
-      "pt-br": "Começar com um repertório pronto"
+      "pt-br": "Começar com um repertório pronto",
+      "de": "Mit einem fertigen Repertoire starten"
     },
     "startersTitle": {
       "fr": "Répertoires prêts",
       "en": "Ready-made repertoires",
       "es": "Repertorios listos",
-      "pt-br": "Repertórios prontos"
+      "pt-br": "Repertórios prontos",
+      "de": "Fertige Repertoires"
     }
   },
   "notes": {
@@ -24,649 +27,757 @@
       "fr": "Le fou vise f7, le point le plus faible des Noirs, défendu par le seul roi.",
       "en": "The bishop eyes f7, Black's weakest point, guarded by the king alone.",
       "es": "El alfil apunta a f7, el punto más débil de las negras, defendido solo por el rey.",
-      "pt-br": "O bispo mira f7, o ponto mais fraco das pretas, defendido só pelo rei."
+      "pt-br": "O bispo mira f7, o ponto mais fraco das pretas, defendido só pelo rei.",
+      "de": "Der Läufer zielt auf f7, den schwächsten Punkt von Schwarz, nur vom König gedeckt."
     },
     "italianC3": {
       "fr": "c3 prépare d4 : le plan classique pour bâtir un centre de pions.",
       "en": "c3 prepares d4: the classical plan to build a pawn center.",
       "es": "c3 prepara d4: el plan clásico para levantar un centro de peones.",
-      "pt-br": "c3 prepara d4: o plano clássico para erguer um centro de peões."
+      "pt-br": "c3 prepara d4: o plano clássico para erguer um centro de peões.",
+      "de": "c3 bereitet d4 vor: der klassische Plan, ein Bauernzentrum aufzubauen."
     },
     "italianD3": {
       "fr": "Le plan moderne : d3 d'abord, d4 seulement une fois bien préparé.",
       "en": "The modern plan: d3 first, d4 only once well prepared.",
       "es": "El plan moderno: primero d3, y d4 solo cuando esté bien preparado.",
-      "pt-br": "O plano moderno: primeiro d3, e d4 só quando estiver bem preparado."
+      "pt-br": "O plano moderno: primeiro d3, e d4 só quando estiver bem preparado.",
+      "de": "Der moderne Plan: erst d3, d4 erst dann, wenn es gut vorbereitet ist."
     },
     "italianBb3": {
       "fr": "Le fou recule avant que ...b5 ou ...Ca5 ne le chasse, toujours tourné vers f7.",
       "en": "The bishop steps back before ...b5 or ...Na5 can chase it, still aiming at f7.",
       "es": "El alfil se retira antes de que ...b5 o ...Ca5 lo expulsen, sin dejar de mirar f7.",
-      "pt-br": "O bispo recua antes que ...b5 ou ...Ca5 o expulsem, ainda mirando f7."
+      "pt-br": "O bispo recua antes que ...b5 ou ...Ca5 o expulsem, ainda mirando f7.",
+      "de": "Der Läufer zieht sich zurück, bevor ...b5 oder ...Sa5 ihn vertreiben, und zielt weiter auf f7."
     },
     "italianH3": {
       "fr": "h3 empêche ...Fg4, qui clouerait le cavalier f3.",
       "en": "h3 stops ...Bg4, which would pin the f3 knight.",
       "es": "h3 impide ...Ag4, que clavaría el caballo de f3.",
-      "pt-br": "h3 impede ...Bg4, que cravaria o cavalo de f3."
+      "pt-br": "h3 impede ...Bg4, que cravaria o cavalo de f3.",
+      "de": "h3 verhindert ...Lg4, das den Springer f3 fesseln würde."
     },
     "italianNf1": {
       "fr": "La manœuvre type : Cd2-f1-g3, puis le cavalier vise f5.",
       "en": "The typical manoeuvre: Nd2-f1-g3, then the knight eyes f5.",
       "es": "La maniobra típica: Cd2-f1-g3, y luego el caballo apunta a f5.",
-      "pt-br": "A manobra típica: Cd2-f1-g3, e então o cavalo mira f5."
+      "pt-br": "A manobra típica: Cd2-f1-g3, e então o cavalo mira f5.",
+      "de": "Das typische Manöver: Sd2-f1-g3, dann nimmt der Springer f5 ins Visier."
     },
     "twoKnightsD3": {
       "fr": "4.d3, plus positionnel que 4.Cg5 : il évite les complications et rejoint souvent le Giuoco Pianissimo.",
       "en": "4.d3, more positional than 4.Ng5: it avoids the complications and often transposes to the Giuoco Pianissimo.",
       "es": "4.d3, más posicional que 4.Cg5: evita las complicaciones y suele transponer al Giuoco Pianissimo.",
-      "pt-br": "4.d3, mais posicional que 4.Cg5: evita as complicações e costuma transpor ao Giuoco Pianissimo."
+      "pt-br": "4.d3, mais posicional que 4.Cg5: evita as complicações e costuma transpor ao Giuoco Pianissimo.",
+      "de": "4.d3, positioneller als 4.Sg5: Es meidet die Komplikationen und landet oft im Giuoco Pianissimo."
     },
     "hungarianD4": {
       "fr": "Contre le passif ...Fe7, ouvre le centre tout de suite par d4.",
       "en": "Against the passive ...Be7, open the center at once with d4.",
       "es": "Contra el pasivo ...Ae7, abre el centro de inmediato con d4.",
-      "pt-br": "Contra o passivo ...Be7, abra o centro de imediato com d4."
+      "pt-br": "Contra o passivo ...Be7, abra o centro de imediato com d4.",
+      "de": "Gegen das passive ...Le7 öffnest du das Zentrum sofort mit d4."
     },
     "blackburneNxd4": {
       "fr": "Échange : 4.Cxe5? tombe dans le piège Blackburne-Shilling, 4...Dg5! attaquant g2 et le cavalier.",
       "en": "Trade: 4.Nxe5? falls into the Blackburne-Shilling trap, 4...Qg5! hitting g2 and the knight.",
       "es": "Cambia: 4.Cxe5? cae en la trampa Blackburne-Shilling, 4...Dg5! atacando g2 y el caballo.",
-      "pt-br": "Troque: 4.Cxe5? cai na armadilha Blackburne-Shilling, 4...Dg5! atacando g2 e o cavalo."
+      "pt-br": "Troque: 4.Cxe5? cai na armadilha Blackburne-Shilling, 4...Dg5! atacando g2 e o cavalo.",
+      "de": "Abtauschen: 4.Sxe5? tappt in die Falle von Blackburne und Shilling, 4...Dg5! greift g2 und den Springer an."
     },
     "blackburneBxf7": {
       "fr": "...Fc5 a laissé le fou sans défense : Fxf7+ puis Dh5+ le gagne.",
       "en": "...Bc5 left the bishop loose: Bxf7+ then Qh5+ wins it.",
       "es": "...Ac5 dejó el alfil sin defensa: Axf7+ y luego Dh5+ lo gana.",
-      "pt-br": "...Bc5 deixou o bispo solto: Bxf7+ e depois Dh5+ o ganha."
+      "pt-br": "...Bc5 deixou o bispo solto: Bxf7+ e depois Dh5+ o ganha.",
+      "de": "...Lc5 ließ den Läufer ungedeckt: Lxf7+ und dann Dh5+ gewinnt ihn."
     },
     "philidorD4": {
       "fr": "Contre la Philidor, prends le centre : d4 tout de suite.",
       "en": "Against the Philidor, take the center: d4 at once.",
       "es": "Contra la Philidor, toma el centro: d4 de inmediato.",
-      "pt-br": "Contra a Philidor, tome o centro: d4 de imediato."
+      "pt-br": "Contra a Philidor, tome o centro: d4 de imediato.",
+      "de": "Gegen Philidor nimmst du das Zentrum: sofort d4."
     },
     "petrovQe2": {
       "fr": "Clouage sur la colonne e : 4...Cf6?? 5.Cc6+ gagne la dame par échec à la découverte.",
       "en": "A pin on the e-file: 4...Nf6?? 5.Nc6+ wins the queen with a discovered check.",
       "es": "Clavada en la columna e: 4...Cf6?? 5.Cc6+ gana la dama con jaque a la descubierta.",
-      "pt-br": "Cravada na coluna e: 4...Cf6?? 5.Cc6+ ganha a dama com xeque descoberto."
+      "pt-br": "Cravada na coluna e: 4...Cf6?? 5.Cc6+ ganha a dama com xeque descoberto.",
+      "de": "Eine Fesselung auf der e-Linie: 4...Sf6?? 5.Sc6+ gewinnt die Dame mit Abzugsschach."
     },
     "staffordD3": {
       "fr": "Le gambit Stafford : le pion pris, d3 protège e4 et désamorce les pièges.",
       "en": "The Stafford Gambit: with the pawn taken, d3 guards e4 and defuses the traps.",
       "es": "El gambito Stafford: con el peón ganado, d3 protege e4 y desactiva las trampas.",
-      "pt-br": "O gambito Stafford: com o peão ganho, d3 protege e4 e desarma as armadilhas."
+      "pt-br": "O gambito Stafford: com o peão ganho, d3 protege e4 e desarma as armadilhas.",
+      "de": "Das Stafford-Gambit: Der Bauer ist genommen, d3 deckt e4 und entschärft die Fallen."
     },
     "philidorQd5": {
       "fr": "La dame attaque le cavalier e4 et vise f7.",
       "en": "The queen hits the e4 knight and eyes f7.",
       "es": "La dama ataca el caballo de e4 y apunta a f7.",
-      "pt-br": "A dama ataca o cavalo de e4 e mira f7."
+      "pt-br": "A dama ataca o cavalo de e4 e mira f7.",
+      "de": "Die Dame greift den Springer e4 an und zielt auf f7."
     },
     "londonBf4": {
       "fr": "Le fou sort avant e3, qui l'enfermerait : le coup qui définit le Londres.",
       "en": "The bishop comes out before e3 would shut it in: the London's defining move.",
       "es": "El alfil sale antes de que e3 lo encierre: la jugada que define el Londres.",
-      "pt-br": "O bispo sai antes que e3 o feche: o lance que define o Londres."
+      "pt-br": "O bispo sai antes que e3 o feche: o lance que define o Londres.",
+      "de": "Der Läufer kommt heraus, bevor e3 ihn einsperrt: der Zug, der das Londoner System ausmacht."
     },
     "londonBg3": {
       "fr": "Fg3 répond à ...Fd6 : si ...Fxg3, hxg3 ouvre la colonne h à la tour.",
       "en": "Bg3 meets ...Bd6: if ...Bxg3, hxg3 opens the h-file for the rook.",
       "es": "Ag3 responde a ...Ad6: si ...Axg3, hxg3 abre la columna h a la torre.",
-      "pt-br": "Bg3 responde a ...Bd6: se ...Bxg3, hxg3 abre a coluna h para a torre."
+      "pt-br": "Bg3 responde a ...Bd6: se ...Bxg3, hxg3 abre a coluna h para a torre.",
+      "de": "Lg3 antwortet auf ...Ld6: Nach ...Lxg3 öffnet hxg3 die h-Linie für den Turm."
     },
     "londonTriangle": {
       "fr": "c3 soutient d4 face à ...c5 : le triangle c3-d4-e3 tient le centre.",
       "en": "c3 backs d4 up against ...c5: the c3-d4-e3 triangle holds the center.",
       "es": "c3 apoya d4 frente a ...c5: el triángulo c3-d4-e3 sostiene el centro.",
-      "pt-br": "c3 apoia d4 contra ...c5: o triângulo c3-d4-e3 segura o centro."
+      "pt-br": "c3 apoia d4 contra ...c5: o triângulo c3-d4-e3 segura o centro.",
+      "de": "c3 stützt d4 gegen ...c5: Das Dreieck c3-d4-e3 hält das Zentrum."
     },
     "londonNe5": {
       "fr": "Le cavalier en e5, appuyé par d4 et le fou, est le plan type du Londres.",
       "en": "The knight on e5, backed by d4 and the bishop, is the London's typical plan.",
       "es": "El caballo en e5, apoyado por d4 y el alfil, es el plan típico del Londres.",
-      "pt-br": "O cavalo em e5, apoiado por d4 e pelo bispo, é o plano típico do Londres."
+      "pt-br": "O cavalo em e5, apoiado por d4 e pelo bispo, é o plano típico do Londres.",
+      "de": "Der Springer auf e5, gestützt von d4 und dem Läufer, ist der typische Plan im London."
     },
     "londonC4": {
       "fr": "Contre un Londres symétrique, c4 passe au Gambit Dame : la réponse jugée la plus forte.",
       "en": "Against a mirrored London, c4 turns it into a Queen's Gambit: thought the strongest reply.",
       "es": "Contra un Londres simétrico, c4 lo convierte en Gambito de Dama: la respuesta considerada más fuerte.",
-      "pt-br": "Contra um Londres simétrico, c4 o transforma em Gambito da Dama: a resposta tida como a mais forte."
+      "pt-br": "Contra um Londres simétrico, c4 o transforma em Gambito da Dama: a resposta tida como a mais forte.",
+      "de": "Gegen ein gespiegeltes London macht c4 daraus ein Damengambit: die Antwort, die als stärkste gilt."
     },
     "londonQb3": {
       "fr": "...Db6 vise b2 : Db3 le protège et propose l'échange des dames.",
       "en": "...Qb6 eyes b2: Qb3 guards it and offers a queen trade.",
       "es": "...Db6 apunta a b2: Db3 lo protege y ofrece el cambio de damas.",
-      "pt-br": "...Db6 mira b2: Db3 o protege e oferece a troca de damas."
+      "pt-br": "...Db6 mira b2: Db3 o protege e oferece a troca de damas.",
+      "de": "...Db6 zielt auf b2: Db3 deckt ihn und bietet den Damentausch an."
     },
     "londonBe2": {
       "fr": "Contre l'Est-indienne, Fe2 plutôt que Fd3 : le fou ne craint plus la fourchette ...e5-e4.",
       "en": "Against the King's Indian, Be2 rather than Bd3: the bishop no longer fears the ...e5-e4 fork.",
       "es": "Contra la India de Rey, Ae2 mejor que Ad3: el alfil ya no teme la horquilla ...e5-e4.",
-      "pt-br": "Contra a Índia do Rei, Be2 em vez de Bd3: o bispo não teme mais o garfo ...e5-e4."
+      "pt-br": "Contra a Índia do Rei, Be2 em vez de Bd3: o bispo não teme mais o garfo ...e5-e4.",
+      "de": "Gegen Königsindisch Le2 statt Ld3: Der Läufer fürchtet die Gabel ...e5-e4 nicht mehr."
     },
     "londonH3": {
       "fr": "h3 donne au fou une retraite en h2, d'où il tient toujours e5.",
       "en": "h3 gives the bishop a retreat to h2, from where it still covers e5.",
       "es": "h3 da al alfil una retirada a h2, desde donde sigue controlando e5.",
-      "pt-br": "h3 dá ao bispo uma retirada em h2, de onde ainda controla e5."
+      "pt-br": "h3 dá ao bispo uma retirada em h2, de onde ainda controla e5.",
+      "de": "h3 gibt dem Läufer ein Rückzugsfeld auf h2, von wo er weiter e5 kontrolliert."
     },
     "londonNc3": {
       "fr": "4.Cc3 lâche b2 : après ...Dxb2, Cb5 vise c7 avec du jeu.",
       "en": "4.Nc3 gives up b2: after ...Qxb2, Nb5 eyes c7 with play.",
       "es": "4.Cc3 entrega b2: tras ...Dxb2, Cb5 apunta a c7 con juego.",
-      "pt-br": "4.Cc3 entrega b2: após ...Dxb2, Cb5 mira c7 com jogo."
+      "pt-br": "4.Cc3 entrega b2: após ...Dxb2, Cb5 mira c7 com jogo.",
+      "de": "4.Sc3 gibt b2 her: Nach ...Dxb2 zielt Sb5 auf c7, mit Spiel."
     },
     "ruyBb5": {
       "fr": "Le fou attaque le cavalier qui défend e5 : toute l'idée de l'Espagnole.",
       "en": "The bishop attacks the knight guarding e5: the whole idea of the Ruy Lopez.",
       "es": "El alfil ataca al caballo que defiende e5: toda la idea de la Española.",
-      "pt-br": "O bispo ataca o cavalo que defende e5: toda a ideia da Ruy López."
+      "pt-br": "O bispo ataca o cavalo que defende e5: toda a ideia da Ruy López.",
+      "de": "Der Läufer greift den Springer an, der e5 deckt: die ganze Idee der Spanischen Partie."
     },
     "ruyCastle": {
       "fr": "Le roque d'abord : si ...Cxe4, Te1 et d4 reprennent le pion.",
       "en": "Castle first: if ...Nxe4, Re1 and d4 win the pawn back.",
       "es": "Primero el enroque: si ...Cxe4, Te1 y d4 recuperan el peón.",
-      "pt-br": "Primeiro o roque: se ...Cxe4, Te1 e d4 recuperam o peão."
+      "pt-br": "Primeiro o roque: se ...Cxe4, Te1 e d4 recuperam o peão.",
+      "de": "Erst rochieren: Nach ...Sxe4 holen Te1 und d4 den Bauern zurück."
     },
     "ruyC3": {
       "fr": "c3 prépare d4 et offre au fou une retraite en c2.",
       "en": "c3 prepares d4 and gives the bishop a retreat on c2.",
       "es": "c3 prepara d4 y le da al alfil una retirada en c2.",
-      "pt-br": "c3 prepara d4 e dá ao bispo um recuo em c2."
+      "pt-br": "c3 prepara d4 e dá ao bispo um recuo em c2.",
+      "de": "c3 bereitet d4 vor und gibt dem Läufer ein Rückzugsfeld auf c2."
     },
     "ruyAntiMarshall": {
       "fr": "h3 évite le gambit Marshall, 8.c3 d5, et ôte g4 au fou c8.",
       "en": "h3 sidesteps the Marshall Gambit, 8.c3 d5, and takes g4 from the c8 bishop.",
       "es": "h3 evita el gambito Marshall, 8.c3 d5, y le quita g4 al alfil de c8.",
-      "pt-br": "h3 evita o Gambito Marshall, 8.c3 d5, e tira g4 do bispo de c8."
+      "pt-br": "h3 evita o Gambito Marshall, 8.c3 d5, e tira g4 do bispo de c8.",
+      "de": "h3 umgeht das Marshall-Gambit, 8.c3 d5, und nimmt dem Läufer c8 das Feld g4."
     },
     "openRuyD4": {
       "fr": "d4 ouvre le centre tant que le roi noir y est : le pion se reprend en e5.",
       "en": "d4 opens the center while Black's king is still there: the pawn comes back on e5.",
       "es": "d4 abre el centro mientras el rey negro sigue ahí: el peón se recupera en e5.",
-      "pt-br": "d4 abre o centro enquanto o rei preto ainda está lá: o peão é recuperado em e5."
+      "pt-br": "d4 abre o centro enquanto o rei preto ainda está lá: o peão é recuperado em e5.",
+      "de": "d4 öffnet das Zentrum, solange der schwarze König noch dort steht: Der Bauer kommt auf e5 zurück."
     },
     "berlinD3": {
       "fr": "4.d3 tient e4 et évite la finale berlinoise : le jeu reste riche.",
       "en": "4.d3 holds e4 and avoids the Berlin endgame: the game stays rich.",
       "es": "4.d3 sostiene e4 y evita el final berlinés: el juego sigue rico.",
-      "pt-br": "4.d3 segura e4 e evita o final Berlim: o jogo continua rico."
+      "pt-br": "4.d3 segura e4 e evita o final Berlim: o jogo continua rico.",
+      "de": "4.d3 hält e4 und meidet das Berliner Endspiel: Die Partie bleibt reich an Inhalt."
     },
     "schliemannD3": {
       "fr": "Contre la Schliemann, d3 tient e4 et esquive les complications.",
       "en": "Against the Schliemann, d3 holds e4 and sidesteps the complications.",
       "es": "Contra la Schliemann, d3 sostiene e4 y esquiva las complicaciones.",
-      "pt-br": "Contra a Schliemann, d3 segura e4 e evita as complicações."
+      "pt-br": "Contra a Schliemann, d3 segura e4 e evita as complicações.",
+      "de": "Gegen Schliemann hält d3 e4 und umgeht die Komplikationen."
     },
     "qgC4": {
       "fr": "c4 attaque d5 : un faux gambit, le pion se reprend toujours.",
       "en": "c4 attacks d5: not a real gambit, the pawn always comes back.",
       "es": "c4 ataca d5: un falso gambito, el peón siempre se recupera.",
-      "pt-br": "c4 ataca d5: um falso gambito, o peão sempre é recuperado."
+      "pt-br": "c4 ataca d5: um falso gambito, o peão sempre é recuperado.",
+      "de": "c4 greift d5 an: kein echtes Gambit, der Bauer kommt immer zurück."
     },
     "qgExchange": {
       "fr": "L'échange fixe la structure Carlsbad : le plan sera l'attaque de minorité.",
       "en": "The exchange fixes the Carlsbad structure: the plan is the minority attack.",
       "es": "El cambio fija la estructura Carlsbad: el plan será el ataque de minorías.",
-      "pt-br": "A troca fixa a estrutura Carlsbad: o plano será o ataque de minoria."
+      "pt-br": "A troca fixa a estrutura Carlsbad: o plano será o ataque de minoria.",
+      "de": "Der Abtausch legt die Karlsbader Struktur fest: Der Plan ist der Minoritätsangriff."
     },
     "qgMinority": {
       "fr": "L'attaque de minorité : b5 viendra frapper c6 et laisser un pion faible.",
       "en": "The minority attack: b5 will strike c6 and leave a weak pawn.",
       "es": "El ataque de minorías: b5 golpeará c6 y dejará un peón débil.",
-      "pt-br": "O ataque de minoria: b5 vai golpear c6 e deixar um peão fraco."
+      "pt-br": "O ataque de minoria: b5 vai golpear c6 e deixar um peão fraco.",
+      "de": "Der Minoritätsangriff: b5 schlägt auf c6 ein und hinterlässt einen schwachen Bauern."
     },
     "qgBf4": {
       "fr": "Contre ...Fe7, le fou va en f4 : en g5, il ne clouerait rien.",
       "en": "Against ...Be7, the bishop goes to f4: on g5 it would pin nothing.",
       "es": "Contra ...Ae7, el alfil va a f4: en g5 no clavaría nada.",
-      "pt-br": "Contra ...Be7, o bispo vai para f4: em g5 não cravaria nada."
+      "pt-br": "Contra ...Be7, o bispo vai para f4: em g5 não cravaria nada.",
+      "de": "Gegen ...Le7 geht der Läufer nach f4: Auf g5 würde er nichts fesseln."
     },
     "qgE4": {
       "fr": "...Cxd5 lâche le centre : e4 le prend avec gain de temps.",
       "en": "...Nxd5 gives up the center: e4 takes it with tempo.",
       "es": "...Cxd5 cede el centro: e4 lo ocupa ganando tiempo.",
-      "pt-br": "...Cxd5 cede o centro: e4 o ocupa ganhando tempo."
+      "pt-br": "...Cxd5 cede o centro: e4 o ocupa ganhando tempo.",
+      "de": "...Sxd5 gibt das Zentrum auf: e4 besetzt es mit Tempo."
     },
     "qgA4": {
       "fr": "a4 empêche ...b5, qui garderait le pion c4 : Blanc le reprendra.",
       "en": "a4 stops ...b5, which would hold the c4 pawn: White will win it back.",
       "es": "a4 impide ...b5, que sostendría el peón de c4: las blancas lo recuperarán.",
-      "pt-br": "a4 impede ...b5, que seguraria o peão de c4: as brancas vão recuperá-lo."
+      "pt-br": "a4 impede ...b5, que seguraria o peão de c4: as brancas vão recuperá-lo.",
+      "de": "a4 verhindert ...b5, das den Bauern c4 halten würde: Weiß holt ihn zurück."
     },
     "qgaE3": {
       "fr": "e3 ouvre la diagonale du fou f1, qui reprendra c4.",
       "en": "e3 opens the f1 bishop's diagonal; it will take back on c4.",
       "es": "e3 abre la diagonal del alfil de f1, que recuperará c4.",
-      "pt-br": "e3 abre a diagonal do bispo de f1, que vai recuperar c4."
+      "pt-br": "e3 abre a diagonal do bispo de f1, que vai recuperar c4.",
+      "de": "e3 öffnet die Diagonale des Läufers f1, der auf c4 zurückschlägt."
     },
     "qgaQb3": {
       "fr": "...Fg4 a quitté l'aile dame : Db3 attaque b7.",
       "en": "...Bg4 has left the queenside: Qb3 attacks b7.",
       "es": "...Ag4 dejó el flanco de dama: Db3 ataca b7.",
-      "pt-br": "...Bg4 deixou a ala da dama: Db3 ataca b7."
+      "pt-br": "...Bg4 deixou a ala da dama: Db3 ataca b7.",
+      "de": "...Lg4 hat den Damenflügel verlassen: Db3 greift b7 an."
     },
     "albinG3": {
       "fr": "Contre le contre-gambit Albin, Blanc garde le pion : g3 et Fg2 visent b7 et le grand roque.",
       "en": "Against the Albin Countergambit, White keeps the pawn: g3 and Bg2 aim at b7 and the long castle.",
       "es": "Contra el contragambito Albin, las blancas conservan el peón: g3 y Ag2 apuntan a b7 y al enroque largo.",
-      "pt-br": "Contra o Contragambito Albin, as brancas mantêm o peão: g3 e Bg2 miram b7 e o roque grande."
+      "pt-br": "Contra o Contragambito Albin, as brancas mantêm o peão: g3 e Bg2 miram b7 e o roque grande.",
+      "de": "Gegen Albins Gegengambit behält Weiß den Bauern: g3 und Lg2 zielen auf b7 und die lange Rochade."
     },
     "englishC4": {
       "fr": "1.c4 prend d5 par le côté : une Sicilienne avec un temps de plus.",
       "en": "1.c4 controls d5 from the side: a Sicilian with an extra tempo.",
       "es": "1.c4 controla d5 desde el flanco: una Siciliana con un tiempo de más.",
-      "pt-br": "1.c4 controla d5 pelo flanco: uma Siciliana com um tempo a mais."
+      "pt-br": "1.c4 controla d5 pelo flanco: uma Siciliana com um tempo a mais.",
+      "de": "1.c4 kontrolliert d5 von der Seite: ein Sizilianer mit einem Tempo mehr."
     },
     "englishG3": {
       "fr": "Le fianchetto : le fou g2 pèse sur la grande diagonale et sur d5.",
       "en": "The fianchetto: the g2 bishop bears down the long diagonal and on d5.",
       "es": "El fianchetto: el alfil de g2 pesa sobre la gran diagonal y sobre d5.",
-      "pt-br": "O fianchetto: o bispo de g2 pesa sobre a grande diagonal e sobre d5."
+      "pt-br": "O fianchetto: o bispo de g2 pesa sobre a grande diagonal e sobre d5.",
+      "de": "Das Fianchetto: Der Läufer g2 drückt auf die lange Diagonale und auf d5."
     },
     "englishRb1": {
       "fr": "Tb1 prépare b4-b5 : le jeu de Blanc est à l'aile dame.",
       "en": "Rb1 prepares b4-b5: White's play is on the queenside.",
       "es": "Tb1 prepara b4-b5: el juego blanco está en el flanco de dama.",
-      "pt-br": "Tb1 prepara b4-b5: o jogo das brancas está na ala da dama."
+      "pt-br": "Tb1 prepara b4-b5: o jogo das brancas está na ala da dama.",
+      "de": "Tb1 bereitet b4-b5 vor: Weiß spielt am Damenflügel."
     },
     "englishD4": {
       "fr": "d4 ouvre le centre : la grande diagonale du fou g2 s'éclaire.",
       "en": "d4 opens the center: the long diagonal of the g2 bishop clears.",
       "es": "d4 abre el centro: la gran diagonal del alfil de g2 se despeja.",
-      "pt-br": "d4 abre o centro: a grande diagonal do bispo de g2 se abre."
+      "pt-br": "d4 abre o centro: a grande diagonal do bispo de g2 se abre.",
+      "de": "d4 öffnet das Zentrum: Die lange Diagonale des Läufers g2 wird frei."
     },
     "alapinC3": {
       "fr": "c3 prépare d4 : un centre de pions, sans la théorie de la Sicilienne ouverte.",
       "en": "c3 prepares d4: a pawn center, without the open Sicilian's theory.",
       "es": "c3 prepara d4: un centro de peones, sin la teoría de la Siciliana abierta.",
-      "pt-br": "c3 prepara d4: um centro de peões, sem a teoria da Siciliana aberta."
+      "pt-br": "c3 prepara d4: um centro de peões, sem a teoria da Siciliana aberta.",
+      "de": "c3 bereitet d4 vor: ein Bauernzentrum, ohne die Theorie des Offenen Sizilianers."
     },
     "alapinIqp": {
       "fr": "Un pion isolé en d4 : de l'espace et des pièces actives en échange d'une faiblesse.",
       "en": "An isolated pawn on d4: space and active pieces in exchange for a weakness.",
       "es": "Un peón aislado en d4: espacio y piezas activas a cambio de una debilidad.",
-      "pt-br": "Um peão isolado em d4: espaço e peças ativas em troca de uma fraqueza."
+      "pt-br": "Um peão isolado em d4: espaço e peças ativas em troca de uma fraqueza.",
+      "de": "Ein isolierter Bauer auf d4: Raum und aktive Figuren im Tausch gegen eine Schwäche."
     },
     "alapinE5": {
       "fr": "e5 chasse le cavalier et gagne de l'espace.",
       "en": "e5 chases the knight and gains space.",
       "es": "e5 expulsa al caballo y gana espacio.",
-      "pt-br": "e5 expulsa o cavalo e ganha espaço."
+      "pt-br": "e5 expulsa o cavalo e ganha espaço.",
+      "de": "e5 vertreibt den Springer und gewinnt Raum."
     },
     "frenchAdvanceE5": {
       "fr": "L'avance gagne de l'espace et enferme le fou c8 ; Noir attaquera la chaîne par ...c5 et ...f6.",
       "en": "The advance gains space and shuts in the c8 bishop; Black will attack the chain with ...c5 and ...f6.",
       "es": "El avance gana espacio y encierra el alfil de c8; las negras atacarán la cadena con ...c5 y ...f6.",
-      "pt-br": "O avanço ganha espaço e fecha o bispo de c8; as pretas vão atacar a cadeia com ...c5 e ...f6."
+      "pt-br": "O avanço ganha espaço e fecha o bispo de c8; as pretas vão atacar a cadeia com ...c5 e ...f6.",
+      "de": "Der Vorstoß gewinnt Raum und sperrt den Läufer c8 ein; Schwarz greift die Kette mit ...c5 und ...f6 an."
     },
     "frenchAdvanceC3": {
       "fr": "c3 soutient d4, la base de la chaîne.",
       "en": "c3 supports d4, the base of the chain.",
       "es": "c3 sostiene d4, la base de la cadena.",
-      "pt-br": "c3 sustenta d4, a base da cadeia."
+      "pt-br": "c3 sustenta d4, a base da cadeia.",
+      "de": "c3 stützt d4, die Basis der Kette."
     },
     "frenchAdvanceA3": {
       "fr": "a3 prépare b4 et l'espace à l'aile dame ; contre ...c4, Cbd2 et Tb1 visent b3.",
       "en": "a3 prepares b4 and queenside space; against ...c4, Nbd2 and Rb1 aim for b3.",
       "es": "a3 prepara b4 y espacio en el flanco de dama; contra ...c4, Cbd2 y Tb1 buscan b3.",
-      "pt-br": "a3 prepara b4 e espaço na ala da dama; contra ...c4, Cbd2 e Tb1 buscam b3."
+      "pt-br": "a3 prepara b4 e espaço na ala da dama; contra ...c4, Cbd2 e Tb1 buscam b3.",
+      "de": "a3 bereitet b4 und Raum am Damenflügel vor; gegen ...c4 streben Sbd2 und Tb1 nach b3."
     },
     "caroShort": {
       "fr": "La variante Short : Cf3, Fe2 et le petit roque, sans se presser.",
       "en": "The Short Variation: Nf3, Be2 and castling, without rushing.",
       "es": "La variante Short: Cf3, Ae2 y el enroque corto, sin prisa.",
-      "pt-br": "A Variante Short: Cf3, Be2 e o roque pequeno, sem pressa."
+      "pt-br": "A Variante Short: Cf3, Be2 e o roque pequeno, sem pressa.",
+      "de": "Die Short-Variante: Sf3, Le2 und kurze Rochade, ohne Eile."
     },
     "scandiNc3": {
       "fr": "Cc3 chasse la dame avec gain de temps.",
       "en": "Nc3 chases the queen with tempo.",
       "es": "Cc3 expulsa a la dama ganando tiempo.",
-      "pt-br": "Cc3 expulsa a dama ganhando tempo."
+      "pt-br": "Cc3 expulsa a dama ganhando tempo.",
+      "de": "Sc3 vertreibt die Dame mit Tempo."
     },
     "pircBe3": {
       "fr": "Fe3 et Dd2, puis Fh6 : l'attaque 150 vise le fou g7 et le roque.",
       "en": "Be3 and Qd2, then Bh6: the 150 Attack goes for the g7 bishop and the castled king.",
       "es": "Ae3 y Dd2, luego Ah6: el ataque 150 apunta al alfil de g7 y al enroque.",
-      "pt-br": "Be3 e Dd2, depois Bh6: o Ataque 150 mira o bispo de g7 e o roque."
+      "pt-br": "Be3 e Dd2, depois Bh6: o Ataque 150 mira o bispo de g7 e o roque.",
+      "de": "Le3 und Dd2, dann Lh6: Der 150-Angriff zielt auf den Läufer g7 und den rochierten König."
     },
     "caroC6": {
       "fr": "...c6 prépare ...d5 sans enfermer le fou c8, au contraire de la Française.",
       "en": "...c6 prepares ...d5 without shutting in the c8 bishop, unlike the French.",
       "es": "...c6 prepara ...d5 sin encerrar el alfil de c8, a diferencia de la Francesa.",
-      "pt-br": "...c6 prepara ...d5 sem fechar o bispo de c8, ao contrário da Francesa."
+      "pt-br": "...c6 prepara ...d5 sem fechar o bispo de c8, ao contrário da Francesa.",
+      "de": "...c6 bereitet ...d5 vor, ohne den Läufer c8 einzusperren, anders als Französisch."
     },
     "caroBf5": {
       "fr": "Le fou sort avant ...e6, qui l'enfermerait.",
       "en": "The bishop comes out before ...e6 would shut it in.",
       "es": "El alfil sale antes de que ...e6 lo encierre.",
-      "pt-br": "O bispo sai antes que ...e6 o feche."
+      "pt-br": "O bispo sai antes que ...e6 o feche.",
+      "de": "Der Läufer kommt heraus, bevor ...e6 ihn einsperrt."
     },
     "caroC5": {
       "fr": "...c5 frappe la chaîne de pions blanche à sa base, d4.",
       "en": "...c5 strikes White's pawn chain at its base, d4.",
       "es": "...c5 golpea la cadena de peones blanca en su base, d4.",
-      "pt-br": "...c5 golpeia a cadeia de peões branca na sua base, d4."
+      "pt-br": "...c5 golpeia a cadeia de peões branca na sua base, d4.",
+      "de": "...c5 greift die weiße Bauernkette an ihrer Basis an, d4."
     },
     "caroH5": {
       "fr": "...h5 arrête h4-h5, qui chasserait le fou.",
       "en": "...h5 stops h4-h5, which would chase the bishop.",
       "es": "...h5 frena h4-h5, que expulsaría al alfil.",
-      "pt-br": "...h5 impede h4-h5, que expulsaria o bispo."
+      "pt-br": "...h5 impede h4-h5, que expulsaria o bispo.",
+      "de": "...h5 stoppt h4-h5, das den Läufer vertreiben würde."
     },
     "caroH6": {
       "fr": "...h6 garde le fou : quand h5 le chasse, il se replie en h7.",
       "en": "...h6 keeps the bishop: when h5 chases it, it drops back to h7.",
       "es": "...h6 conserva el alfil: cuando h5 lo expulsa, se repliega a h7.",
-      "pt-br": "...h6 preserva o bispo: quando h5 o expulsa, ele recua para h7."
+      "pt-br": "...h6 preserva o bispo: quando h5 o expulsa, ele recua para h7.",
+      "de": "...h6 behält den Läufer: Wenn h5 ihn vertreibt, geht er nach h7 zurück."
     },
     "caroNd7": {
       "fr": "...Cd7 empêche Ce5, qui attaquerait le fou g6.",
       "en": "...Nd7 stops Ne5, which would hit the g6 bishop.",
       "es": "...Cd7 impide Ce5, que atacaría el alfil de g6.",
-      "pt-br": "...Cd7 impede Ce5, que atacaria o bispo de g6."
+      "pt-br": "...Cd7 impede Ce5, que atacaria o bispo de g6.",
+      "de": "...Sd7 verhindert Se5, das den Läufer g6 angreifen würde."
     },
     "caroE6": {
       "fr": "Une structure solide, sans concession : plus tard, ...c5 contestera d4.",
       "en": "A solid structure, with no concession: later, ...c5 will challenge d4.",
       "es": "Una estructura sólida, sin concesiones: más adelante, ...c5 disputará d4.",
-      "pt-br": "Uma estrutura sólida, sem concessões: mais tarde, ...c5 vai disputar d4."
+      "pt-br": "Uma estrutura sólida, sem concessões: mais tarde, ...c5 vai disputar d4.",
+      "de": "Eine solide Struktur ohne Zugeständnis: Später macht ...c5 d4 den Platz streitig."
     },
     "caroExchangeBd3": {
       "fr": "Fd3 interdit ...Ff5 : le fou noir ira en g4.",
       "en": "Bd3 rules out ...Bf5: Black's bishop goes to g4 instead.",
       "es": "Ad3 impide ...Af5: el alfil negro irá a g4.",
-      "pt-br": "Bd3 impede ...Bf5: o bispo preto irá para g4."
+      "pt-br": "Bd3 impede ...Bf5: o bispo preto irá para g4.",
+      "de": "Ld3 verhindert ...Lf5: Der schwarze Läufer geht stattdessen nach g4."
     },
     "caroQb3": {
       "fr": "Db3 attaque b7 : ...Dd7 le défend.",
       "en": "Qb3 hits b7: ...Qd7 guards it.",
       "es": "Db3 ataca b7: ...Dd7 lo defiende.",
-      "pt-br": "Db3 ataca b7: ...Dd7 o defende."
+      "pt-br": "Db3 ataca b7: ...Dd7 o defende.",
+      "de": "Db3 greift b7 an: ...Dd7 deckt ihn."
     },
     "caroCarlsbad": {
       "fr": "Une structure Carlsbad aux couleurs inversées : à Noir l'attaque de minorité ...b5-b4.",
       "en": "A Carlsbad structure with colors reversed: Black has the minority attack ...b5-b4.",
       "es": "Una estructura Carlsbad con colores invertidos: las negras tienen el ataque de minorías ...b5-b4.",
-      "pt-br": "Uma estrutura Carlsbad com cores invertidas: as pretas têm o ataque de minoria ...b5-b4."
+      "pt-br": "Uma estrutura Carlsbad com cores invertidas: as pretas têm o ataque de minoria ...b5-b4.",
+      "de": "Eine Karlsbader Struktur mit vertauschten Farben: Schwarz hat den Minoritätsangriff ...b5-b4."
     },
     "caroIqp": {
       "fr": "Le pion d4 est isolé : bloque la case d5 et échange les pièces.",
       "en": "The d4 pawn is isolated: blockade d5 and trade pieces.",
       "es": "El peón de d4 está aislado: bloquea la casilla d5 y cambia piezas.",
-      "pt-br": "O peão de d4 está isolado: bloqueie a casa d5 e troque peças."
+      "pt-br": "O peão de d4 está isolado: bloqueie a casa d5 e troque peças.",
+      "de": "Der Bauer d4 ist isoliert: Blockiere d5 und tausche Figuren."
     },
     "caroTwoKnights": {
       "fr": "Noir cède la paire de fous contre un centre solide et un développement rapide.",
       "en": "Black gives up the bishop pair for a solid center and quick development.",
       "es": "Las negras ceden la pareja de alfiles a cambio de un centro sólido y un desarrollo rápido.",
-      "pt-br": "As pretas cedem o par de bispos em troca de um centro sólido e um desenvolvimento rápido."
+      "pt-br": "As pretas cedem o par de bispos em troca de um centro sólido e um desenvolvimento rápido.",
+      "de": "Schwarz gibt das Läuferpaar für ein solides Zentrum und schnelle Entwicklung."
     },
     "qgdE6": {
       "fr": "...e6 tient d5 et libère le fou f8, mais enferme le fou c8 : tout le défi de la défense.",
       "en": "...e6 holds d5 and frees the f8 bishop, but shuts in the c8 bishop: the defense's whole challenge.",
       "es": "...e6 sostiene d5 y libera el alfil de f8, pero encierra el de c8: todo el reto de la defensa.",
-      "pt-br": "...e6 segura d5 e libera o bispo de f8, mas fecha o de c8: todo o desafio da defesa."
+      "pt-br": "...e6 segura d5 e libera o bispo de f8, mas fecha o de c8: todo o desafio da defesa.",
+      "de": "...e6 hält d5 und befreit den Läufer f8, sperrt aber den Läufer c8 ein: die ganze Aufgabe dieser Verteidigung."
     },
     "qgdLasker": {
       "fr": "La défense Lasker : ...Ce4 libère le jeu en échangeant deux paires de pièces mineures.",
       "en": "The Lasker Defense: ...Ne4 frees the game by trading two pairs of minor pieces.",
       "es": "La defensa Lasker: ...Ce4 libera el juego cambiando dos parejas de piezas menores.",
-      "pt-br": "A defesa Lasker: ...Ce4 libera o jogo trocando dois pares de peças menores."
+      "pt-br": "A defesa Lasker: ...Ce4 libera o jogo trocando dois pares de peças menores.",
+      "de": "Die Lasker-Verteidigung: ...Se4 befreit das Spiel durch den Tausch zweier Leichtfigurenpaare."
     },
     "qgdOpenBishop": {
       "fr": "Après ...exd5, la diagonale du fou c8 s'ouvre enfin.",
       "en": "After ...exd5, the c8 bishop's diagonal opens at last.",
       "es": "Tras ...exd5, la diagonal del alfil de c8 por fin se abre.",
-      "pt-br": "Após ...exd5, a diagonal do bispo de c8 enfim se abre."
+      "pt-br": "Após ...exd5, a diagonal do bispo de c8 enfim se abre.",
+      "de": "Nach ...exd5 öffnet sich endlich die Diagonale des Läufers c8."
     },
     "qgdMinority": {
       "fr": "Structure Carlsbad : Blanc prépare l'attaque de minorité b4-b5 contre c6 ; Noir compte sur l'activité de ses pièces.",
       "en": "Carlsbad structure: White prepares the b4-b5 minority attack against c6; Black relies on active pieces.",
       "es": "Estructura Carlsbad: las blancas preparan el ataque de minorías b4-b5 contra c6; las negras confían en la actividad de sus piezas.",
-      "pt-br": "Estrutura Carlsbad: as brancas preparam o ataque de minoria b4-b5 contra c6; as pretas contam com a atividade das peças."
+      "pt-br": "Estrutura Carlsbad: as brancas preparam o ataque de minoria b4-b5 contra c6; as pretas contam com a atividade das peças.",
+      "de": "Karlsbader Struktur: Weiß bereitet den Minoritätsangriff b4-b5 gegen c6 vor; Schwarz setzt auf aktive Figuren."
     },
     "qgdNf8": {
       "fr": "Le cavalier passe par f8 vers g6 ou e6, près de son roi.",
       "en": "The knight goes via f8 to g6 or e6, close to its king.",
       "es": "El caballo pasa por f8 hacia g6 o e6, cerca de su rey.",
-      "pt-br": "O cavalo passa por f8 rumo a g6 ou e6, perto do seu rei."
+      "pt-br": "O cavalo passa por f8 rumo a g6 ou e6, perto do seu rei.",
+      "de": "Der Springer geht über f8 nach g6 oder e6, nah an seinen König."
     },
     "qgdC5": {
       "fr": "...c5 frappe d4 aussitôt, avant que Blanc ne s'installe.",
       "en": "...c5 strikes d4 at once, before White settles in.",
       "es": "...c5 golpea d4 de inmediato, antes de que las blancas se asienten.",
-      "pt-br": "...c5 golpeia d4 de imediato, antes que as brancas se instalem."
+      "pt-br": "...c5 golpeia d4 de imediato, antes que as brancas se instalem.",
+      "de": "...c5 greift d4 sofort an, bevor Weiß sich einrichtet."
     },
     "qgdE5": {
       "fr": "...e5, la poussée libératrice : le centre s'ouvre et le fou c8 respire.",
       "en": "...e5, the freeing push: the center opens and the c8 bishop breathes.",
       "es": "...e5, el avance liberador: el centro se abre y el alfil de c8 respira.",
-      "pt-br": "...e5, o avanço libertador: o centro se abre e o bispo de c8 respira."
+      "pt-br": "...e5, o avanço libertador: o centro se abre e o bispo de c8 respira.",
+      "de": "...e5, der befreiende Vorstoß: Das Zentrum öffnet sich, und der Läufer c8 bekommt Luft."
     },
     "catalanDxc4": {
       "fr": "Le Catalan ouvert : ...dxc4 prend le pion, ...a6 et ...b5 gagnent du temps sur la dame.",
       "en": "The Open Catalan: ...dxc4 takes the pawn, ...a6 and ...b5 gain time on the queen.",
       "es": "La Catalana abierta: ...dxc4 toma el peón, ...a6 y ...b5 ganan tiempo sobre la dama.",
-      "pt-br": "A Catalã aberta: ...dxc4 toma o peão, ...a6 e ...b5 ganham tempo sobre a dama."
+      "pt-br": "A Catalã aberta: ...dxc4 toma o peão, ...a6 e ...b5 ganham tempo sobre a dama.",
+      "de": "Offenes Katalanisch: ...dxc4 nimmt den Bauern, ...a6 und ...b5 gewinnen Tempo gegen die Dame."
     },
     "catalanBb7": {
       "fr": "Le fou c8 trouve la grande diagonale, face à celui de g2.",
       "en": "The c8 bishop finds the long diagonal, facing the one on g2.",
       "es": "El alfil de c8 encuentra la gran diagonal, frente al de g2.",
-      "pt-br": "O bispo de c8 encontra a grande diagonal, diante do de g2."
+      "pt-br": "O bispo de c8 encontra a grande diagonal, diante do de g2.",
+      "de": "Der Läufer c8 findet die lange Diagonale, gegenüber dem Läufer auf g2."
     },
     "bdgE6": {
       "fr": "Un pion de plus : ...e6 et ...Fe7, la défense Euwe, développe sans prendre de risque.",
       "en": "A pawn up: ...e6 and ...Be7, the Euwe Defense, develops without risk.",
       "es": "Un peón de más: ...e6 y ...Ae7, la defensa Euwe, desarrolla sin riesgos.",
-      "pt-br": "Um peão a mais: ...e6 e ...Be7, a defesa Euwe, desenvolve sem riscos."
+      "pt-br": "Um peão a mais: ...e6 e ...Be7, a defesa Euwe, desenvolve sem riscos.",
+      "de": "Ein Bauer mehr: ...e6 und ...Le7, die Euwe-Verteidigung, entwickelt ohne Risiko."
     },
     "flankE6": {
       "fr": "1...e6 vise ...d5 : la structure du Gambit Dame refusé contre 1.c4.",
       "en": "1...e6 aims for ...d5: the Queen's Gambit Declined structure against 1.c4.",
       "es": "1...e6 busca ...d5: la estructura del Gambito de Dama rehusado contra 1.c4.",
-      "pt-br": "1...e6 busca ...d5: a estrutura do Gambito da Dama recusado contra 1.c4."
+      "pt-br": "1...e6 busca ...d5: a estrutura do Gambito da Dama recusado contra 1.c4.",
+      "de": "1...e6 strebt ...d5 an: die Struktur des Abgelehnten Damengambits gegen 1.c4."
     },
     "sicilianC5": {
       "fr": "...c5 contrôle d4 par le côté : le déséquilibre dès le premier coup.",
       "en": "...c5 controls d4 from the side: imbalance from move one.",
       "es": "...c5 controla d4 desde el flanco: desequilibrio desde la primera jugada.",
-      "pt-br": "...c5 controla d4 pelo flanco: desequilíbrio desde o primeiro lance."
+      "pt-br": "...c5 controla d4 pelo flanco: desequilíbrio desde o primeiro lance.",
+      "de": "...c5 kontrolliert d4 von der Seite: Ungleichgewicht ab dem ersten Zug."
     },
     "sicilianCxd4": {
       "fr": "Un pion de l'aile contre un pion central : Noir garde la majorité au centre et la colonne c.",
       "en": "A wing pawn for a center pawn: Black keeps the central majority and the c-file.",
       "es": "Un peón de flanco por uno central: las negras conservan la mayoría central y la columna c.",
-      "pt-br": "Um peão de flanco por um central: as pretas mantêm a maioria central e a coluna c."
+      "pt-br": "Um peão de flanco por um central: as pretas mantêm a maioria central e a coluna c.",
+      "de": "Ein Flügelbauer gegen einen Zentrumsbauern: Schwarz behält die Mehrheit im Zentrum und die c-Linie."
     },
     "najdorfA6": {
       "fr": "...a6 ôte b5 aux pièces blanches et prépare ...e5 ou ...b5.",
       "en": "...a6 takes b5 from White's pieces and prepares ...e5 or ...b5.",
       "es": "...a6 le quita b5 a las piezas blancas y prepara ...e5 o ...b5.",
-      "pt-br": "...a6 tira b5 das peças brancas e prepara ...e5 ou ...b5."
+      "pt-br": "...a6 tira b5 das peças brancas e prepara ...e5 ou ...b5.",
+      "de": "...a6 nimmt den weißen Figuren das Feld b5 und bereitet ...e5 oder ...b5 vor."
     },
     "najdorfE5": {
       "fr": "...e5 chasse le cavalier et prend sa part du centre : d5 devient la case clé.",
       "en": "...e5 chases the knight and claims the center: d5 becomes the key square.",
       "es": "...e5 expulsa al caballo y reclama el centro: d5 pasa a ser la casilla clave.",
-      "pt-br": "...e5 expulsa o cavalo e reivindica o centro: d5 vira a casa-chave."
+      "pt-br": "...e5 expulsa o cavalo e reivindica o centro: d5 vira a casa-chave.",
+      "de": "...e5 vertreibt den Springer und beansprucht das Zentrum: d5 wird das Schlüsselfeld."
     },
     "najdorfB5": {
       "fr": "Roques opposés : la course est lancée, ...b4 chassera le cavalier c3.",
       "en": "Opposite castling: the race is on, ...b4 will chase the c3 knight.",
       "es": "Enroques opuestos: empieza la carrera, ...b4 expulsará al caballo de c3.",
-      "pt-br": "Roques opostos: a corrida começou, ...b4 vai expulsar o cavalo de c3."
+      "pt-br": "Roques opostos: a corrida começou, ...b4 vai expulsar o cavalo de c3.",
+      "de": "Entgegengesetzte Rochaden: Das Rennen läuft, ...b4 vertreibt den Springer c3."
     },
     "alapinNf6": {
       "fr": "...Cf6 attaque e4 : e5 chasse le cavalier, mais le pion avancé devient une cible.",
       "en": "...Nf6 attacks e4: e5 chases the knight, but the advanced pawn becomes a target.",
       "es": "...Cf6 ataca e4: e5 expulsa al caballo, pero el peón avanzado se vuelve un blanco.",
-      "pt-br": "...Cf6 ataca e4: e5 expulsa o cavalo, mas o peão avançado vira um alvo."
+      "pt-br": "...Cf6 ataca e4: e5 expulsa o cavalo, mas o peão avançado vira um alvo.",
+      "de": "...Sf6 greift e4 an: e5 vertreibt den Springer, doch der vorgerückte Bauer wird zur Zielscheibe."
     },
     "frenchE6": {
       "fr": "...e6 prépare ...d5 : une structure solide, au prix du fou c8 enfermé.",
       "en": "...e6 prepares ...d5: a solid structure, at the cost of a shut-in c8 bishop.",
       "es": "...e6 prepara ...d5: una estructura sólida, al precio de encerrar el alfil de c8.",
-      "pt-br": "...e6 prepara ...d5: uma estrutura sólida, ao preço de fechar o bispo de c8."
+      "pt-br": "...e6 prepara ...d5: uma estrutura sólida, ao preço de fechar o bispo de c8.",
+      "de": "...e6 bereitet ...d5 vor: eine solide Struktur, um den Preis eines eingesperrten Läufers c8."
     },
     "frenchQb6": {
       "fr": "La dame presse d4 et vise b2.",
       "en": "The queen presses d4 and eyes b2.",
       "es": "La dama presiona d4 y apunta a b2.",
-      "pt-br": "A dama pressiona d4 e mira b2."
+      "pt-br": "A dama pressiona d4 e mira b2.",
+      "de": "Die Dame drückt auf d4 und zielt auf b2."
     },
     "frenchC4": {
       "fr": "...c4 bloque l'aile dame et empêche b4 ; Blanc cherchera b3.",
       "en": "...c4 locks the queenside and stops b4; White will look for b3.",
       "es": "...c4 bloquea el flanco de dama e impide b4; las blancas buscarán b3.",
-      "pt-br": "...c4 bloqueia a ala da dama e impede b4; as brancas vão buscar b3."
+      "pt-br": "...c4 bloqueia a ala da dama e impede b4; as brancas vão buscar b3.",
+      "de": "...c4 blockiert den Damenflügel und verhindert b4; Weiß sucht b3."
     },
     "frenchF6": {
       "fr": "...f6 frappe la tête de la chaîne, e5.",
       "en": "...f6 strikes the head of the chain, e5.",
       "es": "...f6 golpea la cabeza de la cadena, e5.",
-      "pt-br": "...f6 golpeia a cabeça da cadeia, e5."
+      "pt-br": "...f6 golpeia a cabeça da cadeia, e5.",
+      "de": "...f6 greift die Spitze der Kette an, e5."
     },
     "frenchMilnerBarry": {
       "fr": "Le gambit Milner-Barry accepté : un pion de plus, contre l'avance de développement blanche.",
       "en": "The Milner-Barry Gambit accepted: an extra pawn, against White's lead in development.",
       "es": "El gambito Milner-Barry aceptado: un peón de más, frente a la ventaja de desarrollo blanca.",
-      "pt-br": "O Gambito Milner-Barry aceito: um peão a mais, contra a vantagem de desenvolvimento das brancas."
+      "pt-br": "O Gambito Milner-Barry aceito: um peão a mais, contra a vantagem de desenvolvimento das brancas.",
+      "de": "Das angenommene Milner-Barry-Gambit: ein Bauer mehr, gegen den weißen Entwicklungsvorsprung."
     },
     "frenchBc5": {
       "fr": "Le fou f8 sort en c5 et défie le fou e3, gardien de d4.",
       "en": "The f8 bishop comes out to c5 and challenges the e3 bishop, guardian of d4.",
       "es": "El alfil de f8 sale a c5 y desafía al alfil de e3, guardián de d4.",
-      "pt-br": "O bispo de f8 sai para c5 e desafia o bispo de e3, guardião de d4."
+      "pt-br": "O bispo de f8 sai para c5 e desafia o bispo de e3, guardião de d4.",
+      "de": "Der Läufer f8 geht nach c5 und fordert den Läufer e3 heraus, den Wächter von d4."
     },
     "frenchBurn": {
       "fr": "La variante Burn : ...dxe4 cède le centre contre un jeu simple et la paire de fous.",
       "en": "The Burn Variation: ...dxe4 gives up the center for simple play and the bishop pair.",
       "es": "La variante Burn: ...dxe4 cede el centro a cambio de un juego simple y la pareja de alfiles.",
-      "pt-br": "A Variante Burn: ...dxe4 cede o centro em troca de jogo simples e do par de bispos."
+      "pt-br": "A Variante Burn: ...dxe4 cede o centro em troca de jogo simples e do par de bispos.",
+      "de": "Die Burn-Variante: ...dxe4 gibt das Zentrum für einfaches Spiel und das Läuferpaar auf."
     },
     "frenchQxd5": {
       "fr": "...Dxd5 évite le pion isolé : la dame sera chassée, mais la structure reste saine.",
       "en": "...Qxd5 avoids the isolated pawn: the queen will be chased, but the structure stays sound.",
       "es": "...Dxd5 evita el peón aislado: la dama será hostigada, pero la estructura sigue sana.",
-      "pt-br": "...Dxd5 evita o peão isolado: a dama será perseguida, mas a estrutura segue sã."
+      "pt-br": "...Dxd5 evita o peão isolado: a dama será perseguida, mas a estrutura segue sã.",
+      "de": "...Dxd5 vermeidet den isolierten Bauern: Die Dame wird gejagt, aber die Struktur bleibt gesund."
     },
     "frenchExchange": {
       "fr": "Structure symétrique : le fou c8 est libéré, l'égalité vient facilement.",
       "en": "A symmetrical structure: the c8 bishop is free, equality comes easily.",
       "es": "Estructura simétrica: el alfil de c8 queda libre, la igualdad llega fácil.",
-      "pt-br": "Estrutura simétrica: o bispo de c8 fica livre, a igualdade vem fácil."
+      "pt-br": "Estrutura simétrica: o bispo de c8 fica livre, a igualdade vem fácil.",
+      "de": "Eine symmetrische Struktur: Der Läufer c8 ist frei, der Ausgleich kommt leicht."
     },
     "openE5": {
       "fr": "...e5 prend sa part du centre : la réponse classique.",
       "en": "...e5 claims its share of the center: the classical reply.",
       "es": "...e5 reclama su parte del centro: la respuesta clásica.",
-      "pt-br": "...e5 reivindica sua parte do centro: a resposta clássica."
+      "pt-br": "...e5 reivindica sua parte do centro: a resposta clássica.",
+      "de": "...e5 beansprucht seinen Teil des Zentrums: die klassische Antwort."
     },
     "morphyA6": {
       "fr": "...a6 questionne le fou : après Fxc6 dxc6, Cxe5? Dd4 reprend le pion.",
       "en": "...a6 questions the bishop: after Bxc6 dxc6, Nxe5? Qd4 wins the pawn back.",
       "es": "...a6 cuestiona al alfil: tras Axc6 dxc6, Cxe5? Dd4 recupera el peón.",
-      "pt-br": "...a6 questiona o bispo: após Bxc6 dxc6, Cxe5? Dd4 recupera o peão."
+      "pt-br": "...a6 questiona o bispo: após Bxc6 dxc6, Cxe5? Dd4 recupera o peão.",
+      "de": "...a6 stellt den Läufer zur Rede: Nach Lxc6 dxc6 Sxe5? holt Dd4 den Bauern zurück."
     },
     "chigorinNa5": {
       "fr": "...Ca5 chasse le fou de la diagonale a2-g8 et prépare ...c5.",
       "en": "...Na5 drives the bishop off the a2-g8 diagonal and prepares ...c5.",
       "es": "...Ca5 echa al alfil de la diagonal a2-g8 y prepara ...c5.",
-      "pt-br": "...Ca5 tira o bispo da diagonal a2-g8 e prepara ...c5."
+      "pt-br": "...Ca5 tira o bispo da diagonal a2-g8 e prepara ...c5.",
+      "de": "...Sa5 vertreibt den Läufer von der Diagonale a2-g8 und bereitet ...c5 vor."
     },
     "chigorinQc7": {
       "fr": "La dame soutient e5 : la structure de la Tchigorine.",
       "en": "The queen supports e5: the Chigorin set-up.",
       "es": "La dama sostiene e5: el esquema de la Chigorin.",
-      "pt-br": "A dama sustenta e5: o esquema da Chigorin."
+      "pt-br": "A dama sustenta e5: o esquema da Chigorin.",
+      "de": "Die Dame stützt e5: der Aufbau der Tschigorin-Verteidigung."
     },
     "morphyDxc6": {
       "fr": "...dxc6 ouvre les lignes du fou c8 et de la dame : la paire de fous compense les pions doublés.",
       "en": "...dxc6 opens lines for the c8 bishop and the queen: the bishop pair makes up for the doubled pawns.",
       "es": "...dxc6 abre líneas al alfil de c8 y a la dama: la pareja de alfiles compensa los peones doblados.",
-      "pt-br": "...dxc6 abre linhas para o bispo de c8 e a dama: o par de bispos compensa os peões dobrados."
+      "pt-br": "...dxc6 abre linhas para o bispo de c8 e a dama: o par de bispos compensa os peões dobrados.",
+      "de": "...dxc6 öffnet Linien für den Läufer c8 und die Dame: Das Läuferpaar wiegt die Doppelbauern auf."
     },
     "giuocoBc5": {
       "fr": "Le fou vise f2, comme le fou blanc vise f7.",
       "en": "The bishop eyes f2, as White's bishop eyes f7.",
       "es": "El alfil apunta a f2, como el alfil blanco apunta a f7.",
-      "pt-br": "O bispo mira f2, como o bispo branco mira f7."
+      "pt-br": "O bispo mira f2, como o bispo branco mira f7.",
+      "de": "Der Läufer zielt auf f2, so wie der weiße Läufer auf f7 zielt."
     },
     "evansBa5": {
       "fr": "Le gambit Evans accepté : un pion de plus, et ...Fa5 cloue c3.",
       "en": "The Evans Gambit accepted: an extra pawn, and ...Ba5 pins c3.",
       "es": "El gambito Evans aceptado: un peón de más, y ...Aa5 clava c3.",
-      "pt-br": "O Gambito Evans aceito: um peão a mais, e ...Ba5 crava c3."
+      "pt-br": "O Gambito Evans aceito: um peão a mais, e ...Ba5 crava c3.",
+      "de": "Das angenommene Evans-Gambit: ein Bauer mehr, und ...La5 fesselt c3."
     },
     "giuocoD5": {
       "fr": "...d5 attaque le fou et répond au centre par le centre.",
       "en": "...d5 hits the bishop and answers the center with the center.",
       "es": "...d5 ataca al alfil y responde al centro con el centro.",
-      "pt-br": "...d5 ataca o bispo e responde ao centro com o centro."
+      "pt-br": "...d5 ataca o bispo e responde ao centro com o centro.",
+      "de": "...d5 greift den Läufer an und antwortet auf das Zentrum mit dem Zentrum."
     },
     "scotchQe7": {
       "fr": "...De7 attaque e5 : De2 le tient, mais enferme le fou f1.",
       "en": "...Qe7 attacks e5: Qe2 holds it, but shuts in the f1 bishop.",
       "es": "...De7 ataca e5: De2 lo sostiene, pero encierra el alfil de f1.",
-      "pt-br": "...De7 ataca e5: De2 o segura, mas fecha o bispo de f1."
+      "pt-br": "...De7 ataca e5: De2 o segura, mas fecha o bispo de f1.",
+      "de": "...De7 greift e5 an: De2 hält ihn, sperrt aber den Läufer f1 ein."
     },
     "scotchBa6": {
       "fr": "Le fou cloue c4 contre la dame e2.",
       "en": "The bishop pins c4 against the queen on e2.",
       "es": "El alfil clava c4 contra la dama de e2.",
-      "pt-br": "O bispo crava c4 contra a dama de e2."
+      "pt-br": "O bispo crava c4 contra a dama de e2.",
+      "de": "Der Läufer fesselt c4 gegen die Dame auf e2."
     },
     "kgD6": {
       "fr": "La défense Fischer : ...d6 ôte e5 au cavalier, puis ...g5 garde le pion f4.",
       "en": "The Fischer Defense: ...d6 takes e5 from the knight, then ...g5 holds the f4 pawn.",
       "es": "La defensa Fischer: ...d6 le quita e5 al caballo, y luego ...g5 sostiene el peón de f4.",
-      "pt-br": "A Defesa Fischer: ...d6 tira e5 do cavalo, e depois ...g5 segura o peão de f4."
+      "pt-br": "A Defesa Fischer: ...d6 tira e5 do cavalo, e depois ...g5 segura o peão de f4.",
+      "de": "Die Fischer-Verteidigung: ...d6 nimmt dem Springer das Feld e5, dann hält ...g5 den Bauern f4."
     },
     "viennaD5": {
       "fr": "...d5, la réponse saine : le centre s'ouvre avant que f4 ne gêne.",
       "en": "...d5, the sound reply: the center opens before f4 gets going.",
       "es": "...d5, la respuesta sana: el centro se abre antes de que f4 moleste.",
-      "pt-br": "...d5, a resposta sã: o centro se abre antes que f4 incomode."
+      "pt-br": "...d5, a resposta sã: o centro se abre antes que f4 incomode.",
+      "de": "...d5, die gesunde Antwort: Das Zentrum öffnet sich, bevor f4 stören kann."
     },
     "centerNc6": {
       "fr": "...Cc6 chasse la dame avec gain de temps.",
       "en": "...Nc6 chases the queen with tempo.",
       "es": "...Cc6 expulsa a la dama ganando tiempo.",
-      "pt-br": "...Cc6 expulsa a dama ganhando tempo."
+      "pt-br": "...Cc6 expulsa a dama ganhando tempo.",
+      "de": "...Sc6 vertreibt die Dame mit Tempo."
     },
     "slavC6": {
       "fr": "...c6 tient d5 sans enfermer le fou c8, au contraire du Gambit Dame refusé.",
       "en": "...c6 holds d5 without shutting in the c8 bishop, unlike the Queen's Gambit Declined.",
       "es": "...c6 sostiene d5 sin encerrar el alfil de c8, a diferencia del Gambito de dama rehusado.",
-      "pt-br": "...c6 segura d5 sem fechar o bispo de c8, ao contrário do Gambito da Dama recusado."
+      "pt-br": "...c6 segura d5 sem fechar o bispo de c8, ao contrário do Gambito da Dama recusado.",
+      "de": "...c6 hält d5, ohne den Läufer c8 einzusperren, anders als im Abgelehnten Damengambit."
     },
     "slavDxc4": {
       "fr": "...dxc4 prend le pion : si Blanc tarde, ...b5 le garde.",
       "en": "...dxc4 takes the pawn: if White delays, ...b5 keeps it.",
       "es": "...dxc4 toma el peón: si las blancas tardan, ...b5 lo conserva.",
-      "pt-br": "...dxc4 toma o peão: se as brancas demorarem, ...b5 o mantém."
+      "pt-br": "...dxc4 toma o peão: se as brancas demorarem, ...b5 o mantém.",
+      "de": "...dxc4 nimmt den Bauern: Wenn Weiß zögert, hält ...b5 ihn."
     },
     "slavE5": {
       "fr": "...e5 libère le jeu : le centre s'ouvre pour les pièces noires.",
       "en": "...e5 frees the game: the center opens for Black's pieces.",
       "es": "...e5 libera el juego: el centro se abre para las piezas negras.",
-      "pt-br": "...e5 libera o jogo: o centro se abre para as peças pretas."
+      "pt-br": "...e5 libera o jogo: o centro se abre para as peças pretas.",
+      "de": "...e5 befreit das Spiel: Das Zentrum öffnet sich für die schwarzen Figuren."
     },
     "slavHxg6": {
       "fr": "Reprendre vers le centre : la colonne h s'ouvre à la tour h8.",
       "en": "Take back toward the center: the h-file opens for the h8 rook.",
       "es": "Retomar hacia el centro: la columna h se abre para la torre de h8.",
-      "pt-br": "Retomar em direção ao centro: a coluna h se abre para a torre de h8."
+      "pt-br": "Retomar em direção ao centro: a coluna h se abre para a torre de h8.",
+      "de": "Zum Zentrum hin zurückschlagen: Die h-Linie öffnet sich für den Turm h8."
     },
     "slavBc8": {
       "fr": "...Fc8 garde b7 : un temps perdu, pour une structure saine.",
       "en": "...Bc8 guards b7: a tempo lost, for a sound structure.",
       "es": "...Ac8 protege b7: un tiempo perdido, a cambio de una estructura sana.",
-      "pt-br": "...Bc8 protege b7: um tempo perdido, em troca de uma estrutura sã."
+      "pt-br": "...Bc8 protege b7: um tempo perdido, em troca de uma estrutura sã.",
+      "de": "...Lc8 deckt b7: ein verlorenes Tempo, für eine gesunde Struktur."
     }
   },
   "repertoires": [
@@ -677,13 +788,15 @@
         "fr": "Partie italienne",
         "en": "Italian Game",
         "es": "Apertura italiana",
-        "pt-br": "Abertura Italiana"
+        "pt-br": "Abertura Italiana",
+        "de": "Italienische Partie"
       },
       "idea": {
         "fr": "Le fou c4 vise f7 ; c3 puis d4 bâtissent un centre de pions et ouvrent le jeu.",
         "en": "Bc4 eyes f7; c3 then d4 build a pawn center and open the game.",
         "es": "Ac4 apunta a f7; c3 y luego d4 levantan un centro de peones y abren el juego.",
-        "pt-br": "Bc4 mira f7; c3 e depois d4 erguem um centro de peões e abrem o jogo."
+        "pt-br": "Bc4 mira f7; c3 e depois d4 erguem um centro de peões e abrem o jogo.",
+        "de": "Lc4 zielt auf f7; c3 und dann d4 bauen ein Bauernzentrum und öffnen das Spiel."
       },
       "diagram": {
         "ply": 5,
@@ -698,7 +811,8 @@
             "fr": "Les bases",
             "en": "The basics",
             "es": "Las bases",
-            "pt-br": "As bases"
+            "pt-br": "As bases",
+            "de": "Die Grundlagen"
           },
           "moves": [
             {
@@ -736,7 +850,8 @@
             "fr": "Giuoco Piano",
             "en": "Giuoco Piano",
             "es": "Giuoco Piano",
-            "pt-br": "Giuoco Piano"
+            "pt-br": "Giuoco Piano",
+            "de": "Giuoco Piano"
           },
           "moves": [
             {
@@ -950,7 +1065,8 @@
             "fr": "Deux cavaliers",
             "en": "Two Knights",
             "es": "Dos caballos",
-            "pt-br": "Dois Cavalos"
+            "pt-br": "Dois Cavalos",
+            "de": "Zweispringerspiel"
           },
           "moves": [
             {
@@ -1161,7 +1277,8 @@
             "fr": "Autres défenses",
             "en": "Other defenses",
             "es": "Otras defensas",
-            "pt-br": "Outras defesas"
+            "pt-br": "Outras defesas",
+            "de": "Andere Verteidigungen"
           },
           "moves": [
             {
@@ -1324,7 +1441,8 @@
             "fr": "Philidor et Petrov",
             "en": "Philidor and Petrov",
             "es": "Philidor y Petrov",
-            "pt-br": "Philidor e Petrov"
+            "pt-br": "Philidor e Petrov",
+            "de": "Philidor und Russisch"
           },
           "moves": [
             {
@@ -1577,13 +1695,15 @@
         "fr": "Système de Londres",
         "en": "London System",
         "es": "Sistema Londres",
-        "pt-br": "Sistema Londres"
+        "pt-br": "Sistema Londres",
+        "de": "Londoner System"
       },
       "idea": {
         "fr": "Ff4 avant e3, le triangle c3-d4-e3 tient le centre, puis Ce5 lance l'attaque.",
         "en": "Bf4 before e3, the c3-d4-e3 triangle holds the center, then Ne5 starts the attack.",
         "es": "Af4 antes de e3, el triángulo c3-d4-e3 sostiene el centro y Ce5 lanza el ataque.",
-        "pt-br": "Bf4 antes de e3, o triângulo c3-d4-e3 segura o centro, depois Ce5 lança o ataque."
+        "pt-br": "Bf4 antes de e3, o triângulo c3-d4-e3 segura o centro, depois Ce5 lança o ataque.",
+        "de": "Lf4 vor e3, das Dreieck c3-d4-e3 hält das Zentrum, dann startet Se5 den Angriff."
       },
       "diagram": {
         "ply": 3,
@@ -1598,7 +1718,8 @@
             "fr": "Les bases",
             "en": "The basics",
             "es": "Las bases",
-            "pt-br": "As bases"
+            "pt-br": "As bases",
+            "de": "Die Grundlagen"
           },
           "moves": [
             {
@@ -1636,7 +1757,8 @@
             "fr": "Contre 1…d5",
             "en": "Against 1…d5",
             "es": "Contra 1…d5",
-            "pt-br": "Contra 1…d5"
+            "pt-br": "Contra 1…d5",
+            "de": "Gegen 1…d5"
           },
           "moves": [
             {
@@ -2069,7 +2191,8 @@
             "fr": "Contre 1…Cf6",
             "en": "Against 1…Nf6",
             "es": "Contra 1…Cf6",
-            "pt-br": "Contra 1…Cf6"
+            "pt-br": "Contra 1…Cf6",
+            "de": "Gegen 1…Sf6"
           },
           "moves": [
             {
@@ -2367,13 +2490,15 @@
         "fr": "Partie espagnole",
         "en": "Ruy Lopez",
         "es": "Apertura española",
-        "pt-br": "Ruy López"
+        "pt-br": "Ruy López",
+        "de": "Spanische Partie"
       },
       "idea": {
         "fr": "Fb5 presse le cavalier qui défend e5 ; c3, d4 et la manœuvre Cd2-f1-g3 font monter la pression.",
         "en": "Bb5 presses the knight guarding e5; c3, d4 and the Nd2-f1-g3 manoeuvre build the pressure.",
         "es": "Ab5 presiona al caballo que defiende e5; c3, d4 y la maniobra Cd2-f1-g3 aumentan la presión.",
-        "pt-br": "Bb5 pressiona o cavalo que defende e5; c3, d4 e a manobra Cd2-f1-g3 aumentam a pressão."
+        "pt-br": "Bb5 pressiona o cavalo que defende e5; c3, d4 e a manobra Cd2-f1-g3 aumentam a pressão.",
+        "de": "Lb5 setzt den Springer unter Druck, der e5 deckt; c3, d4 und das Manöver Sd2-f1-g3 verstärken den Druck."
       },
       "diagram": {
         "ply": 5,
@@ -2388,7 +2513,8 @@
             "fr": "Les bases",
             "en": "The basics",
             "es": "Las bases",
-            "pt-br": "As bases"
+            "pt-br": "As bases",
+            "de": "Die Grundlagen"
           },
           "moves": [
             {
@@ -2426,7 +2552,8 @@
             "fr": "Espagnole fermée",
             "en": "Closed Ruy Lopez",
             "es": "Española cerrada",
-            "pt-br": "Ruy López Fechada"
+            "pt-br": "Ruy López Fechada",
+            "de": "Geschlossenes Spanisch"
           },
           "moves": [
             {
@@ -2623,7 +2750,8 @@
             "fr": "Ouverte et Arkhangelsk",
             "en": "Open and Arkhangelsk",
             "es": "Abierta y Arkhangelsk",
-            "pt-br": "Aberta e Arkhangelsk"
+            "pt-br": "Aberta e Arkhangelsk",
+            "de": "Offenes Spanisch und Archangelsk"
           },
           "moves": [
             {
@@ -2754,7 +2882,8 @@
             "fr": "Berlinoise",
             "en": "Berlin Defense",
             "es": "Defensa berlinesa",
-            "pt-br": "Defesa Berlim"
+            "pt-br": "Defesa Berlim",
+            "de": "Berliner Verteidigung"
           },
           "moves": [
             {
@@ -2861,7 +2990,8 @@
             "fr": "Autres défenses",
             "en": "Other defenses",
             "es": "Otras defensas",
-            "pt-br": "Outras defesas"
+            "pt-br": "Outras defesas",
+            "de": "Andere Verteidigungen"
           },
           "moves": [
             {
@@ -3052,7 +3182,8 @@
             "fr": "Philidor et Petrov",
             "en": "Philidor and Petrov",
             "es": "Philidor y Petrov",
-            "pt-br": "Philidor e Petrov"
+            "pt-br": "Philidor e Petrov",
+            "de": "Philidor und Russisch"
           },
           "moves": [
             {
@@ -3212,13 +3343,15 @@
         "fr": "Gambit Dame",
         "en": "Queen's Gambit",
         "es": "Gambito de dama",
-        "pt-br": "Gambito da Dama"
+        "pt-br": "Gambito da Dama",
+        "de": "Damengambit"
       },
       "idea": {
         "fr": "c4 attaque d5 ; l'échange fixe la structure Carlsbad, puis vient l'attaque de minorité b4-b5.",
         "en": "c4 hits d5; the exchange fixes the Carlsbad structure, then comes the b4-b5 minority attack.",
         "es": "c4 ataca d5; el cambio fija la estructura Carlsbad y luego llega el ataque de minorías b4-b5.",
-        "pt-br": "c4 ataca d5; a troca fixa a estrutura Carlsbad, e depois vem o ataque de minoria b4-b5."
+        "pt-br": "c4 ataca d5; a troca fixa a estrutura Carlsbad, e depois vem o ataque de minoria b4-b5.",
+        "de": "c4 greift d5 an; der Abtausch legt die Karlsbader Struktur fest, dann folgt der Minoritätsangriff b4-b5."
       },
       "diagram": {
         "ply": 3,
@@ -3233,7 +3366,8 @@
             "fr": "Les bases",
             "en": "The basics",
             "es": "Las bases",
-            "pt-br": "As bases"
+            "pt-br": "As bases",
+            "de": "Die Grundlagen"
           },
           "moves": [
             {
@@ -3271,7 +3405,8 @@
             "fr": "Gambit Dame refusé",
             "en": "Queen's Gambit Declined",
             "es": "Gambito de dama rehusado",
-            "pt-br": "Gambito da Dama Recusado"
+            "pt-br": "Gambito da Dama Recusado",
+            "de": "Abgelehntes Damengambit"
           },
           "moves": [
             {
@@ -3628,7 +3763,8 @@
             "fr": "Slave",
             "en": "Slav",
             "es": "Eslava",
-            "pt-br": "Eslava"
+            "pt-br": "Eslava",
+            "de": "Slawisch"
           },
           "moves": [
             {
@@ -3854,7 +3990,8 @@
             "fr": "Gambit Dame accepté",
             "en": "Queen's Gambit Accepted",
             "es": "Gambito de dama aceptado",
-            "pt-br": "Gambito da Dama Aceito"
+            "pt-br": "Gambito da Dama Aceito",
+            "de": "Angenommenes Damengambit"
           },
           "moves": [
             {
@@ -4011,7 +4148,8 @@
             "fr": "Albin et Tchigorine",
             "en": "Albin and Chigorin",
             "es": "Albin y Chigorin",
-            "pt-br": "Albin e Chigorin"
+            "pt-br": "Albin e Chigorin",
+            "de": "Albin und Tschigorin"
           },
           "moves": [
             {
@@ -4141,13 +4279,15 @@
         "fr": "Partie anglaise",
         "en": "English Opening",
         "es": "Apertura inglesa",
-        "pt-br": "Abertura Inglesa"
+        "pt-br": "Abertura Inglesa",
+        "de": "Englische Eröffnung"
       },
       "idea": {
         "fr": "c4, Cc3 et le fianchetto g3-Fg2 : une Sicilienne inversée, le jeu à l'aile dame.",
         "en": "c4, Nc3 and the g3-Bg2 fianchetto: a reversed Sicilian, with play on the queenside.",
         "es": "c4, Cc3 y el fianchetto g3-Ag2: una Siciliana invertida, con juego en el flanco de dama.",
-        "pt-br": "c4, Cc3 e o fianchetto g3-Bg2: uma Siciliana invertida, com jogo na ala da dama."
+        "pt-br": "c4, Cc3 e o fianchetto g3-Bg2: uma Siciliana invertida, com jogo na ala da dama.",
+        "de": "c4, Sc3 und das Fianchetto g3-Lg2: ein Sizilianer mit vertauschten Farben, Spiel am Damenflügel."
       },
       "diagram": {
         "ply": 1,
@@ -4162,7 +4302,8 @@
             "fr": "Les bases",
             "en": "The basics",
             "es": "Las bases",
-            "pt-br": "As bases"
+            "pt-br": "As bases",
+            "de": "Die Grundlagen"
           },
           "moves": [
             {
@@ -4200,7 +4341,8 @@
             "fr": "Sicilienne inversée",
             "en": "Reversed Sicilian",
             "es": "Siciliana invertida",
-            "pt-br": "Siciliana invertida"
+            "pt-br": "Siciliana invertida",
+            "de": "Umgekehrtes Sizilianisch"
           },
           "moves": [
             {
@@ -4465,7 +4607,8 @@
             "fr": "Symétrique",
             "en": "Symmetrical",
             "es": "Simétrica",
-            "pt-br": "Simétrica"
+            "pt-br": "Simétrica",
+            "de": "Symmetrievariante"
           },
           "moves": [
             {
@@ -4631,7 +4774,8 @@
             "fr": "Anglo-indienne",
             "en": "Anglo-Indian",
             "es": "Anglo-india",
-            "pt-br": "Anglo-Indiana"
+            "pt-br": "Anglo-Indiana",
+            "de": "Anglo-Indisch"
           },
           "moves": [
             {
@@ -4811,7 +4955,8 @@
             "fr": "Autres réponses",
             "en": "Other replies",
             "es": "Otras respuestas",
-            "pt-br": "Outras respostas"
+            "pt-br": "Outras respostas",
+            "de": "Andere Antworten"
           },
           "moves": [
             {
@@ -4967,13 +5112,15 @@
         "fr": "1.e4 : Alapin et avance",
         "en": "1.e4: Alapin and Advance",
         "es": "1.e4: Alapin y avance",
-        "pt-br": "1.e4: Alapin e Avanço"
+        "pt-br": "1.e4: Alapin e Avanço",
+        "de": "1.e4: Alapin und Vorstoß"
       },
       "idea": {
         "fr": "Contre tout sauf 1…e5 : c3 et d4 face à la Sicilienne, e5 face à la Française et la Caro-Kann ; puis la Scandinave et la Pirc.",
         "en": "Against all but 1…e5: c3 and d4 against the Sicilian, e5 against the French and the Caro-Kann; then the Scandinavian and the Pirc.",
         "es": "Contra todo salvo 1…e5: c3 y d4 ante la Siciliana, e5 ante la Francesa y la Caro-Kann; luego la Escandinava y la Pirc.",
-        "pt-br": "Contra tudo menos 1…e5: c3 e d4 diante da Siciliana, e5 diante da Francesa e da Caro-Kann; depois a Escandinava e a Pirc."
+        "pt-br": "Contra tudo menos 1…e5: c3 e d4 diante da Siciliana, e5 diante da Francesa e da Caro-Kann; depois a Escandinava e a Pirc.",
+        "de": "Gegen alles außer 1…e5: c3 und d4 gegen Sizilianisch, e5 gegen Französisch und Caro-Kann; dazu Skandinavisch und Pirc."
       },
       "diagram": {
         "ply": 1,
@@ -4988,7 +5135,8 @@
             "fr": "Les bases",
             "en": "The basics",
             "es": "Las bases",
-            "pt-br": "As bases"
+            "pt-br": "As bases",
+            "de": "Die Grundlagen"
           },
           "moves": [
             {
@@ -5026,7 +5174,8 @@
             "fr": "Sicilienne Alapin",
             "en": "Alapin Sicilian",
             "es": "Siciliana Alapin",
-            "pt-br": "Siciliana Alapin"
+            "pt-br": "Siciliana Alapin",
+            "de": "Sizilianisch, Alapin"
           },
           "moves": [
             {
@@ -5226,7 +5375,8 @@
             "fr": "Française, avance",
             "en": "French, Advance",
             "es": "Francesa, avance",
-            "pt-br": "Francesa, Avanço"
+            "pt-br": "Francesa, Avanço",
+            "de": "Französisch, Vorstoß"
           },
           "moves": [
             {
@@ -5379,7 +5529,8 @@
             "fr": "Caro-Kann, avance",
             "en": "Caro-Kann, Advance",
             "es": "Caro-Kann, avance",
-            "pt-br": "Caro-Kann, Avanço"
+            "pt-br": "Caro-Kann, Avanço",
+            "de": "Caro-Kann, Vorstoß"
           },
           "moves": [
             {
@@ -5497,7 +5648,8 @@
             "fr": "Scandinave",
             "en": "Scandinavian",
             "es": "Escandinava",
-            "pt-br": "Escandinava"
+            "pt-br": "Escandinava",
+            "de": "Skandinavisch"
           },
           "moves": [
             {
@@ -5652,7 +5804,8 @@
             "fr": "Pirc et Alekhine",
             "en": "Pirc and Alekhine",
             "es": "Pirc y Alekhine",
-            "pt-br": "Pirc e Alekhine"
+            "pt-br": "Pirc e Alekhine",
+            "de": "Pirc und Aljechin"
           },
           "moves": [
             {
@@ -5803,13 +5956,15 @@
         "fr": "Caro-Kann",
         "en": "Caro-Kann",
         "es": "Caro-Kann",
-        "pt-br": "Caro-Kann"
+        "pt-br": "Caro-Kann",
+        "de": "Caro-Kann"
       },
       "idea": {
         "fr": "...c6 soutient d5 sans enfermer le fou c8, sorti avant ...e6 ; puis ...c5 frappe d4.",
         "en": "...c6 backs d5; the c8 bishop comes out before ...e6, then ...c5 hits d4.",
         "es": "...c6 apoya d5; el alfil de c8 sale antes de ...e6 y luego ...c5 golpea d4.",
-        "pt-br": "...c6 apoia d5; o bispo de c8 sai antes de ...e6 e depois ...c5 ataca d4."
+        "pt-br": "...c6 apoia d5; o bispo de c8 sai antes de ...e6 e depois ...c5 ataca d4.",
+        "de": "...c6 stützt d5; der Läufer c8 kommt vor ...e6 heraus, dann greift ...c5 d4 an."
       },
       "diagram": {
         "ply": 2,
@@ -5824,7 +5979,8 @@
             "fr": "Les bases",
             "en": "The basics",
             "es": "Las bases",
-            "pt-br": "As bases"
+            "pt-br": "As bases",
+            "de": "Die Grundlagen"
           },
           "moves": [
             {
@@ -5865,7 +6021,8 @@
             "fr": "Variante d'avance",
             "en": "Advance Variation",
             "es": "Variante del avance",
-            "pt-br": "Variante do Avanço"
+            "pt-br": "Variante do Avanço",
+            "de": "Vorstoßvariante"
           },
           "moves": [
             {
@@ -6142,7 +6299,8 @@
             "fr": "Variante classique",
             "en": "Classical Variation",
             "es": "Variante clásica",
-            "pt-br": "Variante Clássica"
+            "pt-br": "Variante Clássica",
+            "de": "Klassische Variante"
           },
           "moves": [
             {
@@ -6430,7 +6588,8 @@
             "fr": "Échange, Panov et Fantaisie",
             "en": "Exchange, Panov and Fantasy",
             "es": "Cambio, Panov y Fantasía",
-            "pt-br": "Troca, Panov e Fantasia"
+            "pt-br": "Troca, Panov e Fantasia",
+            "de": "Abtausch, Panow und Fantasie"
           },
           "moves": [
             {
@@ -6664,7 +6823,8 @@
             "fr": "Autres deuxièmes coups",
             "en": "Other second moves",
             "es": "Otras segundas jugadas",
-            "pt-br": "Outros segundos lances"
+            "pt-br": "Outros segundos lances",
+            "de": "Andere zweite Züge"
           },
           "moves": [
             {
@@ -6824,13 +6984,15 @@
         "fr": "Gambit Dame refusé",
         "en": "Queen's Gambit Declined",
         "es": "Gambito de dama rehusado",
-        "pt-br": "Gambito da Dama Recusado"
+        "pt-br": "Gambito da Dama Recusado",
+        "de": "Abgelehntes Damengambit"
       },
       "idea": {
         "fr": "...e6 tient d5 ; puis ...Ce4 ou ...e5 libèrent le jeu et le fou c8.",
         "en": "...e6 holds d5; then ...Ne4 or ...e5 frees the game and the c8 bishop.",
         "es": "...e6 sostiene d5; luego ...Ce4 o ...e5 liberan el juego y el alfil de c8.",
-        "pt-br": "...e6 segura d5; depois ...Ce4 ou ...e5 liberam o jogo e o bispo de c8."
+        "pt-br": "...e6 segura d5; depois ...Ce4 ou ...e5 liberam o jogo e o bispo de c8.",
+        "de": "...e6 hält d5; danach befreien ...Se4 oder ...e5 das Spiel und den Läufer c8."
       },
       "diagram": {
         "ply": 4,
@@ -6845,7 +7007,8 @@
             "fr": "Les bases",
             "en": "The basics",
             "es": "Las bases",
-            "pt-br": "As bases"
+            "pt-br": "As bases",
+            "de": "Die Grundlagen"
           },
           "moves": [
             {
@@ -6886,7 +7049,8 @@
             "fr": "Gambit Dame",
             "en": "Queen's Gambit",
             "es": "Gambito de dama",
-            "pt-br": "Gambito da Dama"
+            "pt-br": "Gambito da Dama",
+            "de": "Damengambit"
           },
           "moves": [
             {
@@ -7160,7 +7324,8 @@
             "fr": "Catalane",
             "en": "Catalan",
             "es": "Catalana",
-            "pt-br": "Catalã"
+            "pt-br": "Catalã",
+            "de": "Katalanisch"
           },
           "moves": [
             {
@@ -7266,7 +7431,8 @@
             "fr": "Londres, Colle et Blackmar",
             "en": "London, Colle and Blackmar",
             "es": "Londres, Colle y Blackmar",
-            "pt-br": "Londres, Colle e Blackmar"
+            "pt-br": "Londres, Colle e Blackmar",
+            "de": "London, Colle und Blackmar"
           },
           "moves": [
             {
@@ -7477,7 +7643,8 @@
             "fr": "1.c4 et 1.Cf3",
             "en": "1.c4 and 1.Nf3",
             "es": "1.c4 y 1.Cf3",
-            "pt-br": "1.c4 e 1.Cf3"
+            "pt-br": "1.c4 e 1.Cf3",
+            "de": "1.c4 und 1.Sf3"
           },
           "moves": [
             {
@@ -7755,13 +7922,15 @@
         "fr": "Sicilienne Najdorf",
         "en": "Sicilian Najdorf",
         "es": "Siciliana Najdorf",
-        "pt-br": "Siciliana Najdorf"
+        "pt-br": "Siciliana Najdorf",
+        "de": "Sizilianisch Najdorf"
       },
       "idea": {
         "fr": "...c5 déséquilibre dès le premier coup ; ...a6, puis ...e5 ou ...e6, et le jeu à l'aile dame.",
         "en": "...c5 unbalances from move one; ...a6, then ...e5 or ...e6, and play on the queenside.",
         "es": "...c5 desequilibra desde la primera jugada; ...a6, luego ...e5 o ...e6, y juego en el flanco de dama.",
-        "pt-br": "...c5 desequilibra desde o primeiro lance; ...a6, depois ...e5 ou ...e6, e jogo na ala da dama."
+        "pt-br": "...c5 desequilibra desde o primeiro lance; ...a6, depois ...e5 ou ...e6, e jogo na ala da dama.",
+        "de": "...c5 bringt ab dem ersten Zug Ungleichgewicht; ...a6, dann ...e5 oder ...e6, und Spiel am Damenflügel."
       },
       "diagram": {
         "ply": 10,
@@ -7776,7 +7945,8 @@
             "fr": "Les bases",
             "en": "The basics",
             "es": "Las bases",
-            "pt-br": "As bases"
+            "pt-br": "As bases",
+            "de": "Die Grundlagen"
           },
           "moves": [
             {
@@ -7817,7 +7987,8 @@
             "fr": "Najdorf",
             "en": "Najdorf",
             "es": "Najdorf",
-            "pt-br": "Najdorf"
+            "pt-br": "Najdorf",
+            "de": "Najdorf"
           },
           "moves": [
             {
@@ -8053,7 +8224,8 @@
             "fr": "Anti-siciliennes",
             "en": "Anti-Sicilians",
             "es": "Antisicilianas",
-            "pt-br": "Anti-sicilianas"
+            "pt-br": "Anti-sicilianas",
+            "de": "Anti-Sizilianer"
           },
           "moves": [
             {
@@ -8418,13 +8590,15 @@
         "fr": "Défense française",
         "en": "French Defense",
         "es": "Defensa francesa",
-        "pt-br": "Defesa Francesa"
+        "pt-br": "Defesa Francesa",
+        "de": "Französische Verteidigung"
       },
       "idea": {
         "fr": "...e6 et ...d5, une structure solide ; puis ...c5 et ...f6 frappent la chaîne de pions blanche.",
         "en": "...e6 and ...d5, a solid structure; then ...c5 and ...f6 strike White's pawn chain.",
         "es": "...e6 y ...d5, una estructura sólida; luego ...c5 y ...f6 golpean la cadena de peones blanca.",
-        "pt-br": "...e6 e ...d5, uma estrutura sólida; depois ...c5 e ...f6 golpeiam a cadeia de peões branca."
+        "pt-br": "...e6 e ...d5, uma estrutura sólida; depois ...c5 e ...f6 golpeiam a cadeia de peões branca.",
+        "de": "...e6 und ...d5, eine solide Struktur; danach greifen ...c5 und ...f6 die weiße Bauernkette an."
       },
       "diagram": {
         "ply": 2,
@@ -8439,7 +8613,8 @@
             "fr": "Les bases",
             "en": "The basics",
             "es": "Las bases",
-            "pt-br": "As bases"
+            "pt-br": "As bases",
+            "de": "Die Grundlagen"
           },
           "moves": [
             {
@@ -8480,7 +8655,8 @@
             "fr": "Variante d'avance",
             "en": "Advance Variation",
             "es": "Variante del avance",
-            "pt-br": "Variante do Avanço"
+            "pt-br": "Variante do Avanço",
+            "de": "Vorstoßvariante"
           },
           "moves": [
             {
@@ -8723,7 +8899,8 @@
             "fr": "Variante classique",
             "en": "Classical Variation",
             "es": "Variante clásica",
-            "pt-br": "Variante Clássica"
+            "pt-br": "Variante Clássica",
+            "de": "Klassische Variante"
           },
           "moves": [
             {
@@ -8888,7 +9065,8 @@
             "fr": "Variante Tarrasch",
             "en": "Tarrasch Variation",
             "es": "Variante Tarrasch",
-            "pt-br": "Variante Tarrasch"
+            "pt-br": "Variante Tarrasch",
+            "de": "Tarrasch-Variante"
           },
           "moves": [
             {
@@ -9011,7 +9189,8 @@
             "fr": "Échange et Attaque est-indienne",
             "en": "Exchange and King's Indian Attack",
             "es": "Cambio y Ataque indio de rey",
-            "pt-br": "Troca e Ataque Índio do Rei"
+            "pt-br": "Troca e Ataque Índio do Rei",
+            "de": "Abtausch und Königsindischer Angriff"
           },
           "moves": [
             {
@@ -9226,13 +9405,15 @@
         "fr": "Parties ouvertes (1…e5)",
         "en": "Open Games (1…e5)",
         "es": "Aperturas abiertas (1…e5)",
-        "pt-br": "Aberturas abertas (1…e5)"
+        "pt-br": "Aberturas abertas (1…e5)",
+        "de": "Offene Spiele (1…e5)"
       },
       "idea": {
         "fr": "1…e5 et 2…Cc6 : la défense Morphy contre l'Espagnole, le Giuoco Piano contre l'Italienne, et des réponses saines aux gambits.",
         "en": "1…e5 and 2…Nc6: the Morphy Defense against the Ruy Lopez, the Giuoco Piano against the Italian, and sound answers to the gambits.",
         "es": "1…e5 y 2…Cc6: la defensa Morphy contra la Española, el Giuoco Piano contra la Italiana, y respuestas sanas a los gambitos.",
-        "pt-br": "1…e5 e 2…Cc6: a Defesa Morphy contra a Ruy López, o Giuoco Piano contra a Italiana, e respostas sãs aos gambitos."
+        "pt-br": "1…e5 e 2…Cc6: a Defesa Morphy contra a Ruy López, o Giuoco Piano contra a Italiana, e respostas sãs aos gambitos.",
+        "de": "1…e5 und 2…Sc6: die Morphy-Verteidigung gegen Spanisch, Giuoco Piano gegen Italienisch und gesunde Antworten auf die Gambits."
       },
       "diagram": {
         "ply": 2,
@@ -9247,7 +9428,8 @@
             "fr": "Les bases",
             "en": "The basics",
             "es": "Las bases",
-            "pt-br": "As bases"
+            "pt-br": "As bases",
+            "de": "Die Grundlagen"
           },
           "moves": [
             {
@@ -9288,7 +9470,8 @@
             "fr": "Défense Morphy",
             "en": "Morphy Defense",
             "es": "Defensa Morphy",
-            "pt-br": "Defesa Morphy"
+            "pt-br": "Defesa Morphy",
+            "de": "Morphy-Verteidigung"
           },
           "moves": [
             {
@@ -9517,7 +9700,8 @@
             "fr": "Giuoco Piano",
             "en": "Giuoco Piano",
             "es": "Giuoco Piano",
-            "pt-br": "Giuoco Piano"
+            "pt-br": "Giuoco Piano",
+            "de": "Giuoco Piano"
           },
           "moves": [
             {
@@ -9691,7 +9875,8 @@
             "fr": "Écossaise et quatre cavaliers",
             "en": "Scotch and Four Knights",
             "es": "Escocesa y cuatro caballos",
-            "pt-br": "Escocesa e Quatro Cavalos"
+            "pt-br": "Escocesa e Quatro Cavalos",
+            "de": "Schottisch und Vierspringerspiel"
           },
           "moves": [
             {
@@ -9905,7 +10090,8 @@
             "fr": "Autres deuxièmes coups",
             "en": "Other second moves",
             "es": "Otras segundas jugadas",
-            "pt-br": "Outros segundos lances"
+            "pt-br": "Outros segundos lances",
+            "de": "Andere zweite Züge"
           },
           "moves": [
             {
@@ -10153,13 +10339,15 @@
         "fr": "Défense slave",
         "en": "Slav Defense",
         "es": "Defensa eslava",
-        "pt-br": "Defesa Eslava"
+        "pt-br": "Defesa Eslava",
+        "de": "Slawische Verteidigung"
       },
       "idea": {
         "fr": "...c6 tient d5 sans enfermer le fou c8, qui sort en f5 avant ...e6.",
         "en": "...c6 holds d5 without shutting in the c8 bishop, which comes out to f5 before ...e6.",
         "es": "...c6 sostiene d5 sin encerrar el alfil de c8, que sale a f5 antes de ...e6.",
-        "pt-br": "...c6 segura d5 sem fechar o bispo de c8, que sai para f5 antes de ...e6."
+        "pt-br": "...c6 segura d5 sem fechar o bispo de c8, que sai para f5 antes de ...e6.",
+        "de": "...c6 hält d5, ohne den Läufer c8 einzusperren, der vor ...e6 nach f5 geht."
       },
       "diagram": {
         "ply": 4,
@@ -10174,7 +10362,8 @@
             "fr": "Les bases",
             "en": "The basics",
             "es": "Las bases",
-            "pt-br": "As bases"
+            "pt-br": "As bases",
+            "de": "Die Grundlagen"
           },
           "moves": [
             {
@@ -10215,7 +10404,8 @@
             "fr": "Variante principale",
             "en": "Main line",
             "es": "Línea principal",
-            "pt-br": "Linha principal"
+            "pt-br": "Linha principal",
+            "de": "Hauptvariante"
           },
           "moves": [
             {
@@ -10457,7 +10647,8 @@
             "fr": "Lignes calmes",
             "en": "Quiet lines",
             "es": "Líneas tranquilas",
-            "pt-br": "Linhas tranquilas"
+            "pt-br": "Linhas tranquilas",
+            "de": "Ruhige Abspiele"
           },
           "moves": [
             {
@@ -10733,7 +10924,8 @@
             "fr": "Londres, Colle et Blackmar",
             "en": "London, Colle and Blackmar",
             "es": "Londres, Colle y Blackmar",
-            "pt-br": "Londres, Colle e Blackmar"
+            "pt-br": "Londres, Colle e Blackmar",
+            "de": "London, Colle und Blackmar"
           },
           "moves": [
             {

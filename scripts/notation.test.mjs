@@ -7,6 +7,9 @@ test('writes pieces with the letters of the page language', () => {
   assert.equal(localizeSan('Bf5', 'es'), 'Af5')
   assert.equal(localizeSan('Bf5', 'pt-br'), 'Bf5')
   assert.equal(localizeSan('Bf5', 'en'), 'Bf5')
+  assert.equal(localizeSan('Bf5', 'de'), 'Lf5')
+  assert.equal(localizeSan('Nxd4', 'de'), 'Sxd4')
+  assert.equal(localizeSan('Qd1', 'de'), 'Dd1')
   assert.equal(localizeSan('Nxd4', 'fr'), 'Cxd4')
   assert.equal(localizeSan('Qxd5', 'pt-br'), 'Dxd5')
   // The king takes the rook's letter in French: each letter is swapped once.
