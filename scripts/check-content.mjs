@@ -43,7 +43,8 @@ async function markdownFiles(directory) {
     const path = join(directory, entry.name)
     return entry.isDirectory() ? markdownFiles(path) : entry.name.endsWith('.md') ? [path] : []
   }))
-  return files.flat()
+  // POSIX separators: the checks below split paths on '/', also on Windows.
+  return files.flat().map(file => file.replaceAll('\\', '/'))
 }
 
 for (const file of await markdownFiles(contentDir)) {
