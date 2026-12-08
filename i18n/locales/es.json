@@ -25,16 +25,17 @@
   },
   "nav": {
     "features": "Funciones",
-    "pricing": "Gratis y Pro",
+    "pricing": "Pro",
     "faq": "Preguntas",
     "blog": "Blog",
-    "whatsNew": "Novedades",
+    "tools": "Herramientas",
     "home": "Inicio",
     "skip": "Ir al contenido",
     "language": "Idioma",
     "mainLabel": "Navegación principal",
     "newTab": "(se abre en una pestaña nueva)",
-    "openings": "Aperturas"
+    "openings": "Aperturas",
+    "menu": "Menú"
   },
   "theme": {
     "toDark": "Cambiar al tema oscuro",

@@ -25,16 +25,17 @@
   },
   "nav": {
     "features": "Features",
-    "pricing": "Free and Pro",
+    "pricing": "Pro",
     "faq": "FAQ",
     "blog": "Blog",
-    "whatsNew": "What's new",
+    "tools": "Tools",
     "home": "Home",
     "skip": "Skip to content",
     "language": "Language",
     "mainLabel": "Main navigation",
     "newTab": "(opens in a new tab)",
-    "openings": "Openings"
+    "openings": "Openings",
+    "menu": "Menu"
   },
   "theme": {
     "toDark": "Switch to the dark theme",
