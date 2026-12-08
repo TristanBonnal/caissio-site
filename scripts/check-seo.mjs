@@ -1,7 +1,8 @@
 // Checks the seo spec on the built output (.output/public), page by page from the sitemaps:
 // titles, the home title's search phrase, x-default in the page and in the sitemap, the
 // key points box of articles (seo-foundations), the Open Graph locales and the ICO favicon
-// (seo-audit-fixes), and that no tool is an orphan (improve-tool-linking).
+// (seo-audit-fixes), that no tool is an orphan (improve-tool-linking) and that each openings
+// hub lists every opening page of its language.
 import { readFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { toolKeys, toolPath } from '../app/utils/tools.ts'
@@ -15,6 +16,8 @@ const localePrefixes = ['en', 'es', 'pt-br', 'de']
 const OG_LOCALE_FORM = /^[a-z]{2}_[A-Z]{2}$/
 const ogLocaleProperties = ['og:locale', 'og:locale:alternate']
 const ICO_HEADER = [0, 0, 1, 0]
+// The openings hub of each language, as app/pages/openings/index.vue declares its paths.
+const openingHubs = ['/ouvertures/', '/en/openings/', '/es/aperturas/', '/pt-br/aberturas/', '/de/eroeffnungen/']
 
 function decodeEntities(text) {
   const named = { amp: '&', lt: '<', gt: '>', quot: '"', apos: '\'', nbsp: ' ' }
@@ -133,6 +136,24 @@ export function orphanToolFaults(pages, tools) {
     .map(entry => `tool "${entry.tool}" (${entry.locale}) is linked from no article or opening page`)
 }
 
+/**
+ * The opening pages (one path segment below a hub) that their hub does not link inside its main
+ * content: a hub that lists nothing leaves its language's opening pages with no way in.
+ * @param {{ path: string, html: string }[]} pages
+ * @param {string[]} hubs
+ */
+export function unlinkedOpeningFaults(pages, hubs) {
+  const byPath = new Map(pages.map(page => [page.path, page]))
+  return hubs.flatMap((hub) => {
+    const hubPage = byPath.get(hub)
+    const listed = hubPage ? mainLinkPaths(hubPage.html) : new Set()
+    return pages
+      .filter(page => page.path.startsWith(hub) && /^[^/]+\/$/.test(page.path.slice(hub.length)))
+      .filter(page => !listed.has(page.path))
+      .map(page => `opening page ${page.path} is not listed on its hub ${hub}`)
+  })
+}
+
 async function main() {
   const publicDirectory = fileURLToPath(new URL('../.output/public/', import.meta.url))
   const index = await readFile(`${publicDirectory}sitemap_index.xml`, 'utf8')
@@ -157,6 +178,7 @@ async function main() {
   }
   const tools = ['fr', ...localePrefixes].flatMap(locale => toolKeys.map(tool => ({ tool, locale, path: toolPath(tool, locale) })))
   errors.push(...orphanToolFaults(pages, tools))
+  errors.push(...unlinkedOpeningFaults(pages, openingHubs))
 
   if (errors.length) {
     console.error(`SEO check failed (${errors.length}):\n${errors.map(error => `  - ${error}`).join('\n')}`)

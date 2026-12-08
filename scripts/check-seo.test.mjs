@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { faviconFaults, orphanToolFaults, parseHead, parseSitemap, pageFaults, sitemapFaults } from './check-seo.mjs'
+import { faviconFaults, orphanToolFaults, parseHead, parseSitemap, pageFaults, sitemapFaults, unlinkedOpeningFaults } from './check-seo.mjs'
 
 const site = 'https://caissio.app'
 
@@ -154,5 +154,29 @@ test('names each tool and language linked only from the header, footer, tool pag
     'tool "quiz" (en) is linked from no article or opening page',
     'tool "elo" (en) is linked from no article or opening page',
     'tool "elo" (es) is linked from no article or opening page',
+  ])
+})
+
+const hubs = ['/en/openings/', '/de/eroeffnungen/']
+
+test('finds every opening page linked inside its hub\'s main content', () => {
+  const pages = [
+    { path: '/en/openings/', html: shell('<a href="/en/openings/caro-kann-defense/">Caro-Kann</a>') },
+    { path: '/en/openings/caro-kann-defense/', html: shell('') },
+    { path: '/de/eroeffnungen/', html: shell('<a href="https://caissio.app/de/eroeffnungen/caro-kann/">Caro-Kann</a>') },
+    { path: '/de/eroeffnungen/caro-kann/', html: shell('') },
+  ]
+  assert.deepEqual(unlinkedOpeningFaults(pages, hubs), [])
+})
+
+test('names each opening page its hub does not list, and a missing hub', () => {
+  const pages = [
+    { path: '/en/openings/', html: shell('<p>No list.</p>') },
+    { path: '/en/openings/caro-kann-defense/', html: shell('<a href="/en/openings/caro-kann-defense/">self</a>') },
+    { path: '/de/eroeffnungen/caro-kann/', html: shell('') },
+  ]
+  assert.deepEqual(unlinkedOpeningFaults(pages, hubs), [
+    'opening page /en/openings/caro-kann-defense/ is not listed on its hub /en/openings/',
+    'opening page /de/eroeffnungen/caro-kann/ is not listed on its hub /de/eroeffnungen/',
   ])
 })
