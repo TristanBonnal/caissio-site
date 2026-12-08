@@ -466,6 +466,7 @@
     "ctaText": "Caïssio vous fait rejouer chaque ligne de mémoire et la révise juste avant que vous l'oubliiez. Gratuit sur Android.",
     "related": "À lire ensuite",
     "hub": "Toutes les ouvertures",
+    "quiz": "Quelle ouverture jouer ? Faites le quiz",
     "back": "Toutes les ouvertures",
     "breadcrumb": "Fil d'Ariane",
     "hubEntryLink": "Voir la page {name}"
@@ -475,6 +476,7 @@
     "back": "Tous les outils",
     "breadcrumb": "Fil d'Ariane",
     "questions": "Questions fréquentes",
+    "related": "Pour aller plus loin",
     "needsJs": "Cet outil tourne dans votre navigateur et a besoin de JavaScript. Activez-le pour vous en servir ; l'explication plus bas se lit sans.",
     "cta": {
       "quiz": {

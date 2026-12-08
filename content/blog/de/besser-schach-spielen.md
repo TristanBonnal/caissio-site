@@ -86,6 +86,6 @@ Weniger Zeit? Alles halbieren und die Verhältnisse behalten: Taktik und Analyse
 
 ## Über Monate messen, nicht über Tage
 
-Eine Wertung geht jeden Tag rauf und runter, je nach Gegnern und Müdigkeit. Schau sie dir über drei Monate an. Vor allem schau auf deine Lehren: Wenn ein Fehler, der jede Woche wiederkam, aus deinen Analysen verschwindet, bist du besser geworden, ob deine Wertung schon nachgezogen hat oder nicht.
+Eine Wertung geht jeden Tag rauf und runter, je nach Gegnern und Müdigkeit. Schau sie dir über drei Monate an. Für deine FIDE-Wertung rechne über ein ganzes Turnier: Unser [Elo-Rechner](/de/tools/elo-rechner/) gibt dir die Änderung und die Turnierleistung deiner Partien, nach den Tabellen der FIDE. Vor allem schau auf deine Lehren: Wenn ein Fehler, der jede Woche wiederkam, aus deinen Analysen verschwindet, bist du besser geworden, ob deine Wertung schon nachgezogen hat oder nicht.
 
 Und wenn ein Motiv immer wiederkommt, ändere den Plan: Er folgt deinen Partien, nicht umgekehrt.

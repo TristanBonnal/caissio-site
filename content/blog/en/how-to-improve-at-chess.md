@@ -86,6 +86,6 @@ Less time? Halve everything and keep the proportions: tactics and analysis first
 
 ## Measure over months, not days
 
-A rating goes up and down every day, with your opponents and how tired you are. Look at it over three months. Above all, look at your lessons: when a mistake that came back every week disappears from your analyses, you have improved, whether your rating has caught up yet or not.
+A rating goes up and down every day, with your opponents and how tired you are. Look at it over three months. For your FIDE rating, count over a whole tournament: our [Elo calculator](/en/tools/elo-calculator/) gives the change and the performance from your games, by FIDE's own tables. Above all, look at your lessons: when a mistake that came back every week disappears from your analyses, you have improved, whether your rating has caught up yet or not.
 
 And when a theme keeps coming back, change the plan: it should follow your games, not the other way round.

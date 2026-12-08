@@ -466,6 +466,7 @@
     "ctaText": "Caïssio has you replay each line from memory and reviews it just before you would forget it. Free on Android.",
     "related": "Read next",
     "hub": "All openings",
+    "quiz": "Which opening should I play? Take the quiz",
     "back": "All openings",
     "breadcrumb": "Breadcrumb",
     "hubEntryLink": "Read the {name} page"
@@ -475,6 +476,7 @@
     "back": "All tools",
     "breadcrumb": "Breadcrumb",
     "questions": "Common questions",
+    "related": "Keep going",
     "needsJs": "This tool runs in your browser and needs JavaScript. Turn it on to use the tool; the explanation below reads fine without it.",
     "cta": {
       "quiz": {

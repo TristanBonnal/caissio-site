@@ -466,6 +466,7 @@
     "ctaText": "Caïssio te hace repetir cada línea de memoria y la repasa justo antes de que la olvides. Gratis en Android.",
     "related": "Para seguir leyendo",
     "hub": "Todas las aperturas",
+    "quiz": "¿Qué apertura jugar? Haz el test",
     "back": "Todas las aperturas",
     "breadcrumb": "Ruta de navegación",
     "hubEntryLink": "Ver la página {name}"
@@ -475,6 +476,7 @@
     "back": "Todas las herramientas",
     "breadcrumb": "Ruta de navegación",
     "questions": "Preguntas frecuentes",
+    "related": "Para ir más allá",
     "needsJs": "Esta herramienta funciona en tu navegador y necesita JavaScript. Actívalo para usarla; la explicación de abajo se lee igual sin él.",
     "cta": {
       "quiz": {

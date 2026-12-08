@@ -1,7 +1,7 @@
 <script setup lang="ts">
 // The page around a free tool (add-free-tools D1, D8): title, the tool in its slot, the method,
 // the questions and the call to action. The text is prerendered; the tool needs JavaScript.
-import { toolCampaign, toolSlug, type ToolKey } from '~/utils/tools'
+import { toolCampaign, toolGuide, toolKeys, toolSlug, type ToolKey } from '~/utils/tools'
 
 const props = defineProps<{ tool: ToolKey }>()
 
@@ -14,6 +14,19 @@ const { data: page } = await useAsyncData(`tool-${locale.value}-${props.tool}`, 
 if (!page.value) {
   throw createError({ statusCode: 404, statusMessage: 'Not found', fatal: true })
 }
+
+// The other tools then the tool's guide (improve-tool-linking D1, D2), in the page language.
+const { data: related } = await useAsyncData(`tool-related-${locale.value}-${props.tool}`, async () => {
+  const [tools, guide] = await Promise.all([
+    queryCollection(toolCollectionFor(locale.value)).select('path', 'name').all(),
+    queryCollection(blogCollectionFor(locale.value)).where('translationKey', '=', toolGuide(props.tool)).select('path', 'title').first(),
+  ])
+  const others = toolKeys.filter(tool => tool !== props.tool).flatMap((tool) => {
+    const other = tools.find(entry => entry.path === `/${tool}`)
+    return other ? [{ title: other.name, path: localePath({ name: 'tools-tool', params: { tool: toolSlug(tool, locale.value) } }) }] : []
+  })
+  return guide ? [...others, { title: guide.title, path: localePath(`/blog${guide.path}`) }] : others
+})
 
 const openings = await usePublishedOpenings()
 provide(toolOpeningsKey, openings)
@@ -80,5 +93,14 @@ useSchemaOrg([
       </div>
       <PlayBadge :placement="toolCampaign(tool)" track-visibility />
     </aside>
+
+    <nav v-if="related?.length" class="mt-16 max-w-3xl" aria-labelledby="related-title">
+      <h2 id="related-title" class="text-2xl font-bold">{{ t('tools.related') }}</h2>
+      <ul class="mt-6 space-y-3">
+        <li v-for="item in related" :key="item.path">
+          <NuxtLink :to="item.path" class="font-semibold text-highlight underline underline-offset-4">{{ item.title }}</NuxtLink>
+        </li>
+      </ul>
+    </nav>
   </article>
 </template>

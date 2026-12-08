@@ -86,6 +86,6 @@ Moins de temps ? Divisez tout par deux et gardez les proportions : la tactique
 
 ## Mesurer sur des mois, pas sur des jours
 
-Un classement monte et descend chaque jour, au gré des adversaires et de la fatigue. Regardez-le sur trois mois. Regardez surtout vos leçons : quand une erreur qui revenait chaque semaine disparaît de vos analyses, vous avez progressé, que le classement l'ait déjà vu ou non.
+Un classement monte et descend chaque jour, au gré des adversaires et de la fatigue. Regardez-le sur trois mois. Pour votre classement FIDE, faites le compte sur un tournoi entier : notre [calcul Elo](/outils/calcul-elo/) donne la variation et la performance de vos parties, d'après les tables de la FIDE. Regardez surtout vos leçons : quand une erreur qui revenait chaque semaine disparaît de vos analyses, vous avez progressé, que le classement l'ait déjà vu ou non.
 
 Et quand un thème revient sans cesse, changez le plan : c'est lui qui doit suivre vos parties, pas l'inverse.
