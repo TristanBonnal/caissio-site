@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { Opening } from '~/utils/openings'
+import { toolSlug } from '~/utils/tools'
 
 definePageMeta({
   i18n: { paths: { 'fr': '/ouvertures/[slug]', 'en': '/openings/[slug]', 'es': '/aperturas/[slug]', 'pt-br': '/aberturas/[slug]', 'de': '/eroeffnungen/[slug]' } },
@@ -43,6 +44,7 @@ const { data: guide } = await useAsyncData(`opening-guide-${locale.value}`, () =
   queryCollection(blogCollectionFor(locale.value)).where('translationKey', '=', 'guide-opening').select('path', 'title').first())
 
 const hubPath = localePath('openings')
+const quizPath = localePath({ name: 'tools-tool', params: { tool: toolSlug('quiz', locale.value) } })
 const pageUrl = `https://caissio.app${localePath({ name: 'openings-slug', params: { slug } })}`
 const author = useAuthor()
 
@@ -134,6 +136,9 @@ useSchemaOrg([
         </li>
         <li v-if="guide">
           <NuxtLink :to="localePath(`/blog${guide.path}`)" class="font-semibold text-highlight underline underline-offset-4">{{ guide.title }}</NuxtLink>
+        </li>
+        <li>
+          <NuxtLink :to="quizPath" class="font-semibold text-highlight underline underline-offset-4">{{ t('openings.quiz') }}</NuxtLink>
         </li>
         <li>
           <NuxtLink :to="hubPath" class="font-semibold text-highlight underline underline-offset-4">{{ t('openings.hub') }}</NuxtLink>

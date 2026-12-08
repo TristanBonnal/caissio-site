@@ -86,6 +86,6 @@ Menos tempo? Divida tudo por dois e mantenha as proporções: tática e análise
 
 ## Medir em meses, não em dias
 
-O rating sobe e desce todo dia, conforme os adversários e o cansaço. Olhe para ele em três meses. Acima de tudo, olhe para as suas lições: quando um erro que voltava toda semana some das suas análises, você melhorou, tenha o rating percebido ou não.
+O rating sobe e desce todo dia, conforme os adversários e o cansaço. Olhe para ele em três meses. Para o seu rating FIDE, faça a conta sobre um torneio inteiro: nossa [calculadora de rating Elo](/pt-br/ferramentas/calculadora-elo/) dá a variação e a performance das suas partidas, pelas tabelas da FIDE. Acima de tudo, olhe para as suas lições: quando um erro que voltava toda semana some das suas análises, você melhorou, tenha o rating percebido ou não.
 
 E quando um tema voltar sem parar, mude o plano: o plano tem que seguir as suas partidas, não o contrário.

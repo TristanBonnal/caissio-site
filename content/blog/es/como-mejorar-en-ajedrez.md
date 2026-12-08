@@ -86,6 +86,6 @@ Para una media hora al día entre semana y dos partidas largas el fin de semana:
 
 ## Medir en meses, no en días
 
-El Elo sube y baja cada día, según los rivales y el cansancio. Míralo en tres meses. Y sobre todo, mira tus lecciones: cuando un error que volvía cada semana desaparece de tus análisis, has mejorado, lo haya notado ya tu Elo o no.
+El Elo sube y baja cada día, según los rivales y el cansancio. Míralo en tres meses. Para tu Elo FIDE, haz la cuenta sobre un torneo entero: nuestra [calculadora de Elo](/es/herramientas/calculadora-elo/) da la variación y la performance de tus partidas, con las tablas de la FIDE. Y sobre todo, mira tus lecciones: cuando un error que volvía cada semana desaparece de tus análisis, has mejorado, lo haya notado ya tu Elo o no.
 
 Y cuando un tema vuelva sin parar, cambia el plan: el plan tiene que seguir a tus partidas, no al revés.

@@ -21,7 +21,7 @@ Un repertorio que aguanta en la partida empieza pequeño. Con negras, una respue
 
 Elige según las posiciones que te gusta jugar, no según la moda. Si te gustan las posiciones abiertas y el ataque, 1.e4 e5 con negras te llevará ahí más a menudo que una defensa cerrada. Si prefieres maniobrar, una estructura estable como el Gambito de Dama Rehusado te irá mejor. Una apertura que no va contigo se olvida rápido: no sabes qué hacer con las posiciones que te deja.
 
-Para comparar antes de elegir, nuestras [páginas de aperturas](/es/aperturas/) presentan doce repertorios clásicos, seis con blancas y seis con negras, cada uno con su idea, sus líneas y el tipo de jugador al que le va.
+Para comparar antes de elegir, nuestras [páginas de aperturas](/es/aperturas/) presentan doce repertorios clásicos, seis con blancas y seis con negras, cada uno con su idea, sus líneas y el tipo de jugador al que le va. Y si aún no sabes qué va contigo, nuestro [test para elegir apertura](/es/herramientas/que-apertura-jugar/) te hace siete preguntas sobre tu juego y te propone un repertorio completo.
 
 Después, la profundidad la marcan tus partidas, no los libros. Aprende primero las jugadas que tus rivales hacen de verdad, a tu nivel. Una subvariante a quince jugadas de profundidad en una base de maestros puede esperar. La respuesta que te encuentras tres veces por semana en blitz, no.
 

@@ -1,9 +1,10 @@
 // Checks the seo spec on the built output (.output/public), page by page from the sitemaps:
 // titles, the home title's search phrase, x-default in the page and in the sitemap, the
 // key points box of articles (seo-foundations), the Open Graph locales and the ICO favicon
-// (seo-audit-fixes).
+// (seo-audit-fixes), and that no tool is an orphan (improve-tool-linking).
 import { readFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
+import { toolKeys, toolPath } from '../app/utils/tools.ts'
 import { xDefaultHref } from '../app/utils/x-default.ts'
 
 export const TITLE_MAX = 60
@@ -113,6 +114,25 @@ export function sitemapFaults(entry, head) {
   return inSitemap === inPage ? [] : [`sitemap x-default is ${inSitemap ?? 'missing'}, the page declares ${inPage ?? 'none'}`]
 }
 
+function mainLinkPaths(html) {
+  const main = /<main\b[^>]*>([\s\S]*?)<\/main>/i.exec(html)?.[1] ?? ''
+  return new Set([...main.matchAll(/<a\b[^>]*\shref="([^"]*)"/gi)].map(match => new URL(decodeEntities(match[1]), 'https://caissio.app').pathname))
+}
+
+/**
+ * The tools (improve-tool-linking D6) that no page links inside its main content, tool pages
+ * and the tools page (a tool path's parent) aside: header and footer links do not count.
+ * @param {{ path: string, html: string }[]} pages
+ * @param {{ tool: string, locale: string, path: string }[]} tools
+ */
+export function orphanToolFaults(pages, tools) {
+  const excluded = new Set(tools.flatMap(entry => [entry.path, entry.path.replace(/[^/]+\/$/, '')]))
+  const linked = new Set(pages.filter(page => !excluded.has(page.path)).flatMap(page => [...mainLinkPaths(page.html)]))
+  return tools
+    .filter(entry => !linked.has(entry.path))
+    .map(entry => `tool "${entry.tool}" (${entry.locale}) is linked from no article or opening page`)
+}
+
 async function main() {
   const publicDirectory = fileURLToPath(new URL('../.output/public/', import.meta.url))
   const index = await readFile(`${publicDirectory}sitemap_index.xml`, 'utf8')
@@ -120,6 +140,7 @@ async function main() {
   const entries = (await Promise.all(sitemapPaths.map(async path => parseSitemap(await readFile(publicDirectory + path.slice(1), 'utf8'))))).flat()
 
   const errors = [...faviconFaults(await readFile(`${publicDirectory}favicon.ico`).catch(() => null))]
+  const pages = []
   const titles = new Map()
   for (const entry of entries) {
     const path = new URL(entry.loc).pathname
@@ -128,11 +149,14 @@ async function main() {
       errors.push(`${path}: in the sitemap but not built`)
       continue
     }
+    pages.push({ path, html })
     const head = parseHead(html)
     if (titles.has(head.title)) errors.push(`${path}: same title as ${titles.get(head.title)}`)
     titles.set(head.title, path)
     errors.push(...[...pageFaults(entry.loc, head, html), ...sitemapFaults(entry, head)].map(fault => `${path}: ${fault}`))
   }
+  const tools = ['fr', ...localePrefixes].flatMap(locale => toolKeys.map(tool => ({ tool, locale, path: toolPath(tool, locale) })))
+  errors.push(...orphanToolFaults(pages, tools))
 
   if (errors.length) {
     console.error(`SEO check failed (${errors.length}):\n${errors.map(error => `  - ${error}`).join('\n')}`)

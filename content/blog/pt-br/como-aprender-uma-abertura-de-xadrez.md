@@ -21,7 +21,7 @@ Um repertório que se sustenta na partida começa pequeno. De pretas, uma respos
 
 Escolha pelas posições que você gosta de jogar, não pela moda. Se você gosta de posições abertas e de atacar, 1.e4 e5 de pretas vai te levar até lá com mais frequência do que uma defesa fechada. Se prefere manobrar, uma estrutura estável como o Gambito da Dama Recusado combina mais com você. Uma abertura que não tem a sua cara é esquecida rápido: você não sabe o que fazer com as posições que ela dá.
 
-Para comparar antes de escolher, nossas [páginas de aberturas](/pt-br/aberturas/) apresentam doze repertórios clássicos, seis de brancas e seis de pretas, cada um com sua ideia, suas linhas e o tipo de jogador com quem combina.
+Para comparar antes de escolher, nossas [páginas de aberturas](/pt-br/aberturas/) apresentam doze repertórios clássicos, seis de brancas e seis de pretas, cada um com sua ideia, suas linhas e o tipo de jogador com quem combina. E se você ainda não sabe o que tem a sua cara, nosso [teste para escolher sua abertura](/pt-br/ferramentas/qual-abertura-jogar/) faz sete perguntas sobre o seu jogo e sugere um repertório completo.
 
 Depois, quem define a profundidade são as suas partidas, não os livros. Aprenda primeiro os lances que seus adversários jogam de verdade, no seu nível. Uma subvariante quinze lances adentro numa base de mestres pode esperar. A resposta que você encontra três vezes por semana no blitz, não.
 

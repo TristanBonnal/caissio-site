@@ -21,7 +21,7 @@ Un répertoire qui tient en partie commence petit. Avec les noirs, une réponse 
 
 Choisissez selon les positions que vous aimez jouer, pas selon la mode. Si vous aimez les positions ouvertes et les attaques, 1.e4 e5 avec les noirs vous y mènera plus souvent qu'une défense fermée. Si vous préférez manœuvrer, une structure stable comme le Gambit Dame refusé vous ira mieux. Une ouverture qui ne vous ressemble pas s'oublie vite : vous ne savez pas quoi faire des positions qu'elle donne.
 
-Pour comparer avant de choisir, nos [pages d'ouvertures](/ouvertures/) présentent douze répertoires classiques, six avec les blancs et six avec les noirs, chacun avec son idée, ses lignes et le profil de joueur à qui il convient.
+Pour comparer avant de choisir, nos [pages d'ouvertures](/ouvertures/) présentent douze répertoires classiques, six avec les blancs et six avec les noirs, chacun avec son idée, ses lignes et le profil de joueur à qui il convient. Et si vous ne savez pas encore ce qui vous ressemble, notre [quiz pour choisir son ouverture](/outils/quelle-ouverture-jouer/) vous pose sept questions sur votre jeu et vous propose un répertoire complet.
 
 Ensuite, la profondeur suit vos parties, pas les livres. Apprenez d'abord les coups que vos adversaires jouent vraiment, à votre niveau. Une sous-variante à la quinzième ligne d'une base de maîtres peut attendre. La réplique que vous voyez trois fois par semaine en blitz, non.
 

@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { faviconFaults, parseHead, parseSitemap, pageFaults, sitemapFaults } from './check-seo.mjs'
+import { faviconFaults, orphanToolFaults, parseHead, parseSitemap, pageFaults, sitemapFaults } from './check-seo.mjs'
 
 const site = 'https://caissio.app'
 
@@ -125,4 +125,34 @@ test('wants a favicon.ico with an ICO header', () => {
   assert.deepEqual(faviconFaults(Buffer.from([0, 0, 1, 0, 3, 0])), [])
   assert.deepEqual(faviconFaults(null), ['favicon.ico is missing'])
   assert.deepEqual(faviconFaults(Buffer.from([0x89, 0x50, 0x4E, 0x47])), ['favicon.ico has no ICO header'])
+})
+
+const tools = [
+  { tool: 'quiz', locale: 'en', path: '/en/tools/which-chess-opening-to-play/' },
+  { tool: 'elo', locale: 'en', path: '/en/tools/elo-calculator/' },
+  { tool: 'elo', locale: 'es', path: '/es/herramientas/calculadora-elo/' },
+]
+const shell = main => `<html><body><header><a href="/en/tools/elo-calculator/">Elo</a></header><main id="main">${main}</main><footer><a href="/es/herramientas/calculadora-elo/">Elo</a></footer></body></html>`
+
+test('finds no orphan when an article or opening page links each tool inside main', () => {
+  const pages = [
+    { path: '/en/openings/caro-kann-defense/', html: shell('<a href="/en/tools/which-chess-opening-to-play/">Quiz</a>') },
+    { path: '/en/blog/how-to-improve-at-chess/', html: shell('<a class="x" href="https://caissio.app/en/tools/elo-calculator/#top">calculator</a>') },
+    { path: '/es/blog/como-mejorar-en-ajedrez/', html: shell('<a href="/es/herramientas/calculadora-elo/?from=guide">calculadora</a>') },
+  ]
+  assert.deepEqual(orphanToolFaults(pages, tools), [])
+})
+
+test('names each tool and language linked only from the header, footer, tool pages or the tools page', () => {
+  const pages = [
+    { path: '/en/tools/', html: shell('<a href="/en/tools/which-chess-opening-to-play/">Quiz</a><a href="/en/tools/elo-calculator/">Elo</a>') },
+    { path: '/en/tools/which-chess-opening-to-play/', html: shell('<a href="/en/tools/elo-calculator/">Elo</a>') },
+    { path: '/en/tools/elo-calculator/', html: shell('<a href="/en/tools/which-chess-opening-to-play/">Quiz</a>') },
+    { path: '/en/blog/how-to-improve-at-chess/', html: shell('<p>No tool here.</p>') },
+  ]
+  assert.deepEqual(orphanToolFaults(pages, tools), [
+    'tool "quiz" (en) is linked from no article or opening page',
+    'tool "elo" (en) is linked from no article or opening page',
+    'tool "elo" (es) is linked from no article or opening page',
+  ])
 })

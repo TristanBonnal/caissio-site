@@ -466,6 +466,7 @@
     "ctaText": "Caïssio lässt dich jedes Abspiel aus dem Gedächtnis nachspielen und wiederholt es, kurz bevor du es vergessen würdest. Gratis für Android.",
     "related": "Weiterlesen",
     "hub": "Alle Eröffnungen",
+    "quiz": "Welche Eröffnung spielen? Mach das Quiz",
     "back": "Alle Eröffnungen",
     "breadcrumb": "Brotkrümelnavigation",
     "hubEntryLink": "Zur Seite {name}"
@@ -475,6 +476,7 @@
     "back": "Alle Tools",
     "breadcrumb": "Brotkrümelnavigation",
     "questions": "Häufige Fragen",
+    "related": "Weiter geht's",
     "needsJs": "Dieses Tool läuft in deinem Browser und braucht JavaScript. Schalte es ein, um das Tool zu nutzen; die Erklärung unten lässt sich auch ohne lesen.",
     "cta": {
       "quiz": {

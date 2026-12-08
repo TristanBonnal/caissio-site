@@ -21,7 +21,7 @@ Ein Repertoire, das in Partien hält, fängt klein an. Mit Schwarz eine Antwort 
 
 Wähle nach den Stellungen, die dir liegen, nicht nach der Mode des Monats. Magst du offene Stellungen und Angriffschancen, bringt dich 1.e4 e5 mit Schwarz öfter dorthin als eine geschlossene Verteidigung. Manövrierst du lieber, passt eine stabile Struktur wie das Abgelehnte Damengambit besser. Eine Eröffnung, die nicht zu deinem Stil passt, ist schnell vergessen: Du weißt nie, was du mit den Stellungen anfangen sollst, die sie dir gibt.
 
-Zum Vergleichen vor der Wahl stellen unsere [Eröffnungsseiten](/de/eroeffnungen/) zwölf klassische Repertoires vor, sechs für Weiß und sechs für Schwarz, jedes mit seiner Idee, seinen Abspielen und dem Spielertyp, zu dem es passt.
+Zum Vergleichen vor der Wahl stellen unsere [Eröffnungsseiten](/de/eroeffnungen/) zwölf klassische Repertoires vor, sechs für Weiß und sechs für Schwarz, jedes mit seiner Idee, seinen Abspielen und dem Spielertyp, zu dem es passt. Und wenn du noch nicht weißt, was dir liegt, stellt dir unser [Quiz zur Eröffnungswahl](/de/tools/welche-eroeffnung-spielen/) sieben Fragen zu deinem Spiel und schlägt dir ein komplettes Repertoire vor.
 
 Danach bestimmen deine Partien die Tiefe, nicht die Bücher. Lerne zuerst die Züge, die deine Gegner auf deinem Niveau wirklich spielen. Ein Nebenabspiel, fünfzehn Züge tief in einer Meisterdatenbank, kann warten. Die Antwort, die dir dreimal pro Woche im Blitz begegnet, nicht.
 
