@@ -4,24 +4,29 @@ import { faviconFaults, orphanToolFaults, parseHead, parseSitemap, pageFaults, s
 
 const site = 'https://caissio.app'
 
-function page({ title, alternates = {}, body = '', ogLocales = ['fr_FR', 'en_US'] }) {
+const goodDescription = 'Pick few lines, know what each move is for, learn whole variations and review them at the right time: a method for this week.'
+
+function page({ title, alternates = {}, body = '', ogLocales = ['fr_FR', 'en_US'], description = goodDescription }) {
   const links = Object.entries(alternates)
     .map(([hreflang, path]) => `<link rel="alternate" href="${site}${path}" hreflang="${hreflang}">`)
     .join('')
   const metas = ogLocales
     .map((locale, index) => `<meta property="${index === 0 ? 'og:locale' : 'og:locale:alternate'}" content="${locale}">`)
     .join('')
-  return `<!DOCTYPE html><html><head><title>${title}</title>${links}${metas}</head><body>${body}</body></html>`
+  const describe = description === null ? '' : `<meta name="description" content="${description}">`
+  return `<!DOCTYPE html><html><head><title>${title}</title>${describe}${links}${metas}</head><body>${body}</body></html>`
 }
 
 const homeAlternates = { 'x-default': '/en/', 'fr': '/', 'en': '/en/', 'es': '/es/', 'pt-BR': '/pt-br/', 'de': '/de/' }
 const keyPoints = '<section data-key-points><h2>Key points</h2><ul><li>One.</li><li>Two.</li><li>Three.</li></ul></section>'
 
-test('reads the title, decoding entities, and the alternates whatever the attribute order', () => {
+test('reads the title, the description, decoding entities, and the alternates whatever the attribute order', () => {
   const html = '<head><title>Apprendre ses ouvertures d&#x27;échecs | Caïssio</title>'
+    + '<meta content="Vos ouvertures d&#x27;échecs" name="description">'
     + '<link hreflang="en" rel="alternate" href="https://caissio.app/en/"><link rel="canonical" href="https://caissio.app/"></head>'
   assert.deepEqual(parseHead(html), {
     title: 'Apprendre ses ouvertures d\'échecs | Caïssio',
+    description: 'Vos ouvertures d\'échecs',
     alternates: [{ hreflang: 'en', href: 'https://caissio.app/en/' }],
     ogLocales: [],
   })
@@ -179,4 +184,30 @@ test('names each opening page its hub does not list, and a missing hub', () => {
     'opening page /en/openings/caro-kann-defense/ is not listed on its hub /en/openings/',
     'opening page /de/eroeffnungen/caro-kann/ is not listed on its hub /de/eroeffnungen/',
   ])
+})
+
+test('refuses links to a page of the site with a query string, wherever they are in the page', () => {
+  const html = page({
+    title: 'Blog | Caïssio',
+    alternates: { 'x-default': '/blog/', 'fr': '/blog/' },
+    body: '<main><a href="/blog/fsrs-vs-sm-2/">FSRS</a><a href="https://play.google.com/store/apps/details?id=fr.tristan.caissio">Play</a></main>'
+      + '<footer><a href="/feedback/?from=/blog/">Avis</a><a href="https://caissio.app/es/?x=1#top">es</a><a href="#top">Haut</a></footer>',
+  })
+  assert.deepEqual(pageFaults(`${site}/blog/`, parseHead(html), html), [
+    'links to /feedback/?from=/blog/, a page of the site with a query string',
+    'links to /es/?x=1, a page of the site with a query string',
+  ])
+})
+
+test('wants a meta description of 120 to 160 characters', () => {
+  const alternates = { 'x-default': '/en/privacy/', 'en': '/en/privacy/' }
+  const faults = description => {
+    const html = page({ title: 'Privacy policy | Caïssio', alternates, description })
+    return pageFaults(`${site}/en/privacy/`, parseHead(html), html)
+  }
+  assert.deepEqual(faults('é'.repeat(120)), [])
+  assert.deepEqual(faults('é'.repeat(160)), [])
+  assert.deepEqual(faults('é'.repeat(119)), ['meta description is 119 characters, expected 120 to 160'])
+  assert.deepEqual(faults('é'.repeat(161)), ['meta description is 161 characters, expected 120 to 160'])
+  assert.deepEqual(faults(null), ['meta description is missing'])
 })

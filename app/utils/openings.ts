@@ -1,6 +1,7 @@
 // The app's ready-made repertoires (app/data/starters.json, from npm run import:starters) as
 // the openings hub and pages show them in one language. Pure, so that node --test checks it
 // (scripts/openings.test.mjs).
+import { definingMoves } from './defining-moves.ts'
 import { formatLine } from './notation.ts'
 
 type Texts = Record<string, string>
@@ -40,6 +41,8 @@ export interface HubEntry {
   idea: string
   chapterCount: number
   thumbnail: string
+  /** The moves to the diagram's position, in the page notation: "1.e4 c6" (seo-crawl-fixes D3). */
+  diagramLine: string
 }
 
 export interface OpeningChapter {
@@ -67,6 +70,7 @@ export function hubEntries(starters: Starters, locale: string): HubEntry[] {
     idea: repertoire.idea[locale]!,
     chapterCount: repertoire.chapters.length,
     thumbnail: repertoire.diagram.thumbnail,
+    diagramLine: formatLine((definingMoves[repertoire.key] ?? '').split(' ').filter(Boolean), { locale }),
   }))
 }
 

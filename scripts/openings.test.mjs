@@ -1,5 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { buildStarters, readAppSources } from './starters.mjs'
 import { hubEntries, localizeRepertoire, openingCampaign } from '../app/utils/openings.ts'
@@ -16,7 +17,17 @@ test('lists the hub entries in the app order, in the page language', () => {
     idea: '...c6 soutient d5.',
     chapterCount: 2,
     thumbnail: '/openings/thumbnails/caro-kann.png',
+    diagramLine: '1.e4 c6',
   }])
+})
+
+test('writes the defining moves of each hub diagram in the page notation', () => {
+  const real = JSON.parse(readFileSync(new URL('../app/data/starters.json', import.meta.url), 'utf8'))
+  const line = (key, locale) => hubEntries(real, locale).find(entry => entry.key === key).diagramLine
+  assert.equal(line('caro_kann', 'fr'), '1.e4 c6')
+  assert.equal(line('italian', 'fr'), '1.e4 e5 2.Cf3 Cc6 3.Fc4')
+  assert.equal(line('italian', 'de'), '1.e4 e5 2.Sf3 Sc6 3.Lc4')
+  assert.equal(line('italian', 'en'), '1.e4 e5 2.Nf3 Nc6 3.Bc4')
 })
 
 test('writes each chapter main line in the page notation', () => {

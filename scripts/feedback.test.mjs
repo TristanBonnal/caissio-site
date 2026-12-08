@@ -2,10 +2,11 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { checkFeedback, feedbackOutcome, feedbackSourcePage } from '../app/utils/feedback.ts'
 
-test('the source page is taken from the footer link\'s query, only when it is a path of the site', () => {
+test('the source page is the route the visitor came from, without its query or fragment, only when it is a path of the site', () => {
   assert.equal(feedbackSourcePage('/es/blog/'), '/es/blog/')
-  assert.equal(feedbackSourcePage(['/en/', '/es/']), '/en/')
-  for (const from of [undefined, null, '', 'https://evil.example/', '//evil.example/', '/a b']) {
+  assert.equal(feedbackSourcePage('/es/blog/?x=1#top'), '/es/blog/')
+  assert.equal(feedbackSourcePage('/#faq'), '/')
+  for (const from of [undefined, null, 42, '', 'https://evil.example/', '//evil.example/', '//evil.example/?x', '/a b', '?x=1']) {
     assert.equal(feedbackSourcePage(from), '', String(from))
   }
 })

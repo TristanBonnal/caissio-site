@@ -1,6 +1,6 @@
 ---
 title: "How to improve at chess: a weekly plan"
-description: "Games, tactics, openings, endgames, analysis: how to split your training time so that your games turn into lessons."
+description: "Games, tactics, openings, endgames, analysis: how to split a week of chess training so that every game you lose turns into a lesson."
 date: "2026-12-04"
 takeaways:
   - "Learn from games long enough to think, rapid or long club games, and analyse every one of them."

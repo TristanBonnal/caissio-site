@@ -33,10 +33,14 @@ function errorMessages(codes: Record<string, string>): FeedbackErrors {
   return errors
 }
 
-/** The page a visitor came from, as the footer link passes it in `?from=`. */
-export function feedbackSourcePage(from: unknown): string {
-  const value = Array.isArray(from) ? from[0] : from
-  return typeof value === 'string' && /^\/(?!\/)[\w\-./~%]*$/.test(value) && value.length <= 200 ? value : ''
+/**
+ * The page a visitor came from: the router's previous route (`history.state.back`), without its
+ * query or fragment, when it is a path of the site (seo-crawl-fixes D1: the footer links to one
+ * feedback URL, with no `?from=`).
+ */
+export function feedbackSourcePage(back: unknown): string {
+  const path = typeof back === 'string' ? back.split(/[?#]/)[0]! : ''
+  return /^\/(?!\/)[\w\-./~%]*$/.test(path) && path.length <= 200 ? path : ''
 }
 
 export function checkFeedback(fields: { locale: string, kind: string, message: string, email: string }): FeedbackErrors {

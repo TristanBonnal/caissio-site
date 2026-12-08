@@ -9,7 +9,10 @@ import { toolKeys, toolPath } from '../app/utils/tools.ts'
 import { xDefaultHref } from '../app/utils/x-default.ts'
 
 export const TITLE_MAX = 60
+const DESCRIPTION_MIN = 120
+const DESCRIPTION_MAX = 160
 const BRAND = 'Caïssio'
+const SITE = 'https://caissio.app'
 const HOME_PHRASE_WITHIN = 40
 const homePhrases = { 'fr': 'ouvertures d\'échecs', 'en': 'Chess Opening', 'es': 'aperturas de ajedrez', 'pt-br': 'aberturas de xadrez', 'de': 'Schacheröffnungen' }
 const localePrefixes = ['en', 'es', 'pt-br', 'de']
@@ -47,8 +50,10 @@ function ogLocaleMetas(tags) {
 export function parseHead(html) {
   const head = html.split(/<\/head>/i)[0]
   const title = decodeEntities(/<title[^>]*>([^<]*)<\/title>/i.exec(head)?.[1] ?? '').trim()
+  const descriptionTag = (head.match(/<meta\b[^>]*>/gi) ?? []).find(tag => attribute(tag, 'name') === 'description')
   return {
     title,
+    description: descriptionTag ? attribute(descriptionTag, 'content') : undefined,
     alternates: alternateLinks(head.match(/<link\b[^>]*>/gi) ?? []),
     ogLocales: ogLocaleMetas(head.match(/<meta\b[^>]*>/gi) ?? []),
   }
@@ -80,6 +85,11 @@ export function pageFaults(url, head, html) {
   const length = [...head.title].length
   if (length > TITLE_MAX) faults.push(`title is ${length} characters, at most ${TITLE_MAX}`)
   if (!head.title.endsWith(BRAND)) faults.push(`title does not end with "${BRAND}"`)
+  if (head.description === undefined) faults.push('meta description is missing')
+  else {
+    const described = [...head.description].length
+    if (described < DESCRIPTION_MIN || described > DESCRIPTION_MAX) faults.push(`meta description is ${described} characters, expected ${DESCRIPTION_MIN} to ${DESCRIPTION_MAX}`)
+  }
 
   const below = pathBelowPrefix(path)
   if (below === '/') {
@@ -102,6 +112,13 @@ export function pageFaults(url, head, html) {
   if (/^\/blog\/[^/]+\/$/.test(below)) {
     const box = /<section\b[^>]*\bdata-key-points\b[^>]*>([\s\S]*?)<\/section>/.exec(html)?.[1] ?? ''
     if (!/<h2\b/.test(box) || !/<li\b/.test(box)) faults.push('article has no key points box')
+  }
+
+  // One URL per page for crawlers (seo-crawl-fixes): no link to a page of the site with a query.
+  const body = html.split(/<\/head>/i).at(-1)
+  for (const [, href] of body.matchAll(/<a\b[^>]*\shref="([^"]*)"/gi)) {
+    const target = new URL(decodeEntities(href), SITE)
+    if (target.origin === SITE && target.search) faults.push(`links to ${target.pathname}${target.search}, a page of the site with a query string`)
   }
   return faults
 }
