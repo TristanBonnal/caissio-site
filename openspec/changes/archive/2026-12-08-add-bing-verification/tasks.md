@@ -7,7 +7,7 @@
 ## 2. Integration
 
 - [x] 2.1 Lint, typecheck and `npm run build:release` green (no page changed, so no browser check is needed at 375 px and 1440 px beyond the home page loading without console error)
-- [ ] 2.2 After merge and publication, verify from the server that `https://caissio.app/BingSiteAuth.xml` answers 200 with the user code, then ask the maintainer to click Verify in Bing Webmaster Tools
+- [x] 2.2 After merge and publication, verify from the server that `https://caissio.app/BingSiteAuth.xml` answers 200 with the user code, then ask the maintainer to click Verify in Bing Webmaster Tools
 
 ## Workflow follow-up
 
