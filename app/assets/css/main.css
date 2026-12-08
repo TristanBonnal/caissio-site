@@ -73,6 +73,13 @@
     @apply font-display text-ink;
     letter-spacing: -0.015em;
     text-wrap: balance;
+    /* A word wider than the screen wraps instead of pushing the page sideways (320 px). */
+    overflow-wrap: break-word;
+  }
+
+  /* German compounds ("Schacheröffnungen") are often wider than a phone's line. */
+  :lang(de) :is(h1, h2, h3, h4, th, td) {
+    hyphens: auto;
   }
 
   p, li {

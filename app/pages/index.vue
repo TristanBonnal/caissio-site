@@ -8,7 +8,8 @@ const earlyHydration = { rootMargin: '600px' }
 usePageSeo({
   title: t('meta.homeTitle'),
   description: t('meta.homeDescription'),
-  ogImageProps: { title: t('hero.title'), subtitle: t('hero.perks') },
+  // The German title carries a soft hyphen for narrow screens; the OG image needs none.
+  ogImageProps: { title: t('hero.title').replaceAll('\u00AD', ''), subtitle: t('hero.perks') },
 })
 
 function offer(name: string, price: number) {
