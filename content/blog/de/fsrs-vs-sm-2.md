@@ -81,3 +81,5 @@ In der Praxis, in Caïssio:
 ## Kurz gesagt
 
 SM-2 ist immer noch eine gute, einfache Regel. FSRS ist ein Modell: Es schätzt jederzeit die Wahrscheinlichkeit, dass du dich an einen Zug erinnerst, und passt sich deinem Gedächtnis an. Auf öffentlichen Daten sagt es für fast jeden Nutzer besser voraus als SM-2. Bei einem Repertoire mit mehreren hundert Zügen ist das der Unterschied zwischen Wiederholen nach Kalender und Wiederholen dessen, was du gerade zu vergessen drohst.
+
+Beide Ansätze findest du in Eröffnungs-Apps: Unser Vergleich [Welche App zum Eröffnungen lernen?](/de/blog/eroeffnungstrainer-apps/) zeigt, wie fünf davon die Wiederholungen planen.

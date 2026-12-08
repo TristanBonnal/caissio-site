@@ -75,6 +75,8 @@ La memoria olvida rápido al principio y más despacio después de cada repaso q
 
 Lo difícil es saber cuándo llega ese «justo antes de olvidar» para cada jugada. Es el trabajo de un algoritmo de planificación como FSRS; comparamos los dos grandes enfoques en [FSRS vs SM-2: repetición espaciada y aperturas](/es/blog/fsrs-vs-sm-2/).
 
+Para elegir la app que haga este trabajo, nuestra comparativa [¿Qué app usar para aprender aperturas?](/es/blog/apps-para-aprender-aperturas-de-ajedrez/) pone cinco apps lado a lado, Caïssio incluida, con los mismos criterios.
+
 Es lo que hace Caïssio: cada jugada de tu repertorio tiene su propia memoria FSRS, y la sesión diaria agrupa las jugadas pendientes en el mínimo de variantes, que repites enteras, como en una partida. Doce repertorios listos para usar, entre ellos la Española y el Gambito de Dama, te permiten empezar sin introducirlo todo a mano.
 
 ## 6. Probarla en partidas y tapar las lagunas

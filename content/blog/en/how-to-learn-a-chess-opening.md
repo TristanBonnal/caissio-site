@@ -75,6 +75,8 @@ Memory fades fast at first, then more slowly after each successful review. The r
 
 The hard part is knowing when "just before you forget" comes for each move. That is the job of a scheduling algorithm such as FSRS; we compare the two main approaches in [FSRS vs SM-2: spaced repetition for chess openings](/en/blog/fsrs-vs-sm-2/).
 
+To pick the app that does this for you, our comparison [Which app to learn your chess openings?](/en/blog/chess-opening-trainer-apps/) puts five apps side by side, Caïssio included, on the same criteria.
+
 That is what Caïssio does: every move of your repertoire has its own FSRS memory, and the daily session groups the moves you are due to review into as few variations as possible, which you replay whole, as in a game. Twelve ready-made repertoires, the Ruy Lopez and the Queen's Gambit among them, let you start without entering everything by hand.
 
 ## 6. Test it in games, then fill the gaps

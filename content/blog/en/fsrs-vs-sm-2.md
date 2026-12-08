@@ -81,3 +81,5 @@ In practice, in Caïssio:
 ## In short
 
 SM-2 is still a good, simple rule. FSRS is a model: at any moment it estimates the probability that you recall a move, and it adapts to your memory. On public data it predicts better than SM-2 for nearly every user. For a repertoire of several hundred moves, it is the difference between reviewing whatever the calendar says and reviewing what you are actually about to forget.
+
+You'll find both approaches in opening apps: our comparison [Which app to learn your chess openings?](/en/blog/chess-opening-trainer-apps/) shows how five of them schedule reviews.

@@ -75,6 +75,8 @@ A memória esquece rápido no começo e mais devagar a cada revisão bem-sucedid
 
 O difícil é saber quando chega esse "logo antes de esquecer" para cada lance. É o trabalho de um algoritmo de agendamento como o FSRS; comparamos as duas grandes abordagens em [FSRS vs SM-2: repetição espaçada e aberturas](/pt-br/blog/fsrs-vs-sm-2/).
 
+Para escolher o app que vai fazer esse trabalho, nosso comparativo [Qual app usar para aprender aberturas?](/pt-br/blog/apps-para-aprender-aberturas-de-xadrez/) coloca cinco apps lado a lado, o Caïssio incluído, pelos mesmos critérios.
+
 É o que o Caïssio faz: cada lance do seu repertório tem sua própria memória FSRS, e a sessão diária agrupa os lances pendentes no mínimo de variantes, que você repete inteiras, como numa partida. Doze repertórios prontos, entre eles a Ruy López e o Gambito da Dama, deixam você começar sem digitar tudo à mão.
 
 ## 6. Testar em partidas e tapar as lacunas

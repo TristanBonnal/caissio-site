@@ -75,6 +75,8 @@ Das Gedächtnis verblasst anfangs schnell, nach jeder gelungenen Wiederholung da
 
 Schwierig ist, für jeden Zug zu wissen, wann „kurz bevor du vergisst“ ist. Das ist die Aufgabe eines Planungsalgorithmus wie FSRS; die beiden wichtigsten Ansätze vergleichen wir in [FSRS oder SM-2: Spaced Repetition für Schacheröffnungen](/de/blog/fsrs-vs-sm-2/).
 
+Welche App dir diese Arbeit abnimmt, zeigt unser Vergleich [Welche App zum Eröffnungen lernen?](/de/blog/eroeffnungstrainer-apps/): fünf Apps nach denselben Kriterien, Caïssio eingeschlossen.
+
 Genau das macht Caïssio: Jeder Zug deines Repertoires hat sein eigenes FSRS-Gedächtnis, und die tägliche Sitzung fasst die anstehenden Züge in möglichst wenigen Varianten zusammen, die du ganz nachspielst, wie in einer Partie. Zwölf fertige Repertoires, darunter die Spanische Partie und das Damengambit, lassen dich anfangen, ohne alles von Hand einzugeben.
 
 ## 6. In Partien testen, dann die Lücken füllen
