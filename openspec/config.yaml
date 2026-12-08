@@ -23,8 +23,9 @@ context: |
   Visual identity follows the app: Harbor palette (background #FBF2EB, surface #F3DDD0,
   soft #D99B7F, ink/accent #0F3040, highlight #A56F63), Lexend titles, Nunito text,
   radii 16/24, shadows tinted by the ink tone, cosy and uncluttered, never pure white/black.
-  The repo-root privacy.html (GitHub Pages) forwards to https://caissio.app/privacy/ for
-  app versions that still link to it; Apache redirects /privacy.html to /privacy/.
+  github-pages/privacy.html, the only file GitHub Pages publishes (.github/workflows/pages.yml),
+  forwards to https://caissio.app/privacy/ for app versions that still link to
+  https://tristanbonnal.github.io/caissio-site/privacy.html; Apache redirects /privacy.html to /privacy/.
   Store rules also apply to the site's copy: lichess and chess.com only as services the
   app connects to, "not affiliated" mention kept.
   Write every artifact in English.

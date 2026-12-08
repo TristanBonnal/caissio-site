@@ -22,6 +22,7 @@
     "study:opening-depth": "node scripts/study/opening-depth.mjs",
     "study:csv": "node scripts/study/export-csv.mjs",
     "build:csp": "node scripts/build-csp.mjs",
+    "build:favicon": "node scripts/build-favicon.mjs",
     "build:indexnow": "node scripts/indexnow.mjs digests",
     "build:release": "npm run generate && npm run check:budget && npm run check:seo && npm run build:indexnow && npm run build:csp",
     "test": "node --test scripts/*.test.mjs scripts/study/*.test.mjs"

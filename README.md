@@ -46,10 +46,11 @@ npm run import:openings                # données du finder d'ouvertures seules 
 | Finder d'ouvertures : noms par position (lichess chess-openings, CC0), noms traduits, positions des répertoires prêts | `public/tools/openings.json` | `assets/openings/openings.tsv` et `assets/openings/starter_names.tsv` via `npm run import:starters` (ou `import:openings`) |
 | Coups qui définissent chaque ouverture (diagramme du hub, répertoire d'une position du finder) | `definingMoves` dans `scripts/starters.mjs` | — |
 | Badges Google Play | `public/badges/` | — |
+| Icône du site : `favicon.svg` (source), `favicon.ico` (16, 32 et 48 px, régénéré par `npm run build:favicon` quand le SVG change) | `public/favicon.svg`, `public/favicon.ico` | — |
 
 Un article traduit garde le même `translationKey` dans chaque langue ; le sélecteur de langue et les balises hreflang ne pointent que vers les traductions existantes, sinon vers le blog de la langue.
 
-`/privacy.html` (URL déclarée dans la Play Console) redirige vers `/privacy/` par une page de rafraîchissement ; à remplacer par une redirection 301 côté serveur à la mise en ligne.
+`/privacy.html` (URL déclarée dans la Play Console) redirige vers `/privacy/` : redirection 301 sur le serveur, page de rafraîchissement ailleurs. L'ancienne adresse GitHub Pages, `https://tristanbonnal.github.io/caissio-site/privacy.html`, encore ouverte par les versions publiées de l'app, est le seul fichier que publie GitHub Pages : `github-pages/privacy.html`, déployé par `.github/workflows/pages.yml`. Tout le reste du dépôt y répond 404, pour qu'aucune copie des pages du site n'y soit indexée.
 
 ## Nouveautés
 

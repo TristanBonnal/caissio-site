@@ -1,6 +1,7 @@
 // Checks the seo spec on the built output (.output/public), page by page from the sitemaps:
-// titles, the home title's search phrase, x-default in the page and in the sitemap, and the
-// key points box of articles (seo-foundations).
+// titles, the home title's search phrase, x-default in the page and in the sitemap, the
+// key points box of articles (seo-foundations), the Open Graph locales and the ICO favicon
+// (seo-audit-fixes).
 import { readFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { xDefaultHref } from '../app/utils/x-default.ts'
@@ -10,6 +11,9 @@ const BRAND = 'Caïssio'
 const HOME_PHRASE_WITHIN = 40
 const homePhrases = { 'fr': 'ouvertures d\'échecs', 'en': 'Chess Opening', 'es': 'aperturas de ajedrez', 'pt-br': 'aberturas de xadrez', 'de': 'Schacheröffnungen' }
 const localePrefixes = ['en', 'es', 'pt-br', 'de']
+const OG_LOCALE_FORM = /^[a-z]{2}_[A-Z]{2}$/
+const ogLocaleProperties = ['og:locale', 'og:locale:alternate']
+const ICO_HEADER = [0, 0, 1, 0]
 
 function decodeEntities(text) {
   const named = { amp: '&', lt: '<', gt: '>', quot: '"', apos: '\'', nbsp: ' ' }
@@ -30,10 +34,20 @@ function alternateLinks(tags) {
     .map(tag => ({ hreflang: attribute(tag, 'hreflang'), href: attribute(tag, 'href') }))
 }
 
+function ogLocaleMetas(tags) {
+  return tags
+    .map(tag => ({ property: attribute(tag, 'property'), content: attribute(tag, 'content') }))
+    .filter(meta => ogLocaleProperties.includes(meta.property))
+}
+
 export function parseHead(html) {
   const head = html.split(/<\/head>/i)[0]
   const title = decodeEntities(/<title[^>]*>([^<]*)<\/title>/i.exec(head)?.[1] ?? '').trim()
-  return { title, alternates: alternateLinks(head.match(/<link\b[^>]*>/gi) ?? []) }
+  return {
+    title,
+    alternates: alternateLinks(head.match(/<link\b[^>]*>/gi) ?? []),
+    ogLocales: ogLocaleMetas(head.match(/<meta\b[^>]*>/gi) ?? []),
+  }
 }
 
 export function parseSitemap(xml) {
@@ -76,11 +90,21 @@ export function pageFaults(url, head, html) {
   const declared = head.alternates.find(link => link.hreflang === 'x-default')?.href
   if (expected && declared !== expected) faults.push(`x-default is ${declared ?? 'missing'}, expected ${expected}`)
 
+  if (!head.ogLocales.some(meta => meta.property === 'og:locale')) faults.push('og:locale is missing')
+  for (const meta of head.ogLocales) {
+    if (!OG_LOCALE_FORM.test(meta.content ?? '')) faults.push(`${meta.property} is "${meta.content}", expected language_TERRITORY such as fr_FR`)
+  }
+
   if (/^\/blog\/[^/]+\/$/.test(below)) {
     const box = /<section\b[^>]*\bdata-key-points\b[^>]*>([\s\S]*?)<\/section>/.exec(html)?.[1] ?? ''
     if (!/<h2\b/.test(box) || !/<li\b/.test(box)) faults.push('article has no key points box')
   }
   return faults
+}
+
+export function faviconFaults(ico) {
+  if (ico === null) return ['favicon.ico is missing']
+  return ICO_HEADER.every((byte, index) => ico[index] === byte) ? [] : ['favicon.ico has no ICO header']
 }
 
 export function sitemapFaults(entry, head) {
@@ -95,7 +119,7 @@ async function main() {
   const sitemapPaths = [...index.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => new URL(match[1].trim()).pathname)
   const entries = (await Promise.all(sitemapPaths.map(async path => parseSitemap(await readFile(publicDirectory + path.slice(1), 'utf8'))))).flat()
 
-  const errors = []
+  const errors = [...faviconFaults(await readFile(`${publicDirectory}favicon.ico`).catch(() => null))]
   const titles = new Map()
   for (const entry of entries) {
     const path = new URL(entry.loc).pathname

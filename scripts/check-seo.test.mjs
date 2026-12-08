@@ -1,14 +1,17 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { parseHead, parseSitemap, pageFaults, sitemapFaults } from './check-seo.mjs'
+import { faviconFaults, parseHead, parseSitemap, pageFaults, sitemapFaults } from './check-seo.mjs'
 
 const site = 'https://caissio.app'
 
-function page({ title, alternates = {}, body = '' }) {
+function page({ title, alternates = {}, body = '', ogLocales = ['fr_FR', 'en_US'] }) {
   const links = Object.entries(alternates)
     .map(([hreflang, path]) => `<link rel="alternate" href="${site}${path}" hreflang="${hreflang}">`)
     .join('')
-  return `<!DOCTYPE html><html><head><title>${title}</title>${links}</head><body>${body}</body></html>`
+  const metas = ogLocales
+    .map((locale, index) => `<meta property="${index === 0 ? 'og:locale' : 'og:locale:alternate'}" content="${locale}">`)
+    .join('')
+  return `<!DOCTYPE html><html><head><title>${title}</title>${links}${metas}</head><body>${body}</body></html>`
 }
 
 const homeAlternates = { 'x-default': '/en/', 'fr': '/', 'en': '/en/', 'es': '/es/', 'pt-BR': '/pt-br/', 'de': '/de/' }
@@ -20,6 +23,7 @@ test('reads the title, decoding entities, and the alternates whatever the attrib
   assert.deepEqual(parseHead(html), {
     title: 'Apprendre ses ouvertures d\'échecs | Caïssio',
     alternates: [{ hreflang: 'en', href: 'https://caissio.app/en/' }],
+    ogLocales: [],
   })
 })
 
@@ -103,4 +107,22 @@ test('wants the sitemap x-default to be the page\'s', () => {
   assert.deepEqual(sitemapFaults(entry, head), [`sitemap x-default is ${site}/, the page declares ${site}/en/`])
   const agreeing = { ...entry, alternates: entry.alternates.map(link => link.hreflang === 'x-default' ? { ...link, href: `${site}/en/` } : link) }
   assert.deepEqual(sitemapFaults(agreeing, head), [])
+})
+
+test('wants og:locale and its alternates as language_TERRITORY', () => {
+  const alternates = { 'x-default': '/en/privacy/', 'fr': '/privacy/', 'en': '/en/privacy/' }
+  const good = page({ title: 'Privacy policy | Caïssio', alternates, ogLocales: ['en_US', 'fr_FR', 'pt_BR'] })
+  assert.deepEqual(pageFaults(`${site}/en/privacy/`, parseHead(good), good), [])
+  const bare = page({ title: 'Privacy policy | Caïssio', alternates, ogLocales: ['fr', 'en_US'] })
+  assert.deepEqual(pageFaults(`${site}/privacy/`, parseHead(bare), bare), ['og:locale is "fr", expected language_TERRITORY such as fr_FR'])
+  const bareAlternate = page({ title: 'Privacy policy | Caïssio', alternates, ogLocales: ['en_US', 'de'] })
+  assert.deepEqual(pageFaults(`${site}/en/privacy/`, parseHead(bareAlternate), bareAlternate), ['og:locale:alternate is "de", expected language_TERRITORY such as fr_FR'])
+  const missing = page({ title: 'Privacy policy | Caïssio', alternates, ogLocales: [] })
+  assert.deepEqual(pageFaults(`${site}/en/privacy/`, parseHead(missing), missing), ['og:locale is missing'])
+})
+
+test('wants a favicon.ico with an ICO header', () => {
+  assert.deepEqual(faviconFaults(Buffer.from([0, 0, 1, 0, 3, 0])), [])
+  assert.deepEqual(faviconFaults(null), ['favicon.ico is missing'])
+  assert.deepEqual(faviconFaults(Buffer.from([0x89, 0x50, 0x4E, 0x47])), ['favicon.ico has no ICO header'])
 })

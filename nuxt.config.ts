@@ -44,6 +44,7 @@ export default defineNuxtConfig({
         { name: 'color-scheme', content: 'light dark' },
       ],
       link: [
+        { rel: 'icon', href: '/favicon.ico', sizes: '48x48' },
         { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' },
         { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' },
       ],
@@ -81,12 +82,14 @@ export default defineNuxtConfig({
     // No <i18n-t> or v-t in the app, so vue-i18n's global components stay out of the bundle.
     // Keep the message compiler: messages fetched at runtime with placeholders ({date}) need it.
     bundle: { fullInstall: false },
+    // hreflang and <html lang> keep the bare language; og:locale gets its territory from ogLocale
+    // (seo-audit-fixes, design D2, app/plugins/og-locale.ts).
     locales: [
-      { code: 'fr', language: 'fr', name: 'Français', file: 'fr.json' },
-      { code: 'en', language: 'en', name: 'English', file: 'en.json' },
-      { code: 'es', language: 'es', name: 'Español', file: 'es.json' },
-      { code: 'pt-br', language: 'pt-BR', name: 'Português', file: 'pt-br.json' },
-      { code: 'de', language: 'de', name: 'Deutsch', file: 'de.json' },
+      { code: 'fr', language: 'fr', ogLocale: 'fr_FR', name: 'Français', file: 'fr.json' },
+      { code: 'en', language: 'en', ogLocale: 'en_US', name: 'English', file: 'en.json' },
+      { code: 'es', language: 'es', ogLocale: 'es_ES', name: 'Español', file: 'es.json' },
+      { code: 'pt-br', language: 'pt-BR', ogLocale: 'pt_BR', name: 'Português', file: 'pt-br.json' },
+      { code: 'de', language: 'de', ogLocale: 'de_DE', name: 'Deutsch', file: 'de.json' },
     ],
   },
 
