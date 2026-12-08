@@ -15,12 +15,12 @@
 ## 3. GitHub Pages limited to the old privacy URL
 
 - [x] 3.1 Move `privacy.html` from the repository root to `github-pages/privacy.html` unchanged (`git mv`), and update the project context in `openspec/config.yaml` and any README mention of the root file; verify `grep -rn "privacy.html"` finds no stale reference to the root file
-- [ ] 3.2 Add `.github/workflows/pages.yml` (push to `main` on `github-pages/**` or the workflow file, plus `workflow_dispatch`; permissions `pages: write`, `id-token: write`; configure, upload `github-pages/`, deploy), using the current major versions of the Pages actions; verify the workflow parses (`gh workflow view` after push, or `actionlint` if available)
+- [x] 3.2 Add `.github/workflows/pages.yml` (push to `main` on `github-pages/**` or the workflow file, plus `workflow_dispatch`; permissions `pages: write`, `id-token: write`; configure, upload `github-pages/`, deploy), using the current major versions of the Pages actions; verify the workflow parses (`gh workflow view` after push, or `actionlint` if available)
 
 ## 4. Integration
 
 - [x] 4.1 Lint, typecheck, `npm test` and `npm run build:release` green; `/`, `/en/whats-new/` and an opening page checked in a browser at 375 px and 1440 px (favicon shown in the tab, no console or CSP error)
-- [ ] 4.2 With the maintainer's go-ahead, switch the repository's Pages source to GitHub Actions right before merging (design, Migration Plan), merge, then verify: `tristanbonnal.github.io/caissio-site/privacy.html` answers 200 and forwards to `https://caissio.app/privacy/`; `tristanbonnal.github.io/caissio-site/` and `…/content/blog/fr/fsrs-vs-sm-2.html` answer 404; `https://caissio.app/favicon.ico` answers 200 (checked from the server, since the office network blocks caissio.app)
+- [x] 4.2 With the maintainer's go-ahead, switch the repository's Pages source to GitHub Actions right before merging (design, Migration Plan), merge, then verify: `tristanbonnal.github.io/caissio-site/privacy.html` answers 200 and forwards to `https://caissio.app/privacy/`; `tristanbonnal.github.io/caissio-site/` and `…/content/blog/fr/fsrs-vs-sm-2.html` answer 404; `https://caissio.app/favicon.ico` answers 200 (checked from the server, since the office network blocks caissio.app)
 
 ## Workflow follow-up
 
