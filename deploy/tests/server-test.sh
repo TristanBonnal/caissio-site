@@ -241,10 +241,13 @@ install -d -m 750 -o caissio-feedback -g caissio-feedback /var/lib/caissio-feedb
 su -s /bin/sh caissio-feedback -c 'umask 027; set -a; . /etc/caissio-feedback.env; SMTP_HOST=127.0.0.1 SMTP_PORT=2599 exec node /srv/caissio/current/feedback/src/main.mjs' >/tmp/feedback.log 2>&1 &
 feedback_pid=$!
 for _ in $(seq 20); do curl -fs -o /dev/null http://127.0.0.1:3200/api/feedback/token && break; sleep 0.5; done
-feedback_form() { curl $site -o /dev/null -w '%{http_code} %{redirect_url}' --data-urlencode locale=en --data-urlencode kind=idea --data-urlencode 'message=A dark board theme, please.' --data-urlencode website= "$@" https://caissio.app/api/feedback; }
+feedback_form() { curl $site -o /dev/null -w '%{http_code} %{redirect_url}' --data-urlencode locale=en --data-urlencode kind=idea --data-urlencode 'message=A dark board theme, please.' --data-urlencode website= --data-urlencode "loadedAt=$feedback_token" "$@" https://caissio.app/api/feedback; }
 check "token through Apache" bash -c "curl $site https://caissio.app/api/feedback/token | grep -Eq '^\{\"token\":\"[0-9]+\.[A-Za-z0-9_-]{43}\"\}$'"
 check "token never cached" header_is cache-control no-store https://caissio.app/api/feedback/token
-check "a form without JavaScript lands on the thank-you page" [ "$(feedback_form)" = "303 https://caissio.app/en/feedback/thanks/" ]
+# The service drops a message without a load time at least 3 seconds old: take one, then wait.
+feedback_token=$(curl $site https://caissio.app/api/feedback/token | sed -E 's/.*"token":"([^"]+)".*/\1/')
+sleep 3.2
+check "a form post lands on the thank-you page" [ "$(feedback_form)" = "303 https://caissio.app/en/feedback/thanks/" ]
 check "the message is stored without an IP address" bash -c "node -e \"const {DatabaseSync}=require('node:sqlite'); const rows=new DatabaseSync('/var/lib/caissio-feedback/feedback.db').prepare('select * from messages').all(); if (rows.length !== 1 || JSON.stringify(rows).includes('127.0.0')) process.exit(1)\" 2>/dev/null"
 check "database readable by the service user only" bash -c "[ \"\$(stat -c '%a %U' /var/lib/caissio-feedback/feedback.db)\" = '640 caissio-feedback' ]"
 check "a body over 16 KB is refused by Apache" [ "$(curl $site -o /dev/null -w '%{http_code}' --data-urlencode "message=$(head -c 20000 /dev/zero | tr '\0' a)" https://caissio.app/api/feedback)" = 413 ]

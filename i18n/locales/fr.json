@@ -439,7 +439,8 @@
     "thanksTitle": "Message reçu, merci",
     "thanksText": "Votre message est arrivé chez l'auteur de Caïssio. Si vous avez laissé votre adresse, la réponse viendra par e-mail.",
     "thanksBack": "Retour à l'accueil",
-    "honeypot": "Ne remplissez pas ce champ"
+    "honeypot": "Ne remplissez pas ce champ",
+    "noScript": "Ce formulaire a besoin de JavaScript pour partir. Sans JavaScript, écrivez-nous à"
   },
   "about": {
     "authorAnchor": "auteur",

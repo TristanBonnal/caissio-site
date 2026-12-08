@@ -1,7 +1,8 @@
 <script setup lang="ts">
-// Feedback form (design D5 of add-feedback-form): a plain HTML form that posts to the service
-// and lands on the thank-you page; once the page is interactive, this script checks the fields
-// in place, sends JSON with a signed load time and shows the answer without leaving the page.
+// Feedback form (design D5 of add-feedback-form, D1 of harden-feedback-spam): the script checks
+// the fields in place, sends JSON with a signed load time and shows the answer without leaving
+// the page. The service drops any message without that token, so without JavaScript the send
+// button stays disabled and the page gives the contact address instead.
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
 const route = useRoute()
@@ -25,16 +26,20 @@ const thanks = useTemplateRef<HTMLElement>('thanks')
 
 const fields = () => ({ locale: locale.value, kind: kind.value, message: message.value, email: email.value })
 
-onMounted(async () => {
-  enhanced.value = true
-  page.value = feedbackSourcePage(route.query.from)
+async function fetchToken() {
   try {
     const response = await fetch('/api/feedback/token', { cache: 'no-store' })
     if (response.ok) loadedAt.value = (await response.json()).token ?? ''
   }
   catch {
-    // No token: the service skips the timing check and relies on the hidden field and the hourly limit.
+    // Tried again when the visitor sends.
   }
+}
+
+onMounted(() => {
+  enhanced.value = true
+  page.value = feedbackSourcePage(route.query.from)
+  fetchToken()
 })
 
 // Once a field is flagged, its error goes away as soon as it is fixed.
@@ -66,6 +71,16 @@ async function submit() {
   }
 
   status.value = 'sending'
+  // Without a token the service would drop the message while answering that it arrived.
+  if (!loadedAt.value) {
+    await fetchToken()
+    if (!loadedAt.value) {
+      status.value = 'unavailable'
+      return
+    }
+    // A token younger than 3 seconds marks a bot: let this one age before sending.
+    await new Promise(resolve => setTimeout(resolve, feedbackMinimumFillMs + 200))
+  }
   let outcome: FeedbackOutcome
   try {
     const website = (form.value?.elements.namedItem('website') as HTMLInputElement | null)?.value ?? ''
@@ -176,7 +191,13 @@ async function submit() {
           </p>
         </div>
 
-        <button type="submit" class="button-primary" :aria-disabled="status === 'sending' ? 'true' : undefined">
+        <noscript>
+          <p class="feedback-error">
+            {{ t('feedback.noScript') }} <a :href="`mailto:${publisher.email}`" class="underline">{{ publisher.email }}</a>.
+          </p>
+        </noscript>
+
+        <button type="submit" class="button-primary" :disabled="!enhanced" :aria-disabled="status === 'sending' ? 'true' : undefined">
           {{ status === 'sending' ? t('feedback.sending') : t('feedback.send') }}
         </button>
 

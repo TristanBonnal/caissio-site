@@ -1,8 +1,9 @@
 // Signed load time of the form (design D2): the page fetches a token when it loads, and a
 // message sent less than 3 seconds later is a bot's. The signature stops forged times.
 import { createHmac, timingSafeEqual } from 'node:crypto'
+import { minimumFillMs } from './timing.mjs'
 
-export const minimumFillMs = 3000
+export { minimumFillMs }
 
 const sign = (secret, time) => createHmac('sha256', secret).update(String(time)).digest('base64url')
 

@@ -2,6 +2,8 @@
 // it (scripts/feedback.test.mjs). Fields are checked with the service's own rules.
 import { validateFeedback } from '../../services/feedback/src/validate.mjs'
 
+export { minimumFillMs as feedbackMinimumFillMs } from '../../services/feedback/src/timing.mjs'
+
 export type FeedbackField = 'kind' | 'message' | 'email'
 export type FeedbackErrors = Partial<Record<FeedbackField, string>>
 export type FeedbackOutcome =

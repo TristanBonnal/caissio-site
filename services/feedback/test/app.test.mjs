@@ -47,6 +47,7 @@ function postForm(base, body, headers = {}) {
 }
 
 const signed = (offset = 10_000) => ({ ...message, loadedAt: issueToken(secret, now - offset) })
+const loadedAt = issueToken(secret, now - 10_000)
 
 test('GET /api/feedback/token answers a token signed now, never cached', async (t) => {
   const app = await start()
@@ -85,11 +86,11 @@ test('an invalid JSON message gets 400 with the error of each field', async (t) 
   assert.equal(app.stored.length, 0)
 })
 
-test('a form sent without JavaScript is redirected to the thank-you page of its language', async (t) => {
+test('a form post is redirected to the thank-you page of its language', async (t) => {
   const app = await start()
   t.after(app.close)
   for (const [locale, path] of [['fr', '/feedback/thanks/'], ['en', '/en/feedback/thanks/'], ['es', '/es/feedback/thanks/'], ['pt-br', '/pt-br/feedback/thanks/'], ['de', '/de/feedback/thanks/']]) {
-    const response = await postForm(app.base, { ...message, locale, website: '' }, { 'x-forwarded-for': `198.51.100.${locale.length}` })
+    const response = await postForm(app.base, { ...message, locale, website: '', loadedAt }, { 'x-forwarded-for': `198.51.100.${locale.length}` })
     assert.equal(response.status, 303, locale)
     assert.equal(response.headers.get('location'), path)
   }
@@ -149,11 +150,32 @@ test('a forged load time is silently dropped', async (t) => {
   assert.equal(app.stored.length, 0)
 })
 
-test('without a load time (no JavaScript) the message is accepted', async (t) => {
+test('without a load time the message is silently dropped, as a bot posting straight to the service', async (t) => {
   const app = await start()
   t.after(app.close)
-  await postForm(app.base, message)
-  assert.equal(app.stored.length, 1)
+  const form = await postForm(app.base, message)
+  assert.equal(form.status, 303)
+  const json = await postJson(app.base, message)
+  assert.equal(json.status, 200)
+  assert.deepEqual(await json.json(), { ok: true })
+  assert.equal(app.stored.length, 0)
+  assert.ok(app.logs.some(line => /dropped.*no load time/.test(line)))
+})
+
+test('spam content gets the normal answer, and nothing is stored or sent', async (t) => {
+  const app = await start()
+  t.after(app.close)
+  const response = await postJson(app.base, {
+    ...signed(),
+    kind: 'bug',
+    email: 'domains@search-caissio.app',
+    message: 'Add caissio.app in Google’s Search Index so it can be visible in online search results! Register here: indexhelper.live',
+  })
+  assert.equal(response.status, 200)
+  assert.deepEqual(await response.json(), { ok: true })
+  assert.equal(app.stored.length, 0)
+  assert.deepEqual(app.delivered, [])
+  assert.ok(app.logs.some(line => /dropped.*lookalike domain/.test(line)))
 })
 
 test('the sixth message in an hour from one address is refused with 429', async (t) => {
@@ -163,7 +185,7 @@ test('the sixth message in an hour from one address is refused with 429', async 
   const json = await postJson(app.base, signed())
   assert.equal(json.status, 429)
   assert.deepEqual(await json.json(), { error: 'rateLimited' })
-  const form = await postForm(app.base, { ...message, locale: 'pt-br' })
+  const form = await postForm(app.base, { ...message, locale: 'pt-br', loadedAt })
   assert.equal(form.status, 429)
   assert.match(await form.text(), /<html lang="pt-BR">/)
   assert.equal(app.stored.length, 5)
@@ -190,7 +212,7 @@ test('when the message cannot be stored, the visitor is told the service is unav
   const json = await postJson(app.base, signed())
   assert.equal(json.status, 503)
   assert.deepEqual(await json.json(), { error: 'unavailable' })
-  const form = await postForm(app.base, { ...message, locale: 'fr' })
+  const form = await postForm(app.base, { ...message, locale: 'fr', loadedAt })
   assert.equal(form.status, 503)
   assert.match(await form.text(), /contact@caissio\.app/)
 })

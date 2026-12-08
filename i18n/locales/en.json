@@ -439,7 +439,8 @@
     "thanksTitle": "Message received, thanks",
     "thanksText": "Your message has reached the author of Caïssio. If you left your e-mail, the reply will come by e-mail.",
     "thanksBack": "Back to the home page",
-    "honeypot": "Leave this field empty"
+    "honeypot": "Leave this field empty",
+    "noScript": "This form needs JavaScript to send. Without JavaScript, write to us at"
   },
   "about": {
     "authorAnchor": "author",

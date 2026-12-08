@@ -14,12 +14,12 @@ Each language SHALL have a page at `/feedback/` under its prefix with a form: a 
 - **THEN** the form stays filled and says, next to the message field and in their language, that the message needs at least 10 characters
 
 ### Requirement: Sending works with and without JavaScript
-A valid message SHALL be accepted and acknowledged with a thank-you message in the visitor's language, both when JavaScript runs (in place, without leaving the page) and when it does not (the browser posts the form and lands on a thank-you page). When the service cannot be reached, the visitor SHALL be told so and given the contact e-mail address.
+A valid message SHALL be accepted and acknowledged with a thank-you message in the visitor's language, in place, without leaving the page. Sending SHALL need JavaScript: without it, the send button SHALL stay disabled and the page SHALL give the contact e-mail address instead. When the service cannot be reached, the visitor SHALL be told so and given the contact e-mail address.
 
 #### Scenario: Without JavaScript
 - **GIVEN** JavaScript is disabled
-- **WHEN** a visitor sends a valid idea from `/en/feedback/`
-- **THEN** they land on the English thank-you page
+- **WHEN** a visitor opens `/en/feedback/`
+- **THEN** the send button is disabled and the page gives `contact@caissio.app` to write to instead
 
 ### Requirement: Delivery to the maintainer
 Each accepted message SHALL be stored on the site's server and e-mailed to the publisher's contact address within a minute, from an address on `caissio.app`, stating subject, message, language, the page the visitor came from, and the visitor's e-mail as reply-to when given; the visitor SHALL receive no automatic e-mail.
@@ -29,10 +29,18 @@ Each accepted message SHALL be stored on the site's server and e-mailed to the p
 - **THEN** the maintainer receives an e-mail within a minute whose reply goes to that address
 
 ### Requirement: Spam filtering without captcha
-The service SHALL silently discard a message whose hidden field is filled or that carries a load time less than 3 seconds before sending (forms sent with JavaScript), and SHALL refuse more than 5 messages per hour from one IP address with a message asking to try later; it SHALL use no third-party captcha or service.
+The service SHALL silently discard a message whose hidden field is filled, that carries no load time or a load time less than 3 seconds before sending, whose reply address or text holds a domain imitating caissio (containing `caissio`, other than `caissio.app` and its subdomains), or that pitches search indexing or SEO together with a link; it SHALL refuse more than 5 messages per hour from one IP address with a message asking to try later; it SHALL use no third-party captcha or service.
 
 #### Scenario: Bot fills every field
 - **WHEN** a request fills the hidden field
+- **THEN** it gets the same thank-you answer and no e-mail is sent
+
+#### Scenario: Bot posts straight to the service
+- **WHEN** a request carries no load time
+- **THEN** it gets the same thank-you answer and no e-mail is sent
+
+#### Scenario: Search-index pitch
+- **WHEN** a message from `domains@search-caissio.app` offers to add caissio.app to Google's index through `indexhelper.live`
 - **THEN** it gets the same thank-you answer and no e-mail is sent
 
 ### Requirement: Feedback data retention
