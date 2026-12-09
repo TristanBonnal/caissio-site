@@ -1,7 +1,8 @@
 ---
 title: "Cómo mejorar en ajedrez: un plan semanal"
-description: "Partidas, táctica, aperturas, finales y análisis: cómo repartir tu tiempo de entrenamiento para que tus partidas se conviertan en lecciones."
+description: "¿Juegas a diario y tu rating no se mueve? Un plan semanal de partidas, táctica, aperturas, finales y análisis para que cada derrota te enseñe algo."
 date: "2026-12-04"
+updated: "2026-12-09"
 takeaways:
   - "Aprende con partidas lo bastante largas para pensar, rápidas o clásicas, y analiza cada una."
   - "Haz táctica un poco cada día: quince minutos diarios valen más que dos horas el domingo."

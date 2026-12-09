@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { clusterLinkFaults, faviconFaults, hubStartFaults, orphanToolFaults, parseHead, parseSitemap, pageFaults, sitemapFaults, unlinkedOpeningFaults } from './check-seo.mjs'
+import { clusterLinkFaults, faviconFaults, hubGuideFaults, hubStartFaults, orphanToolFaults, parseHead, parseSitemap, pageFaults, siteNameFaults, sitemapFaults, unlinkedOpeningFaults } from './check-seo.mjs'
 
 const site = 'https://caissio.app'
 
@@ -261,4 +261,47 @@ test('wants a where-to-start section with at least two links on the tools page a
     '/es/herramientas/: no where-to-start section',
     '/es/blog/: not built, it should have a where-to-start section',
   ])
+})
+
+const ldGraph = nodes => `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': nodes })}</script>`
+
+test('wants a WebSite with the alternate name Caissio in the JSON-LD', () => {
+  const site = { '@id': 'https://caissio.app/#website', '@type': 'WebSite', 'name': 'Caïssio', 'alternateName': 'Caissio' }
+  assert.deepEqual(siteNameFaults(`<head>${ldGraph([{ '@type': 'WebPage' }, site])}</head>`), [])
+  assert.deepEqual(siteNameFaults(`<head>${ldGraph([{ ...site, alternateName: ['Caissio', 'Caïssio app'] }])}</head>`), [])
+  assert.deepEqual(siteNameFaults(`<head>${ldGraph([{ ...site, alternateName: undefined }])}</head>`), ['WebSite has no alternateName "Caissio"'])
+  assert.deepEqual(siteNameFaults(`<head>${ldGraph([{ '@type': 'WebPage' }])}</head>`), ['WebSite has no alternateName "Caissio"'])
+  assert.deepEqual(siteNameFaults('<head></head>'), ['WebSite has no alternateName "Caissio"'])
+})
+
+const hubOpenings = ['caro-kann-defense', 'french-defense', 'italian-game', 'london-system', 'ruy-lopez', 'queens-gambit', 'queens-gambit-declined', 'slav-defense', 'english-opening', 'sicilian-najdorf', 'open-games-1-e4-e5', '1-e4-alapin-and-advance']
+  .map(slug => `/en/openings/${slug}/`)
+
+function hubPages({ guideLinks = hubOpenings, questions = 3, guide = true }) {
+  const links = guideLinks.map(path => `<a href="${path}">x</a>`).join(', ')
+  const guideSection = guide ? `<section data-hub-guide><h2><a href="#types">Types</a></h2><p>${links}</p></section>` : ''
+  const questionSection = `<section data-hub-questions><h2>Common questions</h2>${'<h3>Q?</h3><p>A.</p>'.repeat(questions)}</section>`
+  const list = hubOpenings.map(path => `<a href="${path}">card</a>`).join('')
+  return [
+    { path: '/en/openings/', html: shell(`<ul>${list}</ul>${guideSection}${questionSection}`) },
+    ...hubOpenings.map(path => ({ path, html: shell('<p>Opening.</p>') })),
+  ]
+}
+
+test('accepts a hub whose guide links its 12 openings and that shows 3 to 5 questions', () => {
+  assert.deepEqual(hubGuideFaults(hubPages({}), ['/en/openings/']), [])
+  assert.deepEqual(hubGuideFaults(hubPages({ questions: 5 }), ['/en/openings/']), [])
+})
+
+test('names the hub, its language and the opening its guide does not link', () => {
+  assert.deepEqual(hubGuideFaults(hubPages({ guideLinks: hubOpenings.slice(1) }), ['/en/openings/']), [
+    '/en/openings/ (en): hub guide does not link /en/openings/caro-kann-defense/',
+  ])
+})
+
+test('names a hub without a guide or with too few or too many questions', () => {
+  assert.deepEqual(hubGuideFaults(hubPages({ guide: false }), ['/en/openings/']), ['/en/openings/ (en): no hub guide'])
+  assert.deepEqual(hubGuideFaults(hubPages({ questions: 2 }), ['/en/openings/']), ['/en/openings/ (en): 2 hub questions, 3 to 5 expected'])
+  assert.deepEqual(hubGuideFaults(hubPages({ questions: 6 }), ['/en/openings/']), ['/en/openings/ (en): 6 hub questions, 3 to 5 expected'])
+  assert.deepEqual(hubGuideFaults([], ['/ouvertures/']), ['/ouvertures/ (fr): not built, it should have a hub guide'])
 })

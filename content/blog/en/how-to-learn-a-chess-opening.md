@@ -1,13 +1,23 @@
 ---
-title: "How to learn a chess opening (and keep it)"
+title: "How to learn chess openings and remember them"
 description: "Pick few lines, know what each move is for, learn whole variations and review them at the right time: a method you can start using this week."
 date: "2026-12-04"
+updated: "2026-12-09"
 takeaways:
   - "Start small: one answer to 1.e4 and one to 1.d4 as Black, one first move as White, chosen by the positions you enjoy."
   - "Know the idea behind each move and the middlegame plan: they bring you back into the line when memory fails."
   - "Learn whole variations from move 1 and replay them from memory, rather than memorising isolated positions."
   - "Review each line just before you would forget it: the next day, then at longer and longer intervals."
   - "Test the line in games: every place where the game left your prep is the next thing to learn."
+faq:
+  - q: "How do you memorize chess openings without learning them by heart?"
+    a: "Tie each move to its idea, then replay whole lines from memory, from the first move, checking every answer. A move you can explain comes back when your memory slips; a move learned as a string of symbols is gone at the first deviation. Ten minutes a day beat one long evening."
+  - q: "How many chess openings should I learn?"
+    a: "Fewer than you think. With White, one first move. With Black, one answer to 1.e4 and one to 1.d4. Those three openings are enough to play every game in positions you know. Add another only when these hold up in your games."
+  - q: "How long does it take to learn a chess opening?"
+    a: "Less than the books suggest, because games leave theory early. In our study of 5.2 million lichess games from November 2026, half the games left the book of strong players by move 4 between 1000 and 1999, and by move 6 from 2200 up. A few evenings cover the first moves; keeping them takes regular review."
+  - q: "How often should I review my openings?"
+    a: "Just before you would forget each line: the next day, then a few days later, then at longer and longer intervals. A line you get right moves further away; a line you miss comes back soon. A scheduler such as FSRS, which Caïssio uses, works out that date for every move."
 translationKey: "guide-opening"
 ---
 

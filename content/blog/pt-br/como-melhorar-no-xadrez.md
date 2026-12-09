@@ -1,7 +1,8 @@
 ---
 title: "Como melhorar no xadrez: um plano semanal"
-description: "Partidas, tática, aberturas, finais e análise: como dividir uma semana de treino de xadrez para que cada partida perdida vire uma lição."
+description: "Você joga todo dia e o seu rating não sai do lugar? Um plano semanal de partidas, tática, aberturas, finais e análise para cada derrota virar uma lição."
 date: "2026-12-04"
+updated: "2026-12-09"
 takeaways:
   - "Aprenda com partidas longas o bastante para pensar, rápidas ou clássicas, e analise cada uma delas."
   - "Faça tática um pouco todo dia: quinze minutos diários valem mais que duas horas no domingo."

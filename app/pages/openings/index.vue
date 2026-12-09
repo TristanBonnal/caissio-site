@@ -6,10 +6,13 @@ definePageMeta({
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
 
-const [{ data: intro }, openings] = await Promise.all([
+const [{ data: intro }, { data: guide }, openings] = await Promise.all([
   useAsyncData(`openings-intro-${locale.value}`, () => queryCollection(pageCollectionFor(locale.value)).path('/openings').first()),
+  // The guide after the groups, with its common questions (seo-quick-wins D4).
+  useAsyncData(`openings-guide-${locale.value}`, () => queryCollection(pageCollectionFor(locale.value)).path('/openings-guide').first()),
   usePublishedOpenings(),
 ])
+const questions = computed(() => guide.value?.faq ?? [])
 
 // The hub lists only the openings already written in the page language (design, migration plan).
 const published = computed(() => openings.value.flatMap(entry => entry.path ? [{ ...entry, path: entry.path }] : []))
@@ -20,7 +23,7 @@ const groups = computed(() => (['white', 'black'] as const)
 usePageSeo({ title: t('meta.openingsTitle'), description: t('meta.openingsDescription') })
 const itemListId = `https://caissio.app${localePath('openings')}#openings`
 useSchemaOrg([
-  defineWebPage({ '@type': 'CollectionPage', 'mainEntity': { '@id': itemListId } }),
+  defineWebPage({ '@type': ['CollectionPage', 'FAQPage'], 'mainEntity': { '@id': itemListId } }),
   defineItemList({
     '@id': itemListId,
     itemListElement: published.value.map((entry, index) => ({
@@ -30,6 +33,7 @@ useSchemaOrg([
       'url': `https://caissio.app${entry.path}`,
     })),
   }),
+  ...questions.value.map(item => defineQuestion({ name: item.q, acceptedAnswer: item.a })),
 ])
 </script>
 
@@ -63,5 +67,10 @@ useSchemaOrg([
         </li>
       </ul>
     </section>
+
+    <section v-if="guide" data-hub-guide class="mt-16">
+      <ContentRenderer :value="guide" class="prose-site" />
+    </section>
+    <CommonQuestions v-if="questions.length" data-hub-questions :title="t('openings.questions')" :items="questions" heading-id="hub-questions-title" />
   </div>
 </template>

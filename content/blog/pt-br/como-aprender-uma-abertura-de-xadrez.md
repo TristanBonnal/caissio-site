@@ -1,13 +1,23 @@
 ---
-title: "Como aprender uma abertura de xadrez"
+title: "Como aprender aberturas de xadrez sem esquecer"
 description: "Escolher poucas linhas, entender cada lance, aprender variantes inteiras e revisá-las na hora certa: um método para começar a usar nesta semana."
 date: "2026-12-04"
+updated: "2026-12-09"
 takeaways:
   - "Comece pequeno: de pretas, uma resposta para 1.e4 e outra para 1.d4; de brancas, um primeiro lance, escolhido pelas posições de que você gosta."
   - "Entenda a ideia de cada lance e o plano do meio-jogo: eles trazem você de volta à linha quando a memória falha."
   - "Aprenda variantes inteiras desde o primeiro lance e repita-as de memória, em vez de decorar posições soltas."
   - "Revise cada linha logo antes de esquecê-la: no dia seguinte e depois em intervalos cada vez mais longos."
   - "Teste a linha em partidas: cada ponto em que a partida sai da sua preparação é a próxima coisa a aprender."
+faq:
+  - q: "Como memorizar aberturas sem decorar?"
+    a: "Ligue cada lance à sua ideia e repita as variantes inteiras de memória, desde o primeiro lance, conferindo cada resposta. Um lance que você sabe explicar volta quando a memória falha; um lance decorado como uma fila de símbolos some no primeiro desvio do adversário. Dez minutos por dia rendem mais que uma noite inteira."
+  - q: "Quantas aberturas eu preciso saber?"
+    a: "Menos do que você imagina. De brancas, um primeiro lance. De pretas, uma resposta a 1.e4 e outra a 1.d4. Essas três aberturas bastam para jogar todas as suas partidas em posições conhecidas. Acrescente outra só quando elas aguentarem nas suas partidas."
+  - q: "Quanto tempo leva para aprender uma abertura?"
+    a: "Menos do que parece, porque as partidas saem cedo da teoria. No nosso estudo de 5,2 milhões de partidas do lichess de novembro de 2026, metade das partidas sai do livro dos jogadores fortes até o lance 4 de 1000 a 1999, e até o lance 6 a partir de 2200. Algumas noites cobrem os primeiros lances; mantê-los exige revisões regulares."
+  - q: "Com que frequência revisar as aberturas?"
+    a: "Logo antes de esquecer cada linha: no dia seguinte, alguns dias depois e depois em intervalos cada vez maiores. Uma linha que você acerta se afasta; uma que você erra volta logo. Um algoritmo como o FSRS, usado pelo Caïssio, calcula essa data para cada lance."
 translationKey: "guide-opening"
 ---
 

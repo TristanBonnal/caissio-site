@@ -1,13 +1,23 @@
 ---
-title: "Comment apprendre une ouverture aux échecs"
+title: "Comment apprendre les ouvertures aux échecs"
 description: "Choisir peu de lignes, comprendre chaque coup, apprendre des variantes entières et les réviser au bon moment : une méthode à appliquer dès cette semaine."
 date: "2026-12-04"
+updated: "2026-12-09"
 takeaways:
   - "Commencez petit : aux noirs, une réponse à 1.e4 et une à 1.d4 ; aux blancs, un premier coup, choisi selon les positions que vous aimez."
   - "Comprenez l'idée de chaque coup et le plan du milieu de partie : ils vous ramènent dans la ligne quand la mémoire lâche."
   - "Apprenez des variantes entières depuis le premier coup et rejouez-les de mémoire, plutôt que des positions isolées."
   - "Révisez chaque ligne juste avant de l'oublier : le lendemain, puis à des intervalles de plus en plus longs."
   - "Testez la ligne en partie : chaque endroit où la partie sort de votre prépa est la prochaine chose à apprendre."
+faq:
+  - q: "Comment retenir ses ouvertures sans les apprendre par cœur ?"
+    a: "Reliez chaque coup à son idée, puis rejouez les variantes entières de mémoire, depuis le premier coup, en vérifiant chaque réponse. Un coup que vous savez expliquer revient quand la mémoire flanche ; un coup appris comme une suite de signes disparaît au premier écart de l'adversaire. Dix minutes par jour valent mieux qu'une longue soirée."
+  - q: "Combien d'ouvertures faut-il connaître ?"
+    a: "Moins que vous ne le pensez. Aux blancs, un premier coup. Aux noirs, une réponse à 1.e4 et une à 1.d4. Ces trois ouvertures suffisent pour jouer toutes vos parties dans des positions connues. Ajoutez-en une seulement quand celles-ci tiennent en partie."
+  - q: "Combien de temps faut-il pour apprendre une ouverture ?"
+    a: "Moins qu'on ne le croit, parce que les parties sortent tôt de la théorie. Dans notre étude de 5,2 millions de parties lichess de novembre 2026, la moitié des parties quittent le livre des forts joueurs au 4e coup ou avant entre 1000 et 1999, au 6e à partir de 2200. Quelques soirées couvrent les premiers coups ; les garder demande des révisions régulières."
+  - q: "À quelle fréquence réviser ses ouvertures ?"
+    a: "Juste avant d'oublier chaque ligne : le lendemain, puis quelques jours plus tard, puis à des intervalles de plus en plus longs. Une ligne réussie s'éloigne, une ligne ratée revient vite. Un algorithme comme FSRS, celui de Caïssio, calcule cette date pour chaque coup."
 translationKey: "guide-opening"
 ---
 
