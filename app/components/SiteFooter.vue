@@ -4,7 +4,6 @@ import { toolKeys, toolSlug } from '~/utils/tools'
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
 const { publisher } = useAppConfig()
-const route = useRoute()
 const whatsNewPath = useWhatsNewPath()
 
 // Each tool by name (improve-tool-linking D5), in toolKeys order, so a new tool joins the list.
@@ -32,7 +31,7 @@ const { data: tools } = await useAsyncData(() => `footer-tools-${locale.value}`,
           <li><NuxtLink :to="localePath('/blog')" class="hover:underline">{{ t('footer.blog') }}</NuxtLink></li>
           <li><NuxtLink :to="whatsNewPath" class="hover:underline">{{ t('footer.whatsNew') }}</NuxtLink></li>
           <li><NuxtLink :to="localePath('about')" class="hover:underline">{{ t('footer.about') }}</NuxtLink></li>
-          <li><NuxtLink :to="{ path: localePath('/feedback'), query: { from: route.path } }" class="hover:underline">{{ t('footer.feedback') }}</NuxtLink></li>
+          <li><NuxtLink :to="localePath('/feedback')" class="hover:underline">{{ t('footer.feedback') }}</NuxtLink></li>
           <li><NuxtLink :to="localePath('/privacy')" class="hover:underline">{{ t('footer.privacy') }}</NuxtLink></li>
           <li><NuxtLink :to="localePath('/legal')" class="hover:underline">{{ t('footer.legal') }}</NuxtLink></li>
         </ul>

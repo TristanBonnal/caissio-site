@@ -113,6 +113,11 @@ asset=$(cd .output/public && ls _nuxt/*.js | head -1)
 check "HTML: no-cache" header_is cache-control no-cache https://caissio.app/en/
 check "sitemap: no-cache" header_is cache-control no-cache https://caissio.app/sitemap.xml
 check "/_nuxt/ asset: one year immutable" header_is cache-control "public, max-age=31536000, immutable" "https://caissio.app/$asset"
+avif=$(cd .output/public && ls -d _ipx/f_avif*/screens/fr/home.png | head -1)
+webp=$(cd .output/public && ls -d _ipx/f_webp*/screens/fr/home.png | head -1)
+check "resized AVIF image: image/avif" header_is content-type image/avif "https://caissio.app/$avif"
+check "resized WebP image: image/webp" header_is content-type image/webp "https://caissio.app/$webp"
+check "PNG image: image/png" header_is content-type image/png https://caissio.app/logo-512.png
 check "/_nuxt/builds/latest.json: no-cache" header_is cache-control no-cache https://caissio.app/_nuxt/builds/latest.json
 check "screenshot: 7 days" header_is cache-control "public, max-age=604800" https://caissio.app/screens/fr/home.png
 check "favicon.svg: 7 days" header_is cache-control "public, max-age=604800" https://caissio.app/favicon.svg

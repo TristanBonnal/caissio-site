@@ -5,7 +5,6 @@
 // button stays disabled and the page gives the contact address instead.
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
-const route = useRoute()
 const { publisher } = useAppConfig()
 
 usePageSeo({ title: t('meta.feedbackTitle'), description: t('meta.feedbackDescription'), noIndex: true })
@@ -38,7 +37,8 @@ async function fetchToken() {
 
 onMounted(() => {
   enhanced.value = true
-  page.value = feedbackSourcePage(route.query.from)
+  // The route the visitor came from, as Vue Router records it (seo-crawl-fixes D1).
+  page.value = feedbackSourcePage(window.history.state?.back)
   fetchToken()
 })
 

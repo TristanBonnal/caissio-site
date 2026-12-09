@@ -457,6 +457,7 @@
     "notes": "Die Notizen von Caïssio",
     "diagramAlt": "{opening}, {chapter}: Stellung nach {move}, {side} am Zug",
     "diagramAltStart": "{opening}, {chapter}: Ausgangsstellung",
+    "hubDiagramAlt": "{opening}: Stellung nach {line}",
     "diagramCaption": "Stellung nach {move}.",
     "whiteToMove": "Weiß",
     "blackToMove": "Schwarz",

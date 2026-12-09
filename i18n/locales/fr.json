@@ -457,6 +457,7 @@
     "notes": "Les notes de Caïssio",
     "diagramAlt": "{opening}, {chapter} : position après {move}, {side} au trait",
     "diagramAltStart": "{opening}, {chapter} : position de départ",
+    "hubDiagramAlt": "{opening} : position après {line}",
     "diagramCaption": "Position après {move}.",
     "whiteToMove": "les Blancs",
     "blackToMove": "les Noirs",

@@ -45,7 +45,7 @@ useSchemaOrg([
           <NuxtLink :to="entry.path" class="card group flex h-full gap-4 p-4 transition-shadow hover:shadow-[var(--shadow-raised)] sm:flex-col sm:p-5">
             <NuxtPicture
               :src="entry.thumbnail"
-              alt=""
+              :alt="t('openings.hubDiagramAlt', { opening: entry.name, line: entry.diagramLine })"
               width="240"
               height="240"
               sizes="96px sm:240px"

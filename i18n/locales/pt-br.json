@@ -457,6 +457,7 @@
     "notes": "As notas do Caïssio",
     "diagramAlt": "{opening}, {chapter}: posição após {move}, {side} jogam",
     "diagramAltStart": "{opening}, {chapter}: posição inicial",
+    "hubDiagramAlt": "{opening}: posição após {line}",
     "diagramCaption": "Posição após {move}.",
     "whiteToMove": "as brancas",
     "blackToMove": "as pretas",
