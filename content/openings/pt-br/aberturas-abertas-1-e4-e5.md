@@ -70,3 +70,7 @@ O erro típico é jogar ...g5 antes de ...d6. Depois de 3...g5 4.h4 g4, o cavalo
 
 Contra a vienense, 2.Cc3, jogue ...Cf6 e depois ...d5 contra f4: o centro se abre antes que o avanço f4 incomode. Se as brancas jogam Bc4 em vez de f4, ...Cc6, ...Bb4 e ...d5 seguem a mesma ideia. Contra a abertura do centro, 2.d4 exd4 3.Dxd4, ...Cc6 expulsa a dama ganhando tempo, e as pretas se desenvolvem rápido.
 ::
+
+::opening-figures
+Abaixo de 1000, :study-value{of="repertoires.open_games.bands.0.share" format="percent"} das partidas chegam a 1.e4 e5; com 2200 ou mais, só :study-value{of="repertoires.open_games.bands.7.share" format="percent"}. Quanto mais alto o nível, mais as pretas respondem outra coisa a 1.e4. A pontuação delas quase não muda, de :study-value{of="repertoires.open_games.bands.0.score" format="percent"} a :study-value{of="repertoires.open_games.bands.7.score" format="percent"}, e as partidas saem da teoria por volta do lance :study-value{of="repertoires.open_games.bands.0.median"} embaixo, e do lance :study-value{of="repertoires.open_games.bands.7.median"} no topo.
+::

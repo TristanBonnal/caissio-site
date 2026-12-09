@@ -43,6 +43,16 @@ const { data: related } = await useAsyncData(`opening-related-${locale.value}-${
 const { data: guide } = await useAsyncData(`opening-guide-${locale.value}`, () =>
   queryCollection(blogCollectionFor(locale.value)).where('translationKey', '=', 'guide-opening').select('path', 'title').first())
 
+// The opening in lichess games (opening-study-data D4): the study article of the page language
+// names its aggregates file; the page keeps only its own repertoire's figures.
+const { data: studyArticle } = await useAsyncData(`opening-study-article-${locale.value}`, () =>
+  queryCollection(blogCollectionFor(locale.value)).where('translationKey', '=', 'study-opening-depth').select('path', 'study').first())
+if (!studyArticle.value?.study) throw new Error(`No opening depth study in ${locale.value}`)
+const studyName = studyArticle.value.study
+const { data: study } = await useAsyncData(`opening-study-${studyName}-${page.value.key}`, async () => studyForRepertoire(await loadStudy(studyName), page.value!.key))
+provide(studyKey, study as Ref<Study>)
+provide(studySourceKey, computed(() => ({ path: localePath(`/blog${studyArticle.value!.path}`) })))
+
 const hubPath = localePath('openings')
 const quizPath = localePath({ name: 'tools-tool', params: { tool: toolSlug('quiz', locale.value) } })
 const pageUrl = `https://caissio.app${localePath({ name: 'openings-slug', params: { slug } })}`

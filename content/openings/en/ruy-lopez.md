@@ -74,3 +74,7 @@ Against 2...d6 or 2...Nf6, Black doesn't allow the Ruy Lopez, and the answers ar
 
 Against the Petrov, 3.Nxe5 d6 4.Nf3 Nxe4 5.d4 gives a healthy position: Bd3, castling, c4 against the d5 pawn that supports the knight, and Re1. The trap is for Black: after 3...Nxe4?, 4.Qe2 pins the knight, and on 4...Nf6??, 5.Nc6+ uncovers a check and wins the queen.
 ::
+
+::opening-figures
+The Ruy Lopez grows with rating: :study-value{of="repertoires.ruy_lopez.bands.0.share" format="percent"} of games below 1000, :study-value{of="repertoires.ruy_lopez.bands.7.share" format="percent"} at 2200 and above, where it overtakes the Italian. White scores :study-value{of="repertoires.ruy_lopez.bands.4.score" format="percent"} between 1600 and 1799 and :study-value{of="repertoires.ruy_lopez.bands.7.score" format="percent"} at 2200 and above. At that level, games stay in the book until move :study-value{of="repertoires.ruy_lopez.bands.7.median"}, against move :study-value{of="leaving.all.7.median"} for all games.
+::

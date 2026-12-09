@@ -66,3 +66,7 @@ Contra 4.c4, las blancas aceptan un peón aislado en d4 tras ...dxc4. Bloquea la
 
 Contra el ataque indio de rey, con 2.d3, las blancas evitan la lucha en el centro. Ocúpalo con ...d5, ...c5 y ...Cc6, enroca y luego lanza los peones del flanco de dama con ...b5 mientras las blancas atacan por el otro lado.
 ::
+
+::opening-figures
+La Francesa se juega en todos los niveles, del :study-value{of="repertoires.french.bands.0.share" format="percent"} de las partidas por debajo de 1000 al :study-value{of="repertoires.french.bands.5.share" format="percent"} entre 1800 y 1999. Las negras puntúan un :study-value{of="repertoires.french.bands.0.score" format="percent"} abajo, y un :study-value{of="repertoires.french.bands.7.score" format="percent"} con 2200 o más. Se sale de la teoría hacia la jugada :study-value{of="repertoires.french.bands.0.median"} por debajo de 1000; con 2200 o más, dura hasta la jugada :study-value{of="repertoires.french.bands.7.median"}.
+::

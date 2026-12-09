@@ -77,3 +77,7 @@ O erro típico é esquecer a ala da dama durante o ataque. As pretas jogam ali .
 
 Contra a Alekhine, 2.e5 expulsa o cavalo. Depois o plano calmo: d4, Cf3, Be2 e o roque. h3 faz a pergunta ao bispo de g4, e c4 expulsa o cavalo de d5 para b6. As brancas mantêm o espaço, e as pretas ficam sem alvo.
 ::
+
+::opening-figures
+Abaixo de 1000, :study-value{of="repertoires.e4_others.bands.0.share" format="percent"} das partidas começam com 1.e4; com 2200 ou mais, ainda são :study-value{of="repertoires.e4_others.bands.7.share" format="percent"}. As brancas fazem :study-value{of="repertoires.e4_others.bands.0.score" format="percent"} embaixo e :study-value{of="repertoires.e4_others.bands.7.score" format="percent"} no topo: a vantagem de jogar primeiro vale em todos os níveis. As partidas saem da teoria por volta do lance :study-value{of="repertoires.e4_others.bands.0.median"} abaixo de 1000, e do lance :study-value{of="repertoires.e4_others.bands.7.median"} com 2200 ou mais.
+::

@@ -473,7 +473,23 @@
     "quiz": "Qual abertura jogar? Faça o teste",
     "back": "Todas as aberturas",
     "breadcrumb": "Trilha de navegação",
-    "hubEntryLink": "Ver a página {name}"
+    "hubEntryLink": "Ver a página {name}",
+    "figures": {
+      "title": "{opening} no lichess, por nível",
+      "position": "Partidas contadas: as que chegam a {line} nos 20 primeiros lances, em qualquer ordem de lances.",
+      "chartTitle": "Parcela das partidas que chegam a {line}, por faixa de rating",
+      "chartAlt": "{first} das partidas chegam a {line} na faixa {firstBand}, {last} na faixa {lastBand}.",
+      "band": "Rating",
+      "share": "Parcela",
+      "score": "Pontuação das {side}",
+      "exit": "Fim da teoria (lance mediano)",
+      "white": "brancas",
+      "black": "pretas",
+      "source": "Fonte: base aberta do lichess.org (CC0), partidas ranqueadas de blitz, rápidas e clássicas de {month}, uma em cada onze na amostra.",
+      "methods": "Como os números são calculados",
+      "csv": "Os números em CSV",
+      "methodsAnchor": "método"
+    }
   },
   "tools": {
     "title": "Ferramentas de xadrez grátis",
@@ -742,6 +758,7 @@
       "leaving-the-book": "Lance em que se sai do livro",
       "leaver-score": "Pontuação de quem sai primeiro",
       "openings": "Aberturas mais jogadas por faixa",
+      "repertoires": "Os 12 repertórios do Caïssio por faixa",
       "sensitivity": "Sensibilidade ao limiar do livro"
     },
     "datasetName": "Profundidade de teoria no lichess, {month}",

@@ -66,3 +66,7 @@ O erro típico tem nome: a armadilha de Lasker. Depois de 3...d4, o natural 4.e3
 
 Contra a Chigorin, 2...Cc6, primeiro 3.Cf3. Se o bispo preto toma em f3, as brancas recapturam com o peão g, trocam em d5 e depois jogam e3 e Cc3. Elas ficam com o par de bispos e o centro, e a dama preta em d5 vai ser perseguida.
 ::
+
+::opening-figures
+O Gambito da Dama sobe com o nível, de :study-value{of="repertoires.queens_gambit.bands.0.share" format="percent"} das partidas abaixo de 1000 para :study-value{of="repertoires.queens_gambit.bands.7.share" format="percent"} com 2200 ou mais. É também um dos repertórios que mais rendem às brancas: :study-value{of="repertoires.queens_gambit.bands.0.score" format="percent"} abaixo de 1000, ainda :study-value{of="repertoires.queens_gambit.bands.5.score" format="percent"} entre 1800 e 1999. A teoria fica mais longa com o nível, do lance :study-value{of="repertoires.queens_gambit.bands.0.median"} ao lance :study-value{of="repertoires.queens_gambit.bands.7.median"}.
+::

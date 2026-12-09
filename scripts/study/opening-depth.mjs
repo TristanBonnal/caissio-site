@@ -9,7 +9,7 @@ import { parseArgs } from 'node:util'
 import { Worker } from 'node:worker_threads'
 import { zstdDecompressSync } from 'node:zlib'
 import { summarize } from './aggregate.mjs'
-import { PositionCounter, leaveBookPly, openingIndex } from './book.mjs'
+import { PositionCounter, leaveBookPly, openingIndex, positionHash } from './book.mjs'
 import { pzstdFrames } from './pgn.mjs'
 import { BANDS, MIN_PLIES, SPEEDS, THIN_CELL } from './stats.mjs'
 
@@ -59,7 +59,7 @@ class SampleStore {
       for (let i = 0; i < meta.length / 6; i++) {
         const [speed, whiteElo, blackElo, result, opening, plies] = meta.subarray(i * 6, i * 6 + 6)
         const own = hashes.subarray(i * PLIES * 2, i * PLIES * 2 + plies * 2)
-        yield { speed: SPEEDS[speed], whiteElo, blackElo, result: result / 2, opening: opening < openingsCount ? opening : -1, leavePly: leaveBookPly(own, inBook) }
+        yield { speed: SPEEDS[speed], whiteElo, blackElo, result: result / 2, opening: opening < openingsCount ? opening : -1, leavePly: leaveBookPly(own, inBook), hashes: own }
       }
     }
   }
@@ -68,6 +68,11 @@ class SampleStore {
 async function main() {
   const names = JSON.parse(await readFile('public/tools/openings.json', 'utf8')).names
   const openings = openingIndex(names)
+  // The app's repertoires, each counted at the position the app shows for it (opening-study-data D1).
+  const repertoires = JSON.parse(await readFile('app/data/starters.json', 'utf8')).repertoires.map(({ key, side, diagram }) => {
+    const [hi, lo] = positionHash(diagram.fen)
+    return { key, side, fen: diagram.fen, ply: diagram.ply, hi, lo }
+  })
   const counter = new PositionCounter(24)
   const samples = new SampleStore()
   const totals = { read: 0, kept: [0, 0, 0], sampled: [0, 0, 0], bookGames: 0, malformed: [] }
@@ -138,8 +143,8 @@ async function main() {
   const malformed = totals.malformed.map(({ seq: chunk, line, error }) => ({ line: lineOffsets[chunk] + line, error })).sort((a, b) => a.line - b.line)
   for (const { line, error } of malformed.slice(0, 20)) console.error(`line ${line}: ${error}`)
 
-  const summaryAt = book => summarize(samples.games((hi, lo) => counter.count(hi, lo) >= book, openings.families.length), { families: openings.families })
-  const main = summaryAt(threshold)
+  const summaryAt = (book, extra = {}) => summarize(samples.games((hi, lo) => counter.count(hi, lo) >= book, openings.families.length), { families: openings.families, ...extra })
+  const main = summaryAt(threshold, { repertoires })
   const sensitivity = Object.fromEntries(SENSITIVITY.filter(book => book !== threshold).map((book) => {
     const summary = summaryAt(book)
     return [book, {

@@ -65,3 +65,7 @@ Contre 1.c4, 1...e6 vise ...d5 et la structure du gambit Dame refusé. Si les bl
 
 L'erreur type est de laisser les blancs faire leur fianchetto et prendre le centre pendant que vous attendez. ...d5 tôt fixe la structure que vous connaissez, et les blancs doivent jouer contre elle. C'est l'avantage de ce répertoire : contre 1.d4, 1.c4 et 1.Cf3, vous visez la même structure, et vous avez moins de lignes à retenir.
 ::
+
+::opening-figures
+Le Gambit Dame refusé est rare en club, :study-value{of="repertoires.queens_gambit_declined.bands.1.share" format="percent"} des parties entre 1000 et 1199, et grimpe à :study-value{of="repertoires.queens_gambit_declined.bands.7.share" format="percent"} à 2200 et plus. Les noirs restent sous la moitié des points à tous les niveaux : :study-value{of="repertoires.queens_gambit_declined.bands.4.score" format="percent"} entre 1600 et 1799, :study-value{of="repertoires.queens_gambit_declined.bands.7.score" format="percent"} à 2200 et plus. À ce niveau, la théorie dure jusqu'au coup :study-value{of="repertoires.queens_gambit_declined.bands.7.median"}.
+::

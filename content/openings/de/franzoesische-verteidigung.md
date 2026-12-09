@@ -66,3 +66,7 @@ Gegen 4.c4 nimmt Weiß nach ...dxc4 einen isolierten Bauern auf d4 in Kauf. Bloc
 
 Gegen den Königsindischen Angriff mit 2.d3 weicht Weiß dem Kampf im Zentrum aus. Nimm das Zentrum mit ...d5, ...c5 und ...Sc6, rochiere und schieb dann die Bauern am Damenflügel mit ...b5 vor, während Weiß auf dem anderen Flügel angreift.
 ::
+
+::opening-figures
+Die Französische Verteidigung wird auf jeder Stufe gespielt, von :study-value{of="repertoires.french.bands.0.share" format="percent"} der Partien unter 1000 bis :study-value{of="repertoires.french.bands.5.share" format="percent"} zwischen 1800 und 1999. Schwarz holt damit :study-value{of="repertoires.french.bands.0.score" format="percent"} unter 1000 und :study-value{of="repertoires.french.bands.7.score" format="percent"} ab 2200. Unter 1000 endet die Theorie um Zug :study-value{of="repertoires.french.bands.0.median"}, ab 2200 erst um Zug :study-value{of="repertoires.french.bands.7.median"}.
+::

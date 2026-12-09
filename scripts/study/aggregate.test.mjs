@@ -38,3 +38,47 @@ test('ranks the openings of each band by games, with share and White\'s score', 
   assert.equal(band.n, 5)
   assert.deepEqual(band.top, [{ name: 'Caro-Kann Defense', n: 3, share: 60, whiteScore: 50 }])
 })
+
+// Repertoire positions are hash pairs; a game reaches one when its hashes hold the pair.
+const caro = [11, 22]
+const slav = [33, 44]
+const repertoires = [
+  { key: 'caro_kann', side: 'black', fen: 'caro fen', ply: 2, hi: caro[0], lo: caro[1] },
+  { key: 'slav', side: 'black', fen: 'slav fen', ply: 4, hi: slav[0], lo: slav[1] },
+]
+const withHashes = (over, ...positions) => ({ ...game(over), hashes: Uint32Array.from([1, 2, ...positions.flat(), 3, 4]) })
+const repertoireGames = [
+  withHashes({ result: 0, leavePly: 9 }, caro), // Black wins, leaves at move 5
+  withHashes({ result: 0.5, leavePly: 11 }, caro), // draw, move 6
+  withHashes({ result: 1, leavePly: 0 }, caro), // White wins, still in the book
+  withHashes({ result: 1, leavePly: 7 }), // no repertoire
+  withHashes({ result: 0, leavePly: 7, whiteElo: 2300, blackElo: 2300 }, slav), // 2200 and above
+]
+const repertoireSummary = summarize(repertoireGames, { families, thin: 3, repertoires })
+
+test('counts the games that reach each repertoire, by band, with the side\'s score and exit move', () => {
+  const band = repertoireSummary.repertoires.caro_kann.bands[3]
+  assert.equal(band.band, '1400-1599')
+  assert.equal(band.n, 3)
+  assert.equal(band.share, 75)
+  assert.equal(band.score, 50)
+  assert.ok(band.low < 50 && band.high > 50)
+  assert.deepEqual([band.q1, band.median, band.q3, band.stillInBook], [5, 6, 21, 33.3])
+  assert.equal(repertoireSummary.repertoires.caro_kann.side, 'black')
+  assert.equal(repertoireSummary.repertoires.caro_kann.fen, 'caro fen')
+  assert.equal(repertoireSummary.repertoires.caro_kann.ply, 2)
+  assert.equal(repertoireSummary.repertoires.caro_kann.bands.length, 8)
+})
+
+test('marks a repertoire band under the threshold as too few games', () => {
+  assert.deepEqual(repertoireSummary.repertoires.slav.bands[7], { band: '2200 and above', n: 1, tooFew: true })
+  assert.deepEqual(repertoireSummary.repertoires.slav.bands[3], { band: '1400-1599', n: 0, tooFew: true })
+})
+
+test('leaves the other aggregates as they are when repertoires are counted', () => {
+  const plain = summarize(repertoireGames, { families, thin: 3 })
+  const rest = { ...repertoireSummary }
+  delete rest.repertoires
+  assert.deepEqual(rest, plain)
+  assert.equal(plain.repertoires, undefined)
+})

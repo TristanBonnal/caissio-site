@@ -12,6 +12,8 @@ export type Study = StudyAggregates & {
 }
 
 export const studyKey: InjectionKey<Ref<Study>> = Symbol('study')
+/** Where an opening page's figures come from (opening-study-data D4): the study article's path in the page language. */
+export const studySourceKey: InjectionKey<Ref<{ path: string }>> = Symbol('study-source')
 
 const files = import.meta.glob<{ default: Study }>('../../content/data/*.json')
 
@@ -21,8 +23,19 @@ export async function loadStudy(name: string): Promise<Study> {
   return (await load()).default
 }
 
+/**
+ * The part of a study an opening page shows (opening-study-data D4): its month, the overall
+ * leaving figures its sentences may compare with, and its own repertoire's figures, so that the
+ * page's payload does not carry the whole study.
+ */
+export function studyForRepertoire(study: Study, key: string): Study {
+  const figures = study.repertoires?.[key]
+  if (!figures) throw new Error(`The study ${study.study} ${study.month} has no figures for the repertoire "${key}"`)
+  return { study: study.study, month: study.month, leaving: { all: study.leaving.all }, repertoires: { [key]: figures } } as unknown as Study
+}
+
 /** The CSV downloads of a study edition (D7), in the order the page lists them. */
-export const studyCsvNames = ['leaving-the-book', 'leaver-score', 'openings', 'sensitivity'] as const
+export const studyCsvNames = ['leaving-the-book', 'leaver-score', 'openings', 'repertoires', 'sensitivity'] as const
 export const studyCsvUrl = (study: Pick<Study, 'study' | 'month'>, name: string) => `/data/${study.study}/${study.month}/${name}.csv`
 
 /** A value of the study by its path, such as leaving.blitz.3.median; undefined when absent. */

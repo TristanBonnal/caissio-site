@@ -52,3 +52,7 @@ Contre 3.Fb5+, échangez les fous avec ...Fd7. Après la reprise de la dame, ...
 
 L'erreur type est de jouer les coups de la Najdorf en pilote automatique. Un ...a6 réflexe contre l'Alapine ou la fermée est un temps perdu, et dans ces positions-là, les blancs en profitent.
 ::
+
+::opening-figures
+La Najdorf n'existe presque pas sous 1600 : trop peu de parties atteignent 5...a6 pour donner un chiffre. Elle apparaît dans :study-value{of="repertoires.sicilian.bands.4.share" format="percent"} des parties entre 1600 et 1799, et :study-value{of="repertoires.sicilian.bands.7.share" format="percent"} à 2200 et plus. C'est là qu'elle coûte le plus aux noirs, à :study-value{of="repertoires.sicilian.bands.7.score" format="percent"}, et que la théorie est la plus longue : on en sort vers le coup :study-value{of="repertoires.sicilian.bands.7.median"}.
+::

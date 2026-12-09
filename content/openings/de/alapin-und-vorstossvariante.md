@@ -77,3 +77,7 @@ Der typische Fehler ist, während des Angriffs den Damenflügel zu vergessen. Sc
 
 Gegen Aljechin vertreibt 2.e5 den Springer. Dann der ruhige Plan: d4, Sf3, Le2 und Rochade. h3 stellt den Läufer g4 zur Rede, und c4 treibt den Springer d5 nach b6. Weiß behält den Raum, und Schwarz hat kein Angriffsziel.
 ::
+
+::opening-figures
+Unter 1000 beginnen :study-value{of="repertoires.e4_others.bands.0.share" format="percent"} der Partien mit 1.e4, ab 2200 sind es immer noch :study-value{of="repertoires.e4_others.bands.7.share" format="percent"}. Weiß holt damit :study-value{of="repertoires.e4_others.bands.0.score" format="percent"} unten und :study-value{of="repertoires.e4_others.bands.7.score" format="percent"} oben: Der Vorteil des ersten Zugs hält auf jeder Stufe. Die Theorie endet um Zug :study-value{of="repertoires.e4_others.bands.0.median"} unter 1000 und um Zug :study-value{of="repertoires.e4_others.bands.7.median"} ab 2200.
+::

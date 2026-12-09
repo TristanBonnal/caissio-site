@@ -473,7 +473,23 @@
     "quiz": "¿Qué apertura jugar? Haz el test",
     "back": "Todas las aperturas",
     "breadcrumb": "Ruta de navegación",
-    "hubEntryLink": "Ver la página {name}"
+    "hubEntryLink": "Ver la página {name}",
+    "figures": {
+      "title": "{opening} en lichess, por nivel",
+      "position": "Partidas contadas: las que llegan a {line} en sus 20 primeras jugadas, con cualquier orden de jugadas.",
+      "chartTitle": "Parte de las partidas que llegan a {line}, por tramo de Elo",
+      "chartAlt": "{first} de las partidas llegan a {line} en el tramo {firstBand}, {last} en el tramo {lastBand}.",
+      "band": "Elo",
+      "share": "Parte",
+      "score": "Puntuación de las {side}",
+      "exit": "Fin de la teoría (jugada mediana)",
+      "white": "blancas",
+      "black": "negras",
+      "source": "Fuente: base abierta de lichess.org (CC0), partidas puntuables de blitz, rápidas y clásicas de {month}, una de cada once en la muestra.",
+      "methods": "Cómo se calculan las cifras",
+      "csv": "Las cifras en CSV",
+      "methodsAnchor": "método"
+    }
   },
   "tools": {
     "title": "Herramientas de ajedrez gratis",
@@ -742,6 +758,7 @@
       "leaving-the-book": "Jugada en que se sale del libro",
       "leaver-score": "Puntuación de quien sale primero",
       "openings": "Aperturas más jugadas por tramo",
+      "repertoires": "Los 12 repertorios de Caïssio por franja",
       "sensitivity": "Sensibilidad al umbral del libro"
     },
     "datasetName": "Profundidad de teoría en lichess, {month}",

@@ -32,7 +32,8 @@ const studyName = article.value.study
 const { data: study } = await useAsyncData(`study-${studyName ?? 'none'}`, () => (studyName ? loadStudy(studyName) : Promise.resolve(null)))
 if (studyName && !study.value) throw new Error(`No aggregates for the study ${studyName}`)
 provide(studyKey, study as Ref<Study>)
-const studyFiles = computed(() => (study.value ? studyCsvNames.map(name => ({ name, url: studyCsvUrl(study.value!, name) })) : []))
+// An edition lists its repertoires file only when it counts them (opening-study-data D3).
+const studyFiles = computed(() => (study.value ? studyCsvNames.filter(name => name !== 'repertoires' || study.value!.repertoires).map(name => ({ name, url: studyCsvUrl(study.value!, name) })) : []))
 
 useSeoMeta({
   title: article.value.title,

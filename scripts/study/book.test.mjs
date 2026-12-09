@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { PositionCounter, replay, leaveBookPly, leaverOf, leavingMove, distinctPositions, openingIndex } from './book.mjs'
+import { PositionCounter, replay, leaveBookPly, leaverOf, leavingMove, distinctPositions, openingIndex, positionHash } from './book.mjs'
 
 const line = sans => sans.split(' ')
 const names = {
@@ -80,4 +80,16 @@ test('names a game after the family of the last named position it reaches', () =
 
 test('names only from the first plies it is given', () => {
   assert.equal(openings.families[replay(line('e4 c6 d4 d5 e5'), { openings, namePlies: 1 }).opening], 'King\'s Pawn Game')
+})
+
+test('hashes a repertoire position like a replayed game reaches it, by any move order', () => {
+  const qgd = positionHash('rnbqkbnr/ppp2ppp/4p3/3p4/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3')
+  const reaches = (sans) => {
+    const { hashes } = replay(line(sans))
+    for (let i = 0; i < hashes.length; i += 2) if (hashes[i] === qgd[0] && hashes[i + 1] === qgd[1]) return true
+    return false
+  }
+  assert.ok(reaches('d4 d5 c4 e6 Nc3'))
+  assert.ok(reaches('c4 d5 d4 e6 Nf3'))
+  assert.ok(!reaches('d4 d5 c4 c6'))
 })

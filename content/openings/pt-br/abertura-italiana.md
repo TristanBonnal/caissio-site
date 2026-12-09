@@ -64,3 +64,7 @@ Contra a Petrov, com 2...Cf6, a linha mais sadia é 3.Cxe5 d6 4.Cf3 Cxe4 5.d4: a
 
 Contra o gambito Stafford, em que as pretas entregam o peão de e5 com ...Cc6, capture em c6 e depois jogue d3. O peão de e4 fica protegido e as armadilhas das pretas somem.
 ::
+
+::opening-figures
+A Italiana é a abertura do clube: aparece em :study-value{of="repertoires.italian.bands.1.share" format="percent"} das partidas entre 1000 e 1199, e em só :study-value{of="repertoires.italian.bands.7.share" format="percent"} com 2200 ou mais. As brancas fazem de :study-value{of="repertoires.italian.bands.7.score" format="percent"} a :study-value{of="repertoires.italian.bands.0.score" format="percent"} com ela, seja qual for o nível. O que muda é a teoria: as partidas saem do livro por volta do lance :study-value{of="repertoires.italian.bands.1.median"} entre 1000 e 1199, e do lance :study-value{of="repertoires.italian.bands.7.median"} com 2200 ou mais.
+::

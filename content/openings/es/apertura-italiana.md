@@ -64,3 +64,7 @@ Contra la Petrov, con 2...Cf6, la línea más sana es 3.Cxe5 d6 4.Cf3 Cxe4 5.d4:
 
 Contra el gambito Stafford, en el que las negras entregan el peón de e5 con ...Cc6, toma en c6 y luego juega d3. El peón de e4 queda protegido y las trampas negras desaparecen.
 ::
+
+::opening-figures
+La Italiana es la apertura de club: aparece en el :study-value{of="repertoires.italian.bands.1.share" format="percent"} de las partidas entre 1000 y 1199, y solo en el :study-value{of="repertoires.italian.bands.7.share" format="percent"} con 2200 o más. Las blancas puntúan entre un :study-value{of="repertoires.italian.bands.7.score" format="percent"} y un :study-value{of="repertoires.italian.bands.0.score" format="percent"} con ella, sea cual sea el nivel. Lo que cambia es la teoría: se sale del libro hacia la jugada :study-value{of="repertoires.italian.bands.1.median"} entre 1000 y 1199, y hacia la jugada :study-value{of="repertoires.italian.bands.7.median"} con 2200 o más.
+::

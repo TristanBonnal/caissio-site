@@ -65,3 +65,7 @@ Contra 1.c4, 1...e6 apunta a ...d5 y a la estructura del Gambito de Dama Rehusad
 
 El error típico es dejar que las blancas hagan su fianchetto y tomen el centro mientras esperas. ...d5 temprano fija la estructura que conoces, y las blancas tienen que jugar contra ella. Es la ventaja de este repertorio: contra 1.d4, 1.c4 y 1.Cf3, buscas la misma estructura, y tienes menos líneas que recordar.
 ::
+
+::opening-figures
+El Gambito de Dama Rehusado es raro en el club, el :study-value{of="repertoires.queens_gambit_declined.bands.1.share" format="percent"} de las partidas entre 1000 y 1199, y sube al :study-value{of="repertoires.queens_gambit_declined.bands.7.share" format="percent"} con 2200 o más. Las negras se quedan por debajo de la mitad de los puntos en todos los niveles: :study-value{of="repertoires.queens_gambit_declined.bands.4.score" format="percent"} entre 1600 y 1799, :study-value{of="repertoires.queens_gambit_declined.bands.7.score" format="percent"} con 2200 o más. A ese nivel, la teoría dura hasta la jugada :study-value{of="repertoires.queens_gambit_declined.bands.7.median"}.
+::

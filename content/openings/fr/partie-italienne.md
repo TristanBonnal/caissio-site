@@ -64,3 +64,7 @@ Contre la Petrov, avec 2...Cf6, la ligne la plus saine est 3.Cxe5 d6 4.Cf3 Cxe4 
 
 Contre le gambit Stafford, où les noirs sacrifient le pion e5 avec ...Cc6, prenez en c6, puis jouez d3. Le pion e4 est protégé, et les pièges des noirs disparaissent.
 ::
+
+::opening-figures
+La Partie italienne est l'ouverture des clubs : on la voit dans :study-value{of="repertoires.italian.bands.1.share" format="percent"} des parties entre 1000 et 1199, et dans :study-value{of="repertoires.italian.bands.7.share" format="percent"} seulement à 2200 et plus. Les blancs y marquent de :study-value{of="repertoires.italian.bands.7.score" format="percent"} à :study-value{of="repertoires.italian.bands.0.score" format="percent"}, quel que soit le niveau. C'est la longueur de la théorie qui change : on en sort vers le coup :study-value{of="repertoires.italian.bands.1.median"} entre 1000 et 1199, vers le coup :study-value{of="repertoires.italian.bands.7.median"} à 2200 et plus.
+::

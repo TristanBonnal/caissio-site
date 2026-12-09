@@ -68,3 +68,7 @@ Against 1...e6, 1...c6 or the Dutch, 1...f5, the set-up is the same: Nf3, g3, Bg
 
 The typical mistake is committing the centre pawns too early. A pawn on d4 or e4 without support gives Black a target, and the g2 bishop loses its diagonal. White's play comes from the pieces first, then from the pawn pushes, in that order. That flexibility is the English's strength: Black never gets a fixed target to aim at.
 ::
+
+::opening-figures
+The English is a strong players' opening: :study-value{of="repertoires.english.bands.0.share" format="percent"} of games below 1000, :study-value{of="repertoires.english.bands.7.share" format="percent"} at 2200 and above. Below 1000, it gives White almost nothing, :study-value{of="repertoires.english.bands.0.score" format="percent"}; from 1400 on, the score settles around :study-value{of="repertoires.english.bands.3.score" format="percent"}. Games leave the book early, around move :study-value{of="repertoires.english.bands.3.median"} between 1400 and 1599, and around move :study-value{of="repertoires.english.bands.7.median"} at 2200 and above.
+::

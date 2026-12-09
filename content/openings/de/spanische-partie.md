@@ -74,3 +74,7 @@ Gegen 2...d6 oder 2...Sf6 lässt Schwarz Spanisch nicht zu, und die Antworten si
 
 Gegen Russisch ergibt 3.Sxe5 d6 4.Sf3 Sxe4 5.d4 eine gesunde Stellung: Ld3, Rochade, c4 gegen den Bauern d5, der den Springer stützt, und Te1. Die Falle ist für Schwarz: Nach 3...Sxe4? fesselt 4.De2 den Springer, und auf 4...Sf6?? deckt 5.Sc6+ ein Schach auf und gewinnt die Dame.
 ::
+
+::opening-figures
+Die Spanische Partie wächst mit der Spielstärke: :study-value{of="repertoires.ruy_lopez.bands.0.share" format="percent"} der Partien unter 1000, :study-value{of="repertoires.ruy_lopez.bands.7.share" format="percent"} ab 2200, wo sie die Italienische überholt. Weiß holt damit :study-value{of="repertoires.ruy_lopez.bands.4.score" format="percent"} zwischen 1600 und 1799 und :study-value{of="repertoires.ruy_lopez.bands.7.score" format="percent"} ab 2200. Auf diesem Niveau bleibt man bis Zug :study-value{of="repertoires.ruy_lopez.bands.7.median"} in der Theorie, gegenüber Zug :study-value{of="leaving.all.7.median"} für alle Partien.
+::

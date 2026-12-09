@@ -65,3 +65,7 @@ Contra 1.c4, 1...e6 mira ...d5 e a estrutura do Gambito da Dama Recusado. Se as 
 
 O erro típico é deixar as brancas fazerem o fianqueto e tomarem o centro enquanto você espera. ...d5 cedo fixa a estrutura que você conhece, e as brancas precisam jogar contra ela. É a vantagem deste repertório: contra 1.d4, 1.c4 e 1.Cf3, você busca a mesma estrutura, e tem menos linhas para lembrar.
 ::
+
+::opening-figures
+O Gambito da Dama Recusado é raro no clube, :study-value{of="repertoires.queens_gambit_declined.bands.1.share" format="percent"} das partidas entre 1000 e 1199, e sobe para :study-value{of="repertoires.queens_gambit_declined.bands.7.share" format="percent"} com 2200 ou mais. As pretas ficam abaixo da metade dos pontos em todos os níveis: :study-value{of="repertoires.queens_gambit_declined.bands.4.score" format="percent"} entre 1600 e 1799, :study-value{of="repertoires.queens_gambit_declined.bands.7.score" format="percent"} com 2200 ou mais. Nesse nível, a teoria vai até o lance :study-value{of="repertoires.queens_gambit_declined.bands.7.median"}.
+::

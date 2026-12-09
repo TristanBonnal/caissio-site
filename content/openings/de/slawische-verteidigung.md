@@ -61,3 +61,7 @@ Der typische Fehler ist, abzuwarten, während Weiß das System fertig aufbaut. E
 
 Gegen das Blackmar-Diemer-Gambit, 2.e4, nimmst du den Bauern und behältst ihn. Nach f3 und dem Tausch auf f3 entwickelt die Euwe-Verteidigung, ...e6 und ...Le7, ohne Risiko: Du hast einen Bauern mehr und eine gesunde Stellung.
 ::
+
+::opening-figures
+Die Slawische Verteidigung ist eine Verteidigung starker Spieler: :study-value{of="repertoires.slav.bands.1.share" format="percent"} der Partien zwischen 1000 und 1199, :study-value{of="repertoires.slav.bands.6.share" format="percent"} zwischen 2000 und 2199. Viele Punkte bringt sie Schwarz nicht, :study-value{of="repertoires.slav.bands.1.score" format="percent"} zwischen 1000 und 1199 und :study-value{of="repertoires.slav.bands.6.score" format="percent"} zwischen 2000 und 2199. Die Theorie endet um Zug :study-value{of="repertoires.slav.bands.1.median"} unten und um Zug :study-value{of="repertoires.slav.bands.7.median"} ab 2200.
+::

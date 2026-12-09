@@ -52,3 +52,7 @@ Contra 3.Bb5+, troque os bispos com ...Bd7. Depois da recaptura da dama, ...Cc6,
 
 O erro típico é jogar os lances da Najdorf no piloto automático. Um ...a6 por reflexo contra a Alapin ou a fechada é um tempo perdido, e nessas posições as brancas tiram proveito.
 ::
+
+::opening-figures
+A Najdorf quase não existe abaixo de 1600: poucas partidas chegam a 5...a6 para dar um número. Ela aparece em :study-value{of="repertoires.sicilian.bands.4.share" format="percent"} das partidas entre 1600 e 1799, e em :study-value{of="repertoires.sicilian.bands.7.share" format="percent"} com 2200 ou mais. É aí que ela custa mais caro às pretas, com :study-value{of="repertoires.sicilian.bands.7.score" format="percent"}, e que a teoria é mais longa: as partidas saem do livro por volta do lance :study-value{of="repertoires.sicilian.bands.7.median"}.
+::

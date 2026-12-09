@@ -66,3 +66,7 @@ Against 4.c4, White accepts an isolated pawn on d4 after ...dxc4. Blockade d5 in
 
 Against the King's Indian Attack, with 2.d3, White avoids the fight in the centre. Take the centre with ...d5, ...c5 and ...Nc6, castle, then push the queenside pawns with ...b5 while White attacks on the other wing.
 ::
+
+::opening-figures
+The French is played at every level, from :study-value{of="repertoires.french.bands.0.share" format="percent"} of games below 1000 to :study-value{of="repertoires.french.bands.5.share" format="percent"} between 1800 and 1999. Black scores :study-value{of="repertoires.french.bands.0.score" format="percent"} at the bottom, then :study-value{of="repertoires.french.bands.7.score" format="percent"} at 2200 and above. Games leave known moves around move :study-value{of="repertoires.french.bands.0.median"} below 1000; at 2200 and above, theory lasts until move :study-value{of="repertoires.french.bands.7.median"}.
+::

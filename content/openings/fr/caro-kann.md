@@ -62,3 +62,7 @@ Contre les deux cavaliers, avec 2.Cc3 et 3.Cf3, les noirs sortent le fou en g4 e
 
 Contre 2.d3, les noirs prennent le centre avec ...d5 et ...e5 avant que les blancs ne s'installent. Contre 2.c4, ils reprennent en d5 avec le cavalier et retrouvent une structure de Panov.
 ::
+
+::opening-figures
+La Caro-Kann gagne du terrain avec le niveau : :study-value{of="repertoires.caro_kann.bands.0.share" format="percent"} des parties sous 1000, :study-value{of="repertoires.caro_kann.bands.6.share" format="percent"} entre 2000 et 2199. Les noirs y tiennent :study-value{of="repertoires.caro_kann.bands.0.score" format="percent"} sous 1000, puis le score glisse à :study-value{of="repertoires.caro_kann.bands.7.score" format="percent"} à 2200 et plus. On sort de la théorie vers le coup :study-value{of="repertoires.caro_kann.bands.0.median"} sous 1000, vers le coup :study-value{of="repertoires.caro_kann.bands.6.median"} entre 2000 et 2199.
+::

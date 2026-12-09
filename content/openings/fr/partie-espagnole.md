@@ -74,3 +74,7 @@ Contre 2...d6 ou 2...Cf6, les noirs ne permettent pas l'espagnole, et les répon
 
 Contre la Petrov, 3.Cxe5 d6 4.Cf3 Cxe4 5.d4 donne une position saine : Fd3, roque, c4 contre le pion d5 qui soutient le cavalier, et Te1. Le piège est pour les noirs : après 3...Cxe4?, 4.De2 cloue le cavalier, et sur 4...Cf6??, 5.Cc6+ découvre un échec et gagne la dame.
 ::
+
+::opening-figures
+La Partie espagnole monte avec le niveau : :study-value{of="repertoires.ruy_lopez.bands.0.share" format="percent"} des parties sous 1000, :study-value{of="repertoires.ruy_lopez.bands.7.share" format="percent"} à 2200 et plus, où elle passe devant l'Italienne. Les blancs y marquent :study-value{of="repertoires.ruy_lopez.bands.4.score" format="percent"} entre 1600 et 1799 et :study-value{of="repertoires.ruy_lopez.bands.7.score" format="percent"} à 2200 et plus. À ce niveau, on reste dans la théorie jusqu'au coup :study-value{of="repertoires.ruy_lopez.bands.7.median"}, contre le coup :study-value{of="leaving.all.7.median"} pour l'ensemble des parties.
+::

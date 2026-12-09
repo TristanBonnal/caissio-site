@@ -70,3 +70,7 @@ The typical mistake is playing ...g5 before ...d6. After 3...g5 4.h4 g4, the kni
 
 Against the Vienna, 2.Nc3, play ...Nf6, then ...d5 against f4: the centre opens before the f4 push can bother you. If White plays Bc4 instead of f4, ...Nc6, ...Bb4 and ...d5 carry the same idea. Against the Centre Game, 2.d4 exd4 3.Qxd4, ...Nc6 chases the queen with tempo, and Black develops quickly.
 ::
+
+::opening-figures
+Below 1000, :study-value{of="repertoires.open_games.bands.0.share" format="percent"} of games reach 1.e4 e5; at 2200 and above, only :study-value{of="repertoires.open_games.bands.7.share" format="percent"}. The higher the rating, the more often Black answers 1.e4 with something else. Black's score hardly moves, from :study-value{of="repertoires.open_games.bands.0.score" format="percent"} to :study-value{of="repertoires.open_games.bands.7.score" format="percent"}, and games leave the book around move :study-value{of="repertoires.open_games.bands.0.median"} at the bottom, move :study-value{of="repertoires.open_games.bands.7.median"} at the top.
+::

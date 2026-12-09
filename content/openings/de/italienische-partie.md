@@ -64,3 +64,7 @@ Gegen Russisch, mit 2...Sf6, ist das gesündeste Abspiel 3.Sxe5 d6 4.Sf3 Sxe4 5.
 
 Gegen das Stafford-Gambit, in dem Schwarz mit ...Sc6 den Bauern e5 hergibt, schlägst du auf c6 und spielst dann d3. Der Bauer e4 ist gedeckt, und die schwarzen Fallen verschwinden.
 ::
+
+::opening-figures
+Die Italienische Partie ist eine Vereinseröffnung: Zwischen 1000 und 1199 kommt sie in :study-value{of="repertoires.italian.bands.1.share" format="percent"} der Partien vor, ab 2200 nur noch in :study-value{of="repertoires.italian.bands.7.share" format="percent"}. Weiß holt mit ihr :study-value{of="repertoires.italian.bands.7.score" format="percent"} bis :study-value{of="repertoires.italian.bands.0.score" format="percent"}, fast unabhängig von der Spielstärke. Anders die Theorie: Zwischen 1000 und 1199 verlässt man sie um Zug :study-value{of="repertoires.italian.bands.1.median"}, ab 2200 erst um Zug :study-value{of="repertoires.italian.bands.7.median"}.
+::

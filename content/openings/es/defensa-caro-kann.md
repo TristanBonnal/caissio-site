@@ -62,3 +62,7 @@ Contra los Dos Caballos, con 2.Cc3 y 3.Cf3, las negras sacan el alfil a g4 y lo 
 
 Contra 2.d3, las negras toman el centro con ...d5 y ...e5 antes de que las blancas se instalen. Contra 2.c4, recapturan en d5 con el caballo y llegan a una estructura de tipo Panov.
 ::
+
+::opening-figures
+La Caro-Kann gana terreno con el nivel: el :study-value{of="repertoires.caro_kann.bands.0.share" format="percent"} de las partidas por debajo de 1000, el :study-value{of="repertoires.caro_kann.bands.6.share" format="percent"} entre 2000 y 2199. Las negras sacan un :study-value{of="repertoires.caro_kann.bands.0.score" format="percent"} por debajo de 1000, pero la puntuación baja al :study-value{of="repertoires.caro_kann.bands.7.score" format="percent"} con 2200 o más. Se sale de la teoría hacia la jugada :study-value{of="repertoires.caro_kann.bands.0.median"} por debajo de 1000, y hacia la jugada :study-value{of="repertoires.caro_kann.bands.6.median"} entre 2000 y 2199.
+::

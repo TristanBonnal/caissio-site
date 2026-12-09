@@ -31,6 +31,13 @@ export function studyCsvFiles(aggregates, { definitionsUrl }) {
     ? [group, cell.band, cell.n, null, null, null, TOO_FEW]
     : [group, cell.band, cell.n, cell.score, cell.low, cell.high, null]))
   const openings = aggregates.openings.flatMap(cell => cell.top.map(family => [cell.band, cell.n, family.name, family.n, family.share, family.whiteScore]))
+  // One row per repertoire and band (opening-study-data D3), in editions that count them.
+  const repertoires = Object.entries(aggregates.repertoires ?? {}).flatMap(([key, { side, fen, bands }]) => bands.map((cell, index) => {
+    const start = [key, side, fen, cell.band, aggregates.openings[index].n, cell.n]
+    return cell.tooFew
+      ? [...start, null, null, null, null, null, null, null, null, TOO_FEW]
+      : [...start, cell.share, cell.score, cell.low, cell.high, cell.q1, cell.median, cell.q3, cell.stillInBook, null]
+  }))
   const sensitivity = Object.entries(aggregates.sensitivity).flatMap(([threshold, result]) => result.leavingMedian.map((cell, index) => [
     threshold, result.bookPositions, cell.band, cell.median, result.leaverScore[index]?.score,
   ]))
@@ -39,6 +46,9 @@ export function studyCsvFiles(aggregates, { definitionsUrl }) {
     'leaving-the-book.csv': file(['speed', 'rating_band', 'games', 'q1_move', 'median_move', 'q3_move', 'still_in_book_pct', 'note'], leaving),
     'leaver-score.csv': file(['speed', 'rating_band', 'same_level_games_leaving_book', 'leaver_score_pct', 'ci95_low_pct', 'ci95_high_pct', 'note'], scores),
     'openings.csv': file(['rating_band', 'band_games', 'opening_family', 'games', 'share_pct', 'white_score_pct'], openings),
+    ...(aggregates.repertoires
+      ? { 'repertoires.csv': file(['repertoire', 'side', 'position_fen', 'rating_band', 'band_games', 'games', 'share_pct', 'side_score_pct', 'ci95_low_pct', 'ci95_high_pct', 'q1_move', 'median_move', 'q3_move', 'still_in_book_pct', 'note'], repertoires) }
+      : {}),
     'sensitivity.csv': file(['book_threshold', 'book_positions', 'rating_band', 'median_move', 'leaver_score_pct'], sensitivity),
   }
 }

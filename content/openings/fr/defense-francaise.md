@@ -66,3 +66,7 @@ Contre 4.c4, les blancs acceptent un pion isolé en d4 après ...dxc4. Bloquez l
 
 Contre l'Attaque est-indienne, avec 2.d3, les blancs évitent la lutte au centre. Prenez-le avec ...d5, ...c5 et ...Cc6, roquez, puis lancez les pions de l'aile dame avec ...b5 pendant que les blancs attaquent de l'autre côté.
 ::
+
+::opening-figures
+La Française se joue à tous les niveaux, de :study-value{of="repertoires.french.bands.0.share" format="percent"} des parties sous 1000 à :study-value{of="repertoires.french.bands.5.share" format="percent"} entre 1800 et 1999. Les noirs y marquent :study-value{of="repertoires.french.bands.0.score" format="percent"} en bas de l'échelle, puis :study-value{of="repertoires.french.bands.7.score" format="percent"} à 2200 et plus. On sort de la théorie vers le coup :study-value{of="repertoires.french.bands.0.median"} sous 1000 ; à 2200 et plus, elle dure jusqu'au coup :study-value{of="repertoires.french.bands.7.median"}.
+::
