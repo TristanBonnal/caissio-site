@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { faviconFaults, orphanToolFaults, parseHead, parseSitemap, pageFaults, sitemapFaults, unlinkedOpeningFaults } from './check-seo.mjs'
+import { clusterLinkFaults, faviconFaults, hubStartFaults, orphanToolFaults, parseHead, parseSitemap, pageFaults, sitemapFaults, unlinkedOpeningFaults } from './check-seo.mjs'
 
 const site = 'https://caissio.app'
 
@@ -210,4 +210,55 @@ test('wants a meta description of 120 to 160 characters', () => {
   assert.deepEqual(faults('é'.repeat(119)), ['meta description is 119 characters, expected 120 to 160'])
   assert.deepEqual(faults('é'.repeat(161)), ['meta description is 161 characters, expected 120 to 160'])
   assert.deepEqual(faults(null), ['meta description is missing'])
+})
+
+// Opening guide cluster (seo-content-boost D5): the guide linked in a sentence of each listed page.
+const guides = { en: '/en/blog/how-to-learn-a-chess-opening/' }
+const clusterPages = ({ home = '', hub = '', tools = '', blog = '', opening = '' } = {}) => [
+  { path: '/en/', html: shell(home) },
+  { path: '/en/openings/', html: shell(hub) },
+  { path: '/en/tools/', html: shell(tools) },
+  { path: '/en/blog/', html: shell(blog) },
+  { path: '/en/openings/caro-kann-defense/', html: shell(opening) },
+  { path: '/en/blog/fsrs-vs-sm-2/', html: shell('') },
+]
+const inSentence = '<p>Then follow <a href="/en/blog/how-to-learn-a-chess-opening/">how to learn a chess opening</a>.</p>'
+
+test('finds the opening guide linked in a sentence of the home page, the hubs and every opening page', () => {
+  const absolute = '<p class="x">See <a class="y" href="https://caissio.app/en/blog/how-to-learn-a-chess-opening/#method">the guide</a>.</p>'
+  const pages = clusterPages({ home: inSentence, hub: inSentence, tools: absolute, blog: inSentence, opening: inSentence })
+  assert.deepEqual(clusterLinkFaults(pages, guides, ['/en/openings/']), [])
+})
+
+test('does not count the guide in a navigation list, a card or outside main', () => {
+  const nav = '<nav><ul><li><a href="/en/blog/how-to-learn-a-chess-opening/">Guide</a></li></ul></nav>'
+  const card = '<ul><li><a href="/en/blog/how-to-learn-a-chess-opening/"><h2>How to learn</h2><p>Pick few lines.</p></a></li></ul>'
+  const pages = clusterPages({ home: inSentence, hub: inSentence, tools: inSentence, blog: card, opening: `<p>No link.</p>${nav}` })
+  pages[0].html = pages[0].html.replace(inSentence, '').replace('</footer>', `${inSentence}</footer>`)
+  assert.deepEqual(clusterLinkFaults(pages, guides, ['/en/openings/']), [
+    '/en/: does not link the opening guide /en/blog/how-to-learn-a-chess-opening/ in its text',
+    '/en/blog/: does not link the opening guide /en/blog/how-to-learn-a-chess-opening/ in its text',
+    '/en/openings/caro-kann-defense/: does not link the opening guide /en/blog/how-to-learn-a-chess-opening/ in its text',
+  ])
+})
+
+test('names a missing page of the cluster', () => {
+  const pages = clusterPages({ home: inSentence, hub: inSentence, tools: inSentence, blog: inSentence, opening: inSentence })
+    .filter(entry => entry.path !== '/en/tools/')
+  assert.deepEqual(clusterLinkFaults(pages, guides, ['/en/openings/']), ['/en/tools/: not built, it should link the opening guide /en/blog/how-to-learn-a-chess-opening/'])
+})
+
+test('wants a where-to-start section with at least two links on the tools page and the blog listing', () => {
+  const section = links => `<section data-hub-start><h2>Where to start</h2><p>${links}</p></section>`
+  const two = '<a href="/en/blog/how-to-learn-a-chess-opening/">guide</a> and <a href="/en/openings/">openings</a>'
+  const pages = [
+    { path: '/en/tools/', html: shell(`<ul></ul>${section(two)}`) },
+    { path: '/en/blog/', html: shell(section('<a href="#where-to-start">#</a><a href="/en/openings/">openings</a>')) },
+    { path: '/es/herramientas/', html: shell('<ul></ul>') },
+  ]
+  assert.deepEqual(hubStartFaults(pages, ['/en/tools/', '/en/blog/', '/es/herramientas/', '/es/blog/']), [
+    '/en/blog/: where-to-start section has 1 link, at least 2 expected',
+    '/es/herramientas/: no where-to-start section',
+    '/es/blog/: not built, it should have a where-to-start section',
+  ])
 })

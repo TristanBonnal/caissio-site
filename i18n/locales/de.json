@@ -120,7 +120,9 @@
           "Ein Schlüsselzug markiert, wo das Training beginnt: kein Aufsagen von 1.e4 e5 2.Sf3",
           "Hilfe nach Wunsch: Die Notiz eines Zugs erscheint in den ersten 4 Tagen, bevor du ihn spielst"
         ],
-        "alt": "Lernbildschirm: ein Brett mit einem Pfeil, der den zu spielenden Zug zeigt"
+        "alt": "Lernbildschirm: ein Brett mit einem Pfeil, der den zu spielenden Zug zeigt",
+        "guide": "Du baust ein Repertoire von null auf? Unser Leitfaden „{guide}“ zeigt die Methode: wenige Abspiele, ganze Varianten, Wiederholung im richtigen Moment.",
+        "guideLink": "Eine Schacheröffnung lernen"
       },
       "repertoire": {
         "kicker": "Dein Repertoire",

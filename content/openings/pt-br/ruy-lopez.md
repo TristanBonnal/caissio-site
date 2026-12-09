@@ -29,7 +29,7 @@ Depois de 1.e4 e5 2.Cf3 Cc6 3.Bb5, o bispo ataca o cavalo que defende e5. Ele ai
 
 Ela combina com quem gosta de partidas longas e estratégicas, e aceita mais teoria que na Italiana. Em troca, é a abertura dos melhores jogadores do mundo há mais de um século: cada ideia já foi jogada e comentada, e você vai encontrá-la em partidas que pode reproduzir para aprender. Se você já joga a Italiana e as pretas igualam fácil demais, a Ruy López é o próximo passo.
 
-Os seis capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar.
+Os seis capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar. Para não dar branco nessas linhas depois do próximo torneio, siga o método do nosso guia sobre [como aprender uma abertura de xadrez](/pt-br/blog/como-aprender-uma-abertura-de-xadrez/).
 
 ::opening-chapter{id="basics"}
 Contra 3...a6, a defesa Morphy, 4.Ba4 mantém o bispo na diagonal do cavalo. A troca em c6 continua disponível para mais tarde, na hora certa.

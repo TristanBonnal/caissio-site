@@ -29,7 +29,7 @@ Against 1.e4, the French answers ...e6, then ...d5. Black builds a solid structu
 
 It suits players who like closed, strategic positions with counterplay, and who don't mind a less active bishop. The games are rarely symmetrical and rarely quiet: White grabs space, and Black attacks what White has built. If you'd rather tear down a centre than hold one, you're in the right place. The French also teaches a lesson that serves in every opening: attack a pawn chain at its base.
 
-The five chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid.
+The five chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid. To keep these lines past your next tournament, follow the method in our guide on [how to learn a chess opening](/en/blog/how-to-learn-a-chess-opening/).
 
 ::opening-chapter{id="basics"}
 This chapter shows the reflex behind the whole French: when White pushes e5, play ...c5 at once. The d4 pawn is the base of the chain, and that's where the chain is weakest. ...Nc6 adds a second attacker, and ...Qb6 will add a third. The whole Advance Variation turns on that count: how many attackers on d4, how many defenders. Keep it in mind in the other chapters too: even in the Classical and the Tarrasch, d4 is where Black's play starts.

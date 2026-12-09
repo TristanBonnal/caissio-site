@@ -29,7 +29,7 @@ Du spielst 1...e5, und deine Partien sehen alle gleich aus: symmetrische Stellun
 
 Der Najdorf, mit 5...a6, war die Hauptwaffe von Fischer und dann von Kasparow. Er passt zu ehrgeizigen Spielern, die Theorie und scharfe Stellungen in Kauf nehmen, um mit Schwarz echte Gewinnchancen zu haben. Täusch dich nicht: Es ist die anspruchsvollste der zwölf Eröffnungen. Aber die Arbeit lohnt sich, weil die Pläne von Abspiel zu Abspiel wiederkehren: das Feld d5, der Damenflügel und der Wettlauf, wenn die Könige auf verschiedenen Seiten rochieren.
 
-Die drei Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest.
+Die drei Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest. Wie du diese Abspiele auch nach dem nächsten Turnier noch am Brett parat hast, zeigt unser Leitfaden [Eine Schacheröffnung lernen](/de/blog/schacheroeffnung-lernen/).
 
 ::opening-chapter{id="basics"}
 Dieses Kapitel enthält nur die Einstiegszüge, aber jeder hat seinen Grund. Gegen 2.Sf3 bietet Sizilianisch mehrere Wege, mit ...Sc6 oder ...e6; das Repertoire wählt ...d6, die Tür zum Najdorf. 2...d6 bereitet ...Sf6 vor, ohne dass e5 den Springer vertreibt. Nach dem Tausch auf d4 greift 4...Sf6 den Bauern e4 an und zwingt Weiß, ihn zu decken, meist mit 5.Sc3. Dieser Springer blockiert dann den c-Bauern, und Weiß kann c4 nicht mehr spielen. Nicht jeder Weißspieler geht allerdings auf 3.d4: Nach 3.Lb5+ bist du bei den Anti-Sizilianern des letzten Kapitels, die ihren eigenen Plan haben.

@@ -29,7 +29,7 @@ Você joga 1...e5 e suas partidas são todas parecidas: posições simétricas, 
 
 A Najdorf, com 5...a6, foi a arma principal de Fischer e depois de Kasparov. Ela combina com o enxadrista ambicioso, que aceita teoria e posições agudas em troca de chances reais de vitória de pretas. Não se engane: é a abertura mais exigente das doze. Mas o trabalho compensa, porque os planos se repetem de uma linha para outra: a casa d5, a ala da dama e a corrida quando os roques são opostos.
 
-Os três capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar.
+Os três capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar. Para não dar branco nessas linhas depois do próximo torneio, siga o método do nosso guia sobre [como aprender uma abertura de xadrez](/pt-br/blog/como-aprender-uma-abertura-de-xadrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo só traz a entrada, mas cada lance tem a sua razão. Contra 2.Cf3, a Siciliana oferece vários caminhos, com ...Cc6 ou ...e6; o repertório escolhe ...d6, a porta da Najdorf. 2...d6 prepara ...Cf6 sem que e5 possa expulsar o cavalo. Depois da troca em d4, 4...Cf6 ataca e4 e obriga as brancas a defendê-lo, quase sempre com 5.Cc3. Esse cavalo bloqueia o peão c, e as brancas já não podem jogar c4.

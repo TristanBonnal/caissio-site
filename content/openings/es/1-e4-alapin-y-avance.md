@@ -30,7 +30,7 @@ Juegas 1.e4, y contra 1...e5 sabes qué hacer. El resto del tiempo, el rival te 
 
 Le va a quien juega 1.e4 y quiere espacio y planes claros, sin la teoría de la Siciliana abierta. Tendrás menos líneas que recordar que el rival que ha preparado su defensa. A cambio, las posiciones suelen ser más tranquilas: se ganan jugando mejor el medio juego, no sabiendo una jugada más. Es buen negocio si tus partidas se deciden después de la jugada quince y no antes.
 
-Los seis capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar.
+Los seis capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar. Para que estas líneas no se te olviden después del próximo torneo, sigue el método de nuestra guía sobre [cómo aprender una apertura de ajedrez](/es/blog/como-aprender-una-apertura-de-ajedrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo fija la Alapin: 2.c3 prepara d4. Tras 2...d5 3.exd5 Dxd5, la dama negra está en el centro, pero las blancas no pueden atacarla enseguida con Cc3, porque el peón de c3 ocupa la casilla. Juegan entonces 4.d4 y levantan su centro.

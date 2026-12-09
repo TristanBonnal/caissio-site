@@ -29,7 +29,7 @@ You have an hour a week for chess, and no wish to spend it on Queen's Gambit the
 
 It suits players who want a system rather than a list of lines, solid positions and a clear plan. You can start playing it after one evening, and it's deep enough to keep for years. Its danger is the opposite of the sharp openings' danger: playing the same moves without looking at what your opponent is doing. The London isn't played with your eyes shut. It's played with a default plan and a few well-known exceptions. Those exceptions are what you should learn first. And because the same middlegames come back game after game, you'll soon know them better than most of your opponents do.
 
-The three chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid.
+The three chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid. To keep these lines past your next tournament, follow the method in our guide on [how to learn a chess opening](/en/blog/how-to-learn-a-chess-opening/).
 
 ::opening-chapter{id="basics"}
 This chapter is only a move order, but everything else depends on it. The bishop goes to f4 before e3 closes its diagonal. If you play e3 first, the c1 bishop stays locked behind the pawn chain. You still have a solid position, but it's no longer a London: the piece that was meant to back up Ne5 and watch the kingside isn't taking part.

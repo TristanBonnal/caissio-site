@@ -30,7 +30,7 @@ Gegen 1.d4 d5 2.c4 lehnt Schwarz den Bauern mit 2...e6 ab. Der Bauer d5 ist geha
 
 Es passt zu klassischen, soliden Spielern, die einer gesunden Struktur vertrauen und gern erst ausgleichen und dann spielen. Generationen von Weltmeistern haben es gespielt, und es bleibt eine der sichersten Verteidigungen gegen 1.d4. Du gewinnst nicht in zwanzig Zügen. Du erreichst das Mittelspiel ohne Schwächen und mit einem klaren Plan. Die Strukturen, die du hier lernst, etwa die Karlsbader nach dem Tausch auf d5, kehren in vielen anderen Eröffnungen wieder, mit beiden Farben.
 
-Die fünf Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest.
+Die fünf Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest. Wie du diese Abspiele auch nach dem nächsten Turnier noch am Brett parat hast, zeigt unser Leitfaden [Eine Schacheröffnung lernen](/de/blog/schacheroeffnung-lernen/).
 
 ::opening-chapter{id="basics"}
 Dieses Kapitel legt den klassischsten Einstieg fest: 3.Sc3 Sf6 4.Lg5 Le7. Der Läufer g5 fesselt den Springer f6, der d5 verteidigt. ...Le7 hebt die Fesselung auf: Schlägt Weiß auf f6, nimmt der Läufer zurück, und die Struktur bleibt intakt.

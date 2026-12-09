@@ -1,6 +1,6 @@
 ---
-title: "How to analyse your chess games: a method"
-description: "Alone first, then the critical moments, the opening, the engine, and one to three lessons written down: a 20-minute routine to learn from every game."
+title: "How to analyse your chess games in 20 minutes"
+description: "The engine shows where you lost, never why. A five-step routine, engine last, so the mistake from last night's blitz doesn't come back next week."
 date: "2026-12-04"
 takeaways:
   - "Keep the method for the games that count: slow games, club games, and the blitz games that left you with a specific doubt."

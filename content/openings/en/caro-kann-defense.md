@@ -29,7 +29,7 @@ You play the French in blitz, and your c8 bishop spends the whole game stuck beh
 
 It suits players who want a sound structure against 1.e4 and fewer sharp lines than in the Sicilian, and who aren't afraid of endgames. Black gives up a little space early on. In return, Black has few weaknesses, and a long game often works out well. This isn't an opening for winning in twenty moves. It's an opening for not losing in twenty moves, and then playing chess.
 
-The five chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid.
+The five chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid. To keep these lines past your next tournament, follow the method in our guide on [how to learn a chess opening](/en/blog/how-to-learn-a-chess-opening/).
 
 ::opening-chapter{id="basics"}
 This chapter sets the move order, and the move order is the whole point. The bishop goes to f5 before ...e6 closes its diagonal. The most common mistake comes from habit: ...e6 played too early. After 1.e4 c6 2.d4 d5 3.e5 e6, you have a French where your c-pawn needs two moves to reach c5, and the c8 bishop is shut in anyway. Remember the rule: bishop first, ...e6 second.

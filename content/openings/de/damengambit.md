@@ -29,7 +29,7 @@ Nach 1.d4 d5 2.c4 bietet Weiß einen Flügelbauern für den schwarzen Zentrumsba
 
 Es passt zu Spielern, die einen Kampf ums Zentrum mögen, klare Strukturen und Pläne, die wiederkehren. Diese Pläne werden vom Verein bis zum WM-Kampf gespielt, und du lernst sie nach Struktur statt Zug für Zug. Wenn du die Karlsbader Struktur verstanden hast, erkennst du sie in Dutzenden Eröffnungen wieder, auch mit Schwarz.
 
-Die fünf Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest.
+Die fünf Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest. Wie du diese Abspiele auch nach dem nächsten Turnier noch am Brett parat hast, zeigt unser Leitfaden [Eine Schacheröffnung lernen](/de/blog/schacheroeffnung-lernen/).
 
 ::opening-chapter{id="basics"}
 Dieses Kapitel legt das Rückgrat des Repertoires fest: Gegen das Abgelehnte Damengambit tauscht Weiß im vierten Zug auf d5. Nach ...exd5 ist die Struktur fixiert: die schwarzen Bauern auf c6 oder c7 und d5, die weißen auf d4 und e3, und eine halboffene c-Linie für Weiß. Das ist die Karlsbader Struktur. Du triffst sie mit vertauschten Farben in der Abtauschvariante des Caro-Kann wieder.

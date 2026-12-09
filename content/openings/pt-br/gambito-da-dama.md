@@ -29,7 +29,7 @@ Depois de 1.d4 d5 2.c4, as brancas oferecem um peão da ala em troca do peão ce
 
 Ele combina com quem gosta da luta pelo centro, de estruturas claras e de planos que se repetem. Esses planos são jogados do clube até os matches de campeonato mundial, e se aprendem por estrutura, não lance a lance. Depois de entender a Carlsbad, você vai reconhecê-la em dezenas de aberturas, inclusive de pretas.
 
-Os cinco capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar.
+Os cinco capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar. Para não dar branco nessas linhas depois do próximo torneio, siga o método do nosso guia sobre [como aprender uma abertura de xadrez](/pt-br/blog/como-aprender-uma-abertura-de-xadrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo monta a espinha dorsal do repertório: contra o Gambito da Dama Recusado, as brancas trocam em d5 no quarto lance. Depois da recaptura ...exd5, a estrutura fica fixada: peões pretos em c6 ou c7 e d5, peões brancos em d4 e e3, e a coluna c semiaberta para as brancas. É a estrutura Carlsbad.

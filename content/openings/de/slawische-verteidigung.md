@@ -30,7 +30,7 @@ Gegen 1.d4 d5 2.c4 antwortet Slawisch mit 2...c6. Der Bauer d5 ist gestützt, ge
 
 Sie passt zu soliden Spielern, die gegen 1.d4 ein gesundes Zentrum und einen guten weißfeldrigen Läufer wollen. Die Stellungen sind selten scharf, aber nicht passiv: Schwarz nimmt oft den Bauern c4 und befreit das Spiel im richtigen Moment mit ...e5 oder ...c5. Wenn du gegen 1.e4 schon Caro-Kann spielst, erkennst du die Idee wieder: erst der Läufer, dann ...e6.
 
-Die vier Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest.
+Die vier Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest. Wie du diese Abspiele auch nach dem nächsten Turnier noch am Brett parat hast, zeigt unser Leitfaden [Eine Schacheröffnung lernen](/de/blog/schacheroeffnung-lernen/).
 
 ::opening-chapter{id="basics"}
 Dieses Kapitel legt den Einstieg in die Hauptvariante fest: 3.Sf3 Sf6 4.Sc3 dxc4. Schwarz nimmt den Bauern in einem Moment, in dem Weiß ihn nicht sofort zurückgewinnen kann: Der Läufer f1 ist noch eingesperrt, und e3 würde den Läufer c1 einsperren. Um den Bauern zurückzugewinnen, muss Weiß zuerst ...b5 verhindern.

@@ -29,7 +29,7 @@ related:
 
 Elle convient aux joueurs positionnels, qui aiment les positions souples et lentes et veulent éviter la grande théorie de 1.e4 et 1.d4. Les pièges sont rares, les lignes forcées aussi. En échange, il faut comprendre ce qu'on fait : l'anglaise se joue au plan, pas au coup.
 
-Les cinq chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter.
+Les cinq chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter. Pour retenir ces lignes au-delà du prochain tournoi, suivez la méthode de notre guide pour [apprendre une ouverture aux échecs](/blog/apprendre-une-ouverture-aux-echecs/).
 
 ::opening-chapter{id="basics"}
 Ce chapitre pose la structure de base contre 1...e5 : 2.Cc3, 3.Cf3 et 4.g3. Le cavalier c3 tient d5, le cavalier f3 attaque e5, et le fianchetto prépare Fg2. Vient ensuite le roque, puis un choix entre la poussée d4 et le jeu à l'aile dame.

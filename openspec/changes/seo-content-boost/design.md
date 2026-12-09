@@ -32,7 +32,8 @@ The sentence that announces the chapters gains a second sentence, the same in th
 - Rejected: a bespoke sentence per opening. Sixty texts for the same message; the paragraph that introduces "how this page teaches the lines" is already the natural place.
 
 ### D3. Home page: a sentence under the "learning" feature
-The learning feature (shown, then replayed from memory) ends with one sentence, rendered with `i18n-t` so the guide's title is a link inside it, like the starters feature ends with its hub link. Key `features.items.learning.guide` with a `{guide}` slot in five languages.
+The learning feature (shown, then replayed from memory) ends with one sentence whose `{guide}` slot is a link to the guide, like the starters feature ends with its hub link. Keys `features.items.learning.guide` (the sentence) and `guideLink` (the anchor) in five languages. The site leaves vue-i18n's `<i18n-t>` out of the bundle (`i18n.bundle.fullInstall: false`), so the component translates the sentence with a private-use character as the slot and splits around it.
+- Rejected: turning `fullInstall` back on for one sentence. It adds vue-i18n's global components to every page's JavaScript.
 - Rejected: a link in a FAQ answer. FAQ answers feed the FAQPage JSON-LD as plain text, and the FAQ is about the app.
 - Rejected: the hero. It has one job, the Play Store button.
 

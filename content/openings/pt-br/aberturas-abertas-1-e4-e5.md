@@ -31,7 +31,7 @@ Este repertório combina com quem quer posições abertas e clássicas, desenvol
 
 Por onde começar? Pelo que os seus adversários jogam. Olhe as suas últimas partidas: se a Italiana aparece muito, aprenda primeiro o Giuoco Piano. Se você encontra mais a Ruy López, comece pela defesa Morphy, e acrescente o resto capítulo por capítulo.
 
-Os cinco capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar.
+Os cinco capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar. Para não dar branco nessas linhas depois do próximo torneio, siga o método do nosso guia sobre [como aprender uma abertura de xadrez](/pt-br/blog/como-aprender-uma-abertura-de-xadrez/).
 
 ::opening-chapter{id="basics"}
 Contra a Ruy López, ...a6 faz a pergunta ao bispo antes de tudo. Depois de 4.Ba4 Cf6, o cavalo ataca e4 e as pretas desenvolvem ganhando tempo. O bispo branco continua na diagonal, mas ...b5 pode expulsá-lo quando você quiser.

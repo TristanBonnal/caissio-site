@@ -1,6 +1,7 @@
 import { readFile, readdir } from 'node:fs/promises'
 import { join } from 'node:path'
 import { hubIntroFaults, openingFaults } from './opening-content.mjs'
+import { hubStartFaults, hubStartLinks } from './hub-content.mjs'
 import { staleComparisonWarning } from './comparison-content.mjs'
 import { studyFaults } from './study-content.mjs'
 import { toolFaults, toolsCoverageFaults } from './tool-content.mjs'
@@ -128,6 +129,20 @@ for (const locale of Object.keys(messagesByLocale)) {
   const markdown = await readFile(file, 'utf8').catch(() => null)
   if (markdown === null) errors.push(`${file}: missing, the tools page has no introduction in ${locale}`)
   else for (const phrase of avoidedPhrases(markdown, avoidByLocale[locale] ?? [])) errors.push(`${file}: uses "${phrase}", avoided by the voice guide`)
+}
+
+// Where-to-start sections of the tools page and the blog listing (seo-content-boost).
+for (const locale of Object.keys(messagesByLocale)) {
+  for (const hub of ['tools', 'blog']) {
+    const file = join(contentDir, 'pages', locale, `${hub}-start.md`)
+    const markdown = await readFile(file, 'utf8').catch(() => null)
+    if (markdown === null) {
+      errors.push(`${file}: missing, the ${hub} page has no where-to-start section in ${locale}`)
+      continue
+    }
+    errors.push(...hubStartFaults(file, markdown, hubStartLinks(hub, locale)))
+    for (const phrase of avoidedPhrases(markdown, avoidByLocale[locale] ?? [])) errors.push(`${file}: uses "${phrase}", avoided by the voice guide`)
+  }
 }
 
 const changelogFile = process.env.CHANGELOG_FILE ?? 'app/data/changelog.json'

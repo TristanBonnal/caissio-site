@@ -59,7 +59,7 @@ grep -Eq '^(ssh-ed25519|ssh-rsa|ecdsa-sha2-[a-z0-9-]+) [A-Za-z0-9+/=]+' "$key_fi
 for tool in apache2ctl a2query a2ensite rrsync python3 sudo visudo; do
     command -v "$tool" >/dev/null 2>&1 || fail "missing $tool"
 done
-for module in ssl headers deflate alias dir; do
+for module in ssl headers deflate alias dir rewrite; do
     a2query -q -m "$module" 2>/dev/null || fail "Apache module $module is not enabled; this script enables none"
 done
 

@@ -29,7 +29,7 @@ Après 1.e4 e5 2.Cf3 Cc6 3.Fb5, le fou attaque le cavalier qui défend e5. Il ne
 
 Elle convient aux joueurs qui aiment les parties longues et stratégiques, et qui acceptent plus de théorie que dans l'italienne. En échange, c'est l'ouverture des meilleurs joueurs du monde depuis plus d'un siècle : chaque idée a été jouée, commentée, et vous la retrouverez dans des parties que vous pouvez rejouer. Si vous avez déjà l'italienne et que les noirs égalisent trop facilement, l'espagnole est l'étape suivante.
 
-Les six chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter.
+Les six chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter. Pour retenir ces lignes au-delà du prochain tournoi, suivez la méthode de notre guide pour [apprendre une ouverture aux échecs](/blog/apprendre-une-ouverture-aux-echecs/).
 
 ::opening-chapter{id="basics"}
 Contre 3...a6, la défense Morphy, 4.Fa4 garde le fou sur la diagonale du cavalier. L'échange en c6 reste possible plus tard, au bon moment.

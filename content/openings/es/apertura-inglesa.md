@@ -29,7 +29,7 @@ related:
 
 Le va a quien juega posicional, disfruta de las posiciones flexibles y lentas y quiere evitar la gran teoría de 1.e4 y 1.d4. Las trampas son raras, y las líneas forzadas también. A cambio, hay que entender lo que se hace: la inglesa se juega por planes, no jugada a jugada. Si te gustan las partidas que se deciden por dominar mejor la posición y no por la preparación, es una buena elección.
 
-Los cinco capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar.
+Los cinco capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar. Para que estas líneas no se te olviden después del próximo torneo, sigue el método de nuestra guía sobre [cómo aprender una apertura de ajedrez](/es/blog/como-aprender-una-apertura-de-ajedrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo fija la estructura básica contra 1...e5: 2.Cc3, 3.Cf3 y 4.g3. El caballo de c3 controla d5, el de f3 ataca e5, y el fianchetto prepara Ag2. Luego llega el enroque, y una elección entre el avance d4 y el juego en el flanco de dama.

@@ -29,7 +29,7 @@ Gegen 1.e4 antwortet Französisch mit ...e6, dann ...d5. Schwarz baut eine solid
 
 Sie passt zu Spielern, die geschlossene, strategische Stellungen mit Gegenspiel mögen und mit einem weniger aktiven Läufer leben können. Die Partien sind selten symmetrisch und selten ruhig: Weiß nimmt Raum, und Schwarz greift an, was Weiß gebaut hat. Wenn du lieber ein Zentrum einreißt als eines hältst, bist du hier richtig. Französisch lehrt außerdem eine Regel, die in jeder Eröffnung hilft: Greif eine Bauernkette an ihrer Basis an.
 
-Die fünf Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest.
+Die fünf Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest. Wie du diese Abspiele auch nach dem nächsten Turnier noch am Brett parat hast, zeigt unser Leitfaden [Eine Schacheröffnung lernen](/de/blog/schacheroeffnung-lernen/).
 
 ::opening-chapter{id="basics"}
 Dieses Kapitel zeigt den Reflex hinter dem ganzen Französisch: Wenn Weiß e5 zieht, spielst du sofort ...c5. Der Bauer d4 ist die Basis der Kette, und dort ist die Kette am schwächsten. ...Sc6 bringt einen zweiten Angreifer, ...Db6 bald einen dritten. Die ganze Vorstoßvariante dreht sich um diese Rechnung: wie viele Angreifer auf d4, wie viele Verteidiger. Behalte sie auch in den anderen Kapiteln im Kopf: Selbst im Klassischen Abspiel und im Tarrasch beginnt das Spiel von Schwarz auf d4.

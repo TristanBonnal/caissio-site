@@ -35,6 +35,7 @@ const alt = computed(() => (te(`${key.value}.alt`) ? t(`${key.value}.alt`) : '')
           </span>
         </li>
       </ul>
+      <OpeningGuideSentence v-if="feature.id === 'learning'" />
     </div>
 
     <div v-reveal="120" class="feature-visual relative" :class="{ 'md:order-1': reversed }">

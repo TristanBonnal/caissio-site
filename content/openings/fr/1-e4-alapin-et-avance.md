@@ -30,7 +30,7 @@ Vous jouez 1.e4, et contre 1...e5 vous savez quoi faire. Le reste du temps, l'ad
 
 Il convient aux joueurs de 1.e4 qui veulent de l'espace et des plans clairs, sans la théorie de la Sicilienne ouverte. Vous aurez moins de lignes à retenir que l'adversaire qui a préparé sa défense. En échange, les positions sont souvent plus calmes : on y gagne en jouant mieux le milieu de partie, pas en connaissant un coup de plus.
 
-Les six chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter.
+Les six chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter. Pour retenir ces lignes au-delà du prochain tournoi, suivez la méthode de notre guide pour [apprendre une ouverture aux échecs](/blog/apprendre-une-ouverture-aux-echecs/).
 
 ::opening-chapter{id="basics"}
 Ce chapitre pose l'Alapin : 2.c3 prépare d4. Après 2...d5 3.exd5 Dxd5, la dame noire est au centre, mais les blancs ne peuvent pas la chasser tout de suite avec Cc3, car le pion c3 occupe la case. Ils jouent donc 4.d4 et bâtissent leur centre.

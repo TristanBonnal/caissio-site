@@ -30,7 +30,7 @@ Você joga 1.e4, e contra 1...e5 sabe o que fazer. No resto do tempo, o adversá
 
 Ele combina com quem joga 1.e4 e quer espaço e planos claros, sem a teoria da Siciliana aberta. Você vai ter menos linhas para lembrar que o adversário que preparou a defesa. Em troca, as posições costumam ser mais calmas: elas se ganham jogando melhor o meio-jogo, não sabendo um lance a mais. É um bom negócio se as suas partidas se decidem depois do lance quinze, e não antes.
 
-Os seis capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar.
+Os seis capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar. Para não dar branco nessas linhas depois do próximo torneio, siga o método do nosso guia sobre [como aprender uma abertura de xadrez](/pt-br/blog/como-aprender-uma-abertura-de-xadrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo fixa a Alapin: 2.c3 prepara d4. Depois de 2...d5 3.exd5 Dxd5, a dama preta está no centro, mas as brancas não podem atacá-la na hora com Cc3, porque o peão de c3 ocupa a casa. Elas jogam então 4.d4 e montam o centro.

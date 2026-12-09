@@ -29,7 +29,7 @@ Você joga a Francesa no blitz e o seu bispo de c8 passa a partida inteira preso
 
 Ela combina com quem quer uma estrutura sadia contra 1.e4 e menos linhas agudas que na Siciliana, e não tem medo de finais. As pretas cedem um pouco de espaço no começo. Em troca, têm poucas fraquezas, e uma partida longa costuma dar certo para elas. Não é uma abertura para ganhar em vinte lances. É uma abertura para não perder em vinte lances, e depois jogar xadrez.
 
-Os cinco capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar.
+Os cinco capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar. Para não dar branco nessas linhas depois do próximo torneio, siga o método do nosso guia sobre [como aprender uma abertura de xadrez](/pt-br/blog/como-aprender-uma-abertura-de-xadrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo fixa a ordem dos lances, e a ordem é o que importa. O bispo sai para f5 antes que ...e6 feche a diagonal. O erro mais comum vem do costume: ...e6 jogado cedo demais. Depois de 1.e4 c6 2.d4 d5 3.e5 e6, você tem uma Francesa em que o peão c precisa de dois lances para chegar a c5, e o bispo de c8 fica preso do mesmo jeito. Guarde a regra: primeiro o bispo, depois ...e6.

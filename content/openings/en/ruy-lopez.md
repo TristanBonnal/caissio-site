@@ -29,7 +29,7 @@ After 1.e4 e5 2.Nf3 Nc6 3.Bb5, the bishop attacks the knight that defends e5. It
 
 It suits players who enjoy long, strategic games and accept more theory than in the Italian. In return, it has been the opening of the world's best players for well over a century: every idea has been played and annotated, and you'll find it in games you can replay and learn from. If you already play the Italian and Black equalises too easily, the Ruy Lopez is the next step.
 
-The six chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid.
+The six chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid. To keep these lines past your next tournament, follow the method in our guide on [how to learn a chess opening](/en/blog/how-to-learn-a-chess-opening/).
 
 ::opening-chapter{id="basics"}
 Against 3...a6, the Morphy Defense, 4.Ba4 keeps the bishop on the knight's diagonal. The trade on c6 stays available for later, at the right moment.

@@ -29,7 +29,7 @@ Contra 1.e4, la Francesa responde ...e6 y luego ...d5. Las negras construyen una
 
 Le va a quien disfruta de las posiciones cerradas y estratégicas, con contrajuego, y no le molesta tener un alfil menos activo. Las partidas rara vez son simétricas y rara vez tranquilas: las blancas ganan espacio, las negras atacan lo que han construido. Si prefieres derribar un centro antes que sostenerlo, estás en el lugar adecuado.
 
-Los cinco capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar.
+Los cinco capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar. Para que estas líneas no se te olviden después del próximo torneo, sigue el método de nuestra guía sobre [cómo aprender una apertura de ajedrez](/es/blog/como-aprender-una-apertura-de-ajedrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo muestra el reflejo de toda la Francesa: cuando las blancas avanzan a e5, ...c5 de inmediato. El peón de d4 es la base de la cadena, y ahí es donde la cadena es más frágil. ...Cc6 añade un segundo atacante, y ...Db6 añadirá un tercero. Toda la variante del avance se juega con esa cuenta: cuántos atacantes sobre d4, cuántos defensores.

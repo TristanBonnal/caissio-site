@@ -22,7 +22,7 @@ On the server: releases in `/srv/caissio/releases/<commit-sha>/` (`public/`, `ap
 
 ## Requirements on the server
 
-Debian with Apache 2.4 and the modules `ssl`, `headers`, `deflate`, `alias` and `dir` enabled (`setup.sh` enables none and stops if one is missing); `http2` is recommended (`a2enmod http2`: Debian's `http2.conf` turns HTTP/2 on for every site of the server, which is why `setup.sh` leaves it to you), `rsync` (with `rrsync`), `python3`, `sudo`, `certbot` with its Apache plugin, ports 80, 443 and the SSH port reachable from the internet.
+Debian with Apache 2.4 and the modules `ssl`, `headers`, `deflate`, `alias`, `dir` and `rewrite` enabled (`setup.sh` enables none and stops if one is missing); `http2` is recommended (`a2enmod http2`: Debian's `http2.conf` turns HTTP/2 on for every site of the server, which is why `setup.sh` leaves it to you), `rsync` (with `rrsync`), `python3`, `sudo`, `certbot` with its Apache plugin, ports 80, 443 and the SSH port reachable from the internet.
 
 If ufw limits the SSH port (`ufw limit`), a seventh connection within 30 seconds is refused. The workflow opens two; by hand, reuse one connection with `-o ControlMaster=auto -o ControlPath=~/.ssh/cm-%C -o ControlPersist=60`.
 
@@ -45,6 +45,10 @@ mod_evasive, if enabled, must allow a page visit's burst of requests (about 30):
    - variable `DEPLOY_ENABLED` = `true` once those three are set.
 
 From then on, every push builds the site, and every push to `main` publishes it (`.github/workflows/deploy.yml`).
+
+## Changing the virtual host
+
+The workflow publishes the site's files, never Apache's configuration. After a merge that changes `apache/caissio.app.conf`, run `deploy/setup.sh caissio-deploy.pub` again as root on the server: it installs the new host, checks it with `apache2ctl configtest` and reloads Apache. For `seo-content-boost` (one URL per page: `…/index.html` redirects to its directory), check afterwards that `curl -sI https://caissio.app/index.html` answers `301` with `location: https://caissio.app/`, and that `curl -sI https://caissio.app/` still answers `200`.
 
 ## Search engine notification (IndexNow)
 

@@ -3,8 +3,11 @@ const { t, locale } = useI18n()
 const localePath = useLocalePath()
 const { formatDate } = useFormat()
 
-const { data: articles } = await useAsyncData(`blog-list-${locale.value}`, () =>
-  queryCollection(blogCollectionFor(locale.value)).order('date', 'DESC').all())
+const [{ data: articles }, { data: start }] = await Promise.all([
+  useAsyncData(`blog-list-${locale.value}`, () => queryCollection(blogCollectionFor(locale.value)).order('date', 'DESC').all()),
+  // Where to start, after the articles (seo-content-boost D4).
+  useAsyncData(`blog-start-${locale.value}`, () => queryCollection(pageCollectionFor(locale.value)).path('/blog-start').first()),
+])
 
 const fallbackLocale = computed(() => (locale.value === 'en' ? 'fr' : 'en'))
 
@@ -43,5 +46,9 @@ useSchemaOrg([defineWebPage({ '@type': 'CollectionPage' })])
       <p>{{ t('blog.empty') }}</p>
       <NuxtLink :to="localePath('/blog', fallbackLocale)" class="mt-3 inline-block font-semibold text-highlight underline underline-offset-4">{{ t('blog.emptyLink') }}</NuxtLink>
     </div>
+
+    <section v-if="articles?.length && start" data-hub-start class="mt-16 max-w-3xl">
+      <ContentRenderer :value="start" class="prose-site" />
+    </section>
   </div>
 </template>

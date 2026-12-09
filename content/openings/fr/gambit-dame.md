@@ -29,7 +29,7 @@ Après 1.d4 d5 2.c4, les blancs offrent un pion de l'aile contre le pion central
 
 Il convient aux joueurs qui aiment la lutte au centre, les structures claires et les plans qui reviennent. Ces plans se jouent du club jusqu'aux matchs de championnat du monde, et ils s'apprennent par structure plutôt que coup par coup. Une fois la Carlsbad comprise, vous la reconnaîtrez dans des dizaines d'ouvertures, y compris avec les noirs.
 
-Les cinq chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter.
+Les cinq chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter. Pour retenir ces lignes au-delà du prochain tournoi, suivez la méthode de notre guide pour [apprendre une ouverture aux échecs](/blog/apprendre-une-ouverture-aux-echecs/).
 
 ::opening-chapter{id="basics"}
 Ce chapitre pose la colonne vertébrale du répertoire : contre le gambit Dame refusé, les blancs échangent en d5 au quatrième coup. Après la reprise ...exd5, la structure est fixée : pions noirs en c6 ou c7 et d5, pions blancs en d4 et e3, colonne c à demi ouverte pour les blancs. C'est la structure Carlsbad.

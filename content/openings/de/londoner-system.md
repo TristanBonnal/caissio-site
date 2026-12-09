@@ -29,7 +29,7 @@ Du hast eine Stunde Schach pro Woche und keine Lust, sie mit Damengambit-Theorie
 
 Es passt zu Spielern, die ein System statt einer Liste von Abspielen wollen, solide Stellungen und einen klaren Plan. Du kannst es nach einem Abend spielen, und es ist tief genug, um es jahrelang zu behalten. Seine Gefahr ist das Gegenteil der Gefahr scharfer Eröffnungen: dieselben Züge zu spielen, ohne zu schauen, was dein Gegner tut. Das Londoner System spielt man nicht mit geschlossenen Augen. Man spielt es mit einem Standardplan und ein paar bekannten Ausnahmen. Diese Ausnahmen solltest du zuerst lernen. Und weil dieselben Mittelspiele Partie für Partie wiederkommen, kennst du sie bald besser als die meisten deiner Gegner.
 
-Die drei Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest.
+Die drei Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest. Wie du diese Abspiele auch nach dem nächsten Turnier noch am Brett parat hast, zeigt unser Leitfaden [Eine Schacheröffnung lernen](/de/blog/schacheroeffnung-lernen/).
 
 ::opening-chapter{id="basics"}
 Dieses Kapitel ist nur eine Zugfolge, aber alles andere hängt davon ab. Der Läufer geht nach f4, bevor e3 seine Diagonale schließt. Spielst du zuerst e3, bleibt der Läufer c1 hinter der Bauernkette eingesperrt. Du hast immer noch eine solide Stellung, aber es ist kein Londoner System mehr: Die Figur, die Se5 stützen und den Königsflügel bewachen sollte, spielt nicht mit.

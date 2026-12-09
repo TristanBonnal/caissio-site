@@ -120,7 +120,9 @@
           "Un coup clé marque où commence l'entraînement : pas de 1.e4 e5 2.Cf3 à réciter",
           "Si vous le voulez, la note d'un coup s'affiche avant de le jouer, ses 4 premiers jours"
         ],
-        "alt": "Écran d'apprentissage : un échiquier avec une flèche indiquant le coup à jouer"
+        "alt": "Écran d'apprentissage : un échiquier avec une flèche indiquant le coup à jouer",
+        "guide": "Vous partez de zéro ? Notre guide pour {guide} donne la méthode : peu de lignes, des variantes entières, des révisions au bon moment.",
+        "guideLink": "apprendre une ouverture aux échecs"
       },
       "repertoire": {
         "kicker": "Votre répertoire",

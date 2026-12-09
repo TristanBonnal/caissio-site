@@ -30,7 +30,7 @@ Contra 1.d4 d5 2.c4, la Eslava responde 2...c6. El peón de d5 queda sostenido, 
 
 Le va a quien juega sólido y quiere un centro sano contra 1.d4 y un buen alfil de casillas claras. Las posiciones rara vez son afiladas, pero no son pasivas: las negras suelen tomar el peón de c4, y liberan el juego con ...e5 o ...c5 en el momento justo. Si ya juegas la Caro-Kann contra 1.e4, reconocerás la idea: primero sale el alfil, después llega ...e6.
 
-Los cuatro capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar.
+Los cuatro capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar. Para que estas líneas no se te olviden después del próximo torneo, sigue el método de nuestra guía sobre [cómo aprender una apertura de ajedrez](/es/blog/como-aprender-una-apertura-de-ajedrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo fija la entrada de la línea principal: 3.Cf3 Cf6 4.Cc3 dxc4. Las negras toman el peón cuando las blancas no pueden recuperarlo enseguida: el alfil de f1 sigue encerrado, y e3 encerraría al de c1. Para recuperar el peón, las blancas primero tienen que impedir ...b5.

@@ -1,8 +1,9 @@
 // Checks the seo spec on the built output (.output/public), page by page from the sitemaps:
 // titles, the home title's search phrase, x-default in the page and in the sitemap, the
 // key points box of articles (seo-foundations), the Open Graph locales and the ICO favicon
-// (seo-audit-fixes), that no tool is an orphan (improve-tool-linking) and that each openings
-// hub lists every opening page of its language.
+// (seo-audit-fixes), that no tool is an orphan (improve-tool-linking), that each openings
+// hub lists every opening page of its language, and the opening guide cluster and the hubs'
+// where-to-start sections (seo-content-boost).
 import { readFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { toolKeys, toolPath } from '../app/utils/tools.ts'
@@ -21,6 +22,16 @@ const ogLocaleProperties = ['og:locale', 'og:locale:alternate']
 const ICO_HEADER = [0, 0, 1, 0]
 // The openings hub of each language, as app/pages/openings/index.vue declares its paths.
 const openingHubs = ['/ouvertures/', '/en/openings/', '/es/aperturas/', '/pt-br/aberturas/', '/de/eroeffnungen/']
+// The tools page of each language, as app/pages/tools/index.vue declares its paths.
+const toolsPages = { 'fr': '/outils/', 'en': '/en/tools/', 'es': '/es/herramientas/', 'pt-br': '/pt-br/ferramentas/', 'de': '/de/tools/' }
+// The guide on learning an opening (translationKey guide-opening) in each language.
+const openingGuides = {
+  'fr': '/blog/apprendre-une-ouverture-aux-echecs/',
+  'en': '/en/blog/how-to-learn-a-chess-opening/',
+  'es': '/es/blog/como-aprender-una-apertura-de-ajedrez/',
+  'pt-br': '/pt-br/blog/como-aprender-uma-abertura-de-xadrez/',
+  'de': '/de/blog/schacheroeffnung-lernen/',
+}
 
 function decodeEntities(text) {
   const named = { amp: '&', lt: '<', gt: '>', quot: '"', apos: '\'', nbsp: ' ' }
@@ -171,6 +182,57 @@ export function unlinkedOpeningFaults(pages, hubs) {
   })
 }
 
+function localeHome(locale) {
+  return locale === 'fr' ? '/' : `/${locale}/`
+}
+
+/** The site paths a page links from the sentences of its main content: links inside a `<p>`, navigation lists left out. */
+function sentenceLinkPaths(html) {
+  const main = (/<main\b[^>]*>([\s\S]*?)<\/main>/i.exec(html)?.[1] ?? '').replace(/<nav\b[\s\S]*?<\/nav>/gi, '')
+  const paragraphs = [...main.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/gi)].map(match => match[1]).join(' ')
+  return new Set([...paragraphs.matchAll(/<a\b[^>]*\shref="([^"]*)"/gi)].map(match => new URL(decodeEntities(match[1]), SITE).pathname))
+}
+
+/**
+ * The pages of the opening guide cluster (seo-content-boost D5) that do not link their language's
+ * guide in a sentence of their main content: home page, openings hub, tools page, blog listing and
+ * every opening page.
+ * @param {{ path: string, html: string }[]} pages
+ * @param {Record<string, string>} guides the guide's path by locale
+ * @param {string[]} hubs the openings hubs
+ */
+export function clusterLinkFaults(pages, guides, hubs) {
+  const byPath = new Map(pages.map(page => [page.path, page]))
+  return Object.entries(guides).flatMap(([locale, guide]) => {
+    const hub = hubs.find(candidate => pathLocale(candidate) === locale)
+    const openingPages = hub ? pages.map(page => page.path).filter(path => path.startsWith(hub) && /^[^/]+\/$/.test(path.slice(hub.length))) : []
+    const expected = [localeHome(locale), ...(hub ? [hub] : []), toolsPages[locale], `${localeHome(locale)}blog/`, ...openingPages]
+    return expected.flatMap((path) => {
+      const page = byPath.get(path)
+      if (!page) return [`${path}: not built, it should link the opening guide ${guide}`]
+      return sentenceLinkPaths(page.html).has(guide) ? [] : [`${path}: does not link the opening guide ${guide} in its text`]
+    })
+  })
+}
+
+/**
+ * The tools pages and blog listings without a where-to-start section of at least two links.
+ * @param {{ path: string, html: string }[]} pages
+ * @param {string[]} paths
+ */
+export function hubStartFaults(pages, paths) {
+  const byPath = new Map(pages.map(page => [page.path, page]))
+  return paths.flatMap((path) => {
+    const page = byPath.get(path)
+    if (!page) return [`${path}: not built, it should have a where-to-start section`]
+    const section = /<section\b[^>]*\bdata-hub-start\b[^>]*>([\s\S]*?)<\/section>/i.exec(page.html)?.[1]
+    if (section === undefined) return [`${path}: no where-to-start section`]
+    // Links to pages: the heading's own anchor (#…) does not point anywhere.
+    const links = [...section.matchAll(/<a\b[^>]*\shref="([^"#][^"]*)"/gi)].length
+    return links >= 2 ? [] : [`${path}: where-to-start section has ${links} link${links === 1 ? '' : 's'}, at least 2 expected`]
+  })
+}
+
 async function main() {
   const publicDirectory = fileURLToPath(new URL('../.output/public/', import.meta.url))
   const index = await readFile(`${publicDirectory}sitemap_index.xml`, 'utf8')
@@ -196,6 +258,8 @@ async function main() {
   const tools = ['fr', ...localePrefixes].flatMap(locale => toolKeys.map(tool => ({ tool, locale, path: toolPath(tool, locale) })))
   errors.push(...orphanToolFaults(pages, tools))
   errors.push(...unlinkedOpeningFaults(pages, openingHubs))
+  errors.push(...clusterLinkFaults(pages, openingGuides, openingHubs))
+  errors.push(...hubStartFaults(pages, Object.entries(toolsPages).flatMap(([locale, path]) => [path, `${localeHome(locale)}blog/`])))
 
   if (errors.length) {
     console.error(`SEO check failed (${errors.length}):\n${errors.map(error => `  - ${error}`).join('\n')}`)

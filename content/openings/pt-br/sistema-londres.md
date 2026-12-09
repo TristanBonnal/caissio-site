@@ -29,7 +29,7 @@ Você tem uma hora por semana para o xadrez e nenhuma vontade de gastá-la na te
 
 Ele combina com quem quer um sistema em vez de uma lista de linhas, posições sólidas e um plano claro. Dá para começar a jogar numa noite, e ele tem profundidade para durar anos. O risco é o contrário do risco das aberturas agudas: jogar os mesmos lances sem olhar o que o adversário está fazendo. O Londres não se joga de olhos fechados. Joga-se com um plano padrão e algumas exceções conhecidas. São essas exceções que você deve aprender primeiro.
 
-Os três capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar.
+Os três capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar. Para não dar branco nessas linhas depois do próximo torneio, siga o método do nosso guia sobre [como aprender uma abertura de xadrez](/pt-br/blog/como-aprender-uma-abertura-de-xadrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo é só uma ordem de lances, mas todo o resto depende dela. O bispo sai para f4 antes que e3 feche a diagonal. Se você joga e3 primeiro, o bispo de c1 fica preso atrás da cadeia de peões. A posição continua sólida, mas já não é um Londres: a peça que devia apoiar Ce5 e vigiar a ala do rei fica de fora.

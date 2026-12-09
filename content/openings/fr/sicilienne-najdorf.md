@@ -29,7 +29,7 @@ Vous jouez 1...e5, et vos parties se ressemblent : positions symétriques, null
 
 La Najdorf, avec 5...a6, a été l'arme principale de Fischer puis de Kasparov. Elle convient aux joueurs ambitieux, qui acceptent la théorie et les positions tranchantes en échange de vraies chances de gain avec les noirs. Ne vous y trompez pas : c'est l'ouverture la plus exigeante des douze. Mais le travail paie, parce que les plans reviennent d'une ligne à l'autre : la case d5, l'aile dame, et la course quand les roques sont opposés.
 
-Les trois chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter.
+Les trois chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter. Pour retenir ces lignes au-delà du prochain tournoi, suivez la méthode de notre guide pour [apprendre une ouverture aux échecs](/blog/apprendre-une-ouverture-aux-echecs/).
 
 ::opening-chapter{id="basics"}
 Ce chapitre ne contient que l'entrée, mais chaque coup y a sa raison. Contre 2.Cf3, la Sicilienne offre plusieurs chemins, avec ...Cc6 ou ...e6 ; le répertoire choisit ...d6, la porte de la Najdorf. 2...d6 prépare ...Cf6 sans que e5 puisse chasser le cavalier. Après l'échange en d4, 4...Cf6 attaque e4 et oblige les blancs à le défendre, en général par 5.Cc3. Le cavalier bloque alors le pion c, et les blancs ne peuvent plus jouer c4.

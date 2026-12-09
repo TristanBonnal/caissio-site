@@ -29,7 +29,7 @@ Contre 1.e4, la Française répond par ...e6 puis ...d5. Les noirs construisent 
 
 Elle convient aux joueurs qui aiment les positions fermées et stratégiques, avec du contre-jeu, et que le fou moins actif ne gêne pas. Les parties sont rarement symétriques et rarement calmes : les blancs prennent de l'espace, les noirs attaquent ce qu'ils ont construit. Si vous aimez démolir un centre plutôt que le tenir, vous êtes au bon endroit.
 
-Les cinq chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter.
+Les cinq chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter. Pour retenir ces lignes au-delà du prochain tournoi, suivez la méthode de notre guide pour [apprendre une ouverture aux échecs](/blog/apprendre-une-ouverture-aux-echecs/).
 
 ::opening-chapter{id="basics"}
 Ce chapitre montre le réflexe de toute la Française : quand les blancs avancent en e5, ...c5 tout de suite. Le pion d4 est la base de la chaîne, et c'est là qu'elle est la plus fragile. ...Cc6 ajoute un deuxième attaquant, et ...Db6 viendra en ajouter un troisième. Toute la variante d'avance se joue sur ce compte : combien d'attaquants sur d4, combien de défenseurs.

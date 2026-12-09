@@ -29,7 +29,7 @@ Depois de 1.e4 e5 2.Cf3 Cc6 3.Bc4, o bispo mira f7, a casa que só o rei defende
 
 Ela combina com quem quer um desenvolvimento clássico e um plano que possa repetir em toda partida, com menos linhas forçadas que na Ruy López e chances reais de ataque na ala do rei. É uma boa primeira arma contra 1...e5 no clube. Você não precisa saber vinte lances de teoria: precisa saber para onde vai cada peça, e as poucas armadilhas que as pretas armam a partir do terceiro lance.
 
-Os cinco capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar.
+Os cinco capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar. Para não dar branco nessas linhas depois do próximo torneio, siga o método do nosso guia sobre [como aprender uma abertura de xadrez](/pt-br/blog/como-aprender-uma-abertura-de-xadrez/).
 
 ::opening-chapter{id="basics"}
 Depois de 3...Bc5, 4.c3 prepara d4. O plano é simples: construir um centro de peões e fazer o roque antes de abri-lo. O erro típico é empurrar d4 cedo demais, quando as pretas já têm ...Cf6 atacando e4. O centro se abre, chegam ...Bb4+ ou ...d5, e o seu rei ainda está em e1. Já contra um lance passivo como 4...d6, d4 na hora é bom: as pretas não ameaçam nada e você fica com o centro. Depois da troca em d4, o cavalo de b1 vai para c3, você faz o roque e h3 impede ...Bg4. As brancas têm dois peões centrais contra um, e mais espaço.

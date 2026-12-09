@@ -29,7 +29,7 @@ Tienes una hora a la semana para el ajedrez y ninguna gana de gastarla en la teo
 
 Le va a quien quiere un sistema más que una lista de líneas, posiciones sólidas y un plan claro. Se empieza a jugar en una tarde y tiene fondo suficiente para conservarlo años. Su riesgo es el contrario del de las aperturas afiladas: jugar las mismas jugadas sin mirar lo que hace el rival. El Londres no se juega con los ojos cerrados. Se juega con un plan por defecto y unas pocas excepciones conocidas. Esas excepciones son lo primero que tienes que aprender.
 
-Los tres capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar.
+Los tres capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar. Para que estas líneas no se te olviden después del próximo torneo, sigue el método de nuestra guía sobre [cómo aprender una apertura de ajedrez](/es/blog/como-aprender-una-apertura-de-ajedrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo es solo un orden de jugadas, pero todo lo demás depende de él. El alfil sale a f4 antes de que e3 le cierre la diagonal. Si juegas e3 primero, el alfil de c1 queda encerrado detrás de la cadena de peones. Sigues teniendo una posición sólida, pero ya no es un Londres: la pieza que debía apoyar Ce5 y vigilar el flanco de rey no participa.

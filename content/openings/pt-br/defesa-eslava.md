@@ -30,7 +30,7 @@ Contra 1.d4 d5 2.c4, a Eslava responde 2...c6. O peão de d5 fica sustentado, co
 
 Ela combina com o enxadrista sólido, que quer um centro sadio contra 1.d4 e um bom bispo de casas claras. As posições raramente são agudas, mas não são passivas: as pretas muitas vezes pegam o peão de c4, e liberam o jogo com ...e5 ou ...c5 na hora certa. Se você já joga a Caro-Kann contra 1.e4, vai reconhecer a ideia: primeiro sai o bispo, depois vem ...e6.
 
-Os quatro capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar.
+Os quatro capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar. Para não dar branco nessas linhas depois do próximo torneio, siga o método do nosso guia sobre [como aprender uma abertura de xadrez](/pt-br/blog/como-aprender-uma-abertura-de-xadrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo fixa a entrada da linha principal: 3.Cf3 Cf6 4.Cc3 dxc4. As pretas pegam o peão quando as brancas não podem recuperá-lo na hora: o bispo de f1 ainda está preso, e e3 prenderia o de c1. Para recuperar o peão, as brancas primeiro precisam impedir ...b5.

@@ -29,7 +29,7 @@ Tras 1.e4 e5 2.Cf3 Cc6 3.Ab5, el alfil ataca al caballo que defiende e5. No amen
 
 Le va a quien disfruta de las partidas largas y estratégicas, y acepta más teoría que en la italiana. A cambio, es la apertura de los mejores jugadores del mundo desde hace más de un siglo: cada idea se ha jugado y comentado, y la encontrarás en partidas que puedes reproducir para aprender. Si ya juegas la italiana y las negras igualan con demasiada facilidad, la Española es el paso siguiente.
 
-Los seis capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar.
+Los seis capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar. Para que estas líneas no se te olviden después del próximo torneo, sigue el método de nuestra guía sobre [cómo aprender una apertura de ajedrez](/es/blog/como-aprender-una-apertura-de-ajedrez/).
 
 ::opening-chapter{id="basics"}
 Contra 3...a6, la defensa Morphy, 4.Aa4 mantiene al alfil en la diagonal del caballo. El cambio en c6 sigue disponible para más adelante, en el momento adecuado.

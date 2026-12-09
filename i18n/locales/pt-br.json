@@ -120,7 +120,9 @@
           "Um lance-chave marca onde o treino começa: nada de recitar 1.e4 e5 2.Cf3",
           "Ajuda opcional: a nota de um lance aparece antes de jogá-lo, nos 4 primeiros dias"
         ],
-        "alt": "Tela de aprendizado: um tabuleiro com uma seta indicando o lance"
+        "alt": "Tela de aprendizado: um tabuleiro com uma seta indicando o lance",
+        "guide": "Vai montar um repertório do zero? Nosso guia sobre {guide} dá o método: poucas linhas, variantes inteiras e revisões na hora certa.",
+        "guideLink": "como aprender uma abertura de xadrez"
       },
       "repertoire": {
         "kicker": "Seu repertório",

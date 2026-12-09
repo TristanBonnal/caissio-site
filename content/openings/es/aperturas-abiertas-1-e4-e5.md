@@ -31,7 +31,7 @@ Este repertorio le va a quien busca posiciones abiertas y clásicas, desarrollo 
 
 ¿Por dónde empezar? Por lo que juegan tus rivales. Repasa tus últimas partidas: si la italiana aparece a menudo, aprende primero el Giuoco Piano. Si te encuentras más la Española, empieza por la defensa Morphy, y añade el resto capítulo a capítulo.
 
-Los cinco capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar.
+Los cinco capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar. Para que estas líneas no se te olviden después del próximo torneo, sigue el método de nuestra guía sobre [cómo aprender una apertura de ajedrez](/es/blog/como-aprender-una-apertura-de-ajedrez/).
 
 ::opening-chapter{id="basics"}
 Contra la Española, ...a6 le hace la pregunta al alfil antes que nada. Tras 4.Aa4 Cf6, el caballo ataca e4 y las negras desarrollan ganando tiempo. El alfil blanco sigue en su diagonal, pero ...b5 podrá expulsarlo cuando tú decidas.

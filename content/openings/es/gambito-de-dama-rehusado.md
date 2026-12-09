@@ -30,7 +30,7 @@ Contra 1.d4 d5 2.c4, las negras rehúsan el peón con 2...e6. El peón de d5 que
 
 Le va a quien juega de forma clásica y sólida, confía en una estructura sana y prefiere igualar primero y jugar después. Generaciones de campeones del mundo la han jugado, y sigue siendo una de las defensas más seguras contra 1.d4. No vas a ganar en veinte jugadas. Vas a llegar al medio juego sin debilidades y con un plan claro. Las estructuras que aprendes aquí, como la Carlsbad tras el cambio en d5, vuelven en muchas otras aperturas, con los dos colores.
 
-Los cinco capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar.
+Los cinco capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar. Para que estas líneas no se te olviden después del próximo torneo, sigue el método de nuestra guía sobre [cómo aprender una apertura de ajedrez](/es/blog/como-aprender-una-apertura-de-ajedrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo fija la entrada más clásica: 3.Cc3 Cf6 4.Ag5 Ae7. El alfil de g5 clava al caballo de f6, que defiende d5. ...Ae7 deshace la clavada: si las blancas toman en f6, el alfil recaptura y la estructura queda intacta.

@@ -30,7 +30,7 @@ You play 1.e4, and against 1...e5 you know what to do. The rest of the time, you
 
 It suits 1.e4 players who want space and clear plans without the theory of the Open Sicilian. You'll have fewer lines to remember than an opponent who has prepared their defence. In return, the positions are often calmer: you win them by playing the middlegame better, not by knowing one more move. That's a good trade if your games are decided after move fifteen rather than before it.
 
-The six chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid.
+The six chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid. To keep these lines past your next tournament, follow the method in our guide on [how to learn a chess opening](/en/blog/how-to-learn-a-chess-opening/).
 
 ::opening-chapter{id="basics"}
 This chapter sets up the Alapin: 2.c3 prepares d4. After 2...d5 3.exd5 Qxd5, Black's queen sits in the centre, but White can't hit it with Nc3 straight away, because the c3 pawn is on that square. So White plays 4.d4 and builds the centre.
