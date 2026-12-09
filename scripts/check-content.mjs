@@ -4,6 +4,7 @@ import { hubIntroFaults, openingFaults } from './opening-content.mjs'
 import { guideQuestionFaults, hubGuideFaults, hubOpeningPaths, hubStartFaults, hubStartLinks } from './hub-content.mjs'
 import { staleComparisonWarning } from './comparison-content.mjs'
 import { studyFaults } from './study-content.mjs'
+import { openingFiguresFaults } from './opening-figures.mjs'
 import { toolFaults, toolsCoverageFaults } from './tool-content.mjs'
 import { missingKeyFaults, typographyFaults, typographyLocales } from './locale-checks.mjs'
 import { siteLocaleByAppLocale } from './starters.mjs'
@@ -77,6 +78,8 @@ function frontmatterField(markdown, field) {
   return raw.startsWith('"') ? JSON.parse(raw) : raw.replace(/^'(.*)'$/, '$1')
 }
 
+// The opening depth study of each language, whose figures the opening pages show (opening-study-data).
+const openingStudyByLocale = {}
 for (const file of await markdownFiles(join(contentDir, 'blog'))) {
   const locale = file.split('/').at(-2)
   const markdown = await readFile(file, 'utf8')
@@ -91,6 +94,7 @@ for (const file of await markdownFiles(join(contentDir, 'blog'))) {
     const study = await readFile(join(contentDir, 'data', `${studyName}.json`), 'utf8').then(JSON.parse).catch(() => null)
     if (!study) errors.push(`${file}: no aggregates file content/data/${studyName}.json`)
     else errors.push(...studyFaults({ file, markdown, study, locale }))
+    if (study && frontmatterField(markdown, 'translationKey') === 'study-opening-depth') openingStudyByLocale[locale] = study
   }
 }
 
@@ -104,6 +108,9 @@ for (const file of await markdownFiles(join(contentDir, 'openings'))) {
   errors.push(...articleLengthFaults(page).map(fault => `${file}: ${fault}`))
   errors.push(...takeawaysFaults(takeawaysOf(markdown)).map(fault => `${file}: ${fault}`))
   errors.push(...openingFaults({ file, markdown, starters, keys: starterKeys }))
+  const openingStudy = openingStudyByLocale[locale]
+  if (!openingStudy) errors.push(`${file}: no opening depth study in ${locale} to take its figures from`)
+  else errors.push(...openingFiguresFaults({ file, markdown, key: frontmatterField(markdown, 'key'), study: openingStudy }))
   for (const phrase of avoidedPhrases(markdown, avoidByLocale[locale] ?? [])) errors.push(`${file}: uses "${phrase}", avoided by the voice guide`)
 }
 for (const locale of Object.keys(messagesByLocale)) {

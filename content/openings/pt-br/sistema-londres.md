@@ -54,3 +54,7 @@ O erro típico é jogar Bd3 por hábito. As pretas preparam ...e5 e depois empur
 
 Contra ...c5 seguido de ...Db6, existe outra opção: 4.Cc3 deixa b2 para as pretas. Depois de ...Dxb2, o cavalo pula para b5 e mira c7, e as brancas têm jogo pelo peão. Contra ...b6 e ...Bb7, nada de novo: h3, Bd3, roque e depois c3 quando ...c5 chegar. Contra ...d6 sem ...g6 antes, siga o plano da Índia do Rei: h3, Be2, roque e c3. Em todas essas linhas, o bispo de f4 é a sua melhor peça. Guarde uma retirada para ele e não o troque sem motivo.
 ::
+
+::opening-figures
+O Sistema Londres atinge o pico entre 1000 e 1399, com :study-value{of="repertoires.london.bands.2.share" format="percent"} das partidas, e cai para :study-value{of="repertoires.london.bands.6.share" format="percent"} entre 2000 e 2199. Abaixo de 1000, as brancas fazem :study-value{of="repertoires.london.bands.0.score" format="percent"} com ele; entre 2000 e 2199, sobram :study-value{of="repertoires.london.bands.6.score" format="percent"}. Em quase todos os níveis, as partidas saem da teoria por volta do lance :study-value{of="repertoires.london.bands.4.median"}, normal para um sistema que se apoia num esquema, não em variantes.
+::

@@ -473,7 +473,23 @@
     "quiz": "Which opening should I play? Take the quiz",
     "back": "All openings",
     "breadcrumb": "Breadcrumb",
-    "hubEntryLink": "Read the {name} page"
+    "hubEntryLink": "Read the {name} page",
+    "figures": {
+      "title": "{opening} on lichess, by rating",
+      "position": "Games counted: those that reach {line} within their first 20 moves, by any move order.",
+      "chartTitle": "Share of games that reach {line}, by rating band",
+      "chartAlt": "{first} of games reach {line} in the {firstBand} band, {last} in the {lastBand} band.",
+      "band": "Rating",
+      "share": "Share",
+      "score": "Score for {side}",
+      "exit": "Leaves theory (median move)",
+      "white": "White",
+      "black": "Black",
+      "source": "Source: lichess.org open database (CC0), rated blitz, rapid and classical games of {month}, one game in eleven sampled.",
+      "methods": "How the figures are computed",
+      "csv": "The figures as CSV",
+      "methodsAnchor": "methods"
+    }
   },
   "tools": {
     "title": "Free chess tools",
@@ -742,6 +758,7 @@
       "leaving-the-book": "Move where games leave the book",
       "leaver-score": "Score of the player who leaves first",
       "openings": "Most played openings by band",
+      "repertoires": "The 12 Caïssio repertoires by band",
       "sensitivity": "Sensitivity to the book threshold"
     },
     "datasetName": "Opening depth on lichess, {month}",

@@ -77,3 +77,7 @@ The typical mistake is forgetting the queenside during the attack. Black plays .
 
 Against the Alekhine, 2.e5 kicks the knight. Then the calm plan: d4, Nf3, Be2 and castling. h3 puts the question to the g4 bishop, and c4 drives the d5 knight to b6. White keeps the space, and Black has no target.
 ::
+
+::opening-figures
+Below 1000, :study-value{of="repertoires.e4_others.bands.0.share" format="percent"} of games start with 1.e4; at 2200 and above, it's still :study-value{of="repertoires.e4_others.bands.7.share" format="percent"}. White scores :study-value{of="repertoires.e4_others.bands.0.score" format="percent"} at the bottom and :study-value{of="repertoires.e4_others.bands.7.score" format="percent"} at the top: the edge of moving first holds at every level. Players leave known moves around move :study-value{of="repertoires.e4_others.bands.0.median"} below 1000, and around move :study-value{of="repertoires.e4_others.bands.7.median"} at 2200 and above.
+::

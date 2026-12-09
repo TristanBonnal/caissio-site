@@ -52,3 +52,7 @@ Contra 3.Ab5+, cambia los alfiles con ...Ad7. Tras la recaptura de la dama, ...C
 
 El error típico es jugar las jugadas de la Najdorf en piloto automático. Un ...a6 por reflejo contra la Alapin o la cerrada es un tiempo perdido, y en esas posiciones las blancas lo aprovechan.
 ::
+
+::opening-figures
+La Najdorf casi no existe por debajo de 1600: muy pocas partidas llegan a 5...a6 para dar una cifra. Aparece en el :study-value{of="repertoires.sicilian.bands.4.share" format="percent"} de las partidas entre 1600 y 1799, y en el :study-value{of="repertoires.sicilian.bands.7.share" format="percent"} con 2200 o más. Ahí es donde más les cuesta a las negras, con un :study-value{of="repertoires.sicilian.bands.7.score" format="percent"}, y donde la teoría es más larga: se sale del libro hacia la jugada :study-value{of="repertoires.sicilian.bands.7.median"}.
+::

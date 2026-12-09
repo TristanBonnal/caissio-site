@@ -62,3 +62,7 @@ Contra os Dois Cavalos, com 2.Cc3 e 3.Cf3, as pretas levam o bispo para g4 e o t
 
 Contra 2.d3, as pretas tomam o centro com ...d5 e ...e5 antes que as brancas se instalem. Contra 2.c4, recapturam em d5 com o cavalo e chegam a uma estrutura do tipo Panov.
 ::
+
+::opening-figures
+A Caro-Kann ganha espaço com o nível: :study-value{of="repertoires.caro_kann.bands.0.share" format="percent"} das partidas abaixo de 1000, :study-value{of="repertoires.caro_kann.bands.6.share" format="percent"} entre 2000 e 2199. As pretas fazem :study-value{of="repertoires.caro_kann.bands.0.score" format="percent"} abaixo de 1000, mas a pontuação cai para :study-value{of="repertoires.caro_kann.bands.7.score" format="percent"} com 2200 ou mais. As partidas saem da teoria por volta do lance :study-value{of="repertoires.caro_kann.bands.0.median"} abaixo de 1000, e do lance :study-value{of="repertoires.caro_kann.bands.6.median"} entre 2000 e 2199.
+::

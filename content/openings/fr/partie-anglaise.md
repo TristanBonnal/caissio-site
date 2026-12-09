@@ -68,3 +68,7 @@ Contre 1...e6, 1...c6 ou la hollandaise 1...f5, le schéma est le même : Cf3, 
 
 L'erreur type est d'engager les pions centraux trop tôt. Un pion en d4 ou en e4 sans soutien donne aux noirs une cible, et le fou g2 perd sa diagonale. Le jeu blanc vient des pièces, puis des poussées, dans cet ordre.
 ::
+
+::opening-figures
+La Partie anglaise est une ouverture de joueurs forts : :study-value{of="repertoires.english.bands.0.share" format="percent"} des parties sous 1000, :study-value{of="repertoires.english.bands.7.share" format="percent"} à 2200 et plus. Sous 1000, elle ne rapporte presque rien aux blancs, :study-value{of="repertoires.english.bands.0.score" format="percent"} ; dès 1400, le score se stabilise autour de :study-value{of="repertoires.english.bands.3.score" format="percent"}. On sort tôt de la théorie, vers le coup :study-value{of="repertoires.english.bands.3.median"} entre 1400 et 1599, et vers le coup :study-value{of="repertoires.english.bands.7.median"} à 2200 et plus.
+::

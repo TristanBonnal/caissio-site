@@ -65,3 +65,7 @@ Against 1.c4, 1...e6 aims for ...d5 and the Queen's Gambit Declined structure. I
 
 The typical mistake is letting White fianchetto and take the centre while you wait. An early ...d5 fixes the structure you know, and White has to play against it. That's the strength of this repertoire: against 1.d4, 1.c4 and 1.Nf3, you aim for the same structure, and there are fewer lines to remember.
 ::
+
+::opening-figures
+The Queen's Gambit Declined is rare at club level, :study-value{of="repertoires.queens_gambit_declined.bands.1.share" format="percent"} of games between 1000 and 1199, and climbs to :study-value{of="repertoires.queens_gambit_declined.bands.7.share" format="percent"} at 2200 and above. Black stays under half the points at every level: :study-value{of="repertoires.queens_gambit_declined.bands.4.score" format="percent"} between 1600 and 1799, :study-value{of="repertoires.queens_gambit_declined.bands.7.score" format="percent"} at 2200 and above. At that level, theory runs until move :study-value{of="repertoires.queens_gambit_declined.bands.7.median"}.
+::

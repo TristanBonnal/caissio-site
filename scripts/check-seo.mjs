@@ -287,6 +287,37 @@ export function hubGuideFaults(pages, hubs) {
   })
 }
 
+/**
+ * The opening pages (opening-study-data D6) whose figures section is missing, lacks its chart, its 8
+ * band rows, its link to repertoires.csv or to the study of its language, or is not placed
+ * between the last chapter and the common questions.
+ * @param {{ path: string, html: string }[]} pages
+ * @param {string[]} hubs
+ * @param {Record<string, string>} studyPaths the study article's path by language
+ */
+export function openingFiguresFaults(pages, hubs, studyPaths) {
+  return hubs.flatMap((hub) => {
+    const locale = pathLocale(hub)
+    return pages.filter(page => page.path.startsWith(hub) && /^[^/]+\/$/.test(page.path.slice(hub.length))).flatMap((page) => {
+      const name = `${page.path} (${locale})`
+      const figures = sectionHtml(page.html, 'data-opening-figures')
+      if (figures === undefined) return [`${name}: no figures section`]
+      const faults = []
+      if (!/<svg\b/i.test(figures)) faults.push(`${name}: no chart in the figures section`)
+      const rows = [...(/<tbody\b[^>]*>([\s\S]*?)<\/tbody>/i.exec(figures)?.[1] ?? '').matchAll(/<tr\b/gi)].length
+      if (rows !== 8) faults.push(`${name}: ${rows} band rows in the figures table, 8 expected`)
+      const links = [...figures.matchAll(/<a\b[^>]*\shref="([^"]+)"/gi)].map(match => new URL(decodeEntities(match[1]), SITE).pathname)
+      if (!links.some(path => path.endsWith('/repertoires.csv'))) faults.push(`${name}: figures section does not link repertoires.csv`)
+      if (!links.includes(studyPaths[locale])) faults.push(`${name}: figures section does not link the study ${studyPaths[locale]}`)
+      const at = page.html.search(/<section\b[^>]*\bdata-opening-figures\b/i)
+      const lastChapter = [...page.html.matchAll(/<section\b[^>]*\bclass="[^"]*\bopening-chapter\b/gi)].at(-1)?.index ?? -1
+      const questions = page.html.search(/\bid="questions-title"/i)
+      if (at < lastChapter || (questions >= 0 && at > questions)) faults.push(`${name}: figures section is not between the last chapter and the questions`)
+      return faults
+    })
+  })
+}
+
 async function main() {
   const publicDirectory = fileURLToPath(new URL('../.output/public/', import.meta.url))
   const index = await readFile(`${publicDirectory}sitemap_index.xml`, 'utf8')
@@ -314,6 +345,9 @@ async function main() {
   errors.push(...unlinkedOpeningFaults(pages, openingHubs))
   errors.push(...clusterLinkFaults(pages, openingGuides, openingHubs))
   errors.push(...hubGuideFaults(pages, openingHubs))
+  // The study article of each language is the blog page described as a Dataset.
+  const studyPaths = Object.fromEntries(pages.filter(page => page.path.includes('/blog/') && /"@type":"Dataset"/.test(page.html)).map(page => [pathLocale(page.path), page.path]))
+  errors.push(...openingFiguresFaults(pages, openingHubs, studyPaths))
   errors.push(...hubStartFaults(pages, Object.entries(toolsPages).flatMap(([locale, path]) => [path, `${localeHome(locale)}blog/`])))
 
   if (errors.length) {

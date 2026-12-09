@@ -52,3 +52,7 @@ Against 3.Bb5+, trade bishops with ...Bd7. After the queen recaptures, ...Nc6, .
 
 The typical mistake is playing Najdorf moves on autopilot. A reflex ...a6 against the Alapin or the Closed is a wasted tempo, and in those positions White makes you pay for it.
 ::
+
+::opening-figures
+The Najdorf barely exists below 1600: too few games reach 5...a6 to give a figure. It turns up in :study-value{of="repertoires.sicilian.bands.4.share" format="percent"} of games between 1600 and 1799, and :study-value{of="repertoires.sicilian.bands.7.share" format="percent"} at 2200 and above. That's where it's hardest for Black, at :study-value{of="repertoires.sicilian.bands.7.score" format="percent"}, and where theory is longest: players leave the book around move :study-value{of="repertoires.sicilian.bands.7.median"}.
+::

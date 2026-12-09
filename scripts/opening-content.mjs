@@ -34,6 +34,7 @@ function list(markdown, name) {
 export function writtenWords(markdown) {
   const text = bodyOf(markdown)
     .replace(blockPattern, ' ')
+    .replace(/^::opening-figures[ \t]*$/gm, ' ')
     .replace(/^::\s*$/gm, ' ')
     .replace(/\]\([^)]*\)/g, ']')
   return text.split(/\s+/).filter(token => /[\p{L}\p{N}]/u.test(token)).length

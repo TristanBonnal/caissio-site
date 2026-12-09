@@ -52,3 +52,7 @@ Gegen 3.Lb5+ tauschst du die Läufer mit ...Ld7. Nachdem die Dame zurückgenomme
 
 Der typische Fehler ist, Najdorf-Züge auf Autopilot zu spielen. Ein reflexhaftes ...a6 gegen Alapin oder Geschlossenes Sizilianisch ist ein verlorenes Tempo, und in diesen Stellungen lässt dich Weiß dafür bezahlen.
 ::
+
+::opening-figures
+Unter 1600 gibt es die Najdorf-Variante kaum: Zu wenige Partien erreichen 5...a6 für eine Zahl. Zwischen 1600 und 1799 taucht sie in :study-value{of="repertoires.sicilian.bands.4.share" format="percent"} der Partien auf, ab 2200 in :study-value{of="repertoires.sicilian.bands.7.share" format="percent"}. Dort ist sie für Schwarz am schwersten, mit :study-value{of="repertoires.sicilian.bands.7.score" format="percent"}, und dort ist die Theorie am längsten: Man verlässt das Buch erst um Zug :study-value{of="repertoires.sicilian.bands.7.median"}.
+::

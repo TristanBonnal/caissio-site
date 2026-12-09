@@ -8,12 +8,15 @@ export type ChartTheme = 'page' | 'light' | 'dark'
 
 type LeavingCell = { band: string, n: number, tooFew?: boolean, q1?: number, median?: number, q3?: number }
 type ScoreCell = { band: string, n: number, tooFew?: boolean, score?: number, low?: number, high?: number }
+export type RepertoireCell = { band: string, n: number, tooFew?: boolean, share?: number, score?: number, low?: number, high?: number, q1?: number, median?: number, q3?: number, stillInBook?: number }
+export type RepertoireFigures = { side: 'white' | 'black', fen: string, ply: number, bands: RepertoireCell[] }
 type OpeningsCell = { band: string, n: number, tooFew?: boolean, top: { name: string, n: number, share: number, whiteScore: number }[] }
 
 export type StudyAggregates = {
   leaving: Record<'blitz' | 'rapid' | 'classical' | 'all', LeavingCell[]>
   leaverScore: Record<string, ScoreCell[]>
   openings: OpeningsCell[]
+  repertoires?: Record<string, RepertoireFigures>
 }
 
 export type ChartLabels = {
@@ -193,4 +196,32 @@ export function openingsChart(data: StudyAggregates, labels: ChartLabels, { them
     body += `<g class="dumbbell">${dumbbell}</g>`
   })
   return frame(bottom + 52, labels, theme, body)
+}
+
+/** One repertoire's share of each band's games (opening-study-data D5): a bar per band with enough games. */
+export function repertoireChart(data: StudyAggregates, key: string, labels: ChartLabels, { theme = 'page' as ChartTheme } = {}) {
+  const figures = data.repertoires?.[key]
+  if (!figures) throw new Error(`The study has no figures for the repertoire "${key}"`)
+  const c = colors(theme)
+  const left = 44, top = 40, plotWidth = WIDTH - left - 16, plotHeight = 200, bottom = top + plotHeight
+  const shares = figures.bands.map(cell => (cell.tooFew ? 0 : cell.share ?? 0))
+  const values = ticks(0, Math.max(...shares, 1), 4)
+  const yMax = values.at(-1) ?? 100
+  const y = (share: number) => bottom - (share / yMax) * plotHeight
+  const axis = bandAxis(labels, left, plotWidth, bottom, c)
+  const slot = plotWidth / labels.bands.length
+  const label = (share: number) => new Intl.NumberFormat(labels.locale, { style: 'percent', maximumFractionDigits: 1 }).format(share / 100)
+  let body = text(left - 8, 20, labels.shareAxis, c.muted, 'start')
+  body += valueAxis(values, y, left, left + plotWidth, c, percent(labels.locale))
+  figures.bands.forEach((cell, index) => {
+    const centre = axis.x(index)
+    if (cell.tooFew || cell.share === undefined) {
+      body += text(centre, bottom - 8, '—', c.muted, 'middle')
+      return
+    }
+    const width = slot * 0.6
+    body += `<rect class="bar" x="${round(centre - width / 2)}" y="${round(y(cell.share))}" width="${round(width)}" height="${round(bottom - y(cell.share))}" rx="3" style="fill:${c.series[0]}"/>`
+    body += text(centre, y(cell.share) - 6, label(cell.share), c.ink, 'middle')
+  })
+  return frame(bottom + 52, labels, theme, body + axis.svg)
 }

@@ -77,3 +77,7 @@ El error típico es olvidarse del flanco de dama durante el ataque. Las negras j
 
 Contra la Alekhine, 2.e5 expulsa al caballo. Luego el plan tranquilo: d4, Cf3, Ae2 y el enroque. h3 le hace la pregunta al alfil de g4, y c4 expulsa al caballo de d5 a b6. Las blancas conservan el espacio, y las negras no tienen objetivo.
 ::
+
+::opening-figures
+Por debajo de 1000, el :study-value{of="repertoires.e4_others.bands.0.share" format="percent"} de las partidas empieza con 1.e4; con 2200 o más, todavía el :study-value{of="repertoires.e4_others.bands.7.share" format="percent"}. Las blancas puntúan un :study-value{of="repertoires.e4_others.bands.0.score" format="percent"} abajo y un :study-value{of="repertoires.e4_others.bands.7.score" format="percent"} arriba: la ventaja de mover primero se mantiene en todos los niveles. Se sale de la teoría hacia la jugada :study-value{of="repertoires.e4_others.bands.0.median"} por debajo de 1000, y hacia la jugada :study-value{of="repertoires.e4_others.bands.7.median"} con 2200 o más.
+::

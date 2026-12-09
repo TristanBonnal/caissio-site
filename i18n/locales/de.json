@@ -473,7 +473,23 @@
     "quiz": "Welche Eröffnung spielen? Mach das Quiz",
     "back": "Alle Eröffnungen",
     "breadcrumb": "Brotkrümelnavigation",
-    "hubEntryLink": "Zur Seite {name}"
+    "hubEntryLink": "Zur Seite {name}",
+    "figures": {
+      "title": "{opening} auf lichess, nach Spielstärke",
+      "position": "Gezählt werden die Partien, die in ihren ersten 20 Zügen {line} erreichen, in beliebiger Zugfolge.",
+      "chartTitle": "Anteil der Partien, die {line} erreichen, nach Wertungsgruppe",
+      "chartAlt": "{first} der Partien erreichen {line} in der Gruppe {firstBand}, {last} in der Gruppe {lastBand}.",
+      "band": "Wertung",
+      "share": "Anteil",
+      "score": "Punkte für {side}",
+      "exit": "Theorie bis Zug (Median)",
+      "white": "Weiß",
+      "black": "Schwarz",
+      "source": "Quelle: offene Datenbank von lichess.org (CC0), gewertete Blitz-, Schnell- und klassische Partien vom {month}, jede elfte Partie als Stichprobe.",
+      "methods": "Wie die Zahlen berechnet werden",
+      "csv": "Die Zahlen als CSV",
+      "methodsAnchor": "methode"
+    }
   },
   "tools": {
     "title": "Kostenlose Schach-Tools",
@@ -742,6 +758,7 @@
       "leaving-the-book": "Zug, in dem die Partien das Buch verlassen",
       "leaver-score": "Punkte des Spielers, der zuerst abweicht",
       "openings": "Meistgespielte Eröffnungen nach Gruppe",
+      "repertoires": "Die 12 Caïssio-Repertoires nach Wertungsbereich",
       "sensitivity": "Empfindlichkeit gegenüber der Buchschwelle"
     },
     "datasetName": "Eröffnungstiefe auf lichess, {month}",

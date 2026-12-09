@@ -61,3 +61,7 @@ O erro típico é esperar enquanto as brancas completam o sistema. Um ...c5 tard
 
 Contra o gambito Blackmar-Diemer, 2.e4, tome o peão e fique com ele. Depois de f3 e da troca em f3, a defesa Euwe, ...e6 e ...Be7, desenvolve sem risco: você tem um peão a mais e uma posição sadia.
 ::
+
+::opening-figures
+A Eslava é uma defesa de jogadores fortes: :study-value{of="repertoires.slav.bands.1.share" format="percent"} das partidas entre 1000 e 1199, :study-value{of="repertoires.slav.bands.6.share" format="percent"} entre 2000 e 2199. Ela não rende muitos pontos às pretas, :study-value{of="repertoires.slav.bands.1.score" format="percent"} entre 1000 e 1199 e :study-value{of="repertoires.slav.bands.6.score" format="percent"} entre 2000 e 2199. As partidas saem da teoria por volta do lance :study-value{of="repertoires.slav.bands.1.median"} embaixo, e do lance :study-value{of="repertoires.slav.bands.7.median"} com 2200 ou mais.
+::

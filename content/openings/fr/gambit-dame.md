@@ -66,3 +66,7 @@ L'erreur type a un nom : le piège de Lasker. Après 3...d4, le naturel 4.e3? p
 
 Contre la Tchigorine, 2...Cc6, 3.Cf3 d'abord. Si le fou noir prend en f3, les blancs reprennent avec le pion g, échangent en d5, puis jouent e3 et Cc3. Ils ont la paire de fous et le centre, et la dame noire en d5 se fera chasser.
 ::
+
+::opening-figures
+Le Gambit Dame grimpe avec le niveau, de :study-value{of="repertoires.queens_gambit.bands.0.share" format="percent"} des parties sous 1000 à :study-value{of="repertoires.queens_gambit.bands.7.share" format="percent"} à 2200 et plus. C'est aussi l'un des répertoires qui rapportent le plus aux blancs : :study-value{of="repertoires.queens_gambit.bands.0.score" format="percent"} sous 1000, encore :study-value{of="repertoires.queens_gambit.bands.5.score" format="percent"} entre 1800 et 1999. La théorie s'allonge avec le niveau, du coup :study-value{of="repertoires.queens_gambit.bands.0.median"} au coup :study-value{of="repertoires.queens_gambit.bands.7.median"}.
+::

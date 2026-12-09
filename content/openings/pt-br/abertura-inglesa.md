@@ -68,3 +68,7 @@ Contra 1...e6, 1...c6 ou a holandesa, 1...f5, o esquema é o mesmo: Cf3, g3, Bg2
 
 O erro típico é comprometer os peões centrais cedo demais. Um peão em d4 ou em e4 sem apoio dá um alvo às pretas, e o bispo de g2 perde a diagonal. O jogo das brancas vem primeiro das peças e depois dos avanços, nessa ordem. Essa flexibilidade é a força da inglesa: as pretas nunca têm um alvo fixo para mirar.
 ::
+
+::opening-figures
+A Inglesa é uma abertura de jogadores fortes: :study-value{of="repertoires.english.bands.0.share" format="percent"} das partidas abaixo de 1000, :study-value{of="repertoires.english.bands.7.share" format="percent"} com 2200 ou mais. Abaixo de 1000, ela quase não rende nada às brancas, :study-value{of="repertoires.english.bands.0.score" format="percent"}; a partir de 1400, a pontuação fica em torno de :study-value{of="repertoires.english.bands.3.score" format="percent"}. As partidas saem cedo da teoria, por volta do lance :study-value{of="repertoires.english.bands.3.median"} entre 1400 e 1599, e do lance :study-value{of="repertoires.english.bands.7.median"} com 2200 ou mais.
+::

@@ -74,3 +74,7 @@ Contra 2...d6 ou 2...Cf6, as pretas não deixam a Ruy López acontecer, e as res
 
 Contra a Petrov, 3.Cxe5 d6 4.Cf3 Cxe4 5.d4 dá uma posição sadia: Bd3, roque, c4 contra o peão de d5 que sustenta o cavalo, e Te1. A armadilha é para as pretas: depois de 3...Cxe4?, 4.De2 crava o cavalo, e em 4...Cf6??, 5.Cc6+ é um xeque descoberto que ganha a dama.
 ::
+
+::opening-figures
+A Ruy López cresce com o nível: :study-value{of="repertoires.ruy_lopez.bands.0.share" format="percent"} das partidas abaixo de 1000, :study-value{of="repertoires.ruy_lopez.bands.7.share" format="percent"} com 2200 ou mais, onde passa a Italiana. As brancas fazem :study-value{of="repertoires.ruy_lopez.bands.4.score" format="percent"} entre 1600 e 1799 e :study-value{of="repertoires.ruy_lopez.bands.7.score" format="percent"} com 2200 ou mais. Nesse nível, a teoria vai até o lance :study-value{of="repertoires.ruy_lopez.bands.7.median"}, contra o lance :study-value{of="leaving.all.7.median"} no conjunto das partidas.
+::

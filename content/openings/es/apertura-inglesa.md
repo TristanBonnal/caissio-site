@@ -68,3 +68,7 @@ Contra 1...e6, 1...c6 o la holandesa, 1...f5, el esquema es el mismo: Cf3, g3, A
 
 El error típico es comprometer los peones centrales demasiado pronto. Un peón en d4 o en e4 sin apoyo le da un objetivo a las negras, y el alfil de g2 pierde su diagonal. El juego blanco viene primero de las piezas y luego de los avances, en ese orden. Esa flexibilidad es la fuerza de la inglesa: las negras nunca tienen un objetivo fijo al que apuntar.
 ::
+
+::opening-figures
+La Apertura Inglesa es de jugadores fuertes: el :study-value{of="repertoires.english.bands.0.share" format="percent"} de las partidas por debajo de 1000, el :study-value{of="repertoires.english.bands.7.share" format="percent"} con 2200 o más. Por debajo de 1000, casi no da nada a las blancas, un :study-value{of="repertoires.english.bands.0.score" format="percent"}; desde 1400, la puntuación se queda en torno al :study-value{of="repertoires.english.bands.3.score" format="percent"}. Se sale pronto de la teoría, hacia la jugada :study-value{of="repertoires.english.bands.3.median"} entre 1400 y 1599, y hacia la jugada :study-value{of="repertoires.english.bands.7.median"} con 2200 o más.
+::

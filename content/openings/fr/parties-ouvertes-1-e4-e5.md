@@ -68,3 +68,7 @@ L'erreur type est de jouer ...g5 avant ...d6. Après 3...g5 4.h4 g4, le cavalier
 
 Contre la viennoise, 2.Cc3, ...Cf6 puis ...d5 sur f4 : le centre s'ouvre avant que la poussée f4 ne gêne. Si les blancs jouent Fc4 au lieu de f4, ...Cc6, ...Fb4 et ...d5 donnent la même idée. Contre la partie du centre, 2.d4 exd4 3.Dxd4, ...Cc6 chasse la dame avec gain de temps, et les noirs se développent vite.
 ::
+
+::opening-figures
+Sous 1000, :study-value{of="repertoires.open_games.bands.0.share" format="percent"} des parties arrivent à 1.e4 e5 ; à 2200 et plus, seulement :study-value{of="repertoires.open_games.bands.7.share" format="percent"}. Plus le niveau monte, plus les noirs répondent autrement à 1.e4. Leur score bouge à peine, de :study-value{of="repertoires.open_games.bands.0.score" format="percent"} à :study-value{of="repertoires.open_games.bands.7.score" format="percent"}, et on sort de la théorie vers le coup :study-value{of="repertoires.open_games.bands.0.median"} en bas de l'échelle, vers le coup :study-value{of="repertoires.open_games.bands.7.median"} en haut.
+::

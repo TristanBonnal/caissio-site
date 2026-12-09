@@ -65,3 +65,7 @@ Gegen 1.c4 strebt 1...e6 nach ...d5 und der Struktur des Abgelehnten Damengambit
 
 Der typische Fehler ist, Weiß fianchettieren und das Zentrum nehmen zu lassen, während du wartest. Ein frühes ...d5 legt die Struktur fest, die du kennst, und Weiß muss gegen sie spielen. Das ist die Stärke dieses Repertoires: Gegen 1.d4, 1.c4 und 1.Sf3 strebst du dieselbe Struktur an, und du musst dir weniger Abspiele merken.
 ::
+
+::opening-figures
+Das Abgelehnte Damengambit ist im Verein selten, :study-value{of="repertoires.queens_gambit_declined.bands.1.share" format="percent"} der Partien zwischen 1000 und 1199, und steigt ab 2200 auf :study-value{of="repertoires.queens_gambit_declined.bands.7.share" format="percent"}. Schwarz bleibt auf jeder Stufe unter der Hälfte der Punkte: :study-value{of="repertoires.queens_gambit_declined.bands.4.score" format="percent"} zwischen 1600 und 1799, :study-value{of="repertoires.queens_gambit_declined.bands.7.score" format="percent"} ab 2200. Auf diesem Niveau reicht die Theorie bis Zug :study-value{of="repertoires.queens_gambit_declined.bands.7.median"}.
+::

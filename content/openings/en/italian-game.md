@@ -64,3 +64,7 @@ Against the Petrov, with 2...Nf6, the soundest line is 3.Nxe5 d6 4.Nf3 Nxe4 5.d4
 
 Against the Stafford Gambit, where Black gives up the e5 pawn with ...Nc6, take on c6, then play d3. The e4 pawn is protected, and Black's traps disappear.
 ::
+
+::opening-figures
+The Italian is a club opening: it turns up in :study-value{of="repertoires.italian.bands.1.share" format="percent"} of games between 1000 and 1199, and in only :study-value{of="repertoires.italian.bands.7.share" format="percent"} at 2200 and above. White scores :study-value{of="repertoires.italian.bands.7.score" format="percent"} to :study-value{of="repertoires.italian.bands.0.score" format="percent"} with it, whatever the level. What changes is the length of the theory: players leave the book around move :study-value{of="repertoires.italian.bands.1.median"} between 1000 and 1199, and around move :study-value{of="repertoires.italian.bands.7.median"} at 2200 and above.
+::

@@ -64,6 +64,11 @@ function halves(hex) {
   return [parseInt(padded.slice(0, 8), 16) >>> 0, parseInt(padded.slice(8), 16) >>> 0]
 }
 
+/** The hash of a position given as a FEN, as two 32-bit halves, the way `replay` hashes it. */
+export function positionHash(fen) {
+  return halves(new Chess(fen).hash())
+}
+
 /**
  * Builds the opening families lookup from the finder's names (FEN key → [ECO, name]):
  * a family is the part of the name before ":".

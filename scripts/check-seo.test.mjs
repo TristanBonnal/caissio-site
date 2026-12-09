@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { clusterLinkFaults, faviconFaults, hubGuideFaults, hubStartFaults, orphanToolFaults, parseHead, parseSitemap, pageFaults, siteNameFaults, sitemapFaults, unlinkedOpeningFaults } from './check-seo.mjs'
+import { clusterLinkFaults, faviconFaults, hubGuideFaults, hubStartFaults, openingFiguresFaults, orphanToolFaults, parseHead, parseSitemap, pageFaults, siteNameFaults, sitemapFaults, unlinkedOpeningFaults } from './check-seo.mjs'
 
 const site = 'https://caissio.app'
 
@@ -304,4 +304,34 @@ test('names a hub without a guide or with too few or too many questions', () => 
   assert.deepEqual(hubGuideFaults(hubPages({ questions: 2 }), ['/en/openings/']), ['/en/openings/ (en): 2 hub questions, 3 to 5 expected'])
   assert.deepEqual(hubGuideFaults(hubPages({ questions: 6 }), ['/en/openings/']), ['/en/openings/ (en): 6 hub questions, 3 to 5 expected'])
   assert.deepEqual(hubGuideFaults([], ['/ouvertures/']), ['/ouvertures/ (fr): not built, it should have a hub guide'])
+})
+
+const studyPaths = { en: '/en/blog/when-do-chess-players-leave-opening-theory/' }
+function openingPage({ rows = 8, csv = true, study = true, svg = true, figures = true, afterQuestions = false } = {}) {
+  const links = [
+    study ? `<a href="${studyPaths.en}#methods">How</a>` : '',
+    csv ? '<a href="/data/opening-depth/2026-11/repertoires.csv" download>CSV</a>' : '',
+  ].join(' · ')
+  const section = figures
+    ? `<section data-opening-figures aria-labelledby="figures-title"><h2 id="figures-title">Caro-Kann on lichess</h2>${svg ? '<svg role="img"></svg>' : ''}<table><tbody>${'<tr><th>b</th><td>1</td></tr>'.repeat(rows)}</tbody></table><p>${links}</p></section>`
+    : ''
+  const chapters = '<section class="opening-chapter"><h2>Basics</h2></section><section class="opening-chapter"><h2>Advance</h2></section>'
+  const questions = '<section><h2 id="questions-title">Common questions</h2></section>'
+  return { path: '/en/openings/caro-kann-defense/', html: shell(afterQuestions ? chapters + questions + section : chapters + section + questions) }
+}
+const hub = { path: '/en/openings/', html: shell('<p>Hub.</p>') }
+const figuresFaults = options => openingFiguresFaults([hub, openingPage(options)], ['/en/openings/'], studyPaths)
+
+test('accepts an opening page whose figures section is complete and between chapters and questions', () => {
+  assert.deepEqual(figuresFaults(), [])
+})
+
+test('names the opening page and its language for each missing part of its figures', () => {
+  const page = '/en/openings/caro-kann-defense/ (en)'
+  assert.deepEqual(figuresFaults({ figures: false }), [`${page}: no figures section`])
+  assert.deepEqual(figuresFaults({ rows: 7 }), [`${page}: 7 band rows in the figures table, 8 expected`])
+  assert.deepEqual(figuresFaults({ svg: false }), [`${page}: no chart in the figures section`])
+  assert.deepEqual(figuresFaults({ csv: false }), [`${page}: figures section does not link repertoires.csv`])
+  assert.deepEqual(figuresFaults({ study: false }), [`${page}: figures section does not link the study ${studyPaths.en}`])
+  assert.deepEqual(figuresFaults({ afterQuestions: true }), [`${page}: figures section is not between the last chapter and the questions`])
 })

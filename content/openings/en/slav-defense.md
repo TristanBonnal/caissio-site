@@ -61,3 +61,7 @@ The typical mistake is waiting while White completes the system. A late ...c5, o
 
 Against the Blackmar-Diemer Gambit, 2.e4, take the pawn and keep it. After f3 and the trade on f3, the Euwe Defense, ...e6 and ...Be7, develops without risk: you're a pawn up with a sound position.
 ::
+
+::opening-figures
+The Slav is a strong players' defence: :study-value{of="repertoires.slav.bands.1.share" format="percent"} of games between 1000 and 1199, :study-value{of="repertoires.slav.bands.6.share" format="percent"} between 2000 and 2199. It doesn't bring Black many points, :study-value{of="repertoires.slav.bands.1.score" format="percent"} between 1000 and 1199 and :study-value{of="repertoires.slav.bands.6.score" format="percent"} between 2000 and 2199. Players leave the book around move :study-value{of="repertoires.slav.bands.1.median"} at the bottom, and around move :study-value{of="repertoires.slav.bands.7.median"} at 2200 and above.
+::

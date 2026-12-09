@@ -66,3 +66,7 @@ El error típico tiene nombre: la trampa de Lasker. Tras 3...d4, la natural 4.e3
 
 Contra la Chigorin, 2...Cc6, primero 3.Cf3. Si el alfil negro toma en f3, las blancas recapturan con el peón g, cambian en d5 y luego juegan e3 y Cc3. Tienen la pareja de alfiles y el centro, y la dama negra de d5 va a ser hostigada.
 ::
+
+::opening-figures
+El Gambito de Dama sube con el nivel, del :study-value{of="repertoires.queens_gambit.bands.0.share" format="percent"} de las partidas por debajo de 1000 al :study-value{of="repertoires.queens_gambit.bands.7.share" format="percent"} con 2200 o más. Es también uno de los repertorios que más puntos dan a las blancas: :study-value{of="repertoires.queens_gambit.bands.0.score" format="percent"} por debajo de 1000, todavía :study-value{of="repertoires.queens_gambit.bands.5.score" format="percent"} entre 1800 y 1999. La teoría se alarga con el nivel, de la jugada :study-value{of="repertoires.queens_gambit.bands.0.median"} a la jugada :study-value{of="repertoires.queens_gambit.bands.7.median"}.
+::

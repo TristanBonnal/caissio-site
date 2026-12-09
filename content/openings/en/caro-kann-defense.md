@@ -62,3 +62,7 @@ Against the Two Knights, with 2.Nc3 and 3.Nf3, Black develops the bishop to g4 a
 
 Against 2.d3, Black takes the centre with ...d5 and ...e5 before White settles in. Against 2.c4, Black recaptures on d5 with the knight and reaches a Panov-style structure.
 ::
+
+::opening-figures
+The Caro-Kann gains ground with rating: :study-value{of="repertoires.caro_kann.bands.0.share" format="percent"} of games below 1000, :study-value{of="repertoires.caro_kann.bands.6.share" format="percent"} between 2000 and 2199. Black holds :study-value{of="repertoires.caro_kann.bands.0.score" format="percent"} below 1000, then the score slides to :study-value{of="repertoires.caro_kann.bands.7.score" format="percent"} at 2200 and above. Games leave known moves around move :study-value{of="repertoires.caro_kann.bands.0.median"} below 1000, and around move :study-value{of="repertoires.caro_kann.bands.6.median"} between 2000 and 2199.
+::

@@ -74,3 +74,7 @@ Contra 2...d6 o 2...Cf6, las negras no permiten la Española, y las respuestas s
 
 Contra la Petrov, 3.Cxe5 d6 4.Cf3 Cxe4 5.d4 da una posición sana: Ad3, enroque, c4 contra el peón de d5 que sostiene al caballo, y Te1. La trampa es para las negras: tras 3...Cxe4?, 4.De2 clava al caballo, y si 4...Cf6??, 5.Cc6+ es un jaque a la descubierta que gana la dama.
 ::
+
+::opening-figures
+La Española crece con el nivel: el :study-value{of="repertoires.ruy_lopez.bands.0.share" format="percent"} de las partidas por debajo de 1000, el :study-value{of="repertoires.ruy_lopez.bands.7.share" format="percent"} con 2200 o más, donde supera a la Italiana. Las blancas puntúan un :study-value{of="repertoires.ruy_lopez.bands.4.score" format="percent"} entre 1600 y 1799 y un :study-value{of="repertoires.ruy_lopez.bands.7.score" format="percent"} con 2200 o más. A ese nivel, la teoría dura hasta la jugada :study-value{of="repertoires.ruy_lopez.bands.7.median"}, frente a la jugada :study-value{of="leaving.all.7.median"} en el conjunto de las partidas.
+::

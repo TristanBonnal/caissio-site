@@ -77,3 +77,7 @@ L'erreur type est d'oublier l'aile dame pendant l'attaque. Les noirs y jouent ..
 
 Contre l'Alekhine, 2.e5 chasse le cavalier. Puis le plan calme : d4, Cf3, Fe2 et le roque. h3 pose la question au fou g4, et c4 chasse le cavalier d5 en b6. Les blancs gardent l'espace, et les noirs n'ont pas de cible.
 ::
+
+::opening-figures
+Sous 1000, :study-value{of="repertoires.e4_others.bands.0.share" format="percent"} des parties commencent par 1.e4 ; à 2200 et plus, c'est encore :study-value{of="repertoires.e4_others.bands.7.share" format="percent"}. Les blancs y marquent :study-value{of="repertoires.e4_others.bands.0.score" format="percent"} en bas de l'échelle et :study-value{of="repertoires.e4_others.bands.7.score" format="percent"} en haut : l'avantage du trait tient à tous les niveaux. On sort de la théorie vers le coup :study-value{of="repertoires.e4_others.bands.0.median"} sous 1000, vers le coup :study-value{of="repertoires.e4_others.bands.7.median"} à 2200 et plus.
+::

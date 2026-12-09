@@ -62,3 +62,7 @@ Gegen das Zweispringerspiel mit 2.Sc3 und 3.Sf3 entwickelt Schwarz den Läufer n
 
 Gegen 2.d3 nimmt Schwarz das Zentrum mit ...d5 und ...e5, bevor Weiß sich einrichtet. Gegen 2.c4 schlägt Schwarz auf d5 mit dem Springer zurück und erreicht eine Struktur wie im Panow.
 ::
+
+::opening-figures
+Die Caro-Kann gewinnt mit der Spielstärke an Boden: :study-value{of="repertoires.caro_kann.bands.0.share" format="percent"} der Partien unter 1000, :study-value{of="repertoires.caro_kann.bands.6.share" format="percent"} zwischen 2000 und 2199. Schwarz holt damit :study-value{of="repertoires.caro_kann.bands.0.score" format="percent"} unter 1000, ab 2200 sinkt der Wert auf :study-value{of="repertoires.caro_kann.bands.7.score" format="percent"}. Die Theorie endet um Zug :study-value{of="repertoires.caro_kann.bands.0.median"} unter 1000 und um Zug :study-value{of="repertoires.caro_kann.bands.6.median"} zwischen 2000 und 2199.
+::

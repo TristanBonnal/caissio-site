@@ -54,3 +54,7 @@ El error típico es jugar Ad3 por costumbre. Las negras preparan ...e5 y luego e
 
 Contra ...c5 seguido de ...Db6 hay otra opción: 4.Cc3 deja b2 a las negras. Tras ...Dxb2, el caballo salta a b5 y apunta a c7, y las blancas tienen juego por el peón. Contra ...b6 y ...Ab7, nada nuevo: h3, Ad3, enroque y luego c3 cuando llegue ...c5. Contra ...d6 sin ...g6 primero, sigue el plan de la India de Rey: h3, Ae2, enroque y c3. En todas estas líneas, el alfil de f4 es tu mejor pieza. Guárdale una retirada y no lo cambies sin motivo.
 ::
+
+::opening-figures
+El Sistema Londres alcanza su pico entre 1000 y 1399, con el :study-value{of="repertoires.london.bands.2.share" format="percent"} de las partidas, y cae al :study-value{of="repertoires.london.bands.6.share" format="percent"} entre 2000 y 2199. Por debajo de 1000, las blancas puntúan un :study-value{of="repertoires.london.bands.0.score" format="percent"}; entre 2000 y 2199, queda un :study-value{of="repertoires.london.bands.6.score" format="percent"}. Casi en todos los niveles se sale de la teoría hacia la jugada :study-value{of="repertoires.london.bands.4.median"}, lógico en un sistema que se basa en un esquema más que en variantes.
+::

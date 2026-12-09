@@ -61,3 +61,7 @@ L'erreur type est d'attendre pendant que les blancs finissent leur système. Un 
 
 Contre le gambit Blackmar-Diemer, 2.e4, prenez le pion et gardez-le. Après f3 et l'échange en f3, la défense Euwe, ...e6 et ...Fe7, développe sans prendre de risque : vous avez un pion de plus et une position saine.
 ::
+
+::opening-figures
+La Slave est une défense de joueurs forts : :study-value{of="repertoires.slav.bands.1.share" format="percent"} des parties entre 1000 et 1199, :study-value{of="repertoires.slav.bands.6.share" format="percent"} entre 2000 et 2199. Elle ne rapporte pas beaucoup aux noirs, :study-value{of="repertoires.slav.bands.1.score" format="percent"} entre 1000 et 1199 et :study-value{of="repertoires.slav.bands.6.score" format="percent"} entre 2000 et 2199. On sort de la théorie vers le coup :study-value{of="repertoires.slav.bands.1.median"} en bas de l'échelle, vers le coup :study-value{of="repertoires.slav.bands.7.median"} à 2200 et plus.
+::

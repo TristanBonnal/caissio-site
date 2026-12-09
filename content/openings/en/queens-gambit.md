@@ -66,3 +66,7 @@ The typical mistake has a name: the Lasker Trap. After 3...d4, the natural 4.e3?
 
 Against the Chigorin, 2...Nc6, play 3.Nf3 first. If Black's bishop takes on f3, White recaptures with the g-pawn, trades on d5, then plays e3 and Nc3. White has the bishop pair and the centre, and Black's queen on d5 is about to be chased.
 ::
+
+::opening-figures
+The Queen's Gambit climbs steadily with rating, from :study-value{of="repertoires.queens_gambit.bands.0.share" format="percent"} of games below 1000 to :study-value{of="repertoires.queens_gambit.bands.7.share" format="percent"} at 2200 and above. It's also one of White's best-scoring repertoires: :study-value{of="repertoires.queens_gambit.bands.0.score" format="percent"} below 1000, still :study-value{of="repertoires.queens_gambit.bands.5.score" format="percent"} between 1800 and 1999. Theory gets longer as the level rises, from move :study-value{of="repertoires.queens_gambit.bands.0.median"} to move :study-value{of="repertoires.queens_gambit.bands.7.median"}.
+::

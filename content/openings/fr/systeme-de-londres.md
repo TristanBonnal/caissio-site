@@ -54,3 +54,7 @@ L'erreur type est de jouer Fd3 par habitude. Les noirs préparent ...e5, puis po
 
 Contre ...c5 suivi de ...Db6, un autre choix existe : 4.Cc3 laisse b2 aux noirs. Après ...Dxb2, le cavalier saute en b5 et vise c7, et les blancs ont du jeu pour le pion. Contre ...b6 et ...Fb7, rien de neuf : h3, Fd3, roque, puis c3 quand ...c5 arrive. Contre ...d6 sans ...g6 d'abord, reprenez le plan de l'Est-indienne : h3, Fe2, roque et c3. Dans toutes ces lignes, le fou f4 est votre meilleure pièce. Gardez-lui une retraite et ne l'échangez pas sans raison.
 ::
+
+::opening-figures
+Le Londres culmine entre 1000 et 1399, à :study-value{of="repertoires.london.bands.2.share" format="percent"} des parties, puis tombe à :study-value{of="repertoires.london.bands.6.share" format="percent"} entre 2000 et 2199. Sous 1000, les blancs y marquent :study-value{of="repertoires.london.bands.0.score" format="percent"} ; entre 2000 et 2199, il ne reste que :study-value{of="repertoires.london.bands.6.score" format="percent"}. À presque tous les niveaux, on sort de la théorie vers le coup :study-value{of="repertoires.london.bands.4.median"}, logique pour un système qui repose sur un schéma plus que sur des variantes.
+::

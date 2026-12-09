@@ -54,3 +54,7 @@ The typical mistake is playing Bd3 out of habit. Black prepares ...e5, then push
 
 Against ...c5 followed by ...Qb6, there's another option: 4.Nc3 lets Black have b2. After ...Qxb2, the knight jumps to b5 and targets c7, and White has play for the pawn. Against ...b6 and ...Bb7, nothing new: h3, Bd3, castle, then c3 when ...c5 arrives. Against ...d6 without ...g6 first, follow the King's Indian plan: h3, Be2, castle and c3. In all these lines, the f4 bishop is your best piece. Keep a retreat for it and don't trade it without a reason.
 ::
+
+::opening-figures
+The London peaks between 1000 and 1399, at :study-value{of="repertoires.london.bands.2.share" format="percent"} of games, and drops to :study-value{of="repertoires.london.bands.6.share" format="percent"} between 2000 and 2199. Below 1000, White scores :study-value{of="repertoires.london.bands.0.score" format="percent"} with it; between 2000 and 2199, only :study-value{of="repertoires.london.bands.6.score" format="percent"}. At almost every level, games leave known moves around move :study-value{of="repertoires.london.bands.4.median"}, which fits a system built on a set-up rather than on lines.
+::

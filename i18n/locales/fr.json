@@ -473,7 +473,23 @@
     "quiz": "Quelle ouverture jouer ? Faites le quiz",
     "back": "Toutes les ouvertures",
     "breadcrumb": "Fil d'Ariane",
-    "hubEntryLink": "Voir la page {name}"
+    "hubEntryLink": "Voir la page {name}",
+    "figures": {
+      "title": "{opening} sur lichess, par niveau",
+      "position": "Parties comptées : celles qui atteignent {line} dans leurs 20 premiers coups, quel que soit l’ordre des coups.",
+      "chartTitle": "Part des parties qui atteignent {line}, par tranche de classement",
+      "chartAlt": "{first} des parties atteignent {line} dans la tranche {firstBand}, {last} dans la tranche {lastBand}.",
+      "band": "Classement",
+      "share": "Part",
+      "score": "Score des {side}",
+      "exit": "Sortie de théorie (coup médian)",
+      "white": "Blancs",
+      "black": "Noirs",
+      "source": "Source : base ouverte de lichess.org (CC0), parties classées en blitz, rapide et classique de {month}, une partie sur onze en échantillon.",
+      "methods": "Comment les chiffres sont calculés",
+      "csv": "Les chiffres en CSV",
+      "methodsAnchor": "méthode"
+    }
   },
   "tools": {
     "title": "Outils d'échecs gratuits",
@@ -742,6 +758,7 @@
       "leaving-the-book": "Coup de sortie du livre",
       "leaver-score": "Score de celui qui sort le premier",
       "openings": "Ouvertures les plus jouées par tranche",
+      "repertoires": "Les 12 répertoires de Caïssio par tranche",
       "sensitivity": "Sensibilité au seuil du livre"
     },
     "datasetName": "Profondeur de théorie sur lichess, {month}",

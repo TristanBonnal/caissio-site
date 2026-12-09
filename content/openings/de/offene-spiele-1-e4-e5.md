@@ -70,3 +70,7 @@ Der typische Fehler ist, ...g5 vor ...d6 zu spielen. Nach 3...g5 4.h4 g4 springt
 
 Gegen die Wiener Partie, 2.Sc3, spielst du ...Sf6 und dann ...d5 gegen f4: Das Zentrum öffnet sich, bevor dich der Vorstoß f4 stören kann. Spielt Weiß Lc4 statt f4, tragen ...Sc6, ...Lb4 und ...d5 dieselbe Idee. Gegen das Mittelgambit, 2.d4 exd4 3.Dxd4, jagt ...Sc6 die Dame mit Tempo, und Schwarz entwickelt schnell.
 ::
+
+::opening-figures
+Unter 1000 erreichen :study-value{of="repertoires.open_games.bands.0.share" format="percent"} der Partien 1.e4 e5, ab 2200 nur noch :study-value{of="repertoires.open_games.bands.7.share" format="percent"}. Je höher die Spielstärke, desto öfter antwortet Schwarz anders auf 1.e4. Sein Ergebnis bleibt fast gleich, von :study-value{of="repertoires.open_games.bands.0.score" format="percent"} bis :study-value{of="repertoires.open_games.bands.7.score" format="percent"}, und die Theorie endet um Zug :study-value{of="repertoires.open_games.bands.0.median"} unten und um Zug :study-value{of="repertoires.open_games.bands.7.median"} oben.
+::

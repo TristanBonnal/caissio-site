@@ -68,3 +68,7 @@ Gegen 1...e6, 1...c6 oder Holländisch, 1...f5, ist der Aufbau derselbe: Sf3, g3
 
 Der typische Fehler ist, die Zentrumsbauern zu früh festzulegen. Ein Bauer auf d4 oder e4 ohne Stütze gibt Schwarz ein Ziel, und der Läufer g2 verliert seine Diagonale. Das weiße Spiel kommt zuerst von den Figuren, dann von den Bauernzügen, in dieser Reihenfolge. Diese Flexibilität ist die Stärke von Englisch: Schwarz bekommt nie ein festes Ziel.
 ::
+
+::opening-figures
+Die Englische Eröffnung ist eine Eröffnung starker Spieler: :study-value{of="repertoires.english.bands.0.share" format="percent"} der Partien unter 1000, :study-value{of="repertoires.english.bands.7.share" format="percent"} ab 2200. Unter 1000 bringt sie Weiß kaum etwas, :study-value{of="repertoires.english.bands.0.score" format="percent"}; ab 1400 pendelt der Wert um :study-value{of="repertoires.english.bands.3.score" format="percent"}. Die Theorie endet früh, um Zug :study-value{of="repertoires.english.bands.3.median"} zwischen 1400 und 1599 und um Zug :study-value{of="repertoires.english.bands.7.median"} ab 2200.
+::

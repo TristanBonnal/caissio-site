@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { leavingChart, leaverScoreChart, openingsChart, chartColors } from '../app/utils/studyCharts.ts'
+import { leavingChart, leaverScoreChart, openingsChart, repertoireChart, chartColors } from '../app/utils/studyCharts.ts'
 
 const bands = ['under 1000', '1000-1199', '1200-1399', '1400-1599', '1600-1799', '1800-1999', '2000-2199', '2200 and above']
 const row = (band, i) => ({ band, n: 5000, q1: 3 + i, median: 4 + i, q3: 6 + i, stillInBook: 1 })
@@ -99,4 +99,25 @@ test('page charts follow the theme, files carry fixed colours', () => {
   const light = leavingChart(aggregates, labels, { theme: 'light' })
   assert.doesNotMatch(light, /light-dark|var\(/)
   assert.match(light, new RegExp(chartColors.light.series[0]))
+})
+
+const repertoire = {
+  side: 'black',
+  fen: 'rnbqkbnr/pp1ppppp/2p5/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2',
+  ply: 2,
+  bands: bands.map((band, i) => (i === 0 ? thin(band) : { band, n: 3000, share: 2 + i * 0.5, score: 49, low: 47, high: 51, q1: 3, median: 4, q3: 5, stillInBook: 0 })),
+}
+
+test('the repertoire chart draws one bar per band with enough games, labelled with its share', () => {
+  const svg = repertoireChart({ ...aggregates, repertoires: { caro_kann: repertoire } }, 'caro_kann', { ...labels, title: 'Share of games <reaching> 1.e4 c6' })
+  assert.match(svg, /^<svg [^>]*role="img"[^>]*viewBox="0 0 400 \d+"/)
+  assert.match(svg, /<title[^>]*>Share of games &lt;reaching&gt; 1.e4 c6<\/title>/)
+  assert.equal(svg.match(/<rect class="bar"/g).length, 7)
+  assert.match(svg, />5,5 %<|>5.5%</)
+  assert.match(svg, />—</)
+  assert.equal(svg, repertoireChart(structuredClone({ ...aggregates, repertoires: { caro_kann: repertoire } }), 'caro_kann', { ...labels, title: 'Share of games <reaching> 1.e4 c6' }))
+})
+
+test('the repertoire chart refuses a repertoire the aggregates do not hold', () => {
+  assert.throws(() => repertoireChart(aggregates, 'caro_kann', labels), /caro_kann/)
 })

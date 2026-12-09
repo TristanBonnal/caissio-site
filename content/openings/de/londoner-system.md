@@ -54,3 +54,7 @@ Der typische Fehler ist, aus Gewohnheit Ld3 zu spielen. Schwarz bereitet ...e5 v
 
 Gegen ...c5 mit anschließendem ...Db6 gibt es eine weitere Möglichkeit: 4.Sc3 überlässt Schwarz den Bauern b2. Nach ...Dxb2 springt der Springer nach b5 und zielt auf c7, und Weiß hat Spiel für den Bauern. Gegen ...b6 und ...Lb7 nichts Neues: h3, Ld3, Rochade, dann c3, wenn ...c5 kommt. Gegen ...d6 ohne vorheriges ...g6 folgst du dem Plan gegen Königsindisch: h3, Le2, Rochade und c3. In all diesen Abspielen ist der Läufer f4 deine beste Figur. Halte ihm einen Rückzug frei und tausch ihn nicht ohne Grund.
 ::
+
+::opening-figures
+Das Londoner System hat seinen Höhepunkt zwischen 1000 und 1399, mit :study-value{of="repertoires.london.bands.2.share" format="percent"} der Partien, und fällt zwischen 2000 und 2199 auf :study-value{of="repertoires.london.bands.6.share" format="percent"}. Unter 1000 holt Weiß damit :study-value{of="repertoires.london.bands.0.score" format="percent"}, zwischen 2000 und 2199 nur noch :study-value{of="repertoires.london.bands.6.score" format="percent"}. Auf fast jeder Stufe endet die Theorie um Zug :study-value{of="repertoires.london.bands.4.median"}, typisch für ein System, das auf einem Aufbau statt auf Varianten beruht.
+::

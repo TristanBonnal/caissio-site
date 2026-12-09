@@ -66,3 +66,7 @@ Der typische Fehler hat einen Namen: die Lasker-Falle. Nach 3...d4 verliert das 
 
 Gegen die Tschigorin-Verteidigung, 2...Sc6, spielst du zuerst 3.Sf3. Schlägt der schwarze Läufer auf f3, nimmt Weiß mit dem g-Bauern zurück, tauscht auf d5 und spielt dann e3 und Sc3. Weiß hat das Läuferpaar und das Zentrum, und die schwarze Dame auf d5 wird gleich gejagt.
 ::
+
+::opening-figures
+Das Damengambit steigt mit der Spielstärke, von :study-value{of="repertoires.queens_gambit.bands.0.share" format="percent"} der Partien unter 1000 auf :study-value{of="repertoires.queens_gambit.bands.7.share" format="percent"} ab 2200. Es gehört auch zu den Repertoires, die Weiß am meisten Punkte bringen: :study-value{of="repertoires.queens_gambit.bands.0.score" format="percent"} unter 1000, noch :study-value{of="repertoires.queens_gambit.bands.5.score" format="percent"} zwischen 1800 und 1999. Die Theorie wird mit der Spielstärke länger, von Zug :study-value{of="repertoires.queens_gambit.bands.0.median"} bis Zug :study-value{of="repertoires.queens_gambit.bands.7.median"}.
+::
