@@ -136,6 +136,9 @@ export default defineNuxtConfig({
   ogImage: {
     zeroRuntime: true,
     defaults: { width: 1200, height: 630 },
+    // Images render at build time only (zeroRuntime): the default 15 s per image is too short
+    // when ~150 render in parallel on a Windows machine, and the prerender then fails.
+    security: { renderTimeout: 60_000 },
   },
 
   nitro: {
