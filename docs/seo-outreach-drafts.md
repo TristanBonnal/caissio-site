@@ -2,7 +2,7 @@
 
 Brouillons prêts à copier pour la section 4.1 et la feuille de route (section 7) de [l'audit SEO](seo-audit-2026-12-09.md). Chaque texte part avec ton compte ; relis-le et mets-le à ta voix avant de publier.
 
-**Avant de publier quoi que ce soit qui renvoie vers l'app** : au 9 décembre 2026, la fiche `https://play.google.com/store/apps/details?id=fr.tristan.caissio` répond 404, alors que tous les boutons « Télécharger » du site y mènent (`openTesting: false` dans `app/app.config.ts` depuis le 5/12). Les textes de la partie A (l'étude) peuvent partir tout de suite : ils renvoient vers le site. Ceux de la partie B (l'app) attendent une fiche en ligne.
+**Avant de publier quoi que ce soit qui renvoie vers l'app** : au 9 décembre 2026, la fiche `https://play.google.com/store/apps/details?id=fr.tristan.caissio` répond 404 : la première release de production (1.0.13) est en examen chez Google depuis le 7/12, après un refus le 6/12 pour la politique sur les abonnements. Les textes de la partie A (l'étude) peuvent partir tout de suite : ils renvoient vers le site. Ceux de la partie B (l'app) attendent une fiche en ligne.
 
 Règles communes :
 - Un lien par texte, vers la page la plus utile au lecteur, pas vers l'accueil.
