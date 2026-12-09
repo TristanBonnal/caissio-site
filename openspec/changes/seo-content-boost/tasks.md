@@ -1,0 +1,38 @@
+# Tasks
+
+## 1. Checks first (D5)
+
+- [ ] 1.1 Write failing `node --test` cases in `scripts/check-seo.test.mjs` for `clusterLinkFaults` (link in a `<p>` counts; link only in a `<nav>` or wrapping a card does not; fault names page and guide) and `hubStartFaults` (missing section, section with one link); verify `npm test` fails on them
+- [ ] 1.2 Implement both functions and the guide-path constant in `scripts/check-seo.mjs`, call them from `main()`; verify `npm test` passes
+- [ ] 1.3 Write a failing `node --test` test that reads `content/pages/<language>/{tools,blog}-start.md` for the five languages and checks 80 to 150 words of body and the links named by the specs; verify it fails (files missing)
+
+## 2. Analysis guide snippet (D1)
+
+- [ ] 2.1 Rewrite the title (fr, en, de) and the description (five languages) of the analysis guide's front matter, per D1 and `docs/voice.md`; verify `npm run check:content` passes and each description has 120 to 155 characters
+
+## 3. Cluster links (D2, D3)
+
+- [ ] 3.1 Add the guide sentence to the chapters introduction of the 60 opening pages, one natively written sentence per language; verify `npm run check:content` passes
+- [ ] 3.2 Add `features.items.learning.guide` with a `{guide}` slot in the five locale files and render it in the learning feature with `i18n-t` and a link to the guide of the page's language; verify `npm run lint` and `npm run typecheck` pass
+
+## 4. Hub paragraphs (D4)
+
+- [ ] 4.1 Write `tools-start.md` and `blog-start.md` in five languages, natively, per the specs; verify the test of 1.3 passes and `npm run check:content` passes
+- [ ] 4.2 Render them after the cards in `app/pages/tools/index.vue` and `app/pages/blog/index.vue` inside `<section data-hub-start>`; verify with `npm run build:release` that `check:seo` passes, including the checks of group 1
+
+## 5. Directory URLs (D6)
+
+- [ ] 5.1 Add checks to `deploy/tests/server-test.sh`: `/index.html` → 301 `/`, `/en/blog/index.html?x=1` → 301 `/en/blog/?x=1`, `/` and `/en/` still 200, `/404.html` not redirected, setup refuses a server without mod_rewrite; run `deploy/tests/run.sh` and verify the new checks fail
+- [ ] 5.2 Add the rewrite rule to `deploy/apache/caissio.app.conf` and the mod_rewrite check to `deploy/setup.sh`; run `deploy/tests/run.sh` and verify every check passes
+- [ ] 5.3 Note in `deploy/README.md` that this change needs `setup.sh` re-run on the Pi; verify the README states the `curl` check
+
+## 6. Integration
+
+- [ ] 6.1 lint, typecheck and nuxt generate green (`npm run build:release`), `npm test` green
+- [ ] 6.2 Every changed page checked in a browser at 375 px and 1440 px: `/`, `/en/`, `/outils/`, `/de/tools/`, `/blog/`, `/pt-br/blog/`, one opening page per language, the analysis guide in French and English
+
+## Workflow follow-up
+
+- Open the PR against `main` after PR #46, CI green.
+- After merge: `sudo deploy/setup.sh caissio-deploy.pub` on the Pi, then `curl -sI https://caissio.app/index.html` shows 301 to `/`.
+- Archive `seo-content-boost` once the Pi runs the new configuration.
