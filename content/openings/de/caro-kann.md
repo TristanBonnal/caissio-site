@@ -29,7 +29,7 @@ Du spielst im Blitz Französisch, und dein Läufer c8 verbringt die ganze Partie
 
 Sie passt zu Spielern, die gegen 1.e4 eine gesunde Struktur wollen, weniger scharfe Abspiele als im Sizilianer, und die keine Angst vor Endspielen haben. Schwarz gibt früh etwas Raum her. Dafür hat Schwarz wenige Schwächen, und eine lange Partie läuft oft gut. Das ist keine Eröffnung, um in zwanzig Zügen zu gewinnen. Es ist eine Eröffnung, um in zwanzig Zügen nicht zu verlieren und dann Schach zu spielen.
 
-Die fünf Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest.
+Die fünf Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest. Wie du diese Abspiele auch nach dem nächsten Turnier noch am Brett parat hast, zeigt unser Leitfaden [Eine Schacheröffnung lernen](/de/blog/schacheroeffnung-lernen/).
 
 ::opening-chapter{id="basics"}
 Dieses Kapitel legt die Zugfolge fest, und die Zugfolge ist der ganze Witz. Der Läufer geht nach f5, bevor ...e6 seine Diagonale schließt. Der häufigste Fehler kommt aus Gewohnheit: ...e6 zu früh. Nach 1.e4 c6 2.d4 d5 3.e5 e6 hast du einen Franzosen, in dem dein c-Bauer zwei Züge bis c5 braucht, und der Läufer c8 ist trotzdem eingesperrt. Merk dir die Regel: erst der Läufer, dann ...e6.

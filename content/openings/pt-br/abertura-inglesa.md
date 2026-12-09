@@ -29,7 +29,7 @@ related:
 
 Ela combina com o enxadrista posicional, que gosta de posições flexíveis e lentas e quer fugir da teoria pesada de 1.e4 e 1.d4. As armadilhas são raras, e as linhas forçadas também. Em troca, é preciso entender o que se faz: a inglesa se joga por plano, não lance a lance. Se você gosta de partidas decididas por quem entende melhor a posição, e não por quem preparou mais, ela é uma boa escolha.
 
-Os cinco capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar.
+Os cinco capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar. Para não dar branco nessas linhas depois do próximo torneio, siga o método do nosso guia sobre [como aprender uma abertura de xadrez](/pt-br/blog/como-aprender-uma-abertura-de-xadrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo fixa a estrutura básica contra 1...e5: 2.Cc3, 3.Cf3 e 4.g3. O cavalo de c3 controla d5, o de f3 ataca e5, e o fianqueto prepara Bg2. Depois vem o roque, e uma escolha entre o avanço d4 e o jogo na ala da dama.

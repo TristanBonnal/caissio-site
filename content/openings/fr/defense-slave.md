@@ -30,7 +30,7 @@ Contre 1.d4 d5 2.c4, la slave répond 2...c6. Le pion d5 est soutenu, comme avec
 
 Elle convient aux joueurs solides, qui veulent un centre sain contre 1.d4 et un bon fou de cases blanches. Les positions sont rarement tranchantes, mais elles ne sont pas passives : les noirs prennent souvent le pion c4, et ils libèrent le jeu avec ...e5 ou ...c5 au bon moment. Si vous jouez déjà la Caro-Kann contre 1.e4, vous retrouverez la même idée : le fou sort d'abord, ...e6 vient ensuite.
 
-Les quatre chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter.
+Les quatre chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter. Pour retenir ces lignes au-delà du prochain tournoi, suivez la méthode de notre guide pour [apprendre une ouverture aux échecs](/blog/apprendre-une-ouverture-aux-echecs/).
 
 ::opening-chapter{id="basics"}
 Ce chapitre pose l'entrée de la ligne principale : 3.Cf3 Cf6 4.Cc3 dxc4. Les noirs prennent le pion au moment où les blancs ne peuvent pas le reprendre tout de suite : le fou f1 est encore enfermé, et e3 enfermerait le fou c1. Pour récupérer le pion, les blancs devront d'abord empêcher ...b5.

@@ -59,6 +59,9 @@ ssh-keygen -q -t ed25519 -N '' -f /root/deploy_key
 
 echo "# setup, bootstrap phase"
 check "setup refuses a missing key file" bash -c "! deploy/setup.sh /nonexistent"
+a2dismod -q rewrite >/dev/null
+check "setup refuses a server without mod_rewrite" bash -c "deploy/setup.sh /root/deploy_key.pub 2>&1 | grep -q 'module rewrite is not enabled'; [ \${PIPESTATUS[0]} -ne 0 ]"
+a2enmod -q rewrite >/dev/null
 check "setup runs without a certificate" deploy/setup.sh /root/deploy_key.pub
 check "bootstrap host enabled" a2query -q -s caissio.app-bootstrap
 check "full host not enabled yet" bash -c "! a2query -q -s caissio.app"
@@ -98,6 +101,12 @@ check "http://www.caissio.app/x → 301 https://caissio.app/x" [ "$(location htt
 check "https://www.caissio.app/legal/ → 301 https://caissio.app/legal/" bash -c "[ \"\$(curl $site -o /dev/null -w '%{http_code} %{redirect_url}' https://www.caissio.app/legal/)\" = '301 https://caissio.app/legal/' ]"
 check "/privacy.html → 301 /privacy/" bash -c "[ \"\$(curl $site -o /dev/null -w '%{http_code} %{redirect_url}' https://caissio.app/privacy.html)\" = '301 https://caissio.app/privacy/' ]"
 check "/en → 301 /en/" [ "$(location https://caissio.app/en)" = "https://caissio.app/en/" ]
+check "/index.html → 301 /" bash -c "[ \"\$(curl $site -o /dev/null -w '%{http_code} %{redirect_url}' https://caissio.app/index.html)\" = '301 https://caissio.app/' ]"
+check "/en/blog/index.html?x=1 → 301 /en/blog/?x=1" bash -c "[ \"\$(curl $site -o /dev/null -w '%{http_code} %{redirect_url}' 'https://caissio.app/en/blog/index.html?x=1')\" = '301 https://caissio.app/en/blog/?x=1' ]"
+check "/ still 200 after the index.html rule" [ "$(status https://caissio.app/)" = 200 ]
+check "/en/ still 200 after the index.html rule" [ "$(status https://caissio.app/en/)" = 200 ]
+check "/404.html not redirected" [ "$(status https://caissio.app/404.html)" = 200 ]
+check "/feedback/unavailable.html not redirected" [ "$(status https://caissio.app/feedback/unavailable.html)" = 200 ]
 check "unknown path → 404" [ "$(status https://caissio.app/nope/)" = 404 ]
 check "404 body is the generated 404 page" bash -c "curl $site https://caissio.app/en/nope/ | cmp -s - .output/public/404.html"
 check "HSTS 2 years with subdomains" header_is strict-transport-security "max-age=63072000; includeSubDomains" https://caissio.app/

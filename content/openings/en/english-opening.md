@@ -29,7 +29,7 @@ related:
 
 It suits positional players who like flexible, slow positions and want to avoid the heavy theory of 1.e4 and 1.d4. Traps are rare, and so are forced lines. In return, you need to understand what you're doing: the English is played by plan, not by move. If you like games decided by a better grip on the position rather than by preparation, it's a good fit.
 
-The five chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid.
+The five chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid. To keep these lines past your next tournament, follow the method in our guide on [how to learn a chess opening](/en/blog/how-to-learn-a-chess-opening/).
 
 ::opening-chapter{id="basics"}
 This chapter sets the basic structure against 1...e5: 2.Nc3, 3.Nf3 and 4.g3. The c3 knight holds d5, the f3 knight hits e5, and the fianchetto prepares Bg2. Then comes castling, and a choice between the d4 push and play on the queenside.

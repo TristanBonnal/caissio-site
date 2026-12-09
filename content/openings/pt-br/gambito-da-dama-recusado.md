@@ -30,7 +30,7 @@ Contra 1.d4 d5 2.c4, as pretas recusam o peão com 2...e6. O peão de d5 fica su
 
 Ele combina com o enxadrista clássico e sólido, que confia numa estrutura sadia e gosta de igualar primeiro e jogar depois. Gerações de campeões mundiais jogaram essa defesa, e ela continua sendo uma das mais seguras contra 1.d4. Você não vai ganhar em vinte lances. Vai chegar ao meio-jogo sem fraquezas e com um plano claro. As estruturas que você aprende aqui, como a Carlsbad depois da troca em d5, voltam em muitas outras aberturas, com as duas cores.
 
-Os cinco capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar.
+Os cinco capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar. Para não dar branco nessas linhas depois do próximo torneio, siga o método do nosso guia sobre [como aprender uma abertura de xadrez](/pt-br/blog/como-aprender-uma-abertura-de-xadrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo fixa a entrada mais clássica: 3.Cc3 Cf6 4.Bg5 Be7. O bispo de g5 crava o cavalo de f6, que defende d5. ...Be7 desfaz a cravada: se as brancas tomam em f6, o bispo recaptura e a estrutura fica intacta.

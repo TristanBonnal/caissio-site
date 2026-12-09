@@ -29,7 +29,7 @@ Contre 1.e4, 1...e5 est la réponse classique : un pion au centre, face à celu
 
 Ce répertoire convient aux joueurs qui veulent des positions ouvertes et classiques, avec un développement rapide et des plans qu'on retrouve dans des milliers de parties de maîtres. Le revers est connu : les blancs ont le choix, et il faut une réponse pour chaque deuxième et troisième coup. C'est le prix d'une ouverture saine. En échange, chaque ligne apprise vous sert aussi à comprendre les positions que vous aurez avec les blancs. Par où commencer ? Par ce que vos adversaires jouent. Regardez vos dernières parties : si l'italienne revient souvent, apprenez d'abord le Giuoco Piano.
 
-Les cinq chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter.
+Les cinq chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter. Pour retenir ces lignes au-delà du prochain tournoi, suivez la méthode de notre guide pour [apprendre une ouverture aux échecs](/blog/apprendre-une-ouverture-aux-echecs/).
 
 ::opening-chapter{id="basics"}
 Contre l'espagnole, ...a6 pose la question au fou avant tout. Après 4.Fa4 Cf6, le cavalier attaque e4 et les noirs se développent avec gain de temps. Le fou blanc reste sur sa diagonale, mais ...b5 pourra le chasser quand vous le voudrez.

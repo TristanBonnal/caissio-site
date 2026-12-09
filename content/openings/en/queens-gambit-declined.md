@@ -30,7 +30,7 @@ Against 1.d4 d5 2.c4, Black declines the pawn with 2...e6. The d5 pawn is held, 
 
 It suits classical, solid players who trust a sound structure and like to equalise first, then play. Generations of world champions have played it, and it remains one of the safest defences to 1.d4. You won't win in twenty moves. You'll reach the middlegame without weaknesses, and with a clear plan. The structures you learn here, such as the Carlsbad after the exchange on d5, come back in many other openings, with both colours.
 
-The five chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid.
+The five chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid. To keep these lines past your next tournament, follow the method in our guide on [how to learn a chess opening](/en/blog/how-to-learn-a-chess-opening/).
 
 ::opening-chapter{id="basics"}
 This chapter sets the most classical entry: 3.Nc3 Nf6 4.Bg5 Be7. The g5 bishop pins the f6 knight, which defends d5. ...Be7 breaks the pin: if White takes on f6, the bishop recaptures and the structure stays intact.

@@ -29,7 +29,7 @@ Après 1.e4 e5 2.Cf3 Cc6 3.Fc4, le fou vise f7, la case que seul le roi défend.
 
 Elle convient aux joueurs qui veulent un développement classique et un plan qu'ils peuvent répéter à chaque partie, avec moins de lignes forcées que dans l'espagnole et de vraies chances d'attaque à l'aile roi. C'est une bonne première arme contre 1...e5 en club. Vous n'avez pas besoin de connaître vingt coups de théorie : vous avez besoin de savoir où va chaque pièce, et des quelques pièges que les noirs tendent dès le troisième coup.
 
-Les cinq chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter.
+Les cinq chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter. Pour retenir ces lignes au-delà du prochain tournoi, suivez la méthode de notre guide pour [apprendre une ouverture aux échecs](/blog/apprendre-une-ouverture-aux-echecs/).
 
 ::opening-chapter{id="basics"}
 Après 3...Fc5, 4.c3 prépare d4. Le plan est simple : bâtir un centre de pions, et roquer avant de l'ouvrir. L'erreur type est de pousser d4 trop tôt, quand les noirs ont déjà ...Cf6 et attaquent e4. Le centre s'ouvre, ...Fb4+ ou ...d5 arrivent, et votre roi est toujours en e1. Contre un coup passif comme 4...d6, en revanche, d4 tout de suite est bon : les noirs ne menacent rien, et vous prenez le centre. Après l'échange en d4, le cavalier b1 vient en c3, vous roquez, et h3 empêche ...Fg4. Les blancs ont deux pions au centre contre un, et plus d'espace.

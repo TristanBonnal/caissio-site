@@ -31,7 +31,7 @@ This repertoire suits players who want open, classical positions, quick developm
 
 Where should you start? With what your opponents actually play. Look through your last games: if the Italian keeps coming up, learn the Giuoco Piano first. If you meet the Ruy Lopez more often, start with the Morphy Defense, and add the rest one chapter at a time.
 
-The five chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid.
+The five chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid. To keep these lines past your next tournament, follow the method in our guide on [how to learn a chess opening](/en/blog/how-to-learn-a-chess-opening/).
 
 ::opening-chapter{id="basics"}
 Against the Ruy Lopez, ...a6 puts the question to the bishop first. After 4.Ba4 Nf6, the knight attacks e4 and Black develops with tempo. White's bishop stays on its diagonal, but ...b5 can chase it whenever you choose.

@@ -30,7 +30,7 @@ Du spielst 1.e4, und gegen 1...e5 weißt du, was zu tun ist. Den Rest der Zeit z
 
 Es passt zu 1.e4-Spielern, die Raum und klare Pläne wollen, ohne die Theorie des Offenen Sizilianers. Du musst dir weniger Abspiele merken als ein Gegner, der seine Verteidigung vorbereitet hat. Dafür sind die Stellungen oft ruhiger: Du gewinnst sie, indem du das Mittelspiel besser spielst, nicht, indem du einen Zug mehr kennst. Ein guter Tausch, wenn deine Partien nach dem fünfzehnten Zug entschieden werden und nicht davor.
 
-Die sechs Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest.
+Die sechs Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest. Wie du diese Abspiele auch nach dem nächsten Turnier noch am Brett parat hast, zeigt unser Leitfaden [Eine Schacheröffnung lernen](/de/blog/schacheroeffnung-lernen/).
 
 ::opening-chapter{id="basics"}
 Dieses Kapitel baut das Alapin auf: 2.c3 bereitet d4 vor. Nach 2...d5 3.exd5 Dxd5 steht die schwarze Dame im Zentrum, aber Weiß kann sie nicht sofort mit Sc3 angreifen, weil der Bauer c3 auf diesem Feld steht. Also spielt Weiß 4.d4 und baut das Zentrum auf.

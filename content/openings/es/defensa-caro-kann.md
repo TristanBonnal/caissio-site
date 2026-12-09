@@ -29,7 +29,7 @@ Juegas la Francesa en blitz y tu alfil de c8 pasa toda la partida encerrado detr
 
 Le va a quien quiere una estructura sana contra 1.e4 y menos líneas afiladas que en la Siciliana, y no le tiene miedo a los finales. Las negras ceden algo de espacio al principio. A cambio, tienen pocas debilidades, y una partida larga suele salirles bien. No es una apertura para ganar en veinte jugadas. Es una apertura para no perder en veinte jugadas, y luego jugar al ajedrez.
 
-Los cinco capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar.
+Los cinco capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar. Para que estas líneas no se te olviden después del próximo torneo, sigue el método de nuestra guía sobre [cómo aprender una apertura de ajedrez](/es/blog/como-aprender-una-apertura-de-ajedrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo fija el orden de jugadas, y el orden es lo importante. El alfil sale a f5 antes de que ...e6 le cierre la diagonal. El error más común viene de la costumbre: ...e6 jugado demasiado pronto. Después de 1.e4 c6 2.d4 d5 3.e5 e6, tienes una Francesa en la que el peón c necesita dos jugadas para llegar a c5, y el alfil de c8 queda encerrado de todos modos. Recuerda la regla: primero el alfil, después ...e6.

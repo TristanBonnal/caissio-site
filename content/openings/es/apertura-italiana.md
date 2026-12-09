@@ -29,7 +29,7 @@ Después de 1.e4 e5 2.Cf3 Cc6 3.Ac4, el alfil apunta a f7, la casilla que solo d
 
 Le va a quien quiere un desarrollo clásico y un plan que pueda repetir en cada partida, con menos líneas forzadas que en la Española y verdaderas opciones de ataque en el flanco de rey. Es una buena primera arma contra 1...e5 en el club. No necesitas saberte veinte jugadas de teoría: necesitas saber adónde va cada pieza, y las pocas trampas que las negras tienden desde la tercera jugada.
 
-Los cinco capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar.
+Los cinco capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar. Para que estas líneas no se te olviden después del próximo torneo, sigue el método de nuestra guía sobre [cómo aprender una apertura de ajedrez](/es/blog/como-aprender-una-apertura-de-ajedrez/).
 
 ::opening-chapter{id="basics"}
 Tras 3...Ac5, 4.c3 prepara d4. El plan es sencillo: construir un centro de peones y enrocarse antes de abrirlo. El error típico es empujar d4 demasiado pronto, cuando las negras ya tienen ...Cf6 atacando e4. El centro se abre, llegan ...Ab4+ o ...d5, y tu rey sigue en e1. En cambio, contra una jugada pasiva como 4...d6, d4 enseguida es bueno: las negras no amenazan nada y tú te quedas con el centro. Tras el cambio en d4, el caballo de b1 va a c3, te enrocas y h3 impide ...Ag4. Las blancas tienen dos peones centrales contra uno, y más espacio.

@@ -29,7 +29,7 @@ After 1.d4 d5 2.c4, White offers a wing pawn for Black's central d5 pawn. The wo
 
 It suits players who like a fight for the centre, clear structures and plans that come back. Those plans are played from club level to world championship matches, and you learn them by structure rather than move by move. Once you understand the Carlsbad, you'll recognise it in dozens of openings, with Black too.
 
-The five chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid.
+The five chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid. To keep these lines past your next tournament, follow the method in our guide on [how to learn a chess opening](/en/blog/how-to-learn-a-chess-opening/).
 
 ::opening-chapter{id="basics"}
 This chapter sets the backbone of the repertoire: against the Queen's Gambit Declined, White trades on d5 on move four. After ...exd5, the structure is fixed: Black's pawns on c6 or c7 and d5, White's on d4 and e3, and a half-open c-file for White. That's the Carlsbad structure. You'll meet it again in the Caro-Kann Exchange Variation, with the colours reversed.

@@ -29,7 +29,7 @@ Nach 1.e4 e5 2.Sf3 Sc6 3.Lc4 zielt der Läufer auf f7, das Feld, das nur der Kö
 
 Sie passt zu Spielern, die eine klassische Entwicklung und einen Plan wollen, den sie in jeder Partie wiederholen können, mit weniger forcierten Abspielen als im Spanischen und echten Angriffschancen am Königsflügel. Gegen 1...e5 ist sie im Verein eine gute erste Waffe. Du musst keine zwanzig Züge Theorie kennen: Du musst wissen, wohin jede Figur gehört, und die paar Fallen, die Schwarz ab dem dritten Zug stellt.
 
-Die fünf Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest.
+Die fünf Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest. Wie du diese Abspiele auch nach dem nächsten Turnier noch am Brett parat hast, zeigt unser Leitfaden [Eine Schacheröffnung lernen](/de/blog/schacheroeffnung-lernen/).
 
 ::opening-chapter{id="basics"}
 Nach 3...Lc5 bereitet 4.c3 den Zug d4 vor. Der Plan ist einfach: ein Bauernzentrum bauen und rochieren, bevor du es öffnest. Der typische Fehler ist, d4 zu früh zu ziehen, wenn Schwarz schon mit ...Sf6 auf e4 drückt. Das Zentrum öffnet sich, ...Lb4+ oder ...d5 kommt, und dein König steht noch auf e1. Gegen einen passiven Zug wie 4...d6 ist sofortiges d4 dagegen gut: Schwarz droht nichts, und du nimmst das Zentrum. Nach dem Tausch auf d4 kommt der Springer b1 nach c3, du rochierst, und h3 verhindert ...Lg4. Weiß hat zwei Zentrumsbauern gegen einen und mehr Raum.

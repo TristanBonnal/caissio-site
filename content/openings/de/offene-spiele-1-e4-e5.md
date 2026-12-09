@@ -31,7 +31,7 @@ Dieses Repertoire passt zu Spielern, die offene, klassische Stellungen wollen, s
 
 Wo solltest du anfangen? Bei dem, was deine Gegner wirklich spielen. Schau deine letzten Partien durch: Taucht Italienisch immer wieder auf, lern zuerst das Giuoco Piano. Triffst du öfter auf Spanisch, beginn mit der Morphy-Verteidigung und nimm den Rest Kapitel für Kapitel dazu.
 
-Die fünf Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest.
+Die fünf Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest. Wie du diese Abspiele auch nach dem nächsten Turnier noch am Brett parat hast, zeigt unser Leitfaden [Eine Schacheröffnung lernen](/de/blog/schacheroeffnung-lernen/).
 
 ::opening-chapter{id="basics"}
 Gegen Spanisch stellt ...a6 zuerst den Läufer zur Rede. Nach 4.La4 Sf6 greift der Springer e4 an, und Schwarz entwickelt mit Tempo. Der weiße Läufer bleibt auf seiner Diagonale, aber ...b5 kann ihn jagen, wann immer du willst.

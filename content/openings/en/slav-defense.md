@@ -30,7 +30,7 @@ Against 1.d4 d5 2.c4, the Slav answers 2...c6. The d5 pawn is supported, just as
 
 It suits solid players who want a sound centre against 1.d4 and a good light-squared bishop. The positions are rarely sharp, but they aren't passive: Black often grabs the c4 pawn, and frees the game with ...e5 or ...c5 at the right moment. If you already play the Caro-Kann against 1.e4, you'll recognise the idea: the bishop comes out first, ...e6 comes second.
 
-The four chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid.
+The four chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid. To keep these lines past your next tournament, follow the method in our guide on [how to learn a chess opening](/en/blog/how-to-learn-a-chess-opening/).
 
 ::opening-chapter{id="basics"}
 This chapter sets the entry to the main line: 3.Nf3 Nf6 4.Nc3 dxc4. Black takes the pawn at a moment when White can't take it back at once: the f1 bishop is still shut in, and e3 would shut in the c1 bishop. To win the pawn back, White first has to stop ...b5.

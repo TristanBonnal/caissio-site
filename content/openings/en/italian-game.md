@@ -29,7 +29,7 @@ After 1.e4 e5 2.Nf3 Nc6 3.Bc4, the bishop aims at f7, the square only the king d
 
 It suits players who want classical development and a plan they can repeat every game, with fewer forced lines than the Ruy Lopez and real attacking chances on the kingside. It's a good first weapon against 1...e5 at club level. You don't need to know twenty moves of theory: you need to know where each piece goes, and the few traps Black sets from move three.
 
-The five chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid.
+The five chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid. To keep these lines past your next tournament, follow the method in our guide on [how to learn a chess opening](/en/blog/how-to-learn-a-chess-opening/).
 
 ::opening-chapter{id="basics"}
 After 3...Bc5, 4.c3 prepares d4. The plan is simple: build a pawn centre, and castle before you open it. The typical mistake is pushing d4 too early, when Black already has ...Nf6 attacking e4. The centre opens, ...Bb4+ or ...d5 arrives, and your king is still on e1. Against a passive move like 4...d6, on the other hand, d4 at once is good: Black threatens nothing, and you take the centre. After the exchange on d4, the b1 knight comes to c3, you castle, and h3 stops ...Bg4. White has two centre pawns against one, and more space.

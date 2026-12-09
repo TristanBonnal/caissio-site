@@ -29,7 +29,7 @@ You play 1...e5, and your games all look the same: symmetrical positions, easy d
 
 The Najdorf, with 5...a6, was the main weapon of Fischer and then Kasparov. It suits ambitious players who accept theory and sharp positions in return for real winning chances with Black. Make no mistake: it's the most demanding of the twelve openings. But the work pays off, because the plans come back from one line to the next: the d5 square, the queenside, and the race when the kings castle on opposite sides.
 
-The three chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid.
+The three chapters below follow Caïssio's ready-made repertoire, in the same order: for each one, the line, the key position, the app's notes, then the plan and the mistake to avoid. To keep these lines past your next tournament, follow the method in our guide on [how to learn a chess opening](/en/blog/how-to-learn-a-chess-opening/).
 
 ::opening-chapter{id="basics"}
 This chapter holds only the entry moves, but each one has its reason. Against 2.Nf3, the Sicilian offers several paths, with ...Nc6 or ...e6; the repertoire picks ...d6, the door to the Najdorf. 2...d6 prepares ...Nf6 without e5 chasing the knight away. After the trade on d4, 4...Nf6 attacks e4 and forces White to defend it, usually with 5.Nc3. That knight then blocks the c-pawn, and White can no longer play c4. Not every White player goes for 3.d4, though: after 3.Bb5+, you're in the anti-Sicilians of the last chapter, which have a plan of their own.

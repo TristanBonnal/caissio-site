@@ -120,7 +120,9 @@
           "A key move marks where training starts: no reciting 1.e4 e5 2.Nf3",
           "Optional help: a move's note shows before you play it, for its first 4 days"
         ],
-        "alt": "Learning screen: a board with an arrow showing the move to play"
+        "alt": "Learning screen: a board with an arrow showing the move to play",
+        "guide": "Starting a repertoire from scratch? Our guide on {guide} gives the method: few lines, whole variations, reviews at the right time.",
+        "guideLink": "how to learn a chess opening"
       },
       "repertoire": {
         "kicker": "Your repertoire",

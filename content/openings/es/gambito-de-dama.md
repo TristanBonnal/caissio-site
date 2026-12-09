@@ -29,7 +29,7 @@ Tras 1.d4 d5 2.c4, las blancas ofrecen un peón de flanco a cambio del peón cen
 
 Le va a quien disfruta de la lucha por el centro, las estructuras claras y los planes que se repiten. Esos planes se juegan desde el club hasta los matches por el campeonato del mundo, y se aprenden por estructura, no jugada a jugada. Una vez que entiendas la Carlsbad, la reconocerás en decenas de aperturas, también con negras.
 
-Los cinco capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar.
+Los cinco capítulos de abajo siguen el repertorio listo de Caïssio, en el mismo orden: para cada uno, la línea, la posición clave, las notas de la app, y después el plan y el error que evitar. Para que estas líneas no se te olviden después del próximo torneo, sigue el método de nuestra guía sobre [cómo aprender una apertura de ajedrez](/es/blog/como-aprender-una-apertura-de-ajedrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo fija la columna vertebral del repertorio: contra el Gambito de Dama Rehusado, las blancas cambian en d5 en la cuarta jugada. Tras la recaptura ...exd5, la estructura queda fijada: peones negros en c6 o c7 y d5, peones blancos en d4 y e3, y la columna c semiabierta para las blancas. Es la estructura Carlsbad.

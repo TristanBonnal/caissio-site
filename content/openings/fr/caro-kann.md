@@ -29,7 +29,7 @@ Vous jouez la Française en blitz, et votre fou c8 passe la partie enfermé derr
 
 Elle convient aux joueurs qui veulent une structure saine contre 1.e4, moins de lignes tranchantes que dans la Sicilienne, et qui ne craignent pas les finales. Les noirs cèdent un peu d'espace au début. En échange, ils ont peu de faiblesses, et une partie qui dure leur réussit souvent. Ce n'est pas une ouverture pour gagner en vingt coups. C'est une ouverture pour ne pas perdre en vingt coups, puis jouer.
 
-Les cinq chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter.
+Les cinq chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter. Pour retenir ces lignes au-delà du prochain tournoi, suivez la méthode de notre guide pour [apprendre une ouverture aux échecs](/blog/apprendre-une-ouverture-aux-echecs/).
 
 ::opening-chapter{id="basics"}
 Ce chapitre fixe l'ordre des coups, et c'est lui qui compte. Le fou sort en f5 avant que ...e6 ne ferme sa diagonale. L'erreur la plus courante vient du réflexe : ...e6 joué trop tôt. Après 1.e4 c6 2.d4 d5 3.e5 e6, vous avez une Française où le pion c a mis deux temps pour aller en c5, et où le fou c8 est enfermé quand même. Retenez la règle : d'abord le fou, ensuite ...e6.

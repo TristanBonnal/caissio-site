@@ -120,7 +120,9 @@
           "Una jugada clave marca dónde empieza el entrenamiento: nada de recitar 1.e4 e5 2.Cf3",
           "Ayuda opcional: la nota de una jugada aparece antes de jugarla, sus 4 primeros días"
         ],
-        "alt": "Pantalla de aprendizaje: un tablero con una flecha que indica la jugada"
+        "alt": "Pantalla de aprendizaje: un tablero con una flecha que indica la jugada",
+        "guide": "¿Empiezas un repertorio desde cero? Nuestra guía sobre {guide} da el método: pocas líneas, variantes enteras y repasos en el momento justo.",
+        "guideLink": "cómo aprender una apertura de ajedrez"
       },
       "repertoire": {
         "kicker": "Tu repertorio",

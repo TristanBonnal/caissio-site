@@ -29,7 +29,7 @@ Vous avez une heure par semaine pour les échecs, et pas l'envie de la passer da
 
 Il convient aux joueurs qui veulent un système plutôt qu'une liste de lignes, des positions solides et un plan clair. On le commence en une soirée, et il reste assez profond pour le garder des années. Son risque est l'inverse de celui des ouvertures tranchantes : jouer les mêmes coups sans regarder ce que fait l'adversaire. Le Londres ne se joue pas les yeux fermés. Il se joue avec un plan par défaut et quelques exceptions bien connues. Ce sont elles que vous devez apprendre en premier.
 
-Les trois chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter.
+Les trois chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter. Pour retenir ces lignes au-delà du prochain tournoi, suivez la méthode de notre guide pour [apprendre une ouverture aux échecs](/blog/apprendre-une-ouverture-aux-echecs/).
 
 ::opening-chapter{id="basics"}
 Ce chapitre ne tient qu'en un ordre de coups, mais tout le reste en dépend. Le fou sort en f4 avant que e3 ne ferme sa diagonale. Si vous jouez e3 d'abord, le fou c1 reste enfermé derrière la chaîne de pions. Vous avez alors une position solide, mais ce n'est plus un Londres : la pièce qui devait soutenir Ce5 et surveiller l'aile roi n'y participe pas.

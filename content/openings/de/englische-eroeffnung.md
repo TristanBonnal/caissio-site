@@ -29,7 +29,7 @@ related:
 
 Sie passt zu Positionsspielern, die flexible, langsame Stellungen mögen und der schweren Theorie von 1.e4 und 1.d4 aus dem Weg gehen wollen. Fallen sind selten, forcierte Abspiele auch. Dafür musst du verstehen, was du tust: Englisch spielt man nach Plan, nicht nach Zügen. Wenn du Partien magst, die durch besseres Stellungsverständnis entschieden werden statt durch Vorbereitung, passt sie gut.
 
-Die fünf Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest.
+Die fünf Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest. Wie du diese Abspiele auch nach dem nächsten Turnier noch am Brett parat hast, zeigt unser Leitfaden [Eine Schacheröffnung lernen](/de/blog/schacheroeffnung-lernen/).
 
 ::opening-chapter{id="basics"}
 Dieses Kapitel legt die Grundstruktur gegen 1...e5 fest: 2.Sc3, 3.Sf3 und 4.g3. Der Springer c3 hält d5, der Springer f3 greift e5 an, und das Fianchetto bereitet Lg2 vor. Dann kommt die Rochade und eine Wahl zwischen dem Vorstoß d4 und Spiel am Damenflügel.

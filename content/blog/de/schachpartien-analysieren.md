@@ -1,6 +1,6 @@
 ---
-title: "Schachpartien analysieren: eine Methode"
-description: "Erst allein, dann die kritischen Momente, die Eröffnung, die Engine und ein bis drei notierte Lehren: eine Routine von 20 Minuten für jede Partie."
+title: "Schachpartien analysieren in 20 Minuten"
+description: "Die Engine zeigt dir, wo du verloren hast, nie warum. Eine Routine in fünf Schritten, Engine zuletzt, damit derselbe Fehler nicht wiederkommt."
 date: "2026-12-08"
 takeaways:
   - "Nutze die Methode für die Partien, die zählen: Langpartien, Vereinspartien und die Blitzpartien, die eine konkrete Frage offen gelassen haben."

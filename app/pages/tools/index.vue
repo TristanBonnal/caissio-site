@@ -8,9 +8,11 @@ definePageMeta({
 const { t, locale } = useI18n()
 const localePath = useLocalePath()
 
-const [{ data: intro }, { data: pages }] = await Promise.all([
+const [{ data: intro }, { data: pages }, { data: start }] = await Promise.all([
   useAsyncData(`tools-intro-${locale.value}`, () => queryCollection(pageCollectionFor(locale.value)).path('/tools').first()),
   useAsyncData(`tools-${locale.value}`, () => queryCollection(toolCollectionFor(locale.value)).select('path', 'name', 'summary').all()),
+  // Where to start, after the tools (seo-content-boost D4).
+  useAsyncData(`tools-start-${locale.value}`, () => queryCollection(pageCollectionFor(locale.value)).path('/tools-start').first()),
 ])
 
 // In the order of toolKeys: which opening, its name, the training week, the rating.
@@ -49,5 +51,9 @@ useSchemaOrg([
         </NuxtLink>
       </li>
     </ul>
+
+    <section v-if="start" data-hub-start class="mt-16 max-w-3xl">
+      <ContentRenderer :value="start" class="prose-site" />
+    </section>
   </div>
 </template>

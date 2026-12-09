@@ -29,7 +29,7 @@ Contra 1.e4, a Francesa responde ...e6 e depois ...d5. As pretas montam uma estr
 
 Ela combina com quem gosta de posições fechadas e estratégicas, com contrajogo, e não se incomoda com um bispo menos ativo. As partidas raramente são simétricas e raramente são calmas: as brancas ganham espaço, as pretas atacam o que elas construíram. Se você prefere derrubar um centro a sustentar um, está no lugar certo.
 
-Os cinco capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar.
+Os cinco capítulos abaixo seguem o repertório pronto do Caïssio, na mesma ordem: para cada um, a linha, a posição-chave, as notas do app, e depois o plano e o erro a evitar. Para não dar branco nessas linhas depois do próximo torneio, siga o método do nosso guia sobre [como aprender uma abertura de xadrez](/pt-br/blog/como-aprender-uma-abertura-de-xadrez/).
 
 ::opening-chapter{id="basics"}
 Este capítulo mostra o reflexo de toda a Francesa: quando as brancas avançam para e5, ...c5 na hora. O peão de d4 é a base da cadeia, e é ali que ela é mais frágil. ...Cc6 traz um segundo atacante, e ...Db6 vai trazer um terceiro. Toda a variante do avanço se joga nessa conta: quantos atacantes em d4, quantos defensores.

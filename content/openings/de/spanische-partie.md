@@ -29,7 +29,7 @@ Nach 1.e4 e5 2.Sf3 Sc6 3.Lb5 greift der Läufer den Springer an, der e5 deckt. E
 
 Sie passt zu Spielern, die lange, strategische Partien mögen und mehr Theorie als im Italienischen hinnehmen. Dafür ist sie seit weit über einem Jahrhundert die Eröffnung der besten Spieler der Welt: Jede Idee wurde gespielt und kommentiert, und du findest sie in Partien, die du nachspielen und aus denen du lernen kannst. Wenn du schon Italienisch spielst und Schwarz zu leicht ausgleicht, ist Spanisch der nächste Schritt.
 
-Die sechs Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest.
+Die sechs Kapitel unten folgen dem fertigen Repertoire von Caïssio in derselben Reihenfolge: für jedes das Abspiel, die Schlüsselstellung, die Notizen der App, dann der Plan und der Fehler, den du meiden solltest. Wie du diese Abspiele auch nach dem nächsten Turnier noch am Brett parat hast, zeigt unser Leitfaden [Eine Schacheröffnung lernen](/de/blog/schacheroeffnung-lernen/).
 
 ::opening-chapter{id="basics"}
 Gegen 3...a6, die Morphy-Verteidigung, hält 4.La4 den Läufer auf der Diagonale des Springers. Der Tausch auf c6 bleibt für später verfügbar, im richtigen Moment.

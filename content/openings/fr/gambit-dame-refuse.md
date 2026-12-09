@@ -30,7 +30,7 @@ Contre 1.d4 d5 2.c4, les noirs refusent le pion avec 2...e6. Le pion d5 est tenu
 
 Elle convient aux joueurs classiques et solides, qui font confiance à une structure saine et aiment égaliser d'abord, puis jouer. Des générations de champions du monde l'ont jouée, et elle reste une des défenses les plus sûres contre 1.d4. Vous ne gagnerez pas en vingt coups. Vous arriverez au milieu de partie sans faiblesse, avec un plan clair.
 
-Les cinq chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter.
+Les cinq chapitres ci-dessous suivent le répertoire prêt de Caïssio, dans le même ordre : pour chacun, la ligne, la position clé, les notes de l'application, puis le plan et l'erreur à éviter. Pour retenir ces lignes au-delà du prochain tournoi, suivez la méthode de notre guide pour [apprendre une ouverture aux échecs](/blog/apprendre-une-ouverture-aux-echecs/).
 
 ::opening-chapter{id="basics"}
 Ce chapitre pose l'entrée la plus classique : 3.Cc3 Cf6 4.Fg5 Fe7. Le fou g5 cloue le cavalier f6, qui défend d5. ...Fe7 rompt le clouage : si les blancs prennent en f6, le fou reprend et la structure reste intacte.

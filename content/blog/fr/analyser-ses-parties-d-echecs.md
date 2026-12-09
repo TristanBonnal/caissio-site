@@ -1,6 +1,6 @@
 ---
-title: "Analyser ses parties d'échecs : la méthode"
-description: "Seul d'abord, puis les moments critiques, l'ouverture, le moteur, et une à trois leçons notées : une routine de 20 minutes pour apprendre de chaque partie."
+title: "Analyser ses parties d'échecs en 20 minutes"
+description: "Le moteur vous dit où vous avez perdu, jamais pourquoi. Une routine en cinq étapes, sans moteur d'abord, pour que la même erreur ne revienne pas."
 date: "2026-12-04"
 takeaways:
   - "Gardez la méthode pour les parties qui comptent : parties longues, parties de club, et les blitz qui vous laissent un doute précis."
