@@ -12,6 +12,8 @@ const blogSchema = z.object({
   takeaways: z.array(z.string().max(160)).min(3).max(5),
   // A study (publish-opening-depth-study D6): its aggregates file in content/data/, without .json.
   study: z.string().optional(),
+  // Common questions after the body (seo-quick-wins D3), so far on the guide on learning an opening.
+  faq: z.array(z.object({ q: z.string(), a: z.string() })).min(3).max(5).optional(),
 })
 
 // An opening page (add-opening-pages D2): its prose in Markdown, with one
@@ -44,6 +46,8 @@ const toolSchema = z.object({
 const pageSchema = z.object({
   title: z.string(),
   updated: z.string(),
+  // Common questions after the page (seo-quick-wins D4), so far on the openings hub's guide.
+  faq: z.array(z.object({ q: z.string(), a: z.string() })).min(3).max(5).optional(),
 })
 
 function blogCollection(locale: string) {

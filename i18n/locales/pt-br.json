@@ -373,6 +373,7 @@
   },
   "blog": {
     "title": "Guias para melhorar no xadrez",
+    "questions": "Perguntas frequentes",
     "intro": "Aberturas, análise de partidas, plano de treino: métodos de enxadrista para enxadrista, prontos para a sua próxima partida.",
     "readingTime": "{minutes} min de leitura",
     "published": "Publicado em {date}",

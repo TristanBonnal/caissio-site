@@ -1,7 +1,8 @@
 ---
-title: "How to improve at chess: a weekly plan"
-description: "Games, tactics, openings, endgames, analysis: how to split a week of chess training so that every game you lose turns into a lesson."
+title: "How to improve at chess: a weekly training plan"
+description: "You play every day and your rating won't move? A weekly plan of games, tactics, openings, endgames and analysis, so that each loss teaches you something."
 date: "2026-12-04"
+updated: "2026-12-09"
 takeaways:
   - "Learn from games long enough to think, rapid or long club games, and analyse every one of them."
   - "Do tactics a little every day: fifteen minutes daily beats two hours on Sunday."

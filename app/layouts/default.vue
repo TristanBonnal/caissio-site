@@ -10,6 +10,9 @@ useSchemaOrg([
     'description': t('meta.organizationDescription'),
     'sameAs': [`https://play.google.com/store/apps/details?id=${playStore.packageName}`, ...app.profiles],
   }),
+  // The brand as visitors type it, without the diaeresis (seo-quick-wins D1); merged into the
+  // page language's WebSite node by its @id.
+  defineWebSite({ alternateName: 'Caissio' }),
 ])
 </script>
 

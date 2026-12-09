@@ -1,7 +1,8 @@
 ---
 title: "Besser Schach spielen: ein Wochenplan"
-description: "Partien, Taktik, Eröffnungen, Endspiele, Analyse: wie du deine Trainingszeit aufteilst, damit aus deinen Partien Lektionen werden."
+description: "Du spielst jeden Tag und deine Wertung steht still? Partien, Taktik, Eröffnungen, Endspiele, Analyse: ein Wochenplan, damit du aus jeder Niederlage lernst."
 date: "2026-12-08"
+updated: "2026-12-09"
 takeaways:
   - "Lerne aus Partien, die lang genug zum Nachdenken sind, Schnellschach oder Langpartien im Verein, und analysiere jede davon."
   - "Mach jeden Tag ein bisschen Taktik: täglich fünfzehn Minuten schlagen zwei Stunden am Sonntag."

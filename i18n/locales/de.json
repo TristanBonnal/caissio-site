@@ -373,6 +373,7 @@
   },
   "blog": {
     "title": "Besser Schach spielen: die Ratgeber",
+    "questions": "Häufige Fragen",
     "intro": "Eröffnungen, Partieanalyse, ein Trainingsplan: Methoden von einem Vereinsspieler für andere, bereit für deine nächste Partie.",
     "readingTime": "{minutes} Min. Lesezeit",
     "published": "Veröffentlicht am {date}",

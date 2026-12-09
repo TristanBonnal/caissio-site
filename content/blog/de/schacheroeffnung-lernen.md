@@ -1,13 +1,23 @@
 ---
-title: "Eine Schacheröffnung lernen (und behalten)"
+title: "Schacheröffnungen lernen und behalten"
 description: "Wenige Abspiele wählen, jeden Zug verstehen, ganze Varianten lernen und im richtigen Moment wiederholen: eine Methode, die du diese Woche anfangen kannst."
 date: "2026-12-08"
+updated: "2026-12-09"
 takeaways:
   - "Fang klein an: mit Schwarz eine Antwort auf 1.e4 und eine auf 1.d4, mit Weiß ein erster Zug, gewählt nach den Stellungen, die dir liegen."
   - "Kenne die Idee hinter jedem Zug und den Plan fürs Mittelspiel: Sie bringen dich zurück ins Abspiel, wenn das Gedächtnis aussetzt."
   - "Lerne ganze Varianten ab dem ersten Zug und spiel sie aus dem Kopf nach, statt einzelne Stellungen auswendig zu lernen."
   - "Wiederhole jedes Abspiel kurz bevor du es vergessen würdest: am nächsten Tag, dann in immer größeren Abständen."
   - "Teste das Abspiel in Partien: Jede Stelle, an der die Partie deine Vorbereitung verlassen hat, ist das Nächste, was du lernst."
+faq:
+  - q: "Wie merkt man sich Schacheröffnungen, ohne sie auswendig zu lernen?"
+    a: "Verbinde jeden Zug mit seiner Idee und spiel ganze Varianten aus dem Gedächtnis nach, vom ersten Zug an, und prüf jede Antwort. Einen Zug, den du erklären kannst, findest du wieder, wenn das Gedächtnis aussetzt; ein Zug, den du als Zeichenkette gelernt hast, ist beim ersten Abweichen des Gegners weg. Zehn Minuten am Tag bringen mehr als ein ganzer Abend."
+  - q: "Wie viele Eröffnungen sollte man kennen?"
+    a: "Weniger, als du denkst. Mit Weiß einen ersten Zug. Mit Schwarz eine Antwort auf 1.e4 und eine auf 1.d4. Mit diesen drei Eröffnungen spielst du jede Partie in Stellungen, die du kennst. Nimm eine weitere erst dazu, wenn diese in deinen Partien halten."
+  - q: "Wie lange dauert es, eine Eröffnung zu lernen?"
+    a: "Kürzer, als man meint, denn Partien verlassen die Theorie früh. In unserer Studie mit 5,2 Millionen lichess-Partien vom November 2026 verlässt die Hälfte der Partien die Theorie starker Spieler bis Zug 4 von 1000 bis 1999 und bis Zug 6 ab 2200. Ein paar Abende reichen für die ersten Züge; sie zu behalten braucht regelmäßige Wiederholung."
+  - q: "Wie oft sollte man seine Eröffnungen wiederholen?"
+    a: "Kurz bevor du eine Linie vergisst: am nächsten Tag, ein paar Tage später, dann in immer längeren Abständen. Eine Linie, die sitzt, rückt weiter weg; eine, die danebengeht, kommt bald wieder. Ein Algorithmus wie FSRS, den Caïssio nutzt, berechnet diesen Termin für jeden Zug."
 translationKey: "guide-opening"
 ---
 

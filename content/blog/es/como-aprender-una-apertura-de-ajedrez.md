@@ -1,13 +1,23 @@
 ---
-title: "Cómo aprender una apertura de ajedrez"
+title: "Cómo aprender aperturas de ajedrez sin olvidarlas"
 description: "Elegir pocas líneas, entender cada jugada, aprender variantes enteras y repasarlas en el momento justo: un método para aplicar desde esta semana."
 date: "2026-12-04"
+updated: "2026-12-09"
 takeaways:
   - "Empieza con poco: con negras, una respuesta a 1.e4 y otra a 1.d4; con blancas, una primera jugada, según las posiciones que te gustan."
   - "Entiende la idea de cada jugada y el plan del medio juego: te devuelven a la línea cuando la memoria falla."
   - "Aprende variantes enteras desde la primera jugada y repítelas de memoria, en lugar de posiciones sueltas."
   - "Repasa cada línea justo antes de olvidarla: al día siguiente y luego con intervalos cada vez más largos."
   - "Pruébala en partidas: cada punto donde la partida sale de tu preparación es lo próximo que debes aprender."
+faq:
+  - q: "¿Cómo memorizar las aperturas sin aprenderlas de carrerilla?"
+    a: "Une cada jugada a su idea y repite las variantes enteras de memoria, desde la primera jugada, comprobando cada respuesta. Una jugada que sabes explicar vuelve cuando falla la memoria; una jugada aprendida como una ristra de símbolos se pierde en cuanto el rival se desvía. Diez minutos al día rinden más que una tarde entera."
+  - q: "¿Cuántas aperturas hay que saber?"
+    a: "Menos de las que crees. Con blancas, una primera jugada. Con negras, una respuesta a 1.e4 y otra a 1.d4. Con esas tres aperturas juegas todas tus partidas en posiciones conocidas. Añade otra solo cuando estas aguanten en tus partidas."
+  - q: "¿Cuánto se tarda en aprender una apertura?"
+    a: "Menos de lo que parece, porque las partidas salen pronto de la teoría. En nuestro estudio de 5,2 millones de partidas de lichess de noviembre de 2026, la mitad de las partidas sale del libro de los jugadores fuertes en la jugada 4 o antes de 1000 a 1999, y en la 6 desde 2200. Unas pocas tardes cubren las primeras jugadas; conservarlas exige repasos regulares."
+  - q: "¿Cada cuánto hay que repasar las aperturas?"
+    a: "Justo antes de olvidar cada línea: al día siguiente, unos días después y luego a intervalos cada vez más largos. Una línea que aciertas se aleja; una que fallas vuelve pronto. Un algoritmo como FSRS, el que usa Caïssio, calcula esa fecha para cada jugada."
 translationKey: "guide-opening"
 ---
 

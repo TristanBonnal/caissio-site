@@ -1,7 +1,8 @@
 ---
 title: "Progresser aux échecs : un plan pour la semaine"
-description: "Jouer, tactique, ouvertures, finales, analyse : comment répartir votre temps d'entraînement pour que vos parties deviennent des leçons."
+description: "Vous jouez tous les jours et votre classement stagne ? Parties, tactique, ouvertures, finales, analyse : un plan pour la semaine où chaque défaite sert."
 date: "2026-12-04"
+updated: "2026-12-09"
 takeaways:
   - "Apprenez sur des parties assez longues pour réfléchir, en rapide ou en partie longue, et analysez chacune d'elles."
   - "Faites de la tactique un peu chaque jour : un quart d'heure quotidien vaut mieux que deux heures le dimanche."

@@ -1,7 +1,7 @@
 import { readFile, readdir } from 'node:fs/promises'
 import { join } from 'node:path'
 import { hubIntroFaults, openingFaults } from './opening-content.mjs'
-import { hubStartFaults, hubStartLinks } from './hub-content.mjs'
+import { guideQuestionFaults, hubGuideFaults, hubOpeningPaths, hubStartFaults, hubStartLinks } from './hub-content.mjs'
 import { staleComparisonWarning } from './comparison-content.mjs'
 import { studyFaults } from './study-content.mjs'
 import { toolFaults, toolsCoverageFaults } from './tool-content.mjs'
@@ -143,6 +143,24 @@ for (const locale of Object.keys(messagesByLocale)) {
     errors.push(...hubStartFaults(file, markdown, hubStartLinks(hub, locale)))
     for (const phrase of avoidedPhrases(markdown, avoidByLocale[locale] ?? [])) errors.push(`${file}: uses "${phrase}", avoided by the voice guide`)
   }
+}
+
+// The guide at the end of each openings hub, and the learning guide's questions (seo-quick-wins).
+const openingFiles = await markdownFiles(join(contentDir, 'openings'))
+for (const locale of Object.keys(messagesByLocale)) {
+  const file = join(contentDir, 'pages', locale, 'openings-guide.md')
+  const markdown = await readFile(file, 'utf8').catch(() => null)
+  if (markdown === null) {
+    errors.push(`${file}: missing, the openings hub has no guide in ${locale}`)
+    continue
+  }
+  const slugs = openingFiles.filter(path => path.split('/').at(-2) === locale).map(path => path.split('/').at(-1).replace(/.md$/, ''))
+  errors.push(...hubGuideFaults(file, markdown, hubOpeningPaths(locale, slugs)))
+  for (const phrase of avoidedPhrases(markdown, avoidByLocale[locale] ?? [])) errors.push(`${file}: uses "${phrase}", avoided by the voice guide`)
+}
+for (const file of await markdownFiles(join(contentDir, 'blog'))) {
+  const markdown = await readFile(file, 'utf8')
+  if (frontmatterField(markdown, 'translationKey') === 'guide-opening') errors.push(...guideQuestionFaults(file, markdown))
 }
 
 const changelogFile = process.env.CHANGELOG_FILE ?? 'app/data/changelog.json'

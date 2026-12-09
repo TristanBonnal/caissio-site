@@ -47,7 +47,11 @@ useSeoMeta({
 })
 defineOgImage('Card', { title: article.value.title, subtitle: 'caissio.app' })
 
+// An article with common questions (seo-quick-wins D3) is also a FAQPage, as the opening pages.
+const questions = article.value.faq ?? []
+
 useSchemaOrg([
+  ...(questions.length ? [defineWebPage({ '@type': ['WebPage', 'FAQPage'] })] : []),
   defineArticle({
     '@type': 'BlogPosting',
     'headline': article.value.title,
@@ -85,6 +89,7 @@ useSchemaOrg([
       { name: article.value.title, item: articleUrl },
     ],
   }),
+  ...questions.map(item => defineQuestion({ name: item.q, acceptedAnswer: item.a })),
 ])
 </script>
 
@@ -126,6 +131,8 @@ useSchemaOrg([
         </li>
       </ul>
     </section>
+
+    <CommonQuestions v-if="questions.length" :title="t('blog.questions')" :items="questions" heading-id="questions-title" />
 
     <aside class="card mt-16 flex max-w-3xl flex-col items-start gap-4 p-6 sm:flex-row sm:items-center sm:p-8">
       <div class="flex-1">

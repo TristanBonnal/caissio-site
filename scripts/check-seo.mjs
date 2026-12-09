@@ -233,6 +233,60 @@ export function hubStartFaults(pages, paths) {
   })
 }
 
+const SITE_ALTERNATE_NAME = 'Caissio'
+
+/** A page whose JSON-LD has no `WebSite` with the alternate name Caissio (seo-quick-wins D5). */
+export function siteNameFaults(html) {
+  const nodes = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)].flatMap((match) => {
+    try {
+      const data = JSON.parse(match[1])
+      return [data, ...(data['@graph'] ?? [])]
+    }
+    catch {
+      return []
+    }
+  })
+  const named = nodes.some(node => [node['@type']].flat().includes('WebSite') && [node.alternateName].flat().includes(SITE_ALTERNATE_NAME))
+  return named ? [] : [`WebSite has no alternateName "${SITE_ALTERNATE_NAME}"`]
+}
+
+const HUB_QUESTIONS_MIN = 3
+const HUB_QUESTIONS_MAX = 5
+
+function sectionHtml(html, marker) {
+  return new RegExp(`<section\\b[^>]*\\b${marker}\\b[^>]*>([\\s\\S]*?)<\\/section>`, 'i').exec(html)?.[1]
+}
+
+/**
+ * The openings hubs (seo-quick-wins D5) whose guide is missing or does not link each opening page
+ * of the hub, or whose questions are fewer than 3 or more than 5.
+ * @param {{ path: string, html: string }[]} pages
+ * @param {string[]} hubs
+ */
+export function hubGuideFaults(pages, hubs) {
+  const byPath = new Map(pages.map(page => [page.path, page]))
+  return hubs.flatMap((hub) => {
+    const name = `${hub} (${pathLocale(hub)})`
+    const page = byPath.get(hub)
+    if (!page) return [`${name}: not built, it should have a hub guide`]
+    const faults = []
+    const guide = sectionHtml(page.html, 'data-hub-guide')
+    if (guide === undefined) {
+      faults.push(`${name}: no hub guide`)
+    }
+    else {
+      const linked = new Set([...guide.matchAll(/<a\b[^>]*\shref="([^"#][^"]*)"/gi)].map(match => new URL(decodeEntities(match[1]), SITE).pathname))
+      const openingPages = pages.map(entry => entry.path).filter(path => path.startsWith(hub) && /^[^/]+\/$/.test(path.slice(hub.length)))
+      faults.push(...openingPages.filter(path => !linked.has(path)).map(path => `${name}: hub guide does not link ${path}`))
+    }
+    const questions = [...(sectionHtml(page.html, 'data-hub-questions') ?? '').matchAll(/<h3\b/gi)].length
+    if (questions < HUB_QUESTIONS_MIN || questions > HUB_QUESTIONS_MAX) {
+      faults.push(`${name}: ${questions} hub questions, ${HUB_QUESTIONS_MIN} to ${HUB_QUESTIONS_MAX} expected`)
+    }
+    return faults
+  })
+}
+
 async function main() {
   const publicDirectory = fileURLToPath(new URL('../.output/public/', import.meta.url))
   const index = await readFile(`${publicDirectory}sitemap_index.xml`, 'utf8')
@@ -253,12 +307,13 @@ async function main() {
     const head = parseHead(html)
     if (titles.has(head.title)) errors.push(`${path}: same title as ${titles.get(head.title)}`)
     titles.set(head.title, path)
-    errors.push(...[...pageFaults(entry.loc, head, html), ...sitemapFaults(entry, head)].map(fault => `${path}: ${fault}`))
+    errors.push(...[...pageFaults(entry.loc, head, html), ...sitemapFaults(entry, head), ...siteNameFaults(html)].map(fault => `${path}: ${fault}`))
   }
   const tools = ['fr', ...localePrefixes].flatMap(locale => toolKeys.map(tool => ({ tool, locale, path: toolPath(tool, locale) })))
   errors.push(...orphanToolFaults(pages, tools))
   errors.push(...unlinkedOpeningFaults(pages, openingHubs))
   errors.push(...clusterLinkFaults(pages, openingGuides, openingHubs))
+  errors.push(...hubGuideFaults(pages, openingHubs))
   errors.push(...hubStartFaults(pages, Object.entries(toolsPages).flatMap(([locale, path]) => [path, `${localeHome(locale)}blog/`])))
 
   if (errors.length) {
