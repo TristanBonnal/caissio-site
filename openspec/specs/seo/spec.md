@@ -28,6 +28,10 @@ Every page SHALL have a unique `title` of at most 60 characters ending with "Ca�
 - **WHEN** `/de/` renders
 - **THEN** its title is at most 60 characters, contains "Schacheröffnungen" within its first 40 characters and ends with "Caïssio"
 
+#### Scenario: Descriptions of the live pages
+- **WHEN** `/en/whats-new/`, `/en/blog/how-to-improve-at-chess/` and `/pt-br/blog/como-melhorar-no-xadrez/` render
+- **THEN** each meta description has 120 to 160 characters
+
 ### Requirement: Headings
 Every page SHALL have exactly one `h1` and headings that do not skip a level.
 
@@ -104,11 +108,15 @@ The site SHALL publish `/sitemap.xml` listing every indexable page in every lang
 - **THEN** the sitemap lists it in each language it exists in
 
 ### Requirement: Images
-Every content image SHALL have a localized `alt` text describing what the screen shows, explicit width and height, modern formats (AVIF or WebP with a fallback) and responsive sizes; images below the fold SHALL load lazily and the hero phone image SHALL load eagerly with high priority.
+Every content image SHALL have a localized `alt` text describing what the screen shows, explicit width and height, modern formats (AVIF or WebP with a fallback) and responsive sizes; images below the fold SHALL load lazily and the hero phone image SHALL load eagerly with high priority. A chess diagram SHALL have an `alt` text in the page language that names the opening and the moves leading to the position shown.
 
 #### Scenario: Screenshot markup
 - **WHEN** a feature screenshot renders
 - **THEN** its `img` has `alt`, `width`, `height`, `loading="lazy"` and a `srcset`
+
+#### Scenario: Diagram on the French openings hub
+- **WHEN** `/ouvertures/` renders
+- **THEN** the Caro-Kann entry's diagram has an `alt` that contains "Caro-Kann" and "1.e4 c6", and none of the hub's 12 diagrams has an empty `alt`
 
 ### Requirement: Keywords per language
 Each language's home page SHALL cover, in its title, `h1`, subtitle, feature titles or FAQ, the launch plan's keywords translated: chess openings, opening repertoire, spaced repetition, FSRS, Stockfish, lichess, PGN.
@@ -197,3 +205,47 @@ The site SHALL serve, at `https://caissio.app/BingSiteAuth.xml`, the verificatio
 #### Scenario: Not a page
 - **WHEN** the sitemaps are read
 - **THEN** none of them lists `/BingSiteAuth.xml`
+
+### Requirement: Description length check
+The release build SHALL fail, naming the page and the length, on a page in the sitemap whose meta description is missing or outside 120 to 160 characters.
+
+#### Scenario: Short description stops the build
+- **GIVEN** an article whose meta description has 115 characters
+- **WHEN** the release build runs its SEO check
+- **THEN** the check fails and names the article's path and "115 characters"
+
+### Requirement: One URL per page for crawlers
+Links in the site's pages SHALL NOT point to URLs of the site that differ from another linked URL only by their query string, so that crawlers find each page at one address. The feedback form SHALL still learn which page the visitor came from.
+
+#### Scenario: Feedback link in the footer
+- **WHEN** any page renders, for example `/es/blog/`
+- **THEN** its footer's feedback link points to `/es/feedback/` with no query string, and the built site holds no link to a URL containing `?from=`
+
+#### Scenario: Source page still reported
+- **GIVEN** a visitor reading `/es/blog/` who follows the footer's feedback link and sends a message
+- **WHEN** the maintainer receives it
+- **THEN** the e-mail states `/es/blog/` as the page the visitor came from
+
+### Requirement: Opening guide cluster links
+In each language, the guide on learning an opening SHALL be linked from the main text of the home page, the openings hub, the tools page, the blog listing and every opening page. A link counts only inside a sentence of the main content: links in the header, the footer and navigation lists (such as an opening page's related list) do not count. Each link sits in a sentence about learning or keeping lines, never in a list of links.
+
+#### Scenario: Opening page
+- **WHEN** `/es/aperturas/defensa-francesa/` renders
+- **THEN** the paragraph that introduces its chapters links to `/es/blog/como-aprender-una-apertura-de-ajedrez/`
+
+#### Scenario: Home page
+- **WHEN** `/de/` renders
+- **THEN** the "learning" feature links to `/de/blog/schacheroeffnung-lernen/` in the same tab
+
+### Requirement: Cluster and hub check
+The release build SHALL fail, naming the page and the language, when a page listed in "Opening guide cluster links" has no link to the guide of its language in its main text outside navigation lists, and when the tools page or the blog listing of a language has no "where to start" section with at least two links.
+
+#### Scenario: Link removed from an opening page
+- **GIVEN** the Portuguese Caro-Kann page no longer links to `/pt-br/blog/como-aprender-uma-abertura-de-xadrez/` in its text, only in its related list
+- **WHEN** the release build runs its SEO check
+- **THEN** the check fails and names `/pt-br/aberturas/defesa-caro-kann/` and the guide
+
+#### Scenario: Hub paragraph missing
+- **GIVEN** the English tools page renders no "where to start" section
+- **WHEN** the release build runs its SEO check
+- **THEN** the check fails and names `/en/tools/`

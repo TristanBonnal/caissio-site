@@ -7,11 +7,15 @@ Give each ready-made repertoire of the app a page that players searching for tha
 ## Requirements
 
 ### Requirement: Openings hub
-The site SHALL publish an openings hub at `/ouvertures/`, `/en/openings/`, `/es/aperturas/` and `/pt-br/aberturas/`, linked as translations, with one `h1`, an introduction of 150 to 300 words on choosing an opening that links to the guide on learning an opening and to the opening quiz, and the 12 ready-made repertoires in two groups: White openings and Black openings.
+The site SHALL publish an openings hub at `/ouvertures/`, `/en/openings/`, `/es/aperturas/`, `/pt-br/aberturas/` and `/de/eroeffnungen/`, linked as translations, with one `h1`, an introduction of 150 to 300 words on choosing an opening that links to the guide on learning an opening and to the opening quiz, and the 12 ready-made repertoires in two groups: White openings and Black openings.
 
 #### Scenario: Hub in Spanish
 - **WHEN** a visitor opens `/es/aperturas/`
 - **THEN** they see a group of six White openings and a group of six Black openings, each linking to a page under `/es/aperturas/`
+
+#### Scenario: Hub in German
+- **WHEN** a visitor opens `/de/eroeffnungen/`
+- **THEN** they see the 12 openings in two groups, each linking to its page under `/de/eroeffnungen/`
 
 #### Scenario: Groups follow the app
 - **WHEN** the hub renders in any language
@@ -121,3 +125,11 @@ On German opening pages and the German hub, the repertoires' names, one-line ide
 #### Scenario: German note shown
 - **WHEN** the German Caro-Kann page renders its advance variation
 - **THEN** the main line uses German piece letters (K D T L S) and the note under it is the German translation of the app's note
+
+### Requirement: Hub lists every opening page
+Each openings hub SHALL link, inside its main content, every opening page written in its language, and the release build SHALL fail, naming the page, on an opening page its hub does not link.
+
+#### Scenario: Hub that lists nothing stops the build
+- **GIVEN** a build whose German hub links none of the German opening pages
+- **WHEN** the release build runs its SEO check
+- **THEN** the check fails and names each of the 12 German opening pages
