@@ -71,3 +71,33 @@ The server SHALL keep visit records with the visitor's IP address anonymised (IP
 #### Scenario: Log retention
 - **WHEN** the server's access logs are inspected
 - **THEN** no full IP address appears and no record is older than 7 days
+
+### Requirement: Image media types
+Every image SHALL be sent with a `Content-Type` matching its content, whatever its file name: `image/avif` for AVIF, `image/webp` for WebP, `image/png` for PNG, `image/svg+xml` for SVG.
+
+#### Scenario: Resized screenshot in AVIF
+- **WHEN** `https://caissio.app/_ipx/f_avif&q_80&s_280x607/screens/fr/home.png` is requested
+- **THEN** it answers 200 with `Content-Type: image/avif`
+
+#### Scenario: Resized screenshot in WebP
+- **WHEN** `https://caissio.app/_ipx/f_webp&q_80&s_280x607/screens/fr/home.png` is requested
+- **THEN** it answers 200 with `Content-Type: image/webp`
+
+#### Scenario: Original PNG
+- **WHEN** `https://caissio.app/logo-512.png` is requested
+- **THEN** it answers 200 with `Content-Type: image/png`
+
+### Requirement: Directory URLs only
+A request whose path ends in `/index.html` SHALL answer a 301 redirect to the same path without `index.html`, query string kept, so that each page has one URL. The directory URL itself SHALL keep answering 200 with the page.
+
+#### Scenario: Home page file
+- **WHEN** a visitor opens `https://caissio.app/index.html`
+- **THEN** they receive a 301 to `https://caissio.app/`, and `https://caissio.app/` answers 200
+
+#### Scenario: Page in a language
+- **WHEN** a visitor opens `https://caissio.app/en/blog/index.html?x=1`
+- **THEN** they receive a 301 to `https://caissio.app/en/blog/?x=1`
+
+#### Scenario: Other HTML files untouched
+- **WHEN** a visitor opens `https://caissio.app/404.html` or `https://caissio.app/feedback/unavailable.html`
+- **THEN** no redirect is sent

@@ -24,7 +24,7 @@
 ## 5. Integration
 
 - [x] 5.1 Lint, typecheck, `npm test` and `npm run build:release` green (the 2 study parser failures on Windows line endings that `main` already has excepted, and named in the PR); `/`, `/es/blog/`, `/es/feedback/` (opened from the footer) and `/ouvertures/` checked in a browser at 375 px and 1440 px, with no console or CSP error (locally the OG image prerender times out, so the build ran with OG images skipped; CI builds them)
-- [ ] 5.2 After merge and publication, the maintainer runs `deploy/setup.sh caissio-deploy.pub` as root on the server; then verify `curl -sI "https://caissio.app/_ipx/f_avif&q_80&s_280x607/screens/fr/home.png"` answers `Content-Type: image/avif`, and the WebP URL `image/webp`
+- [x] 5.2 After merge and publication, the maintainer runs `deploy/setup.sh caissio-deploy.pub` as root on the server; then verify `curl -sI "https://caissio.app/_ipx/f_avif&q_80&s_280x607/screens/fr/home.png"` answers `Content-Type: image/avif`, and the WebP URL `image/webp` (done 2026-12-09: AVIF, WebP and PNG answer their own types)
 
 ## Workflow follow-up
 
