@@ -1,5 +1,5 @@
 ---
-title: "¿Qué app usar para aprender aperturas?"
+title: "Mejores apps para aprender aperturas de ajedrez"
 description: "Caïssio, Chessable, Chessbook, Listudy y Chess Prep Pro comparadas en diez criterios: plataformas, gratis, precios, repasos, sin conexión. Con fuentes."
 date: "2026-12-08"
 updated: "2026-12-08"

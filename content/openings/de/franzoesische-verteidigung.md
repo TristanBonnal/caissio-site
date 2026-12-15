@@ -56,7 +56,7 @@ Gegen 4.Lg5 ist die Burn-Variante die einfachste Wahl: ...dxe4 gibt das Zentrum 
 ::opening-chapter{id="tarrasch"}
 Gegen 3.Sd2 trifft ...c5 sofort d4, bevor Weiß sich einrichtet. Nach 4.exd5 vermeidet das Zurückschlagen mit der Dame den isolierten Bauern, den ...exd5 hinterlassen würde. Die Dame wird von Springer und Läufer gejagt, aber die Struktur von Schwarz bleibt gesund: Der Bauer e6 bleibt im Zentrum, und Schwarz behält eine Bauernmehrheit am Königsflügel.
 
-Der typische Fehler ist, die Dame dorthin zu stellen, wo Sc3 oder Lc4 sie mit Tempo angreift. Folge dem Weg der App: d5, dann d6. Von dort steht die Dame sicher und beobachtet e5. Dann kommen ...Sf6, ...Sc6, ...a6 gegen Lb5 oder Sb5, dann ...Dc7 und ...Ld6.
+Der typische Fehler ist, die Dame dorthin zu stellen, wo Sc3 oder Lc4 sie mit Tempo angreift. Folge dem Weg der App: d5, dann d6. Von dort steht die Dame sicher und beobachtet e5. Dann kommen ...Sf6, ...Sc6, ...a6 gegen Lb5 oder Sb5, dann ...Dc7 und ...Ld6. Verwechsle diese Tarrasch-Variante, 3.Sd2, nicht mit der Tarrasch-Verteidigung, 3...c5 im [Abgelehnten Damengambit](/de/eroeffnungen/abgelehntes-damengambit/).
 ::
 
 ::opening-chapter{id="frenchExchange"}

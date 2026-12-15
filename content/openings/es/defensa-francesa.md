@@ -56,7 +56,7 @@ Contra 4.Ag5, la variante Burn es la opción más sencilla: ...dxe4 cede el cent
 ::opening-chapter{id="tarrasch"}
 Contra 3.Cd2, ...c5 golpea d4 de inmediato, antes de que las blancas se asienten. Tras 4.exd5, recapturar con la dama evita el peón aislado que dejaría ...exd5. La dama será hostigada por el caballo y el alfil, pero la estructura negra queda sana: el peón de e6 sigue en el centro, y las negras conservan una mayoría de peones en el flanco de rey.
 
-El error típico es poner la dama donde Cc3 o Ac4 la atacan ganando tiempo. Sigue la ruta de la app: d5, y luego d6. Desde ahí, la dama está a salvo y vigila e5. Después vienen ...Cf6, ...Cc6, ...a6 para impedir Ab5 o Cb5, y luego ...Dc7 y ...Ad6.
+El error típico es poner la dama donde Cc3 o Ac4 la atacan ganando tiempo. Sigue la ruta de la app: d5, y luego d6. Desde ahí, la dama está a salvo y vigila e5. Después vienen ...Cf6, ...Cc6, ...a6 para impedir Ab5 o Cb5, y luego ...Dc7 y ...Ad6. No confundas esta variante Tarrasch, 3.Cd2, con la defensa Tarrasch, 3...c5 en el [Gambito de Dama Rehusado](/es/aperturas/gambito-de-dama-rehusado/).
 ::
 
 ::opening-chapter{id="frenchExchange"}

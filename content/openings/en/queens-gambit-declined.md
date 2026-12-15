@@ -18,6 +18,8 @@ faq:
     a: "It's ...h6 followed by ...Ne4 against the Bg5 pin. The knight offers a trade of dark-squared bishops, then of knights on c3. Two pairs of minor pieces come off, Black's position breathes, and after ...exd5 the c8 bishop finally has a diagonal."
   - q: "Queen's Gambit Declined or Slav?"
     a: "Both hold d5. In the Slav, ...c6 keeps the c8 bishop's diagonal open towards f5, but the c-pawn has already moved once, and ...c5 costs an extra tempo. In the Queen's Gambit Declined, ...e6 shuts that bishop in, but the structure is sturdier and ...c5 stays available. Solidity and classical plans: the Declined. An active bishop: the Slav."
+  - q: "What is the Tarrasch Defense?"
+    a: "It's 1.d4 d5 2.c4 e6 3.Nc3 c5: Black hits the centre at once instead of playing ...Nf6 and ...Be7. After 4.cxd5 exd5, Black often ends up with an isolated d-pawn, in exchange for open lines and free pieces. It's a fighting choice, and the isolated pawn can become a target. The ready-made repertoire plays the more solid 3...Nf6 and the Lasker Defense instead, so the Tarrasch isn't in it."
 related:
   - "queens_gambit"
   - "london"
