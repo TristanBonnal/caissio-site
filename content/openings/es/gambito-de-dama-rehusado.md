@@ -18,6 +18,8 @@ faq:
     a: "Es ...h6 y luego ...Ce4 contra la clavada Ag5. El caballo ofrece el cambio de los alfiles de casillas oscuras, y después el de los caballos en c3. Desaparecen dos parejas de piezas menores, la posición negra respira y, tras ...exd5, el alfil de c8 tiene por fin una diagonal."
   - q: "¿Gambito de Dama Rehusado o eslava?"
     a: "Las dos sostienen d5. En la Eslava, ...c6 deja abierta la diagonal del alfil de c8 hacia f5, pero el peón c ya avanzó una casilla, y ...c5 cuesta un tiempo más. En el Gambito de Dama Rehusado, ...e6 encierra a ese alfil, pero la estructura es más sólida y ...c5 sigue disponible. Solidez y planes clásicos: el Rehusado. Un alfil activo: la Eslava."
+  - q: "¿Qué es la defensa Tarrasch?"
+    a: "Es 1.d4 d5 2.c4 e6 3.Cc3 c5: las negras golpean el centro de inmediato, en vez de jugar ...Cf6 y ...Ae7. Tras 4.cxd5 exd5, suelen quedarse con un peón d aislado, a cambio de líneas abiertas y piezas libres. Es una elección de lucha, y el peón aislado puede convertirse en un blanco. El repertorio listo juega el sólido 3...Cf6 y la defensa Lasker, así que la Tarrasch no está en él."
 related:
   - "queens_gambit"
   - "london"

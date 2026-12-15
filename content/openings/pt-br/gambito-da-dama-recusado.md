@@ -18,6 +18,8 @@ faq:
     a: "É ...h6 e depois ...Ce4 contra a cravada Bg5. O cavalo oferece a troca dos bispos de casas escuras, e depois a dos cavalos em c3. Saem dois pares de peças menores, a posição preta respira e, depois de ...exd5, o bispo de c8 finalmente tem uma diagonal."
   - q: "Gambito da Dama Recusado ou eslava?"
     a: "As duas sustentam d5. Na Eslava, ...c6 deixa aberta a diagonal do bispo de c8 rumo a f5, mas o peão c já andou uma casa, e ...c5 custa um tempo a mais. No Gambito da Dama Recusado, ...e6 prende esse bispo, mas a estrutura é mais sólida e ...c5 continua disponível. Solidez e planos clássicos: o Recusado. Um bispo ativo: a Eslava."
+  - q: "O que é a defesa Tarrasch?"
+    a: "É 1.d4 d5 2.c4 e6 3.Cc3 c5: as pretas atacam o centro na hora, em vez de jogar ...Cf6 e ...Be7. Depois de 4.cxd5 exd5, costumam ficar com um peão d isolado, em troca de linhas abertas e peças livres. É uma escolha de luta, e o peão isolado pode virar alvo. O repertório pronto joga o sólido 3...Cf6 e a defesa Lasker, então a Tarrasch não está nele."
 related:
   - "queens_gambit"
   - "london"

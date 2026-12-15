@@ -56,7 +56,7 @@ Against 4.Bg5, the Burn Variation is the simplest choice: ...dxe4 gives up the c
 ::opening-chapter{id="tarrasch"}
 Against 3.Nd2, ...c5 hits d4 at once, before White settles in. After 4.exd5, taking back with the queen avoids the isolated pawn that ...exd5 would leave. The queen will be chased by the knight and the bishop, but Black's structure stays sound: the e6 pawn stays in the centre, and Black keeps a kingside pawn majority.
 
-The typical mistake is putting the queen where Nc3 or Bc4 hits it with tempo. Follow the app's route: d5, then d6. From there, the queen is safe and watches e5. Then come ...Nf6, ...Nc6, ...a6 to stop Bb5 or Nb5, then ...Qc7 and ...Bd6.
+The typical mistake is putting the queen where Nc3 or Bc4 hits it with tempo. Follow the app's route: d5, then d6. From there, the queen is safe and watches e5. Then come ...Nf6, ...Nc6, ...a6 to stop Bb5 or Nb5, then ...Qc7 and ...Bd6. Don't confuse this Tarrasch Variation, 3.Nd2, with the Tarrasch Defense, 3...c5 in the [Queen's Gambit Declined](/en/openings/queens-gambit-declined/).
 ::
 
 ::opening-chapter{id="frenchExchange"}

@@ -1,5 +1,5 @@
 ---
-title: "Quelle appli pour apprendre ses ouvertures ?"
+title: "Meilleures applis pour apprendre ses ouvertures"
 description: "Caïssio, Chessable, Chessbook, Listudy et Chess Prep Pro comparés sur dix critères : plateformes, gratuit, prix, révisions, hors ligne. Faits sourcés."
 date: "2026-12-08"
 updated: "2026-12-08"

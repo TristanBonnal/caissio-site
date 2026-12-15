@@ -82,4 +82,4 @@ Na prática, no Caïssio:
 
 O SM-2 continua sendo uma regra boa e simples. O FSRS é um modelo: a cada momento ele estima a probabilidade de você lembrar de um lance, e se adapta à sua memória. Com dados públicos, ele prevê melhor que o SM-2 para quase todos os usuários. Para um repertório de algumas centenas de lances, é a diferença entre revisar o que o calendário manda e revisar o que você está mesmo prestes a esquecer.
 
-As duas abordagens aparecem nos apps de aberturas: nosso comparativo [Qual app usar para aprender aberturas?](/pt-br/blog/apps-para-aprender-aberturas-de-xadrez/) mostra como cinco deles agendam as revisões.
+As duas abordagens aparecem nos apps de aberturas: nosso comparativo [Melhores apps para aprender aberturas de xadrez](/pt-br/blog/apps-para-aprender-aberturas-de-xadrez/) mostra como cinco deles agendam as revisões.

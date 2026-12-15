@@ -1,5 +1,5 @@
 ---
-title: "Welche App zum Eröffnungen lernen?"
+title: "Die besten Apps, um Schacheröffnungen zu lernen"
 description: "Caïssio, Chessable, Chessbook, Listudy und Chess Prep Pro im Vergleich: Plattformen, Gratis-Umfang, Preise, Wiederholung, offline. Jede Angabe mit Quelle."
 date: "2026-12-08"
 updated: "2026-12-08"

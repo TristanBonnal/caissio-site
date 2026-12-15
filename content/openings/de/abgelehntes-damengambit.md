@@ -18,6 +18,8 @@ faq:
     a: "Das ist ...h6 mit anschließendem ...Se4 gegen die Fesselung Lg5. Der Springer bietet den Tausch der schwarzfeldrigen Läufer an, dann der Springer auf c3. Zwei Paar Leichtfiguren gehen vom Brett, die schwarze Stellung atmet auf, und nach ...exd5 hat der Läufer c8 endlich eine Diagonale."
   - q: "Abgelehntes Damengambit oder Slawisch?"
     a: "Beide halten d5. Im Slawischen hält ...c6 die Diagonale des Läufers c8 nach f5 offen, aber der c-Bauer hat schon einmal gezogen, und ...c5 kostet ein Tempo mehr. Im Abgelehnten Damengambit sperrt ...e6 diesen Läufer ein, dafür ist die Struktur robuster, und ...c5 bleibt möglich. Solidität und klassische Pläne: das Abgelehnte. Ein aktiver Läufer: Slawisch."
+  - q: "Was ist die Tarrasch-Verteidigung?"
+    a: "Das ist 1.d4 d5 2.c4 e6 3.Sc3 c5: Schwarz greift das Zentrum sofort an, statt ...Sf6 und ...Le7 zu spielen. Nach 4.cxd5 exd5 bleibt Schwarz oft ein isolierter d-Bauer, dafür gibt es offene Linien und freies Figurenspiel. Eine kämpferische Wahl, und der isolierte Bauer kann zur Zielscheibe werden. Das fertige Repertoire spielt stattdessen das solide 3...Sf6 und die Lasker-Verteidigung, die Tarrasch ist darin nicht enthalten."
 related:
   - "queens_gambit"
   - "london"

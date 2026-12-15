@@ -56,7 +56,7 @@ Contre 4.Fg5, la variante Burn est le choix le plus simple : ...dxe4 cède le c
 ::opening-chapter{id="tarrasch"}
 Contre 3.Cd2, ...c5 frappe d4 tout de suite, avant que les blancs ne s'installent. Après 4.exd5, la reprise de la dame évite le pion isolé que donnerait ...exd5. La dame sera chassée par le cavalier et par le fou, mais la structure noire reste saine : les noirs gardent le pion e6 au centre, et une majorité de pions à l'aile roi.
 
-L'erreur type est de placer la dame là où Cc3 ou Fc4 l'attaquent avec gain de temps. Suivez la route de l'application : d5, puis d6. De là, la dame est à l'abri et surveille e5. Ensuite viennent ...Cf6, ...Cc6, ...a6 pour empêcher Fb5 ou Cb5, puis ...Dc7 et ...Fd6.
+L'erreur type est de placer la dame là où Cc3 ou Fc4 l'attaquent avec gain de temps. Suivez la route de l'application : d5, puis d6. De là, la dame est à l'abri et surveille e5. Ensuite viennent ...Cf6, ...Cc6, ...a6 pour empêcher Fb5 ou Cb5, puis ...Dc7 et ...Fd6. Ne confondez pas cette variante Tarrasch, 3.Cd2, avec la défense Tarrasch, 3...c5 dans le [gambit Dame refusé](/ouvertures/gambit-dame-refuse/).
 ::
 
 ::opening-chapter{id="frenchExchange"}

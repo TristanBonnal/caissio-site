@@ -18,6 +18,8 @@ faq:
     a: "C'est ...h6 puis ...Ce4 contre le clouage Fg5. Le cavalier propose l'échange des fous, puis celui des cavaliers en c3. Deux paires de pièces mineures disparaissent, la position noire respire, et après ...exd5 le fou c8 a enfin une diagonale."
   - q: "Gambit Dame refusé ou défense slave ?"
     a: "Les deux tiennent d5. Dans la slave, ...c6 laisse au fou c8 la diagonale vers f5, mais le pion c a déjà avancé d'une case, et ...c5 coûte un temps de plus. Dans le gambit Dame refusé, ...e6 enferme ce fou, mais la structure est plus solide et ...c5 reste possible. Solidité et plans classiques : le refusé. Fou actif : la slave."
+  - q: "Qu'est-ce que la défense Tarrasch ?"
+    a: "C'est 1.d4 d5 2.c4 e6 3.Cc3 c5 : les noirs frappent le centre tout de suite, au lieu de jouer ...Cf6 et ...Fe7. Après 4.cxd5 exd5, ils héritent souvent d'un pion d isolé, en échange de lignes ouvertes et de pièces libres. C'est un choix de combat, et le pion isolé peut devenir une cible. Le répertoire prêt joue plutôt le solide 3...Cf6 et la défense Lasker : la Tarrasch n'y figure pas."
 related:
   - "queens_gambit"
   - "london"

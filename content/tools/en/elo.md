@@ -1,5 +1,5 @@
 ---
-title: "FIDE Elo calculator: rating change and performance"
+title: "FIDE rating calculator: Elo change and performance"
 description: "Enter your rating, your K factor and your games: get each game's expected score, your rating change and your performance, by FIDE's own tables."
 name: "Elo calculator"
 summary: "Enter your rating, your K factor and your results to get your rating change and your performance, by the FIDE tables."
@@ -17,7 +17,7 @@ faq:
 
 ## The FIDE method, step by step
 
-This calculator follows the FIDE Rating Regulations effective from 1 March 2024, with the amendment that applies from 1 October 2025. It uses the regulations' own tables, not an approximate formula.
+This FIDE rating calculator follows FIDE's Rating Regulations effective from 1 March 2024, with the amendment that applies from 1 October 2025. It uses the regulations' own tables, not an approximate formula.
 
 1. **Expected score.** For each game, the rating difference between you and your opponent gives your expected score, read from table 8.1.2: 0.50 between equals, 0.64 for a player 100 points above, 0.76 at 200 points.
 2. **The 400-point rule.** For a player rated under 2650, a difference of more than 400 points counts as 400. Since October 2025, players rated 2650 or more use the real difference.
