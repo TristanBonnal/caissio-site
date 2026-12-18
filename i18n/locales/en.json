@@ -98,7 +98,7 @@
           "The whole variation, from the key move",
           "Visual, sound and haptic feedback"
         ],
-        "alt": "Training screen: variations to learn and to review, recent and hard variations"
+        "alt": "Training screen: variations to learn and to review, hard variations and moves"
       },
       "gamesSchedule": {
         "kicker": "Your games count",
@@ -240,9 +240,6 @@
         "label": "Daily review and learning",
         "free": "100 moves learnt and 100 reviewed a day",
         "pro": "Unlimited"
-      },
-      "recent": {
-        "label": "Recent variations"
       },
       "repertoires": {
         "label": "Repertoires, PGN and lichess import, export"

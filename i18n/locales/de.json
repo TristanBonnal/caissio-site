@@ -98,7 +98,7 @@
           "Die ganze Variante, ab dem Schlüsselzug",
           "Rückmeldung per Bild, Ton und Vibration"
         ],
-        "alt": "Trainingsbildschirm: Varianten zum Lernen und Wiederholen, letzte und schwierige Varianten"
+        "alt": "Trainingsbildschirm: Varianten zum Lernen und Wiederholen, schwierige Varianten und Züge"
       },
       "gamesSchedule": {
         "kicker": "Deine Partien zählen",
@@ -240,9 +240,6 @@
         "label": "Tägliches Wiederholen und Lernen",
         "free": "100 gelernte und 100 wiederholte Züge pro Tag",
         "pro": "Unbegrenzt"
-      },
-      "recent": {
-        "label": "Letzte Varianten"
       },
       "repertoires": {
         "label": "Repertoires, Import aus PGN und lichess, Export"

@@ -98,7 +98,7 @@
           "A variante inteira, a partir do lance-chave",
           "Retorno visual, sonoro e tátil"
         ],
-        "alt": "Tela Treino: variantes para aprender e revisar, variantes recentes e difíceis"
+        "alt": "Tela Treino: variantes para aprender e revisar, variantes e lances difíceis"
       },
       "gamesSchedule": {
         "kicker": "Suas partidas contam",
@@ -240,9 +240,6 @@
         "label": "Revisão e aprendizado diários",
         "free": "100 lances aprendidos e 100 revisados por dia",
         "pro": "Ilimitados"
-      },
-      "recent": {
-        "label": "Variantes recentes"
       },
       "repertoires": {
         "label": "Repertórios, importação PGN e lichess, exportação"

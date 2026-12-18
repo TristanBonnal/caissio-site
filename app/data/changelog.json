@@ -1,5 +1,35 @@
 [
   {
+    "version": "1.1.1",
+    "date": "2026-12-19",
+    "notes": {
+      "fr": [
+        "Un répertoire tout fait s'ouvre dès son ajout, prêt à apprendre",
+        "Les leçons de finales écrivent les coups dans la notation choisie, et une finale n'attend plus longtemps une réponse de lichess",
+        "Éditeur de position : une image partagée remplace la position en cours, et toucher un rappel ne ferme plus l'éditeur",
+        "Le mode « Variantes récentes » disparaît : les nouvelles variantes s'apprennent avec la carte du jour"
+      ],
+      "en": [
+        "A ready-made repertoire opens as soon as it is added, ready to learn",
+        "Endgame lessons write their moves in the notation you chose, and an endgame no longer waits long for lichess to answer",
+        "Position editor: a shared image replaces the position in progress, and tapping a reminder no longer closes the editor",
+        "The \"Recent variations\" mode is gone: new variations are learned with the daily card"
+      ],
+      "es": [
+        "Un repertorio listo se abre en cuanto lo añades, preparado para aprender",
+        "Las lecciones de finales escriben las jugadas en la notación elegida, y un final ya no espera mucho la respuesta de lichess",
+        "Editor de posiciones: una imagen compartida reemplaza la posición en curso, y tocar un recordatorio ya no cierra el editor",
+        "El modo «Variantes recientes» desaparece: las variantes nuevas se aprenden con la tarjeta del día"
+      ],
+      "pt-br": [
+        "Um repertório pronto abre assim que é adicionado, pronto para aprender",
+        "As lições de finais escrevem os lances na notação escolhida, e um final não espera mais tanto a resposta do lichess",
+        "Editor de posições: uma imagem compartilhada substitui a posição atual, e tocar num lembrete não fecha mais o editor",
+        "O modo \"Variantes recentes\" sai: as variantes novas são aprendidas com o cartão do dia"
+      ]
+    }
+  },
+  {
     "version": "1.1.0",
     "date": "2026-12-18",
     "notes": {

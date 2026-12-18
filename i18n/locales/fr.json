@@ -98,7 +98,7 @@
           "La variante entière, depuis le coup clé",
           "Retours visuels, sonores et haptiques"
         ],
-        "alt": "Écran Entraînement : variantes à apprendre et à réviser, variantes récentes et difficiles"
+        "alt": "Écran Entraînement : variantes à apprendre et à réviser, variantes et coups difficiles"
       },
       "gamesSchedule": {
         "kicker": "Vos parties comptent",
@@ -240,9 +240,6 @@
         "label": "Révision et apprentissage quotidiens",
         "free": "100 coups appris et 100 révisés par jour",
         "pro": "Illimités"
-      },
-      "recent": {
-        "label": "Variantes récentes"
       },
       "repertoires": {
         "label": "Répertoires, import PGN et lichess, export"

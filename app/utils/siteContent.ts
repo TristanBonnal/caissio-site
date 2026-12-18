@@ -61,7 +61,6 @@ export interface ComparisonRow {
 // Mirrors the app repo: openspec/specs/pro-subscription/spec.md ("Free core", "Pro features listed").
 export const comparisonRows: ComparisonRow[] = [
   { id: 'daily', free: 'text', pro: 'text' },
-  { id: 'recent', free: 'included', pro: 'included' },
   { id: 'repertoires', free: 'included', pro: 'included' },
   { id: 'starters', free: 'included', pro: 'included' },
   { id: 'explorer', free: 'included', pro: 'included' },

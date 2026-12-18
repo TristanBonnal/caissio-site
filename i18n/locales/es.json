@@ -98,7 +98,7 @@
           "La variante entera, desde la jugada clave",
           "Respuesta visual, sonora y háptica"
         ],
-        "alt": "Pantalla Entrenamiento: variantes por aprender y por repasar, variantes recientes y difíciles"
+        "alt": "Pantalla Entrenamiento: variantes por aprender y por repasar, variantes y jugadas difíciles"
       },
       "gamesSchedule": {
         "kicker": "Tus partidas cuentan",
@@ -240,9 +240,6 @@
         "label": "Repaso y aprendizaje diarios",
         "free": "100 jugadas aprendidas y 100 repasadas al día",
         "pro": "Ilimitados"
-      },
-      "recent": {
-        "label": "Variantes recientes"
       },
       "repertoires": {
         "label": "Repertorios, importación PGN y lichess, exportación"
