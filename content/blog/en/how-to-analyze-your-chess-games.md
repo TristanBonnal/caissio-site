@@ -2,12 +2,13 @@
 title: "How to analyse your chess games in 20 minutes"
 description: "The engine shows where you lost, never why. A five-step routine, engine last, so the mistake from last night's blitz doesn't come back next week."
 date: "2026-12-04"
+updated: "2026-12-18"
 takeaways:
   - "Keep the method for the games that count: slow games, club games, and the blitz games that left you with a specific doubt."
   - "Replay the game alone first and write down what you were thinking, before the engine tells you anything."
   - "Mark the critical moments, then check where the game left your opening prep, and why."
   - "Only then switch on the engine, and sort its verdicts: mistakes seen, blind spots, false alarms."
-  - "Finish by writing down one to three lessons, by theme: they decide what you train next."
+  - "Finish with one to three lessons, by theme: over ten games, the ones that keep coming back decide what you train next."
 translationKey: "guide-analysis"
 ---
 
@@ -62,7 +63,7 @@ Your opponent has just left theory with a dubious move that leaves e5 undefended
 
 <p class="caption">After 7...Nf3 mate: the bishop on e2 is pinned and the king has no square left.</p>
 
-This is the trap of the [Blackburne Shilling Gambit](https://en.wikipedia.org/wiki/Blackburne_Shilling_Gambit). Simple moves such as 4.Nxd4 leave White with a good game.
+This is the trap of the [Blackburne Shilling Gambit](https://en.wikipedia.org/wiki/Blackburne_Shilling_Gambit). Simple moves such as 4.Nxd4 leave White with a good game. It is one of the [most played chess opening traps](/en/blog/chess-opening-traps/), worth knowing from both sides of the board.
 
 If you fell for it, the lesson is not "learn this trap". It is broader: when your opponent leaves the book, ask what their move threatens before you take what it leaves hanging. And the correct line goes into your repertoire, so that next time you play it without thinking. To learn it and keep it, see our method on [how to learn a chess opening](/en/blog/how-to-learn-a-chess-opening/).
 
@@ -86,7 +87,19 @@ Finish with one to three lessons, a sentence each, sorted by theme:
 - "In rook endgames my king stays too far away." (endgames)
 - "I play fast in positions I think I know." (clock)
 
-One lesson on its own does not say much. Over ten games, the themes that keep coming back become your training plan: if hanging pieces show up three times, you need tactics puzzles, not a new opening. Our plan on [how to improve at chess](/en/blog/how-to-improve-at-chess/) shows where they fit in the week.
+One lesson on its own does not say much. Over ten games, the themes that keep coming back become your training plan: if hanging pieces show up three times, you need tactics puzzles, not a new opening. If it's rook endgames, go back to the [essential endgames](/en/blog/essential-chess-endgames/), in order. Our plan on [how to improve at chess](/en/blog/how-to-improve-at-chess/) shows where they fit in the week.
+
+## Track the mistakes that keep coming back
+
+One lesson per game is a start. The real gain comes when you see the same mistake return from one game to the next. For that, always give it the same name: "hanging piece", "fork", "king left in the centre". After ten games, count, and ask three questions:
+
+- **Which theme costs you most?** Opening, tactics, strategy or endgame: that is where your training hours go.
+- **When in the game?** Points lost before move 20 aren't trained like those lost after move 40.
+- **With how much time on the clock?** A move played too fast, a long think that goes wrong and time trouble each need a different fix.
+
+Then replay the position just before each mistake and look for the right move. It is the most useful tactics exercise there is: it comes from your games, not from a book.
+
+In Caïssio, you name each mistake from a catalogue of 30 errors in four themes, opening, tactics, strategy and endgame, and add your own. Analysing a game stays free. With Pro, the analyses summary does the counting: the share of mistakes you had spotted blind over your last 5 games, the points lost by theme, by ranges of 10 moves and by time spent, then your 5 costliest mistakes. A mistake missing from your last 10 games is marked mastered. A training session replays the positions before your mistakes, those you missed last time first.
 
 ## The routine in short
 

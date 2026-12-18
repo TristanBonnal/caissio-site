@@ -2,12 +2,13 @@
 title: "Como analisar suas partidas de xadrez"
 description: "O motor mostra onde você perdeu, nunca o porquê. Uma rotina de cinco passos, com o motor por último, para o mesmo erro não voltar na semana seguinte."
 date: "2026-12-04"
+updated: "2026-12-18"
 takeaways:
   - "Guarde o método para as partidas que contam: partidas lentas, de clube e os blitz que deixaram uma dúvida concreta."
   - "Repasse a partida primeiro sem o motor e anote o que você pensava, antes que ele diga qualquer coisa."
   - "Marque os momentos críticos e depois veja onde a partida saiu da sua preparação, e por quê."
   - "Só então ligue o motor e separe os veredictos: erros vistos, pontos cegos e falsos alarmes."
-  - "Termine anotando de uma a três lições por tema: são elas que decidem o que você vai treinar depois."
+  - "Termine anotando de uma a três lições por tema: em dez partidas, as que se repetem decidem o que você vai treinar."
 translationKey: "guide-analysis"
 ---
 
@@ -62,7 +63,7 @@ O adversário acabou de sair da teoria com um lance duvidoso, que deixa e5 sem d
 
 <p class="caption">Depois de 7...Cf3 mate: o bispo de e2 está cravado e o rei não tem casa.</p>
 
-É a armadilha do [Gambito Blackburne Shilling](https://pt.wikipedia.org/wiki/Gambito_Blackburne_Shilling). Lances simples, como 4.Cxd4, deixam as brancas com uma boa partida.
+É a armadilha do [Gambito Blackburne Shilling](https://pt.wikipedia.org/wiki/Gambito_Blackburne_Shilling). Lances simples, como 4.Cxd4, deixam as brancas com uma boa partida. Ela está entre as [armadilhas de abertura mais jogadas](/pt-br/blog/armadilhas-de-abertura-no-xadrez/), e vale conhecê-las dos dois lados do tabuleiro.
 
 Se você caiu nela, a lição não é "decorar essa armadilha". É mais ampla: quando o adversário sai da teoria, pergunte o que o lance dele ameaça antes de pegar o que ele deixa. E a linha correta entra no seu repertório, para que da próxima vez você jogue sem pensar. Para aprender e não esquecer, veja nosso método para [aprender uma abertura de xadrez](/pt-br/blog/como-aprender-uma-abertura-de-xadrez/).
 
@@ -86,7 +87,19 @@ Termine com uma a três lições, uma frase cada, organizadas por tema:
 - "Nos finais de torres, meu rei fica longe demais." (finais)
 - "Jogo rápido as posições que acho que conheço." (relógio)
 
-Uma lição sozinha não diz muita coisa. Em dez partidas, os temas que se repetem viram o seu plano de treino: se peças penduradas aparecem três vezes, o que você precisa é de exercícios de tática, não de uma abertura nova. Nosso plano para [melhorar no xadrez](/pt-br/blog/como-melhorar-no-xadrez/) mostra como encaixá-los na semana.
+Uma lição sozinha não diz muita coisa. Em dez partidas, os temas que se repetem viram o seu plano de treino: se peças penduradas aparecem três vezes, o que você precisa é de exercícios de tática, não de uma abertura nova. Se forem os finais de torres, volte aos [finais essenciais](/pt-br/blog/finais-de-xadrez-essenciais/), na ordem. Nosso plano para [melhorar no xadrez](/pt-br/blog/como-melhorar-no-xadrez/) mostra como encaixá-los na semana.
+
+## Acompanhar os erros que se repetem
+
+Uma lição por partida é um começo. O ganho de verdade vem quando você vê o mesmo erro voltar de uma partida para outra. Para isso, dê sempre o mesmo nome a ele: "peça pendurada", "garfo", "rei no centro". Depois de dez partidas, conte e faça três perguntas:
+
+- **Qual tema custa mais caro?** Abertura, tática, estratégia ou final: é para lá que vão suas horas de treino.
+- **Em que momento da partida?** Pontos perdidos antes do lance 20 não se treinam como os perdidos depois do lance 40.
+- **Com quanto tempo no relógio?** Um lance rápido demais, uma longa reflexão que dá errado e o apuro de tempo pedem remédios diferentes.
+
+Depois, repita a posição logo antes de cada erro e procure o lance certo. É o exercício de tática mais útil que existe: ele vem das suas partidas, não de um livro.
+
+No Caïssio, você dá nome a cada erro a partir de um catálogo de 30 erros em quatro temas, abertura, tática, estratégia e final, e acrescenta os seus. Analisar uma partida continua grátis. Com o Pro, o resumo das análises faz as contas: a parte dos erros que você tinha visto às cegas nas suas 5 últimas partidas, os pontos perdidos por tema, por faixas de 10 lances e pelo tempo gasto, e os seus 5 erros mais caros. Um erro que não aparece nas suas 10 últimas partidas passa a dominado. Um treino repete as posições anteriores aos seus erros, primeiro as que você errou da última vez.
 
 ## A rotina em resumo
 

@@ -2,12 +2,13 @@
 title: "Schachpartien analysieren in 20 Minuten"
 description: "Die Engine zeigt dir, wo du verloren hast, nie warum. Eine Routine in fünf Schritten, Engine zuletzt, damit derselbe Fehler nicht wiederkommt."
 date: "2026-12-08"
+updated: "2026-12-18"
 takeaways:
   - "Nutze die Methode für die Partien, die zählen: Langpartien, Vereinspartien und die Blitzpartien, die eine konkrete Frage offen gelassen haben."
   - "Spiel die Partie zuerst allein nach und schreib auf, was du gedacht hast, bevor die Engine dir irgendetwas sagt."
   - "Markiere die kritischen Momente und prüfe dann, wo die Partie deine Eröffnungsvorbereitung verlassen hat, und warum."
   - "Erst danach die Engine, und ihre Urteile sortieren: erkannte Fehler, blinde Flecken, Fehlalarme."
-  - "Schreib zum Schluss ein bis drei Lehren nach Motiv auf: Sie bestimmen, was du als Nächstes trainierst."
+  - "Schreib zum Schluss ein bis drei Lehren nach Motiv auf: Über zehn Partien bestimmen die wiederkehrenden, was du als Nächstes trainierst."
 translationKey: "guide-analysis"
 ---
 
@@ -62,7 +63,7 @@ Dein Gegner hat die Theorie gerade mit einem zweifelhaften Zug verlassen, der e5
 
 <p class="caption">Nach 7...Sf3 matt: Der Läufer auf e2 ist gefesselt, und der König hat kein Feld mehr.</p>
 
-Das ist die Falle des [Blackburne-Shilling-Gambits](https://en.wikipedia.org/wiki/Blackburne_Shilling_Gambit). Einfache Züge wie 4.Sxd4 lassen Weiß gut stehen.
+Das ist die Falle des [Blackburne-Shilling-Gambits](https://en.wikipedia.org/wiki/Blackburne_Shilling_Gambit). Einfache Züge wie 4.Sxd4 lassen Weiß gut stehen. Sie gehört zu den [meistgespielten Eröffnungsfallen](/de/blog/eroeffnungsfallen-schach/), und du solltest sie von beiden Seiten des Bretts kennen.
 
 Bist du hineingetappt, lautet die Lehre nicht „lern diese Falle“. Sie ist breiter: Verlässt dein Gegner das Buch, frag dich, was sein Zug droht, bevor du nimmst, was er stehen lässt. Und das richtige Abspiel kommt in dein Repertoire, damit du es beim nächsten Mal ohne Nachdenken spielst. Wie du es lernst und behältst, steht in unserer Methode, [wie man eine Schacheröffnung lernt](/de/blog/schacheroeffnung-lernen/).
 
@@ -86,7 +87,19 @@ Zum Schluss ein bis drei Lehren, je ein Satz, sortiert nach Motiv:
 - „Im Turmendspiel bleibt mein König zu weit weg.“ (Endspiel)
 - „Ich ziehe schnell in Stellungen, die ich zu kennen glaube.“ (Uhr)
 
-Eine einzelne Lehre sagt wenig. Über zehn Partien werden die Motive, die immer wiederkommen, zu deinem Trainingsplan: Tauchen dreimal hängende Figuren auf, brauchst du Taktikaufgaben, keine neue Eröffnung. Unser Plan, [wie man besser Schach spielt](/de/blog/besser-schach-spielen/), zeigt, wo sie in der Woche hingehören.
+Eine einzelne Lehre sagt wenig. Über zehn Partien werden die Motive, die immer wiederkommen, zu deinem Trainingsplan: Tauchen dreimal hängende Figuren auf, brauchst du Taktikaufgaben, keine neue Eröffnung. Sind es Turmendspiele, nimm dir die [wichtigsten Endspiele](/de/blog/schach-endspiele-lernen/) der Reihe nach vor. Unser Plan, [wie man besser Schach spielt](/de/blog/besser-schach-spielen/), zeigt, wo sie in der Woche hingehören.
+
+## Fehler verfolgen, die immer wiederkommen
+
+Eine Lehre pro Partie ist ein Anfang. Richtig viel bringt es erst, wenn du denselben Fehler von Partie zu Partie wiederkommen siehst. Dafür gibst du ihm immer denselben Namen: „hängende Figur“, „Gabel“, „König in der Mitte“. Nach zehn Partien zählst du nach und stellst dir drei Fragen:
+
+- **Welches Motiv kostet dich am meisten?** Eröffnung, Taktik, Strategie oder Endspiel: Dorthin gehen deine Trainingsstunden.
+- **Wann in der Partie?** Punkte, die vor dem 20. Zug verloren gehen, trainierst du anders als die nach dem 40.
+- **Mit wie viel Zeit auf der Uhr?** Ein zu schnell gespielter Zug, eine lange Überlegung, die schiefgeht, und Zeitnot brauchen jeweils ein anderes Mittel.
+
+Dann spielst du die Stellung kurz vor jedem Fehler nach und suchst den richtigen Zug. Das ist die nützlichste Taktikübung überhaupt: Sie stammt aus deinen Partien, nicht aus einem Buch.
+
+In Caïssio benennst du jeden Fehler aus einem Katalog von 30 Fehlern in vier Motiven, Eröffnung, Taktik, Strategie und Endspiel, und ergänzt eigene. Eine Partie zu analysieren bleibt gratis. Mit Pro rechnet die Analyse-Übersicht für dich nach: der Anteil der Fehler, die du in deinen letzten 5 Partien blind erkannt hast, die verlorenen Punkte nach Motiv, nach Abschnitten von 10 Zügen und nach verbrauchter Zeit, dann deine 5 teuersten Fehler. Ein Fehler, der in deinen letzten 10 Partien nicht mehr vorkommt, gilt als gemeistert. Ein Training spielt die Stellungen vor deinen Fehlern nach, die beim letzten Mal verpassten zuerst.
 
 ## Die Routine in Kürze
 

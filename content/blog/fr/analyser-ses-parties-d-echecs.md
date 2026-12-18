@@ -2,12 +2,13 @@
 title: "Analyser ses parties d'échecs en 20 minutes"
 description: "Le moteur vous dit où vous avez perdu, jamais pourquoi. Une routine en cinq étapes, sans moteur d'abord, pour que la même erreur ne revienne pas."
 date: "2026-12-04"
+updated: "2026-12-18"
 takeaways:
   - "Gardez la méthode pour les parties qui comptent : parties longues, parties de club, et les blitz qui vous laissent un doute précis."
   - "Rejouez d'abord la partie sans le moteur et notez ce que vous pensiez, avant qu'il ne dise quoi que ce soit."
   - "Marquez les moments critiques, puis regardez où la partie est sortie de votre prépa, et pourquoi."
   - "Ensuite seulement, le moteur : triez ses verdicts en erreurs vues, angles morts et fausses alertes."
-  - "Terminez par une à trois leçons, classées par thème : elles décident de ce que vous travaillerez ensuite."
+  - "Terminez par une à trois leçons, classées par thème : sur dix parties, celles qui reviennent décident de ce que vous travaillerez."
 translationKey: "guide-analysis"
 ---
 
@@ -62,7 +63,7 @@ L'adversaire vient de sortir de la théorie avec un coup douteux, qui laisse e5 
 
 <p class="caption">Après 7...Cf3 mat : le fou e2 est cloué, le roi n'a plus de case.</p>
 
-C'est le piège du [gambit Blackburne](https://fr.wikipedia.org/wiki/Gambit_Blackburne), dit aussi gambit du shilling. Des coups simples, comme 4.Cxd4, laissent pourtant les blancs avec une bonne partie.
+C'est le piège du [gambit Blackburne](https://fr.wikipedia.org/wiki/Gambit_Blackburne), dit aussi gambit du shilling. Des coups simples, comme 4.Cxd4, laissent pourtant les blancs avec une bonne partie. Il fait partie des [pièges d'ouverture les plus joués](/blog/pieges-d-ouverture-aux-echecs/) : mieux vaut les connaître des deux côtés de l'échiquier.
 
 Si vous êtes tombé dedans, la leçon n'est pas « apprendre ce piège ». Elle est plus large : quand l'adversaire sort du livre, demandez-vous ce que son coup menace avant de prendre ce qu'il laisse. Et la ligne correcte rejoint votre répertoire, pour que la prochaine fois vous la jouiez sans réfléchir. Pour l'apprendre et la retenir, voyez notre méthode pour [apprendre une ouverture aux échecs](/blog/apprendre-une-ouverture-aux-echecs/).
 
@@ -86,7 +87,19 @@ Terminez par une à trois leçons, une phrase chacune, rangées par thème :
 - « Dans les finales de tours, mon roi reste trop loin. » (finale)
 - « Je joue vite les positions que je crois connaître. » (pendule)
 
-Une leçon isolée ne dit pas grand-chose. Sur dix parties, les thèmes qui reviennent deviennent votre plan d'entraînement : si les pièces en prise reviennent trois fois, ce sont des exercices de tactique qu'il vous faut, pas une nouvelle ouverture. Notre plan pour [progresser aux échecs](/blog/progresser-aux-echecs/) explique comment les placer dans la semaine.
+Une leçon isolée ne dit pas grand-chose. Sur dix parties, les thèmes qui reviennent deviennent votre plan d'entraînement : si les pièces en prise reviennent trois fois, ce sont des exercices de tactique qu'il vous faut, pas une nouvelle ouverture. Si ce sont les finales de tours, reprenez [les finales à connaître](/blog/finales-d-echecs-a-connaitre/), dans l'ordre. Notre plan pour [progresser aux échecs](/blog/progresser-aux-echecs/) explique comment les placer dans la semaine.
+
+## Suivre les erreurs qui reviennent
+
+Une leçon par partie, c'est un début. Le vrai gain vient quand vous voyez la même erreur revenir d'une partie à l'autre. Pour cela, donnez-lui toujours le même nom : « pièce en prise », « fourchette », « roi resté au centre ». Au bout de dix parties, comptez, et posez trois questions :
+
+- **Quel thème vous coûte le plus ?** Ouverture, tactique, stratégie ou finale : c'est là que vont vos heures d'entraînement.
+- **À quel moment de la partie ?** Des points perdus avant le 20e coup ne se travaillent pas comme ceux perdus après le 40e.
+- **Avec combien de temps à la pendule ?** Un coup joué trop vite, une longue réflexion qui tourne mal et le zeitnot n'appellent pas le même remède.
+
+Puis rejouez la position juste avant chaque erreur et cherchez le bon coup. C'est l'exercice de tactique le plus utile qui soit : il vient de vos parties, pas d'un recueil.
+
+Dans Caïssio, vous nommez chaque erreur à partir d'un catalogue de 30 erreurs en quatre thèmes, ouverture, tactique, stratégie et finale, et vous y ajoutez les vôtres. L'analyse d'une partie reste gratuite. Avec Pro, le bilan des analyses fait les comptes : la part des erreurs que vous aviez vues à l'aveugle sur vos 5 dernières parties, les points perdus par thème, par tranches de 10 coups et selon le temps passé, puis vos 5 erreurs les plus coûteuses. Une erreur absente de vos 10 dernières parties passe en maîtrisée. Un entraînement rejoue les positions d'avant vos erreurs, celles ratées la dernière fois en premier.
 
 ## La routine en résumé
 

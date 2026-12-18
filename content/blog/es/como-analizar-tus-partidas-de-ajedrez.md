@@ -2,12 +2,13 @@
 title: "Cómo analizar tus partidas de ajedrez"
 description: "El motor te dice dónde perdiste, nunca por qué. Una rutina de cinco pasos, con el motor al final, para que el mismo error no vuelva la semana que viene."
 date: "2026-12-04"
+updated: "2026-12-18"
 takeaways:
   - "Guarda el método para las partidas que cuentan: partidas lentas, de club y los blitz que te dejaron una duda concreta."
   - "Repasa primero la partida a solas y apunta lo que pensabas, antes de que el motor diga nada."
   - "Marca los momentos críticos y luego mira dónde salió la partida de tu preparación, y por qué."
   - "Solo entonces enciende el motor y clasifica sus veredictos: errores vistos, puntos ciegos y falsas alarmas."
-  - "Termina apuntando de una a tres lecciones por tema: deciden qué vas a entrenar después."
+  - "Termina apuntando de una a tres lecciones por tema: en diez partidas, las que se repiten deciden qué vas a entrenar."
 translationKey: "guide-analysis"
 ---
 
@@ -62,7 +63,7 @@ Tu rival acaba de salir de la teoría con una jugada dudosa, que deja e5 sin def
 
 <p class="caption">Después de 7...Cf3 mate: el alfil de e2 está clavado y el rey no tiene casillas.</p>
 
-Es la trampa del gambito Blackburne Shilling. Jugadas sencillas, como 4.Cxd4, dejan a las blancas con buena partida.
+Es la trampa del gambito Blackburne Shilling. Jugadas sencillas, como 4.Cxd4, dejan a las blancas con buena partida. Es una de las [trampas de apertura más jugadas](/es/blog/trampas-de-apertura-en-ajedrez/), y conviene conocerlas desde los dos lados del tablero.
 
 Si caíste, la lección no es «aprender esta trampa». Es más amplia: cuando el rival sale del libro, pregúntate qué amenaza su jugada antes de comerte lo que deja. Y la línea correcta pasa a tu repertorio, para que la próxima vez la juegues sin pensar. Para aprenderla y no olvidarla, mira nuestro método para [aprender una apertura de ajedrez](/es/blog/como-aprender-una-apertura-de-ajedrez/).
 
@@ -86,7 +87,19 @@ Termina con una a tres lecciones, una frase cada una, ordenadas por tema:
 - «En los finales de torres, mi rey se queda demasiado lejos.» (finales)
 - «Juego rápido las posiciones que creo conocer.» (reloj)
 
-Una lección suelta no dice gran cosa. En diez partidas, los temas que se repiten se convierten en tu plan de entrenamiento: si las piezas colgadas aparecen tres veces, lo que necesitas son ejercicios de táctica, no una apertura nueva. Nuestro plan para [mejorar en ajedrez](/es/blog/como-mejorar-en-ajedrez/) explica cómo encajarlos en la semana.
+Una lección suelta no dice gran cosa. En diez partidas, los temas que se repiten se convierten en tu plan de entrenamiento: si las piezas colgadas aparecen tres veces, lo que necesitas son ejercicios de táctica, no una apertura nueva. Si son los finales de torres, vuelve a los [finales esenciales](/es/blog/finales-de-ajedrez-esenciales/), en orden. Nuestro plan para [mejorar en ajedrez](/es/blog/como-mejorar-en-ajedrez/) explica cómo encajarlos en la semana.
+
+## Seguir los errores que se repiten
+
+Una lección por partida es un comienzo. Lo que de verdad sirve es ver el mismo error volver de una partida a otra. Para eso, ponle siempre el mismo nombre: «pieza colgada», «ataque doble», «rey en el centro». Al cabo de diez partidas, cuenta y hazte tres preguntas:
+
+- **¿Qué tema te cuesta más?** Apertura, táctica, estrategia o final: ahí van tus horas de entrenamiento.
+- **¿En qué momento de la partida?** Los puntos perdidos antes de la jugada 20 no se entrenan igual que los perdidos después de la 40.
+- **¿Con cuánto tiempo en el reloj?** Una jugada demasiado rápida, una larga reflexión que sale mal y los apuros de tiempo no se corrigen igual.
+
+Luego repite la posición justo antes de cada error y busca la buena jugada. Es el ejercicio de táctica más útil que hay: sale de tus partidas, no de un libro.
+
+En Caïssio, nombras cada error con un catálogo de 30 errores en cuatro temas, apertura, táctica, estrategia y final, y añades los tuyos. Analizar una partida sigue siendo gratis. Con Pro, el resumen de los análisis hace las cuentas: la parte de los errores que habías visto a ciegas en tus 5 últimas partidas, los puntos perdidos por tema, por tramos de 10 jugadas y según el tiempo gastado, y tus 5 errores más caros. Un error que no aparece en tus 10 últimas partidas pasa a dominado. Un entrenamiento repite las posiciones anteriores a tus errores, primero las que fallaste la última vez.
 
 ## La rutina en resumen
 
