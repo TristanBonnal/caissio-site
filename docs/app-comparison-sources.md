@@ -1,6 +1,6 @@
 # App comparison: facts and sources
 
-The facts behind the comparison article (`translationKey: "app-comparison"`, change `add-app-comparison`), checked on **2026-12-08**. The five articles' tables are written from this note and must match it. To re-check: open each source URL, update the value and the date here, then update the five tables and their articles' `updated` date. The content check warns 180 days after that date.
+The facts behind the comparison article (`translationKey: "app-comparison"`, change `add-app-comparison`), checked on **2026-12-08**, re-checked and extended with the Endgames and Own games rows on **2026-12-18**. The five articles' tables are written from this note and must match it. To re-check: open each source URL, update the value and the date here, then update the five tables and their articles' `updated` date. The content check warns 180 days after that date.
 
 Rules: a fact about another app comes only from its publisher's own site, help pages or store listing. When a publisher says nothing on a row, the cell reads "not stated" ("non précisé", "no indicado", "não informado", "nicht angegeben"). Prices are quoted as the publisher lists them, currency included; store prices vary by country.
 
@@ -15,11 +15,13 @@ Source: the app repo (`E:\projects\caissio`, the source of truth for every Caïs
 | Paid plans | Caïssio Pro: €3.99 a month, €19.99 a year (7-day free trial), €49.99 lifetime, on Google Play (France prices; Play sets regional prices) | `docs/LAUNCH.md` §5 (Prices); `openspec/specs/pro-subscription/spec.md` (Plans and prices, Free trial) |
 | Review scheduling | FSRS-6 | `README.md` ("FSRS-6 spaced repetition"); `openspec/specs/srs-scheduling/spec.md` |
 | What is trained | Whole variations: due moves grouped into whole variations by greedy set cover, replayed from the key move | `openspec/specs/training-sessions/spec.md`; `README.md` (Training) |
-| Own repertoire or courses | Own repertoires, plus twelve ready-made repertoires | `README.md` (Repertoires) |
+| Own repertoire or courses | Own repertoires, plus twelve ready-made repertoires and two trap repertoires | `README.md` (Repertoires); `docs/store-listing.md`; `openspec/specs/repertoires/spec.md` |
 | PGN import | Yes, PGN and lichess study import, export | `README.md` (Repertoires) |
 | Offline | Yes, offline-first, Stockfish offline | `README.md` ("Offline-first"); `docs/store-listing.md` (offline Stockfish) |
 | Account | None | `docs/store-listing.md` ("No account, no ads, no trackers") |
 | Interface languages | French, English, Spanish, Portuguese (Brazil) | `README.md`; `lib/core/l10n/app_*.arb` (en, es, fr, pt) |
+| Endgames | 61 classic endings in 9 themes, played against the best defence, each move judged by the lichess tablebase or Stockfish, reviewed with FSRS-6; 3 free (Basic endgames), 58 with Pro | `openspec/specs/endgame-training/spec.md` (Shipped motifs, Judged by the tablebase, Endgame intervals); `openspec/specs/pro-subscription/spec.md` (Free core, Pro endgames) |
+| Own games | lichess and chess.com games synced; analysing a game (blind pass, then Stockfish) free; moves forgotten in games, prep gaps and the errors summary with Pro | `openspec/specs/game-analysis/spec.md`; `openspec/specs/pro-subscription/spec.md` (Free core, Pro stats and games previews, Pro analyses summary) |
 
 ## Chessable
 
@@ -31,10 +33,12 @@ Source: the app repo (`E:\projects\caissio`, the source of truth for every Caïs
 | Review scheduling | Spaced repetition (MoveTrainer), each move on its own timer; algorithm not stated | https://www.chessable.com/; https://support.chessable.com/en/articles/9047490-review-whole-variation-vs-randomized ("every move you learn has its own timer") |
 | What is trained | Single moves by default timer; "Review: Whole Variation" option replays whole variations | https://support.chessable.com/en/articles/9047490-review-whole-variation-vs-randomized |
 | Own repertoire or courses | Courses (free and paid); private courses can be created | https://support.chessable.com/en/articles/9032310-how-can-i-publish-a-course |
-| PGN import | Not stated | (no own page found) |
+| PGN import | Yes, for private courses (help pages of 2024-06-12 on PGN import errors and on exporting a private course as PGN) | https://support.chessable.com/en/articles/9047917-why-is-my-course-importing-with-errors; https://support.chessable.com/en/articles/9047959-can-i-export-my-course-as-pgn ("If it's a private course, yes!") |
 | Offline | PRO only, in the mobile app | https://support.chessable.com/en/articles/9028413-can-you-study-the-courses-offline |
 | Account | Yes (free sign-up) | https://support.chessable.com/en/articles/9016006-are-chessable-accounts-really-free; https://www.chessable.com/ ("Sign up now to browse all our courses") |
 | Interface languages | English (site footer also offers Español and Deutsch) | https://www.chessable.com/ (footer); App Store listing ("Languages: English") |
+| Endgames | Endgame courses reviewed with MoveTrainer (e.g. 100 Endgames You Must Know, Silman's and Dvoretsky's courses); most courses paid | https://www.chessable.com/; https://apps.apple.com/us/app/chessable/id1523279049 |
+| Own games | Not stated | (no own page found) |
 
 ## Chessbook
 
@@ -50,6 +54,8 @@ Source: the app repo (`E:\projects\caissio`, the source of truth for every Caïs
 | Offline | Not stated | (no own page found) |
 | Account | Not needed to try (no sign-up for the first 200 moves); needed for sync and Pro | https://chessbook.com/pricing ("Do I need an account or credit card to try Chessbook?" "No.") |
 | Interface languages | English | App Store US listing ("Languages: English"); chessbook.com in English |
+| Endgames | Not stated | (no own page found) |
+| Own games | Linked lichess or chess.com account: feedback on the move where a game left the repertoire; game import on the free Starter plan | https://chessbook.com/ ("get instant feedback when you play the wrong move"); https://chessbook.com/pricing |
 
 ## Listudy
 
@@ -65,13 +71,15 @@ Source: the app repo (`E:\projects\caissio`, the source of truth for every Caïs
 | Offline | Not stated | (no own page found) |
 | Account | Needed to upload a repertoire; for training public studies, not stated | https://listudy.org/en/blog/memorizing-chess-openings ("register and then upload it"); https://listudy.org/en/studies/new ("Register to get access to all features") |
 | Interface languages | 10: English, German, Spanish, French, Hebrew, Italian, Dutch, Portuguese, Turkish, Vietnamese | https://listudy.org/en (language selector) |
+| Endgames | 12 categories (checkmating, king and pawn, rook against pawns, queen against rook…), played against Stockfish | https://listudy.org/en/endgames ("Learn endgames by playing against stockfish.") |
+| Own games | Not stated | (no own page found) |
 
 ## Chess Prep Pro
 
 | Row | Value | Source |
 |---|---|---|
 | Platforms | iOS, Android | https://chesspreppro.com/ ("Free to start on iOS and Android"); https://apps.apple.com/us/app/chess-prep-pro-openings/id1606629475 |
-| Free | No repertoire or move limit, with ads; whole-repertoire and single-variation training, PGN import and export | https://chesspreppro.com/pricing/ ("no repertoire limit and no move limit in the free version"); App Store ("Contains: Advertising") |
+| Free | No repertoire or move limit, with ads; whole-repertoire and single-variation training, PGN import and export, analysis board with Stockfish, opening book | https://chesspreppro.com/pricing/ ("no repertoire limit and no move limit in the free version"); App Store ("Contains: Advertising") |
 | Paid plans | Premium (ad-free, Smart Train): App Store US USD 24.99 a year, USD 59.99 lifetime | https://apps.apple.com/us/app/chess-prep-pro-openings/id1606629475; https://chesspreppro.com/pricing/ |
 | Review scheduling | Spaced repetition in Smart Train (Premium); algorithm not stated | https://chesspreppro.com/pricing/ ("Each position comes back just before you would have forgotten it") |
 | What is trained | Lines, the opponent's replies randomised; Smart Train brings back positions | https://chesspreppro.com/ (FAQ: "Training therefore never jumps randomly between unrelated positions"); https://chesspreppro.com/pricing/ |
@@ -80,5 +88,7 @@ Source: the app repo (`E:\projects\caissio`, the source of truth for every Caïs
 | Offline | Mostly ("Most app features work offline") | https://chesspreppro.com/ (FAQ) |
 | Account | Not needed for the core features; needed to download ready-made repertoires, back up or buy | https://chesspreppro.com/pricing/ ("No account needed for the core features.") |
 | Interface languages | English and 23 more on the App Store (French, German, Spanish, Portuguese among them) | https://apps.apple.com/us/app/chess-prep-pro-openings/id1606629475 |
+| Endgames | Not stated | (no own page found) |
+| Own games | Not stated (Blind Spot Finder, Premium, checks the repertoire against a game database, not the user's games) | https://chesspreppro.com/pricing/ |
 
-Not read: the Google Play listings of Chessable, Chessbook and Chess Prep Pro (the pages did not render for the fetcher); Chessable's PRO page (rendered by JavaScript only).
+Not read on 2026-12-18 either: chessable.com/pro (rendered by JavaScript only). Not read: the Google Play listings of Chessable, Chessbook and Chess Prep Pro (the pages did not render for the fetcher); Chessable's PRO page (rendered by JavaScript only).
