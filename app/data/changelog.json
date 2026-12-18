@@ -1,5 +1,57 @@
 [
   {
+    "version": "1.1.0",
+    "date": "2026-12-18",
+    "notes": {
+      "fr": [
+        "61 finales à connaître, apprises puis révisées par répétition espacée, dont 3 gratuites",
+        "Deux répertoires de pièges tout faits, avec les Blancs et avec les Noirs",
+        "Un éditeur de position, qui lit aussi un échiquier sur une image",
+        "Au premier lancement, l'appli te demande ce que tu veux travailler"
+      ],
+      "en": [
+        "61 endings to know, learnt then reviewed with spaced repetition, 3 of them free",
+        "Two ready-made trap repertoires, for White and for Black",
+        "A position editor, which also reads a board from an image",
+        "On first launch, the app asks what you want to work on"
+      ],
+      "es": [
+        "61 finales que hay que conocer, aprendidos y repasados con repetición espaciada, 3 de ellos gratis",
+        "Dos repertorios de trampas listos, con blancas y con negras",
+        "Un editor de posiciones, que también lee un tablero en una imagen",
+        "Al abrirla por primera vez, la app te pregunta qué quieres trabajar"
+      ],
+      "pt-br": [
+        "61 finais que todo jogador deve conhecer, aprendidos e revisados com repetição espaçada, 3 deles grátis",
+        "Dois repertórios de armadilhas prontos, de brancas e de pretas",
+        "Um editor de posições, que também lê um tabuleiro numa imagem",
+        "Na primeira abertura, o app pergunta o que você quer treinar"
+      ]
+    }
+  },
+  {
+    "version": "1.0.13",
+    "date": "2026-12-07",
+    "notes": {
+      "fr": [
+        "Les prix des formules sont toujours ceux de Google Play, dans ta devise",
+        "Sans réponse de Google Play, les formules n'affichent aucun prix et ne s'achètent pas encore"
+      ],
+      "en": [
+        "The plans' prices are always Google Play's, in your currency",
+        "Without an answer from Google Play, the plans show no price and cannot be bought yet"
+      ],
+      "es": [
+        "Los precios de los planes son siempre los de Google Play, en tu moneda",
+        "Sin respuesta de Google Play, los planes no muestran precio y aún no se pueden comprar"
+      ],
+      "pt-br": [
+        "Os preços dos planos são sempre os do Google Play, na sua moeda",
+        "Sem resposta do Google Play, os planos não mostram preço e ainda não podem ser comprados"
+      ]
+    }
+  },
+  {
     "version": "1.0.12",
     "date": "2026-12-05",
     "notes": {
