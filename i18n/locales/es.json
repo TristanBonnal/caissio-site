@@ -165,7 +165,7 @@
         "title": "Toda tu teoría en un solo árbol",
         "text": "¿Tu Gambito de Dama y tu Inglesa se juntan por transposición? El árbol las fusiona. Compara tus jugadas con el explorador de lichess, la base de maestros y tus propias partidas.",
         "bullets": [
-          "Árbol global, transposiciones fusionadas",
+          "Editor de posiciones: coloca las piezas o lee un tablero desde una imagen",
           "Stockfish integrado y sin conexión: barra y mejores líneas",
           "Auditoría del repertorio con Stockfish y las estadísticas de lichess",
           "Sigue jugando contra Stockfish desde cualquier posición"

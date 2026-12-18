@@ -165,7 +165,7 @@
         "title": "Toda a sua teoria em uma só árvore",
         "text": "Seu Gambito da Dama e sua Inglesa se encontram por transposição? A árvore junta as duas. Compare seus lances com o explorador do lichess, a base de mestres e suas próprias partidas.",
         "bullets": [
-          "Árvore global, transposições unificadas",
+          "Editor de posição: coloque as peças ou leia um tabuleiro a partir de uma imagem",
           "Stockfish integrado e offline: barra e melhores linhas",
           "Auditoria do repertório com o Stockfish e as estatísticas do lichess",
           "Continue jogando contra o Stockfish a partir de qualquer posição"

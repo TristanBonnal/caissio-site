@@ -165,7 +165,7 @@
         "title": "Deine ganze Theorie in einem Baum",
         "text": "Dein Damengambit und deine Englische Eröffnung treffen sich per Zugumstellung? Der Baum führt sie zusammen. Prüfe deine Züge mit dem lichess-Explorer, der Meisterdatenbank und deinen eigenen Partien.",
         "bullets": [
-          "Ein einziger Baum, Zugumstellungen zusammengeführt",
+          "Stellungseditor (in der App „Position editor“): Figuren setzen oder ein Brett aus einem Bild einlesen",
           "Stockfish eingebaut und offline: Bewertung und beste Abspiele",
           "Repertoire-Check durch Stockfish und die lichess-Statistik",
           "Aus jeder Stellung gegen Stockfish weiterspielen"

@@ -165,7 +165,7 @@
         "title": "Toute votre théorie dans un seul arbre",
         "text": "Votre Gambit Dame et votre Anglaise se rejoignent par transposition ? L'arbre les fusionne. Comparez vos coups à l'explorateur lichess, à la base des maîtres et à vos propres parties.",
         "bullets": [
-          "Arbre global, transpositions fusionnées",
+          "Éditeur de position : placez les pièces ou lisez un échiquier sur une image",
           "Stockfish intégré et hors ligne : jauge et meilleures lignes",
           "Audit du répertoire par Stockfish et les statistiques lichess",
           "Continuez la partie contre Stockfish depuis n'importe quelle position"

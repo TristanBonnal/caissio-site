@@ -165,7 +165,7 @@
         "title": "All your theory in one tree",
         "text": "Your Queen's Gambit and your English meet by transposition? The tree merges them. Check your moves against the lichess explorer, the masters database and your own games.",
         "bullets": [
-          "One global tree, transpositions merged",
+          "Position editor: place the pieces, or read a board from an image",
           "Built-in offline Stockfish: gauge and best lines",
           "Repertoire audit by Stockfish and lichess statistics",
           "Play on against Stockfish from any position"
