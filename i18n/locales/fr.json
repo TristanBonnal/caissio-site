@@ -138,10 +138,27 @@
       "starters": {
         "kicker": "Pour démarrer",
         "title": "Douze répertoires prêts à jouer",
-        "text": "Pas encore de répertoire ? Prenez une ouverture classique, nommée dans votre langue, et faites votre première séance en deux minutes.",
+        "text": "Pas encore de répertoire ? Prenez une ouverture classique, nommée dans votre langue, et faites votre première séance en deux minutes. S'y ajoutent deux répertoires de pièges, gratuits eux aussi : les pièges à tendre et à déjouer les plus joués sur lichess.",
         "white": "Blancs :",
         "black": "Noirs :",
-        "hubLink": "Voir les 12 ouvertures expliquées"
+        "hubLink": "Voir les 12 ouvertures expliquées",
+        "trapsLabel": "En plus :",
+        "traps": [
+          "Pièges avec les Blancs",
+          "Pièges avec les Noirs"
+        ]
+      },
+      "endgames": {
+        "kicker": "Finales",
+        "title": "Les finales à connaître, apprises pour de bon",
+        "text": "Lucena, Philidor, la manœuvre de Réti : les finales que tout joueur doit connaître, chacune avec sa leçon. Vous la jouez ensuite contre la meilleure défense, et Caïssio vous la fait réviser juste avant l'oubli.",
+        "bullets": [
+          "61 finales classiques en 9 thèmes : pions, tours, cavalier ou dame contre pion",
+          "Une leçon, puis la finale jouée contre la meilleure défense, jugée par les tables de finales",
+          "Révisées par répétition espacée, comme vos ouvertures",
+          "3 finales de base gratuites, les 58 autres avec Pro"
+        ],
+        "alt": "Leçon de la position de Lucena : l'échiquier avec ses flèches et le texte de la première étape"
       },
       "explorer": {
         "kicker": "Explorer",
@@ -252,6 +269,11 @@
         "label": "Thèmes de l'application",
         "free": "4",
         "pro": "16"
+      },
+      "endgames": {
+        "label": "Finales",
+        "free": "3 finales de base",
+        "pro": "Les 61"
       },
       "hard": {
         "label": "Variantes et coups difficiles"

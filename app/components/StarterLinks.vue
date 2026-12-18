@@ -9,6 +9,8 @@ const sides = computed(() => (['white', 'black'] as const).map(side => ({
   label: t(`features.items.starters.${side}`),
   entries: openings.value.filter(entry => entry.side === side),
 })))
+const messageList = useMessageList()
+const traps = computed(() => messageList('features.items.starters.traps').join(', '))
 </script>
 
 <template>
@@ -23,6 +25,10 @@ const sides = computed(() => (['white', 'black'] as const).map(side => ({
           <template v-else>{{ entry.name }}</template>
         </template>
       </span>
+    </li>
+    <li class="flex gap-3">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="mt-1 h-5 w-5 shrink-0 text-highlight" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+      <span>{{ t('features.items.starters.trapsLabel') }} {{ traps }}</span>
     </li>
   </ul>
   <p class="mt-6">

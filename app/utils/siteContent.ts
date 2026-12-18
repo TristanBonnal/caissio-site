@@ -1,4 +1,4 @@
-export type ScreenName = 'home' | 'learn' | 'tree' | 'rep' | 'stats' | 'game' | 'themes'
+export type ScreenName = 'home' | 'learn' | 'tree' | 'rep' | 'stats' | 'game' | 'endgame' | 'themes'
 
 // The app's screens in the Galaxy S26's full screen, bars drawn (scripts/import-screens.mjs).
 const phone = { width: 1080, height: 2340 }
@@ -10,10 +10,11 @@ export const screenSizes: Record<ScreenName, { width: number, height: number }> 
   rep: phone,
   stats: phone,
   game: phone,
+  endgame: phone,
   themes: { width: 1080, height: 940 },
 }
 
-const allScreens: ScreenName[] = ['home', 'learn', 'tree', 'rep', 'stats', 'game', 'themes']
+const allScreens: ScreenName[] = ['home', 'learn', 'tree', 'rep', 'stats', 'game', 'endgame', 'themes']
 
 export const screenLocales: Record<string, ScreenName[]> = {
   'fr': allScreens,
@@ -27,7 +28,7 @@ export const fallbackScreenLocale = 'en'
 export type FeatureVisual = { kind: 'phone', screen: ScreenName } | { kind: 'wide', screen: ScreenName } | { kind: 'icon', icon: 'starters' | 'private' | 'gamesSchedule' }
 
 export interface Feature {
-  id: 'training' | 'gamesSchedule' | 'learning' | 'repertoire' | 'starters' | 'explorer' | 'games' | 'stats' | 'themes' | 'private'
+  id: 'training' | 'gamesSchedule' | 'learning' | 'repertoire' | 'starters' | 'endgames' | 'explorer' | 'games' | 'stats' | 'themes' | 'private'
   visual: FeatureVisual
   proBulletIndexes: number[]
 }
@@ -40,6 +41,8 @@ export const features: Feature[] = [
   { id: 'learning', visual: { kind: 'phone', screen: 'learn' }, proBulletIndexes: [] },
   { id: 'repertoire', visual: { kind: 'phone', screen: 'rep' }, proBulletIndexes: [] },
   { id: 'starters', visual: { kind: 'icon', icon: 'starters' }, proBulletIndexes: [] },
+  // Mirrors the app repo: openspec/specs/endgame-training/spec.md and pro-subscription ("Pro endgames").
+  { id: 'endgames', visual: { kind: 'phone', screen: 'endgame' }, proBulletIndexes: [3] },
   { id: 'explorer', visual: { kind: 'phone', screen: 'tree' }, proBulletIndexes: [2, 3] },
   { id: 'games', visual: { kind: 'phone', screen: 'game' }, proBulletIndexes: [2, 3] },
   { id: 'stats', visual: { kind: 'phone', screen: 'stats' }, proBulletIndexes: [1, 2] },
@@ -67,6 +70,7 @@ export const comparisonRows: ComparisonRow[] = [
   { id: 'learningStats', free: 'included', pro: 'included' },
   { id: 'boards', free: 'included', pro: 'included' },
   { id: 'themes', free: 'text', pro: 'text' },
+  { id: 'endgames', free: 'text', pro: 'text' },
   { id: 'hard', free: 'excluded', pro: 'included' },
   { id: 'forgotten', free: 'excluded', pro: 'included' },
   { id: 'preparation', free: 'excluded', pro: 'included' },

@@ -24,6 +24,7 @@ const shots = {
   rep: 'rep',
   stats: 'stats',
   game: 'game',
+  endgame: 'endgame',
 }
 
 // The themes: the fan of the store's last screenshot, below its caption.

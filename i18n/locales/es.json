@@ -138,10 +138,27 @@
       "starters": {
         "kicker": "Para empezar",
         "title": "Doce repertorios listos para jugar",
-        "text": "¿Aún no tienes repertorio? Elige una apertura clásica, con su nombre en tu idioma, y haz tu primera sesión en dos minutos.",
+        "text": "¿Aún no tienes repertorio? Elige una apertura clásica, con su nombre en tu idioma, y haz tu primera sesión en dos minutos. Y dos repertorios de trampas, también gratis: las trampas para tender y para evitar más jugadas en lichess.",
         "white": "Blancas:",
         "black": "Negras:",
-        "hubLink": "Ver las 12 aperturas explicadas"
+        "hubLink": "Ver las 12 aperturas explicadas",
+        "trapsLabel": "Además:",
+        "traps": [
+          "Trampas con blancas",
+          "Trampas con negras"
+        ]
+      },
+      "endgames": {
+        "kicker": "Finales",
+        "title": "Los finales que hay que conocer, aprendidos para siempre",
+        "text": "Lucena, Philidor, la maniobra de Réti: los finales que todo jugador debe conocer, cada uno con su lección. Luego lo juegas contra la mejor defensa, y Caïssio te lo hace repasar justo antes de que lo olvides.",
+        "bullets": [
+          "61 finales clásicos en 9 temas: peones, torres, caballo o dama contra peón",
+          "Una lección, y luego el final jugado contra la mejor defensa, juzgada por las tablas de finales",
+          "Repasados con repetición espaciada, como tus aperturas",
+          "3 finales básicos gratis, los otros 58 con Pro"
+        ],
+        "alt": "Lección de la posición de Lucena: el tablero con sus flechas y el texto del primer paso"
       },
       "explorer": {
         "kicker": "Explorar",
@@ -252,6 +269,11 @@
         "label": "Temas de la aplicación",
         "free": "4",
         "pro": "16"
+      },
+      "endgames": {
+        "label": "Finales",
+        "free": "3 finales básicos",
+        "pro": "Los 61"
       },
       "hard": {
         "label": "Variantes y jugadas difíciles"

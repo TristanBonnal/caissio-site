@@ -66,7 +66,7 @@ The trust strip SHALL state facts only, each checked against the app repo: FSRS-
 - **THEN** its "0" fact reads as the app having no account, ads or tracker
 
 ### Requirement: Feature sections
-The page SHALL present these features, each with a benefit title, at most 3 short sentences or 4 bullets, and a real app screenshot where a capture of that screen exists (an icon card otherwise, never a fake screen): FSRS training on whole variations; synced games counting as reviews; learning by demo then from memory; repertoire and PGN/lichess import; 12 ready-made repertoires; explorer and offline Stockfish; game sync and error training; memory stats; 16 themes; offline and private.
+The page SHALL present these features, each with a benefit title, at most 3 short sentences or 4 bullets, and a real app screenshot where one exists (an icon card otherwise, never a fake screen): FSRS training on whole variations; synced games counting as reviews; learning by demo then from memory; repertoire and PGN/lichess import; 12 ready-made repertoires; endgames; explorer and offline Stockfish; game sync and error training; memory stats; 16 themes; offline and private.
 
 #### Scenario: Screenshot language
 - **GIVEN** a feature has a screenshot captured in the page language
@@ -171,7 +171,7 @@ On screens 1024 px wide or more, the header SHALL show a menu linking, in this o
 - **THEN** the header menu shows "Ouvertures" before "Blog", linking to `/ouvertures/`, and the menu fits on one line next to the logo and the download button
 
 ### Requirement: Ready-made repertoires lead to their pages
-The home page's ready-made repertoires section SHALL link each opening it names to its opening page and end with a link to the openings hub, in the page language.
+The home page's ready-made repertoires section SHALL link each opening it names to its opening page and end with a link to the openings hub, in the page language. Under the openings it SHALL name the app's two trap repertoires by their names in the app (in English for German), say that they are free and hold traps to set and traps to avoid, the most played on lichess, without linking them.
 
 #### Scenario: Caro-Kann named on the home page
 - **WHEN** a visitor taps "Caro-Kann" in the ready-made repertoires section of `/en/`
@@ -180,6 +180,11 @@ The home page's ready-made repertoires section SHALL link each opening it names 
 #### Scenario: Link to the hub
 - **WHEN** the ready-made repertoires section renders on `/`
 - **THEN** it ends with a link to `/ouvertures/`
+
+#### Scenario: Trap repertoires named
+- **WHEN** the ready-made repertoires section renders on `/`
+- **THEN** it names « Pièges avec les Blancs » and « Pièges avec les Noirs » as free, with traps to set and traps to avoid
+- **AND** neither name is a link
 
 ### Requirement: Header menu on narrow screens
 On screens narrower than 1024 px, the header SHALL show a menu button of at least 40 × 40 px, with a localized accessible name and an expanded or collapsed state, that opens a panel under the header listing the header menu's links in the same order and labels, each at least 44 px tall. The panel SHALL open on the first press even before the page's JavaScript has loaded.
@@ -238,3 +243,27 @@ Besides its links, the footer SHALL list every tool page by its name in the page
 - **GIVEN** a screen 375 px wide
 - **WHEN** a visitor scrolls to the footer of `/en/`
 - **THEN** the tools list sits below the main links and the page does not scroll sideways
+
+### Requirement: Endgames feature
+The endgames section SHALL come right after the ready-made repertoires and before the explorer, say 61 classic endings in 9 themes, each a lesson then played against the best defence judged by the tablebase and reviewed with spaced repetition, and show the app's screen of the Lucena lesson; its Pro bullet SHALL be the one saying that the 3 basic endgames are free and the 58 others Pro.
+
+#### Scenario: Endgames after the ready-made repertoires
+- **WHEN** a visitor scrolls the features of `/en/`
+- **THEN** the endgames section comes right after the ready-made repertoires and before the explorer
+- **AND** it shows the app's screen of the Lucena lesson, with an alternative text describing it
+
+#### Scenario: Free endgames stated
+- **WHEN** a visitor reads the endgames section
+- **THEN** one bullet says that the 3 basic endgames are free and the 58 others are Pro, and of the bullets only that one carries the "Pro" tag
+- **AND** the section's kicker carries the "Pro" tag, as for every section holding a Pro bullet
+
+#### Scenario: German page shows the English screen
+- **WHEN** the endgames section renders on `/de/`
+- **THEN** it shows the English capture of the Lucena lesson, with German text around it
+
+### Requirement: Endgames in the comparison
+The Free/Pro comparison SHALL hold an endgames line, after the themes line and before the lines only Pro includes, giving the 3 basic endgames in Free and all 61 in Pro, as the app's rules do.
+
+#### Scenario: Endgames line
+- **WHEN** a visitor reads the comparison on `/en/`
+- **THEN** an endgames line reads "3 basic endgames" in the Free column and "All 61" in the Pro column

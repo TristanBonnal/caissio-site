@@ -138,10 +138,27 @@
       "starters": {
         "kicker": "Zum Einstieg",
         "title": "Zwölf Repertoires, fertig zum Spielen",
-        "text": "Noch kein Repertoire? Wähle eine klassische Eröffnung und mach deine erste Sitzung in zwei Minuten.",
+        "text": "Noch kein Repertoire? Wähle eine klassische Eröffnung und mach deine erste Sitzung in zwei Minuten. Dazu zwei Fallen-Repertoires, ebenfalls kostenlos: die Fallen zum Stellen und zum Vermeiden, die auf lichess am häufigsten vorkommen.",
         "white": "Weiß:",
         "black": "Schwarz:",
-        "hubLink": "Die 12 Eröffnungen erklärt"
+        "hubLink": "Die 12 Eröffnungen erklärt",
+        "trapsLabel": "Außerdem:",
+        "traps": [
+          "Traps for White",
+          "Traps for Black"
+        ]
+      },
+      "endgames": {
+        "kicker": "Endspiele",
+        "title": "Die Endspiele, die man kennen muss, für immer gelernt",
+        "text": "Lucena, Philidor, Rétis Manöver: die Endspiele, die jeder Spieler kennen sollte, jedes mit seiner Lektion. Dann spielst du es gegen die beste Verteidigung, und Caïssio holt es zurück, kurz bevor du es vergisst.",
+        "bullets": [
+          "61 klassische Endspiele in 9 Themen: Bauern, Türme, Springer oder Dame gegen Bauer",
+          "Eine Lektion, dann das Endspiel gegen die beste Verteidigung, geprüft mit der Endspieldatenbank",
+          "Wiederholt mit Spaced Repetition, wie deine Eröffnungen",
+          "3 Grundendspiele kostenlos, die anderen 58 mit Pro"
+        ],
+        "alt": "Lektion zur Lucena-Stellung: das Brett mit seinen Pfeilen und dem Text des ersten Schritts"
       },
       "explorer": {
         "kicker": "Erkunden",
@@ -252,6 +269,11 @@
         "label": "App-Designs",
         "free": "4",
         "pro": "16"
+      },
+      "endgames": {
+        "label": "Endspiele",
+        "free": "3 Grundendspiele",
+        "pro": "Alle 61"
       },
       "hard": {
         "label": "Schwierige Varianten und Züge"
