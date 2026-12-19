@@ -1,5 +1,35 @@
 [
   {
+    "version": "1.1.2",
+    "date": "2026-12-19",
+    "notes": {
+      "fr": [
+        "Finales : 64 au lieu de 61, avec l'opposition à distance (gratuite), un pion qui en arrête deux, et tour et pions liés contre tour",
+        "Toutes les leçons de finales sont réécrites : d'abord l'idée à comprendre, ensuite les coups",
+        "« Ne pas réviser » sort une finale de tes révisions, et tu l'y remets quand tu veux",
+        "Un appui long sur une finale ouvre ses options"
+      ],
+      "en": [
+        "Endgames: 64 endings instead of 61, with distant opposition (free), one pawn that holds two, and rook and connected pawns against a rook",
+        "Every endgame lesson is rewritten: first the idea to understand, then the moves",
+        "\"Don't review\" takes an ending out of your reviews, and you can bring it back whenever you like",
+        "A long press on an ending opens its options"
+      ],
+      "es": [
+        "Finales: 64 en lugar de 61, con la oposición a distancia (gratis), un peón que frena a dos, y torre y peones unidos contra torre",
+        "Todas las lecciones de finales están reescritas: primero la idea que hay que entender, después las jugadas",
+        "«No repasar» saca un final de tus repasos, y lo recuperas cuando quieras",
+        "Una pulsación larga sobre un final abre sus opciones"
+      ],
+      "pt-br": [
+        "Finais: 64 em vez de 61, com a oposição à distância (grátis), um peão que segura dois, e torre e peões ligados contra torre",
+        "Todas as lições de finais foram reescritas: primeiro a ideia a entender, depois os lances",
+        "\"Não revisar\" tira um final das suas revisões, e você o traz de volta quando quiser",
+        "Um toque longo num final abre as opções dele"
+      ]
+    }
+  },
+  {
     "version": "1.1.1",
     "date": "2026-12-19",
     "notes": {

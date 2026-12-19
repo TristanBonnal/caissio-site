@@ -2,6 +2,7 @@
 title: "Essential chess endgames: what to learn first"
 description: "Your won rook endgame ended in a draw? The endgames every player needs, in the order to learn them: key squares, Réti, Philidor, Lucena, Vancura."
 date: "2026-12-18"
+updated: "2026-12-19"
 takeaways:
   - "Start with pawn endings: key squares, the opposition and the rook pawn decide almost every other endgame."
   - "Then move on to rook endgames, the most common of all: Philidor to draw, Lucena to win, Vancura against the rook pawn."
@@ -87,6 +88,6 @@ Reading an endgame isn't enough. You understood it while reading, and three week
 2. **Play against the best defence.** Not against an obliging opponent: the toughest defence is the one that teaches you the endgame.
 3. **Come back at growing intervals.** The next day, a few days later, then weeks later: that is spaced repetition, which we explain in [FSRS vs SM-2: spaced repetition for chess openings](/en/blog/fsrs-vs-sm-2/).
 
-Caïssio follows this plan. Its 61 classic endgames sit in 9 themes, from basic endgames to rook and two pawns against rook. Each one starts with a lesson of 2 to 8 steps, then you play it on 1 to 6 positions against the best defence. Every move is judged by the lichess tablebase up to 7 pieces, otherwise by Stockfish on your phone, offline included. A first hint shows the piece, a second the move. The endgames then come back like your openings, with FSRS, and a new one is suggested each day; an endgame is mastered once its memory lasts 21 days. The 3 basic endgames are free, the other 58 need Pro. You can also import your own endgames as PGN, and export any of them for free.
+Caïssio follows this plan. Its 64 classic endgames sit in 9 themes, from basic endgames to rook and two pawns against rook. Each one starts with a lesson of 2 to 8 steps, then you play it on 1 to 6 positions against the best defence. Every move is judged by the lichess tablebase up to 7 pieces, otherwise by Stockfish on your phone, offline included. A first hint shows the piece, a second the move. The endgames then come back like your openings, with FSRS, and a new one is suggested each day; an endgame is mastered once its memory lasts 21 days. You can leave an endgame you already know out of the reviews, and bring it back whenever you like. The 4 basic endgames are free, the other 60 need Pro. You can also import your own endgames as PGN, and export any of them for free.
 
 And when an endgame costs you half a point, write it down: our guide on [how to analyse your chess games](/en/blog/how-to-analyze-your-chess-games/) shows how to spot the mistakes that keep coming back.

@@ -2,7 +2,7 @@
 title: "Mejores apps para aprender aperturas de ajedrez"
 description: "Caïssio, Chessable, Chessbook, Listudy y Chess Prep Pro comparadas en doce criterios: precios, repasos, sin conexión, finales, tus partidas. Con fuentes."
 date: "2026-12-08"
-updated: "2026-12-18"
+updated: "2026-12-19"
 takeaways:
   - "En un móvil Android, sin conexión y sin cuenta: Caïssio, que te hace repetir variantes enteras con FSRS-6, finales incluidos."
   - "Para construir tu repertorio en el ordenador y repasarlo en iPhone o Android: Chessbook, con FSRS y 200 jugadas gratis."
@@ -35,7 +35,7 @@ Este artículo compara cinco apps con los mismos criterios. Caïssio es la app d
 | Qué repites | Variantes enteras | Jugadas sueltas, o variantes enteras como opción | Jugadas sueltas | Jugadas sueltas | Líneas; Smart Train trae posiciones |
 | Tu repertorio o cursos | Ambos, con 12 repertorios listos y 2 de trampas | Cursos; se pueden crear cursos privados | Ambos | Ambos, con estudios públicos | Ambos |
 | Importar PGN | Sí, y estudios de lichess | Para cursos privados | Sí, y estudios de lichess | Sí, e importación de lichess | Sí, y estudios de lichess |
-| Finales | 61 finales clásicos, jugados contra la mejor defensa y repasados con FSRS; 3 gratis, 58 con Pro | Cursos de finales (MoveTrainer), la mayoría de pago | No indicado | 12 categorías, contra Stockfish | No indicado |
+| Finales | 64 finales clásicos, jugados contra la mejor defensa y repasados con FSRS; 4 gratis, 60 con Pro | Cursos de finales (MoveTrainer), la mayoría de pago | No indicado | 12 categorías, contra Stockfish | No indicado |
 | Tus partidas de lichess y chess.com | Análisis a ciegas y luego Stockfish, gratis; desvíos de la preparación y jugadas olvidadas con Pro | No indicado | La jugada en la que sales de tu repertorio | No indicado | No indicado |
 | Sin conexión | Sí | Con PRO, en la app móvil | No indicado | No indicado | En gran parte |
 | Cuenta | Ninguna | Sí, gratis | No para probarla | Para importar tu repertorio | No para lo esencial |
@@ -51,7 +51,7 @@ Caïssio es para quien repasa en su móvil Android, en el metro o en un descanso
 
 Cada jugada de tu repertorio tiene su propia memoria FSRS-6. La sesión del día agrupa las jugadas que tocan en el mínimo de variantes, que repites enteras desde la jugada clave, como en una partida. Partes de tus propias líneas, de un PGN, de un estudio de lichess o de uno de los doce repertorios listos. La versión gratuita cubre el repaso diario hasta 100 jugadas aprendidas y 100 repasadas al día; Caïssio Pro quita ese cupo y abre más modos y estadísticas.
 
-El repertorio no se queda en las aperturas. Dos repertorios de trampas gratis, uno por color, te hacen repetir las trampas más jugadas en lichess, para tenderlas y para esquivarlas. Los 61 finales clásicos se juegan contra la mejor defensa; cada jugada la juzga la tabla de finales o Stockfish, y cada final vuelve como tus líneas. 3 son gratis, los otros 58 piden Pro. Y tus partidas de lichess y chess.com se analizan primero a ciegas, luego con el motor.
+El repertorio no se queda en las aperturas. Dos repertorios de trampas gratis, uno por color, te hacen repetir las trampas más jugadas en lichess, para tenderlas y para esquivarlas. Los 64 finales clásicos se juegan contra la mejor defensa; cada jugada la juzga la tabla de finales o Stockfish, y cada final vuelve como tus líneas. 4 son gratis, los otros 60 piden Pro. Y tus partidas de lichess y chess.com se analizan primero a ciegas, luego con el motor.
 
 Sus límites, tan claros como los de las demás: Caïssio solo funciona en Android y no tiene versión web. En iPhone, o para meter un repertorio grande desde el ordenador, otra app de la lista te servirá mejor.
 

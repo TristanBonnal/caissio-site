@@ -2,7 +2,7 @@
 title: "Die besten Apps, um Schacheröffnungen zu lernen"
 description: "Caïssio, Chessable, Chessbook, Listudy und Chess Prep Pro im Vergleich: Preise, Wiederholung, offline, Endspiele, eigene Partien. Jede Angabe mit Quelle."
 date: "2026-12-08"
-updated: "2026-12-18"
+updated: "2026-12-19"
 takeaways:
   - "Auf dem Android-Handy, offline und ohne Konto: Caïssio, das dich ganze Varianten mit FSRS-6 nachspielen lässt, Endspiele inklusive."
   - "Repertoire am Computer bauen und auf iPhone oder Android wiederholen: Chessbook, mit FSRS und 200 Zügen gratis."
@@ -35,7 +35,7 @@ Dieser Artikel vergleicht fünf Apps nach denselben Kriterien. Caïssio ist die 
 | Was du nachspielst | Ganze Varianten | Einzelne Züge, ganze Varianten als Option | Einzelne Züge | Einzelne Züge | Abspiele; Smart Train holt Stellungen zurück |
 | Eigenes Repertoire oder Kurse | Beides, mit 12 fertigen Repertoires und 2 Fallen-Repertoires | Kurse; private Kurse möglich | Beides | Beides, mit öffentlichen Studien | Beides |
 | PGN-Import | Ja, und lichess-Studien | Für private Kurse | Ja, und lichess-Studien | Ja, und lichess-Import | Ja, und lichess-Studien |
-| Endspiele | 61 klassische Endspiele, gegen die beste Verteidigung gespielt und mit FSRS wiederholt; 3 gratis, 58 mit Pro | Endspielkurse (MoveTrainer), die meisten kostenpflichtig | Nicht angegeben | 12 Kategorien, gegen Stockfish | Nicht angegeben |
+| Endspiele | 64 klassische Endspiele, gegen die beste Verteidigung gespielt und mit FSRS wiederholt; 4 gratis, 60 mit Pro | Endspielkurse (MoveTrainer), die meisten kostenpflichtig | Nicht angegeben | 12 Kategorien, gegen Stockfish | Nicht angegeben |
 | Deine Partien auf lichess und chess.com | Blindanalyse, dann Stockfish, gratis; Abweichungen von der Vorbereitung und vergessene Züge mit Pro | Nicht angegeben | Der Zug, mit dem du dein Repertoire verlässt | Nicht angegeben | Nicht angegeben |
 | Offline | Ja | Mit PRO, in der Handy-App | Nicht angegeben | Nicht angegeben | Größtenteils |
 | Konto | Keins | Ja, kostenlos | Nicht zum Ausprobieren | Für den Import des eigenen Repertoires | Nicht für die Kernfunktionen |
@@ -51,7 +51,7 @@ Caïssio passt zu dir, wenn du auf dem Android-Handy wiederholst, in der Bahn od
 
 Jeder Zug deines Repertoires hat sein eigenes FSRS-6-Gedächtnis. Die tägliche Sitzung fasst die fälligen Züge in möglichst wenigen Varianten zusammen, die du ab dem Schlüsselzug ganz nachspielst, wie in einer Partie. Du startest mit eigenen Abspielen, einem PGN, einer lichess-Studie oder einem der zwölf fertigen Repertoires. Die Gratis-Version deckt das tägliche Wiederholen bis 100 gelernte und 100 wiederholte Züge pro Tag ab; Caïssio Pro hebt dieses Kontingent auf und schaltet weitere Modi und Statistiken frei.
 
-Das Repertoire hört nicht bei den Eröffnungen auf. Zwei kostenlose Fallen-Repertoires, eins pro Farbe, lassen dich die auf lichess meistgespielten Eröffnungsfallen nachspielen, zum Stellen und zum Vermeiden. Die 61 klassischen Endspiele spielst du gegen die beste Verteidigung; jeden Zug beurteilt die Endspieldatenbank oder Stockfish, und jedes Endspiel kommt wieder wie deine Abspiele. 3 sind gratis, die übrigen 58 brauchen Pro. Und deine Partien von lichess und chess.com analysierst du erst blind, dann mit der Engine.
+Das Repertoire hört nicht bei den Eröffnungen auf. Zwei kostenlose Fallen-Repertoires, eins pro Farbe, lassen dich die auf lichess meistgespielten Eröffnungsfallen nachspielen, zum Stellen und zum Vermeiden. Die 64 klassischen Endspiele spielst du gegen die beste Verteidigung; jeden Zug beurteilt die Endspieldatenbank oder Stockfish, und jedes Endspiel kommt wieder wie deine Abspiele. 4 sind gratis, die übrigen 60 brauchen Pro. Und deine Partien von lichess und chess.com analysierst du erst blind, dann mit der Engine.
 
 Die Grenzen, so deutlich wie bei den anderen: Caïssio läuft nur auf Android, eine Web-Version gibt es nicht, und die App ist auf Englisch, Französisch, Spanisch und Portugiesisch, nicht auf Deutsch. Auf dem iPhone, oder um ein großes Repertoire am Computer einzugeben, ist eine andere App der Liste die bessere Wahl.
 

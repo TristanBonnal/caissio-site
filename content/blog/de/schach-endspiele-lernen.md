@@ -2,6 +2,7 @@
 title: "Schach-Endspiele lernen: die wichtigsten zuerst"
 description: "Dein gewonnenes Turmendspiel endet remis? Die wichtigsten Endspiele in der richtigen Reihenfolge: Schlüsselfelder, Réti, Philidor, Lucena, Vancura."
 date: "2026-12-18"
+updated: "2026-12-19"
 takeaways:
   - "Fang mit Bauernendspielen an: Schlüsselfelder, Opposition und Randbauer entscheiden fast alle anderen Endspiele."
   - "Dann kommen die Turmendspiele, die häufigsten überhaupt: Philidor fürs Remis, Lucena für den Gewinn, Vancura gegen den Randbauern."
@@ -87,6 +88,6 @@ Ein Endspiel zu lesen reicht nicht. Beim Lesen hast du es verstanden, und drei W
 2. **Gegen die beste Verteidigung spielen.** Nicht gegen einen gefälligen Gegner: Die zäheste Verteidigung ist die, die dir das Endspiel beibringt.
 3. **In wachsenden Abständen wiederholen.** Am nächsten Tag, ein paar Tage später, dann nach Wochen: Das ist Spaced Repetition, die wir in [FSRS oder SM-2: Spaced Repetition im Schach](/de/blog/fsrs-vs-sm-2/) erklären.
 
-Caïssio folgt diesem Plan. Seine 61 klassischen Endspiele sind in 9 Themen geordnet, von den Grundendspielen bis zu Turm und zwei Bauern gegen Turm. Jedes beginnt mit einer Lektion in 2 bis 8 Schritten, dann spielst du es in 1 bis 6 Stellungen gegen die beste Verteidigung. Jeden Zug beurteilt die lichess-Endspieldatenbank bis 7 Steine, sonst Stockfish auf deinem Handy, auch offline. Ein erster Tipp zeigt die Figur, ein zweiter den Zug. Danach kommen die Endspiele wie deine Eröffnungen wieder, mit FSRS, und jeden Tag wird dir ein neues vorgeschlagen; ein Endspiel gilt als gemeistert, wenn sein Gedächtnis 21 Tage hält. Die 3 Grundendspiele sind gratis, die übrigen 58 brauchen Pro. Du kannst auch eigene Endspiele als PGN importieren und jedes davon gratis exportieren.
+Caïssio folgt diesem Plan. Seine 64 klassischen Endspiele sind in 9 Themen geordnet, von den Grundendspielen bis zu Turm und zwei Bauern gegen Turm. Jedes beginnt mit einer Lektion in 2 bis 8 Schritten, dann spielst du es in 1 bis 6 Stellungen gegen die beste Verteidigung. Jeden Zug beurteilt die lichess-Endspieldatenbank bis 7 Steine, sonst Stockfish auf deinem Handy, auch offline. Ein erster Tipp zeigt die Figur, ein zweiter den Zug. Danach kommen die Endspiele wie deine Eröffnungen wieder, mit FSRS, und jeden Tag wird dir ein neues vorgeschlagen; ein Endspiel gilt als gemeistert, wenn sein Gedächtnis 21 Tage hält. Ein Endspiel, das du schon kennst, kannst du aus den Wiederholungen nehmen und jederzeit zurückholen. Die 4 Grundendspiele sind gratis, die übrigen 60 brauchen Pro. Du kannst auch eigene Endspiele als PGN importieren und jedes davon gratis exportieren.
 
 Und wenn dich ein Endspiel einen halben Punkt kostet, schreib es auf: Unser Leitfaden, um [Schachpartien zu analysieren](/de/blog/schachpartien-analysieren/), zeigt dir, wie du die Fehler findest, die immer wiederkommen.

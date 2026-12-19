@@ -2,6 +2,7 @@
 title: "Les finales d'échecs à connaître, dans l'ordre"
 description: "Votre finale de tours gagnée finit nulle ? Les finales à connaître, dans l'ordre où les apprendre : cases clés, Réti, Philidor, Lucena et Vancura."
 date: "2026-12-18"
+updated: "2026-12-19"
 takeaways:
   - "Commencez par les finales de pions : cases clés, opposition et pion tour décident de presque toutes les autres finales."
   - "Passez ensuite aux finales de tours, les plus fréquentes : Philidor pour annuler, Lucena pour gagner, Vancura contre le pion tour."
@@ -87,6 +88,6 @@ Lire une finale ne suffit pas. Vous l'avez comprise en lisant, et trois semaines
 2. **Jouer contre la meilleure défense.** Pas contre un adversaire complaisant : la défense la plus coriace est celle qui vous apprend la finale.
 3. **Revenir à intervalles croissants.** Le lendemain, quelques jours plus tard, puis à plusieurs semaines : c'est la répétition espacée, que nous détaillons dans [FSRS ou SM-2 : répétition espacée et ouvertures](/blog/fsrs-vs-sm-2/).
 
-Caïssio suit ce plan. Ses 61 finales classiques sont rangées en 9 thèmes, des finales élémentaires aux finales de tour et deux pions contre tour. Chacune commence par une leçon de 2 à 8 étapes, puis vous la jouez sur 1 à 6 positions contre la meilleure défense. Chaque coup est jugé par la table de finales lichess jusqu'à 7 pièces, sinon par Stockfish sur votre téléphone, hors ligne compris. Un premier indice montre la pièce, un second le coup. Les finales reviennent ensuite comme vos ouvertures, avec FSRS, et une nouvelle vous est proposée chaque jour ; une finale est maîtrisée quand sa mémoire tient 21 jours. Les 3 finales élémentaires sont gratuites, les 58 autres demandent Pro. Vous pouvez aussi importer vos propres finales en PGN, et exporter n'importe laquelle gratuitement.
+Caïssio suit ce plan. Ses 64 finales classiques sont rangées en 9 thèmes, des finales élémentaires aux finales de tour et deux pions contre tour. Chacune commence par une leçon de 2 à 8 étapes, puis vous la jouez sur 1 à 6 positions contre la meilleure défense. Chaque coup est jugé par la table de finales lichess jusqu'à 7 pièces, sinon par Stockfish sur votre téléphone, hors ligne compris. Un premier indice montre la pièce, un second le coup. Les finales reviennent ensuite comme vos ouvertures, avec FSRS, et une nouvelle vous est proposée chaque jour ; une finale est maîtrisée quand sa mémoire tient 21 jours. Une finale que vous connaissez déjà peut sortir des révisions, et y revenir quand vous voulez. Les 4 finales élémentaires sont gratuites, les 60 autres demandent Pro. Vous pouvez aussi importer vos propres finales en PGN, et exporter n'importe laquelle gratuitement.
 
 Et quand une finale vous coûte un demi-point, notez-le : notre méthode pour [analyser ses parties d'échecs](/blog/analyser-ses-parties-d-echecs/) vous montre comment repérer les erreurs qui reviennent.

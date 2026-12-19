@@ -2,6 +2,7 @@
 title: "Finais de xadrez essenciais: por onde começar"
 description: "Seu final de torres ganho terminou empatado? Os finais essenciais, na ordem certa para aprender: casas-chave, Réti, Philidor, Lucena e Vancura."
 date: "2026-12-18"
+updated: "2026-12-19"
 takeaways:
   - "Comece pelos finais de peões: casas-chave, oposição e peão de torre decidem quase todos os outros finais."
   - "Depois passe aos finais de torres, os mais comuns: Philidor para empatar, Lucena para ganhar, Vancura contra o peão de torre."
@@ -87,6 +88,6 @@ Ler um final não basta. Você entendeu lendo e, três semanas depois, numa part
 2. **Jogar contra a melhor defesa.** Não contra um adversário bonzinho: a defesa mais dura é a que ensina o final.
 3. **Voltar em intervalos cada vez maiores.** No dia seguinte, alguns dias depois, depois semanas: é a repetição espaçada, que explicamos em [FSRS vs SM-2: repetição espaçada e aberturas](/pt-br/blog/fsrs-vs-sm-2/).
 
-O Caïssio segue esse plano. Seus 61 finais clássicos estão organizados em 9 temas, dos finais elementares a torre e dois peões contra torre. Cada um começa com uma lição de 2 a 8 etapas, e depois você o joga em 1 a 6 posições contra a melhor defesa. Cada lance é julgado pela tabela de finais do lichess até 7 peças, ou então pelo Stockfish no seu celular, offline também. Uma primeira dica mostra a peça, uma segunda, o lance. Os finais voltam depois como suas aberturas, com FSRS, e um novo é sugerido a cada dia; um final está dominado quando a memória dele dura 21 dias. Os 3 finais elementares são grátis, os outros 58 pedem o Pro. Você também pode importar seus próprios finais em PGN e exportar qualquer um de graça.
+O Caïssio segue esse plano. Seus 64 finais clássicos estão organizados em 9 temas, dos finais elementares a torre e dois peões contra torre. Cada um começa com uma lição de 2 a 8 etapas, e depois você o joga em 1 a 6 posições contra a melhor defesa. Cada lance é julgado pela tabela de finais do lichess até 7 peças, ou então pelo Stockfish no seu celular, offline também. Uma primeira dica mostra a peça, uma segunda, o lance. Os finais voltam depois como suas aberturas, com FSRS, e um novo é sugerido a cada dia; um final está dominado quando a memória dele dura 21 dias. Você pode tirar das revisões um final que já conhece, e trazê-lo de volta quando quiser. Os 4 finais elementares são grátis, os outros 60 pedem o Pro. Você também pode importar seus próprios finais em PGN e exportar qualquer um de graça.
 
 E quando um final custar meio ponto, anote: nosso guia para [analisar suas partidas de xadrez](/pt-br/blog/como-analisar-suas-partidas-de-xadrez/) mostra como identificar os erros que se repetem.

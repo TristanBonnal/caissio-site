@@ -2,7 +2,7 @@
 title: "Meilleures applis pour apprendre ses ouvertures"
 description: "Caïssio, Chessable, Chessbook, Listudy et Chess Prep Pro comparés sur douze critères : prix, révisions, hors ligne, finales, vos parties. Faits sourcés."
 date: "2026-12-08"
-updated: "2026-12-18"
+updated: "2026-12-19"
 takeaways:
   - "Sur un téléphone Android, hors ligne et sans compte : Caïssio, qui fait rejouer des variantes entières avec FSRS-6, finales comprises."
   - "Pour construire son répertoire sur ordinateur et le réviser sur iPhone ou Android : Chessbook, avec FSRS et 200 coups gratuits."
@@ -35,7 +35,7 @@ Cet article compare cinq applis sur les mêmes critères. Caïssio est l'appli d
 | Ce que vous rejouez | Variantes entières | Coups isolés, ou variantes entières en option | Coups isolés | Coups isolés | Lignes ; Smart Train ramène des positions |
 | Votre répertoire ou des cours | Les deux, dont 12 répertoires prêts et 2 de pièges | Cours ; cours privés possibles | Les deux | Les deux, avec des études publiques | Les deux |
 | Import PGN | Oui, et études lichess | Pour les cours privés | Oui, et études lichess | Oui, et import lichess | Oui, et études lichess |
-| Finales | 61 finales classiques, jouées contre la meilleure défense et révisées avec FSRS ; 3 gratuites, 58 avec Pro | Cours de finales (MoveTrainer), la plupart payants | Non précisé | 12 catégories, jouées contre Stockfish | Non précisé |
+| Finales | 64 finales classiques, jouées contre la meilleure défense et révisées avec FSRS ; 4 gratuites, 60 avec Pro | Cours de finales (MoveTrainer), la plupart payants | Non précisé | 12 catégories, jouées contre Stockfish | Non précisé |
 | Vos parties lichess et chess.com | Analyse à l'aveugle puis Stockfish, gratuite ; écarts de prépa et coups oubliés avec Pro | Non précisé | Le coup où vous quittez votre répertoire | Non précisé | Non précisé |
 | Hors ligne | Oui | Avec PRO, dans l'appli mobile | Non précisé | Non précisé | En grande partie |
 | Compte | Aucun | Oui, gratuit | Pas pour essayer | Pour importer son répertoire | Pas pour l'essentiel |
@@ -51,7 +51,7 @@ Caïssio convient au joueur qui révise sur son téléphone Android, dans les tr
 
 Chaque coup de votre répertoire a sa propre mémoire FSRS-6. La séance du jour regroupe les coups à revoir en un minimum de variantes, que vous rejouez entières depuis le coup clé, comme en partie. Vous partez de vos propres lignes, d'un PGN, d'une étude lichess ou de l'un des douze répertoires prêts à l'emploi. La version gratuite couvre la révision quotidienne jusqu'à 100 coups appris et 100 coups révisés par jour ; Caïssio Pro lève ce quota et ouvre des modes et des statistiques en plus.
 
-Le répertoire ne s'arrête pas aux ouvertures. Deux répertoires de pièges gratuits, un par couleur, font rejouer les pièges les plus joués sur lichess, à tendre et à déjouer. Les 61 finales classiques se jouent contre la meilleure défense ; chaque coup est jugé par la table de finales ou par Stockfish, et chaque finale revient comme vos lignes. 3 sont gratuites, les 58 autres demandent Pro. Enfin, vos parties lichess et chess.com s'analysent d'abord à l'aveugle, puis avec le moteur.
+Le répertoire ne s'arrête pas aux ouvertures. Deux répertoires de pièges gratuits, un par couleur, font rejouer les pièges les plus joués sur lichess, à tendre et à déjouer. Les 64 finales classiques se jouent contre la meilleure défense ; chaque coup est jugé par la table de finales ou par Stockfish, et chaque finale revient comme vos lignes. 4 sont gratuites, les 60 autres demandent Pro. Enfin, vos parties lichess et chess.com s'analysent d'abord à l'aveugle, puis avec le moteur.
 
 Ses limites, aussi nettement que pour les autres : Caïssio ne tourne que sur Android, et il n'existe pas de version web. Sur iPhone, ou pour saisir un gros répertoire sur ordinateur, une autre appli de cette liste vous servira mieux.
 

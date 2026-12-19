@@ -2,6 +2,7 @@
 title: "Finales de ajedrez esenciales: por dónde empezar"
 description: "¿Tu final de torres ganado acabó en tablas? Los finales esenciales, en el orden en que aprenderlos: casillas clave, Réti, Philidor, Lucena y Vancura."
 date: "2026-12-18"
+updated: "2026-12-19"
 takeaways:
   - "Empieza por los finales de peones: casillas clave, oposición y peón de torre deciden casi todos los demás finales."
   - "Sigue con los finales de torres, los más frecuentes: Philidor para hacer tablas, Lucena para ganar, Vancura contra el peón de torre."
@@ -87,6 +88,6 @@ Leer un final no basta. Lo entendiste al leerlo y, tres semanas después, en una
 2. **Jugar contra la mejor defensa.** No contra un rival complaciente: la defensa más dura es la que te enseña el final.
 3. **Volver a intervalos cada vez más largos.** Al día siguiente, unos días después, luego semanas: es la repetición espaciada, que explicamos en [FSRS vs SM-2: repetición espaciada y aperturas](/es/blog/fsrs-vs-sm-2/).
 
-Caïssio sigue este plan. Sus 61 finales clásicos están ordenados en 9 temas, de los finales elementales a torre y dos peones contra torre. Cada uno empieza con una lección de 2 a 8 pasos, y luego lo juegas en 1 a 6 posiciones contra la mejor defensa. Cada jugada la juzga la tabla de finales de lichess hasta 7 piezas, y si no, Stockfish en tu móvil, también sin conexión. Una primera pista muestra la pieza y una segunda, la jugada. Los finales vuelven luego como tus aperturas, con FSRS, y cada día te propone uno nuevo; un final está dominado cuando su memoria aguanta 21 días. Los 3 finales elementales son gratis y los otros 58 piden Pro. También puedes importar tus propios finales en PGN y exportar cualquiera gratis.
+Caïssio sigue este plan. Sus 64 finales clásicos están ordenados en 9 temas, de los finales elementales a torre y dos peones contra torre. Cada uno empieza con una lección de 2 a 8 pasos, y luego lo juegas en 1 a 6 posiciones contra la mejor defensa. Cada jugada la juzga la tabla de finales de lichess hasta 7 piezas, y si no, Stockfish en tu móvil, también sin conexión. Una primera pista muestra la pieza y una segunda, la jugada. Los finales vuelven luego como tus aperturas, con FSRS, y cada día te propone uno nuevo; un final está dominado cuando su memoria aguanta 21 días. Puedes sacar de los repasos un final que ya conoces, y recuperarlo cuando quieras. Los 4 finales elementales son gratis y los otros 60 piden Pro. También puedes importar tus propios finales en PGN y exportar cualquiera gratis.
 
 Y cuando un final te cueste medio punto, apúntalo: nuestra guía para [analizar tus partidas de ajedrez](/es/blog/como-analizar-tus-partidas-de-ajedrez/) te enseña a detectar los errores que se repiten.

@@ -153,10 +153,10 @@
         "title": "Les finales à connaître, apprises pour de bon",
         "text": "Lucena, Philidor, la manœuvre de Réti : les finales que tout joueur doit connaître, chacune avec sa leçon. Vous la jouez ensuite contre la meilleure défense, et Caïssio vous la fait réviser juste avant l'oubli.",
         "bullets": [
-          "61 finales classiques en 9 thèmes : pions, tours, cavalier ou dame contre pion",
-          "Une leçon, puis la finale jouée contre la meilleure défense, jugée par les tables de finales",
+          "64 finales classiques en 9 thèmes : pions, tours, cavalier ou dame contre pion",
+          "Une leçon qui explique l'idée, puis la finale jouée contre la meilleure défense, jugée par les tables de finales",
           "Révisées par répétition espacée, comme vos ouvertures",
-          "3 finales de base gratuites, les 58 autres avec Pro"
+          "4 finales de base gratuites, les 60 autres avec Pro"
         ],
         "alt": "Leçon de la position de Lucena : l'échiquier avec ses flèches et le texte de la première étape"
       },
@@ -269,8 +269,8 @@
       },
       "endgames": {
         "label": "Finales",
-        "free": "3 finales de base",
-        "pro": "Les 61"
+        "free": "4 finales de base",
+        "pro": "Les 64"
       },
       "hard": {
         "label": "Variantes et coups difficiles"

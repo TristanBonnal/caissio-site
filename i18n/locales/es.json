@@ -153,10 +153,10 @@
         "title": "Los finales que hay que conocer, aprendidos para siempre",
         "text": "Lucena, Philidor, la maniobra de Réti: los finales que todo jugador debe conocer, cada uno con su lección. Luego lo juegas contra la mejor defensa, y Caïssio te lo hace repasar justo antes de que lo olvides.",
         "bullets": [
-          "61 finales clásicos en 9 temas: peones, torres, caballo o dama contra peón",
-          "Una lección, y luego el final jugado contra la mejor defensa, juzgada por las tablas de finales",
+          "64 finales clásicos en 9 temas: peones, torres, caballo o dama contra peón",
+          "Una lección que explica la idea, y luego el final jugado contra la mejor defensa, juzgada por las tablas de finales",
           "Repasados con repetición espaciada, como tus aperturas",
-          "3 finales básicos gratis, los otros 58 con Pro"
+          "4 finales básicos gratis, los otros 60 con Pro"
         ],
         "alt": "Lección de la posición de Lucena: el tablero con sus flechas y el texto del primer paso"
       },
@@ -269,8 +269,8 @@
       },
       "endgames": {
         "label": "Finales",
-        "free": "3 finales básicos",
-        "pro": "Los 61"
+        "free": "4 finales básicos",
+        "pro": "Los 64"
       },
       "hard": {
         "label": "Variantes y jugadas difíciles"

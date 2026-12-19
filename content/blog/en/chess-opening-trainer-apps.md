@@ -2,7 +2,7 @@
 title: "Best apps to learn chess openings, compared"
 description: "Caïssio, Chessable, Chessbook, Listudy and Chess Prep Pro compared on twelve criteria: prices, reviews, offline, endgames, your games. Every fact sourced."
 date: "2026-12-08"
-updated: "2026-12-18"
+updated: "2026-12-19"
 takeaways:
   - "On an Android phone, offline and without an account: Caïssio, which has you replay whole variations with FSRS-6, endgames included."
   - "To build your repertoire on a computer and review it on iPhone or Android: Chessbook, with FSRS and 200 free moves."
@@ -35,7 +35,7 @@ This article compares five apps on the same criteria. Caïssio is this site's ap
 | What you replay | Whole variations | Single moves, or whole variations as an option | Single moves | Single moves | Lines; Smart Train brings back positions |
 | Your repertoire or courses | Both, including 12 ready-made repertoires and 2 trap repertoires | Courses; private courses possible | Both | Both, with public studies | Both |
 | PGN import | Yes, and lichess studies | For private courses | Yes, and lichess studies | Yes, and lichess import | Yes, and lichess studies |
-| Endgames | 61 classic endings, played against the best defence and reviewed with FSRS; 3 free, 58 with Pro | Endgame courses (MoveTrainer), most of them paid | Not stated | 12 categories, played against Stockfish | Not stated |
+| Endgames | 64 classic endings, played against the best defence and reviewed with FSRS; 4 free, 60 with Pro | Endgame courses (MoveTrainer), most of them paid | Not stated | 12 categories, played against Stockfish | Not stated |
 | Your lichess and chess.com games | Blind analysis, then Stockfish, free; prep gaps and forgotten moves with Pro | Not stated | The move where you left your repertoire | Not stated | Not stated |
 | Offline | Yes | With PRO, in the mobile app | Not stated | Not stated | Mostly |
 | Account | None | Yes, free | Not to try it | To import your repertoire | Not for the core features |
@@ -51,7 +51,7 @@ Caïssio suits the player who reviews on an Android phone, on the train or at lu
 
 Each move of your repertoire has its own FSRS-6 memory. The day's session groups the moves that are due into as few variations as possible, which you replay whole from the key move, as in a game. You start from your own lines, a PGN, a lichess study or one of the twelve ready-made repertoires. The free version covers the daily review up to 100 moves learnt and 100 moves reviewed a day; Caïssio Pro lifts that quota and opens extra modes and stats.
 
-The repertoire doesn't stop at openings. Two free trap repertoires, one per colour, have you replay the traps most played on lichess, to set and to avoid. The 61 classic endings are played against the best defence; each move is judged by the tablebase or by Stockfish, and each ending comes back like your lines. 3 are free, the other 58 need Pro. And your lichess and chess.com games are analysed blind first, then with the engine.
+The repertoire doesn't stop at openings. Two free trap repertoires, one per colour, have you replay the traps most played on lichess, to set and to avoid. The 64 classic endings are played against the best defence; each move is judged by the tablebase or by Stockfish, and each ending comes back like your lines. 4 are free, the other 60 need Pro. And your lichess and chess.com games are analysed blind first, then with the engine.
 
 Its limits, as plainly as the others': Caïssio runs on Android only, and there is no web version. On an iPhone, or to type in a big repertoire on a computer, another app on this list will serve you better.
 

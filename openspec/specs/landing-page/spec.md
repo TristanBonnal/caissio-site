@@ -245,7 +245,7 @@ Besides its links, the footer SHALL list every tool page by its name in the page
 - **THEN** the tools list sits below the main links and the page does not scroll sideways
 
 ### Requirement: Endgames feature
-The endgames section SHALL come right after the ready-made repertoires and before the explorer, say 61 classic endings in 9 themes, each a lesson then played against the best defence judged by the tablebase and reviewed with spaced repetition, and show the app's screen of the Lucena lesson; its Pro bullet SHALL be the one saying that the 3 basic endgames are free and the 58 others Pro.
+The endgames section SHALL come right after the ready-made repertoires and before the explorer, say 64 classic endings in 9 themes, each a lesson then played against the best defence judged by the tablebase and reviewed with spaced repetition, and show the app's screen of the Lucena lesson; its Pro bullet SHALL be the one saying that the 4 basic endgames are free and the 60 others Pro.
 
 #### Scenario: Endgames after the ready-made repertoires
 - **WHEN** a visitor scrolls the features of `/en/`
@@ -254,7 +254,7 @@ The endgames section SHALL come right after the ready-made repertoires and befor
 
 #### Scenario: Free endgames stated
 - **WHEN** a visitor reads the endgames section
-- **THEN** one bullet says that the 3 basic endgames are free and the 58 others are Pro, and of the bullets only that one carries the "Pro" tag
+- **THEN** one bullet says that the 4 basic endgames are free and the 60 others are Pro, and of the bullets only that one carries the "Pro" tag
 - **AND** the section's kicker carries the "Pro" tag, as for every section holding a Pro bullet
 
 #### Scenario: German page shows the English screen
@@ -262,8 +262,8 @@ The endgames section SHALL come right after the ready-made repertoires and befor
 - **THEN** it shows the English capture of the Lucena lesson, with German text around it
 
 ### Requirement: Endgames in the comparison
-The Free/Pro comparison SHALL hold an endgames line, after the themes line and before the lines only Pro includes, giving the 3 basic endgames in Free and all 61 in Pro, as the app's rules do.
+The Free/Pro comparison SHALL hold an endgames line, after the themes line and before the lines only Pro includes, giving the 4 basic endgames in Free and all 64 in Pro, as the app's rules do.
 
 #### Scenario: Endgames line
 - **WHEN** a visitor reads the comparison on `/en/`
-- **THEN** an endgames line reads "3 basic endgames" in the Free column and "All 61" in the Pro column
+- **THEN** an endgames line reads "4 basic endgames" in the Free column and "All 64" in the Pro column

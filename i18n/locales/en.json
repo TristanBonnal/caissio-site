@@ -153,10 +153,10 @@
         "title": "The endgames to know, learned for good",
         "text": "Lucena, Philidor, Réti's maneuver: the endings every player should know, each with its lesson. Then you play it against the best defense, and Caïssio brings it back right before you'd forget it.",
         "bullets": [
-          "61 classic endings in 9 themes: pawns, rooks, knight or queen against a pawn",
-          "A lesson, then the ending played against the best defense, judged by the tablebase",
+          "64 classic endings in 9 themes: pawns, rooks, knight or queen against a pawn",
+          "A lesson that explains the idea, then the ending played against the best defense, judged by the tablebase",
           "Reviewed with spaced repetition, like your openings",
-          "3 basic endgames free, the other 58 with Pro"
+          "4 basic endgames free, the other 60 with Pro"
         ],
         "alt": "Lucena position lesson: the board with its arrows and the text of the first step"
       },
@@ -269,8 +269,8 @@
       },
       "endgames": {
         "label": "Endgames",
-        "free": "3 basic endgames",
-        "pro": "All 61"
+        "free": "4 basic endgames",
+        "pro": "All 64"
       },
       "hard": {
         "label": "Hard variations and moves"

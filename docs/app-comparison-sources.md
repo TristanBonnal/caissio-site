@@ -20,7 +20,7 @@ Source: the app repo (`E:\projects\caissio`, the source of truth for every Caïs
 | Offline | Yes, offline-first, Stockfish offline | `README.md` ("Offline-first"); `docs/store-listing.md` (offline Stockfish) |
 | Account | None | `docs/store-listing.md` ("No account, no ads, no trackers") |
 | Interface languages | French, English, Spanish, Portuguese (Brazil) | `README.md`; `lib/core/l10n/app_*.arb` (en, es, fr, pt) |
-| Endgames | 61 classic endings in 9 themes, played against the best defence, each move judged by the lichess tablebase or Stockfish, reviewed with FSRS-6; 3 free (Basic endgames), 58 with Pro | `openspec/specs/endgame-training/spec.md` (Shipped motifs, Judged by the tablebase, Endgame intervals); `openspec/specs/pro-subscription/spec.md` (Free core, Pro endgames) |
+| Endgames | 64 classic endings in 9 themes, played against the best defence, each move judged by the lichess tablebase or Stockfish, reviewed with FSRS-6; 4 free (Basic endgames), 60 with Pro | `openspec/specs/endgame-training/spec.md` (Shipped motifs, Judged by the tablebase, Endgame intervals); `openspec/specs/pro-subscription/spec.md` (Free core, Pro endgames) |
 | Own games | lichess and chess.com games synced; analysing a game (blind pass, then Stockfish) free; moves forgotten in games, prep gaps and the errors summary with Pro | `openspec/specs/game-analysis/spec.md`; `openspec/specs/pro-subscription/spec.md` (Free core, Pro stats and games previews, Pro analyses summary) |
 
 ## Chessable

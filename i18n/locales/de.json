@@ -153,10 +153,10 @@
         "title": "Die Endspiele, die man kennen muss, für immer gelernt",
         "text": "Lucena, Philidor, Rétis Manöver: die Endspiele, die jeder Spieler kennen sollte, jedes mit seiner Lektion. Dann spielst du es gegen die beste Verteidigung, und Caïssio holt es zurück, kurz bevor du es vergisst.",
         "bullets": [
-          "61 klassische Endspiele in 9 Themen: Bauern, Türme, Springer oder Dame gegen Bauer",
-          "Eine Lektion, dann das Endspiel gegen die beste Verteidigung, geprüft mit der Endspieldatenbank",
+          "64 klassische Endspiele in 9 Themen: Bauern, Türme, Springer oder Dame gegen Bauer",
+          "Eine Lektion, die die Idee erklärt, dann das Endspiel gegen die beste Verteidigung, geprüft mit der Endspieldatenbank",
           "Wiederholt mit Spaced Repetition, wie deine Eröffnungen",
-          "3 Grundendspiele kostenlos, die anderen 58 mit Pro"
+          "4 Grundendspiele kostenlos, die anderen 60 mit Pro"
         ],
         "alt": "Lektion zur Lucena-Stellung: das Brett mit seinen Pfeilen und dem Text des ersten Schritts"
       },
@@ -269,8 +269,8 @@
       },
       "endgames": {
         "label": "Endspiele",
-        "free": "3 Grundendspiele",
-        "pro": "Alle 61"
+        "free": "4 Grundendspiele",
+        "pro": "Alle 64"
       },
       "hard": {
         "label": "Schwierige Varianten und Züge"
