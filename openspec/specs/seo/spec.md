@@ -18,11 +18,11 @@ Every page SHALL have a unique `title` of at most 60 characters ending with "Ca�
 
 #### Scenario: Home title in English
 - **WHEN** `/en/` renders
-- **THEN** its title is "Chess Opening Trainer with Spaced Repetition | Caïssio" or another title of at most 60 characters that contains "Chess Opening" within its first 40 characters and ends with "Caïssio"
+- **THEN** its title is "Chess Opening Trainer, Endgames & Game Analysis | Caïssio" or another title of at most 60 characters that contains "Chess Opening" within its first 40 characters and ends with "Caïssio"
 
 #### Scenario: Home title in French
 - **WHEN** `/` renders
-- **THEN** its title is "Apprendre ses ouvertures d'échecs, pour de bon | Caïssio" or another title of at most 60 characters that contains "ouvertures d'échecs" within its first 40 characters and ends with "Caïssio"
+- **THEN** its title is "Ouvertures d'échecs, finales et analyse de parties | Caïssio" or another title of at most 60 characters that contains "ouvertures d'échecs" within its first 40 characters and ends with "Caïssio"
 
 #### Scenario: Home title in German
 - **WHEN** `/de/` renders
@@ -69,7 +69,7 @@ Every page SHALL declare an absolute canonical URL on `https://caissio.app` with
 - **THEN** it declares alternates for the four languages the app ships notes in, and none for `de`
 
 ### Requirement: Structured data
-The home page SHALL carry JSON-LD for `SoftwareApplication` (name, operating system Android, category EducationalApplication, offers for the free app and the three Pro plans, download URL to the Play Store), `Organization` with the logo, `WebSite`, and `FAQPage` matching the visible FAQ; articles SHALL carry `BlogPosting` and `BreadcrumbList`. No `aggregateRating` SHALL be published until real ratings exist.
+The home page SHALL carry JSON-LD for `SoftwareApplication` (name, operating system Android, category EducationalApplication, the app's four languages, its features and screenshots, offers for the free app and the three Pro plans, download URL to the Play Store), `Organization` with the logo, `WebSite`, and `FAQPage` matching the visible FAQ; articles SHALL carry `BlogPosting` and `BreadcrumbList`. No `aggregateRating` SHALL be published until real ratings exist.
 
 #### Scenario: Rich results test
 - **WHEN** the home page is run through Google's Rich Results Test

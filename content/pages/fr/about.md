@@ -1,9 +1,9 @@
 ---
 title: "À propos de Caïssio"
-updated: "2026-12-05"
+updated: "2026-12-23"
 ---
 
-Caïssio est une application Android gratuite qui entraîne vos répertoires d'ouvertures d'échecs par répétition espacée et vous fait travailler à partir de vos propres parties.
+Caïssio est une application Android gratuite pour s'entraîner aux échecs : vos répertoires d'ouvertures et les finales classiques, révisés par répétition espacée, et vos propres parties, analysées pour savoir quoi travailler.
 
 ::author-section
 ## Qui fait Caïssio
@@ -18,6 +18,8 @@ J'ai d'abord écrit Caïssio pour moi. Je voulais construire mes propres répert
 
 - **Répétition espacée FSRS-6** : chaque jour, l'algorithme repère les coups que vous êtes sur le point d'oublier. Caïssio les regroupe en un minimum de variantes, que vous rejouez entières, comme en partie.
 - **Vos parties** : synchronisez vos parties lichess et Chess.com, ou saisissez-les. Caïssio repère où vous sortez de votre préparation, analyse vos parties à l'aveugle puis avec le moteur, et classe vos erreurs par thème.
+- **Finales** : 64 finales classiques, chacune avec sa leçon, que vous jouez ensuite contre la meilleure défense et que vous révisez comme vos ouvertures.
+- **Outils** : un explorateur d'ouvertures, un éditeur de position et un scanner, qui lit la photo d'un diagramme imprimé ou une capture d'écran.
 - **Hors ligne** : l'entraînement et Stockfish fonctionnent sans connexion.
 - **Sans compte** : aucun compte à créer, ni publicité ni traceur. Vos répertoires et vos parties restent sur votre téléphone ; aucune donnée n'est envoyée à l'éditeur.
 - **Libre** : Caïssio est distribué sous licence GNU GPL v3, et son code source est disponible sur demande.

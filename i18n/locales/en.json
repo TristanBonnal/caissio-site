@@ -1,7 +1,7 @@
 {
   "meta": {
-    "homeTitle": "Chess Opening Trainer with Spaced Repetition",
-    "homeDescription": "Stop blanking on your prep. Learn your chess opening repertoire with FSRS spaced repetition: whole lines, offline Stockfish, PGN import. Free on Android.",
+    "homeTitle": "Chess Opening Trainer, Endgames & Game Analysis",
+    "homeDescription": "Learn your chess openings and the endgames worth knowing, analyse your games with Stockfish, scan a diagram. A free chess trainer for Android, offline.",
     "privacyTitle": "Privacy policy",
     "privacyDescription": "Caïssio asks for no account, sends no data to its publisher and has no ads or trackers. Here is what stays on your phone and what never leaves it.",
     "legalTitle": "Legal notice",
@@ -17,7 +17,7 @@
     "feedbackThanksDescription": "Your message has reached the author of Caïssio.",
     "aboutTitle": "About Caïssio and its author",
     "aboutDescription": "Who makes Caïssio, why, and how the app works: FSRS-6 spaced repetition, offline use, no account, no data sent to its publisher, GNU GPL v3 license.",
-    "organizationDescription": "Caïssio is a free Android app to learn your chess openings with spaced repetition.",
+    "organizationDescription": "Caïssio is a free Android app to learn your chess openings and endgames with spaced repetition, and to analyse your games.",
     "openingsTitle": "Chess openings: 12 repertoires explained",
     "openingsDescription": "Caro-Kann, London System, Italian Game and nine more: the lines, the plans and the usual mistakes, with a ready-made repertoire to train.",
     "toolsTitle": "Free chess tools: openings, training, Elo",
@@ -49,15 +49,15 @@
     "appLanguages": "The app is in English, French, Spanish and Portuguese."
   },
   "hero": {
-    "eyebrow": "Chess opening trainer",
-    "title": "Learn your chess openings and remember them over the board",
-    "subtitle": "Your opponent walks into your line, and by move 9 your mind goes blank. Caïssio has you replay whole variations right before they slip, with FSRS spaced repetition.",
+    "eyebrow": "Chess trainer for Android",
+    "title": "Learn your chess openings and endgames, and understand your games",
+    "subtitle": "By move 9 your mind goes blank. In the endgame, the win slips away. Caïssio has you replay whole variations and endgames right before you forget them.",
     "perks": "Free · No account · No ads · Offline",
-    "phoneAlt": "Caïssio's Training screen: 11 variations to learn, 53 to review, hard variations and hard moves",
+    "phoneAlt": "Caïssio's Training screen: 7 variations to review, 12 days in a row, hard variations and hard moves",
     "floatMemory": "Memory",
     "floatMemoryValue": "90%",
     "floatStreak": "day streak",
-    "floatStreakValue": "11"
+    "floatStreakValue": "12"
   },
   "trust": {
     "label": "Caïssio at a glance",
@@ -71,12 +71,12 @@
         "label": "ready-to-play repertoires"
       },
       {
-        "value": "Stockfish",
-        "label": "built in, even offline"
+        "value": "64",
+        "label": "classic endgames, each with its lesson"
       },
       {
-        "value": "4",
-        "label": "languages: English, French, Spanish, Portuguese"
+        "value": "Stockfish",
+        "label": "built in, even offline"
       },
       {
         "value": "0",
@@ -85,8 +85,8 @@
     ]
   },
   "features": {
-    "title": "From your prep to the board",
-    "subtitle": "Import your lines, learn them, review them. When your opponent goes down one, you play your book moves without burning the clock.",
+    "title": "From the opening to the endgame",
+    "subtitle": "You learn your lines, you work on your endgames, you play. Then your games tell you what to look at again.",
     "proTag": "Pro",
     "items": {
       "training": {
@@ -120,7 +120,7 @@
           "A key move marks where training starts: no reciting 1.e4 e5 2.Nf3",
           "Optional help: a move's note shows before you play it, for its first 4 days"
         ],
-        "alt": "Learning screen: a board with an arrow showing the move to play",
+        "alt": "Training session: the board, the move just found marked as correct and the next one to recall from memory",
         "guide": "Starting a repertoire from scratch? Our guide on {guide} gives the method: few lines, whole variations, reviews at the right time.",
         "guideLink": "how to learn a chess opening"
       },
@@ -158,19 +158,9 @@
           "Reviewed with spaced repetition, like your openings",
           "4 basic endgames free, the other 60 with Pro"
         ],
-        "alt": "Lucena position lesson: the board with its arrows and the text of the first step"
-      },
-      "explorer": {
-        "kicker": "Explore",
-        "title": "All your theory in one tree",
-        "text": "Your Queen's Gambit and your English meet by transposition? The tree merges them. Check your moves against the lichess explorer, the masters database and your own games.",
-        "bullets": [
-          "Position editor: place the pieces, or read a board from an image",
-          "Built-in offline Stockfish: gauge and best lines",
-          "Repertoire audit by Stockfish and lichess statistics",
-          "Play on against Stockfish from any position"
-        ],
-        "alt": "Repertoire tree screen of a Caro-Kann with its chapters and variations"
+        "alt": "Lucena position lesson: the board with its arrows and the text of the first step",
+        "guide": "Not sure where to start? Our guide to the {guide} takes them in order.",
+        "guideLink": "essential chess endgames"
       },
       "games": {
         "kicker": "Your games",
@@ -179,10 +169,45 @@
         "bullets": [
           "Synced lichess and chess.com games, or OTB games entered move by move, from a PGN or a link",
           "Blind analysis, then with Stockfish, game by game or by event",
-          "Moves forgotten in games, to train again",
-          "Mistakes sorted by theme (hanging piece, fork, rook endgame…) and training on those positions"
+          "Evaluation, accuracy and mistakes by game phase",
+          "Moves forgotten in games, to train again"
         ],
-        "alt": "Game review screen: evaluation, accuracy and mistakes by game phase"
+        "alt": "Game review screen: evaluation, accuracy and mistakes by game phase",
+        "guide": "Blind first, engine second: our guide on {guide} explains why.",
+        "guideLink": "how to analyse your chess games"
+      },
+      "errors": {
+        "kicker": "Your mistakes",
+        "title": "Your weaknesses, with a name and a price",
+        "text": "Another rook left hanging in an endgame? After the analysis, you say what kind of mistake it was. Game after game, Caïssio shows which ones cost you the most points, then has you replay them.",
+        "bullets": [
+          "30 kinds of mistakes in 4 themes (hanging piece, fork, weakened king shelter, rook endgame…), plus your own",
+          "Points lost by theme, by moment of the game and by thinking time",
+          "The positions right before your mistakes, to replay and find better"
+        ],
+        "alt": "By error screen: 57 errors split by kind, from missed free captures to forks, with the points lost"
+      },
+      "tools": {
+        "kicker": "Tools",
+        "title": "From the book to the board, in one photo",
+        "text": "Stuck on a diagram in an endgame book? Take a photo of it. Caïssio reads the position, you fix it if needed, and Stockfish answers.",
+        "bullets": [
+          "Chess position scanner: a photo of a printed diagram or a screenshot, read on your phone",
+          "Position editor: place the pieces, or paste a FEN or a PGN",
+          "Play on against Stockfish, from 1350 Elo to full strength, or against the moves lichess players choose"
+        ],
+        "alt": "Position editor screen: a board, the pieces to place and the Take a photo and From an image buttons"
+      },
+      "explorer": {
+        "kicker": "Explore",
+        "title": "All your theory in one tree",
+        "text": "Your Queen's Gambit and your English meet by transposition? The tree merges them. Check your moves against the lichess explorer, the masters database and your own games.",
+        "bullets": [
+          "Opening explorer: lichess games, master games and your own",
+          "Built-in offline Stockfish: gauge and best lines",
+          "Repertoire audit by Stockfish and lichess statistics"
+        ],
+        "alt": "Repertoire tree screen of a Caro-Kann with its chapters and variations"
       },
       "stats": {
         "kicker": "Statistics",
@@ -229,7 +254,7 @@
   },
   "pricing": {
     "title": "Daily training stays free",
-    "subtitle": "Caïssio Pro lifts the daily limits and opens the advanced modes and stats: hard moves, match preparation, your mistakes summary.",
+    "subtitle": "Caïssio Pro lifts the daily limits and opens 60 more endgames and the advanced modes and stats: hard moves, match preparation, your mistakes summary.",
     "feature": "Feature",
     "free": "Free",
     "pro": "Pro",
@@ -249,6 +274,9 @@
       },
       "explorer": {
         "label": "Explorer and offline Stockfish"
+      },
+      "scanner": {
+        "label": "Position scanner and editor"
       },
       "games": {
         "label": "Game sync and analysis"
@@ -312,8 +340,12 @@
     "title": "Frequently asked questions",
     "items": [
       {
+        "q": "What can I train with Caïssio?",
+        "a": "Your openings, with a repertoire you replay from memory. Your endgames, with 64 classics: a lesson, then the position to play against the best defence. And your own games, analysed blind and then with Stockfish. There is also an opening explorer, a position editor and a diagram scanner."
+      },
+      {
         "q": "Is Caïssio free?",
-        "a": "Yes. Building a repertoire, learning it and reviewing it every day is free, up to 100 moves learnt and 100 moves reviewed a day, with no ads. Caïssio Pro lifts those limits and adds advanced modes and stats."
+        "a": "Yes. Building a repertoire, learning it and reviewing it every day is free, up to 100 moves learnt and 100 moves reviewed a day, with no ads. So are game analysis, the explorer, the scanner and 4 endgames. Caïssio Pro lifts those limits, opens the other 60 endgames and adds advanced modes and stats."
       },
       {
         "q": "How much is Caïssio Pro?",
@@ -325,7 +357,7 @@
       },
       {
         "q": "Does it work offline?",
-        "a": "Yes. Training, the tree of your openings and Stockfish all work offline, so you can review on the train as well as at a tournament. Only the lichess explorer, study import and game sync need the internet."
+        "a": "Yes. Training, endgames, the tree of your openings and Stockfish all work offline, so you can review on the train as well as at a tournament. Only the lichess explorer, study import and game sync need the internet."
       },
       {
         "q": "Is there an iOS or web version?",
@@ -338,6 +370,10 @@
       {
         "q": "Can I import my existing repertoire?",
         "a": "Yes: paste a PGN, open a file or import a lichess study, which you can later update from its source. PGN export is available too."
+      },
+      {
+        "q": "Can I scan a chess position?",
+        "a": "Yes, for free. Take a photo of a book diagram or pick a screenshot: the position opens in the editor, ready to be corrected and analysed. The image is read on your phone and sent nowhere. The reader is downloaded once, on your first scan. It does not read photos of a real board."
       },
       {
         "q": "Do my games count for my reviews?",
@@ -354,7 +390,7 @@
     "text": "Install Caïssio, pick a ready-made repertoire or import your own: your first session takes two minutes."
   },
   "footer": {
-    "tagline": "Your chess openings, learnt for good.",
+    "tagline": "Your chess openings and endgames, learnt for good.",
     "notAffiliated": "Caïssio is not affiliated with lichess.org or Chess.com.",
     "privacy": "Privacy",
     "legal": "Legal notice",

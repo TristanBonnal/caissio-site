@@ -1,7 +1,7 @@
 {
   "meta": {
-    "homeTitle": "Treine suas aberturas de xadrez sem esquecer",
-    "homeDescription": "Chega de dar branco: aprenda seu repertório de aberturas de xadrez com repetição espaçada FSRS, variantes inteiras e Stockfish offline. Grátis no Android.",
+    "homeTitle": "Aberturas de xadrez, finais e análise de partidas",
+    "homeDescription": "Aprenda suas aberturas de xadrez e os finais essenciais, analise suas partidas com o Stockfish, escaneie um diagrama. Grátis no Android, mesmo offline.",
     "privacyTitle": "Política de privacidade",
     "privacyDescription": "O Caïssio não pede conta, não envia dados ao editor e não tem anúncios nem rastreadores. Veja o que fica no seu celular e o que nunca sai dele.",
     "legalTitle": "Informações legais",
@@ -17,7 +17,7 @@
     "feedbackThanksDescription": "Sua mensagem chegou ao autor do Caïssio.",
     "aboutTitle": "Sobre o Caïssio e seu autor",
     "aboutDescription": "Quem faz o Caïssio, por quê e como o app funciona: repetição espaçada FSRS-6, offline, sem conta, sem dados enviados ao editor, licença GNU GPL v3.",
-    "organizationDescription": "O Caïssio é um app Android gratuito para aprender suas aberturas de xadrez com repetição espaçada.",
+    "organizationDescription": "O Caïssio é um app Android gratuito para aprender suas aberturas de xadrez e seus finais com repetição espaçada, e para analisar suas partidas.",
     "openingsTitle": "Aberturas de xadrez: 12 repertórios explicados",
     "openingsDescription": "Caro-Kann, Sistema Londres, Abertura Italiana e mais nove: as linhas, os planos e os erros comuns, com um repertório pronto para treinar.",
     "toolsTitle": "Ferramentas de xadrez grátis: aberturas, Elo",
@@ -49,15 +49,15 @@
     "appLanguages": "O app está em inglês, francês, espanhol e português."
   },
   "hero": {
-    "eyebrow": "Treinador de aberturas de xadrez",
-    "title": "Aprenda suas aberturas de xadrez e não dê branco na partida",
-    "subtitle": "O adversário entra na sua linha e, no lance 9, dá branco. O Caïssio faz você repetir as variantes inteiras logo antes de esquecê-las, com a repetição espaçada FSRS.",
+    "eyebrow": "Treinador de xadrez para Android",
+    "title": "Aprenda suas aberturas de xadrez e seus finais, e entenda suas partidas",
+    "subtitle": "No lance 9, dá branco. No final, a vitória escapa. O Caïssio faz você repetir variantes inteiras e finais logo antes de esquecer, com repetição espaçada.",
     "perks": "Grátis · Sem conta · Sem anúncios · Offline",
-    "phoneAlt": "Tela Treino do Caïssio: 11 variantes para aprender, 53 para revisar, variantes e lances difíceis",
+    "phoneAlt": "Tela Treino do Caïssio: 7 variantes a revisar, 12 dias seguidos, variantes e lances difíceis",
     "floatMemory": "Memória",
     "floatMemoryValue": "90%",
     "floatStreak": "dias seguidos",
-    "floatStreakValue": "11"
+    "floatStreakValue": "12"
   },
   "trust": {
     "label": "O Caïssio em resumo",
@@ -71,12 +71,12 @@
         "label": "repertórios prontos para jogar"
       },
       {
-        "value": "Stockfish",
-        "label": "integrado, até offline"
+        "value": "64",
+        "label": "finais clássicos, cada um com sua lição"
       },
       {
-        "value": "4",
-        "label": "idiomas: português, inglês, francês e espanhol"
+        "value": "Stockfish",
+        "label": "integrado, até offline"
       },
       {
         "value": "0",
@@ -85,8 +85,8 @@
     ]
   },
   "features": {
-    "title": "Da preparação ao tabuleiro",
-    "subtitle": "Você importa suas linhas, aprende e revisa. Quando o adversário entra numa delas, você joga os lances de teoria sem gastar relógio.",
+    "title": "Da abertura ao final",
+    "subtitle": "Você aprende suas linhas, treina seus finais, joga. Depois, suas partidas mostram o que rever.",
     "proTag": "Pro",
     "items": {
       "training": {
@@ -120,7 +120,7 @@
           "Um lance-chave marca onde o treino começa: nada de recitar 1.e4 e5 2.Cf3",
           "Ajuda opcional: a nota de um lance aparece antes de jogá-lo, nos 4 primeiros dias"
         ],
-        "alt": "Tela de aprendizado: um tabuleiro com uma seta indicando o lance",
+        "alt": "Sessão de treino: o tabuleiro, o lance encontrado marcado como certo e o próximo a lembrar",
         "guide": "Vai montar um repertório do zero? Nosso guia sobre {guide} dá o método: poucas linhas, variantes inteiras e revisões na hora certa.",
         "guideLink": "como aprender uma abertura de xadrez"
       },
@@ -158,19 +158,9 @@
           "Revisados com repetição espaçada, como suas aberturas",
           "4 finais básicos grátis, os outros 60 com o Pro"
         ],
-        "alt": "Lição da posição de Lucena: o tabuleiro com suas setas e o texto do primeiro passo"
-      },
-      "explorer": {
-        "kicker": "Explorar",
-        "title": "Toda a sua teoria em uma só árvore",
-        "text": "Seu Gambito da Dama e sua Inglesa se encontram por transposição? A árvore junta as duas. Compare seus lances com o explorador do lichess, a base de mestres e suas próprias partidas.",
-        "bullets": [
-          "Editor de posição: coloque as peças ou leia um tabuleiro a partir de uma imagem",
-          "Stockfish integrado e offline: barra e melhores linhas",
-          "Auditoria do repertório com o Stockfish e as estatísticas do lichess",
-          "Continue jogando contra o Stockfish a partir de qualquer posição"
-        ],
-        "alt": "Tela da árvore de um repertório Caro-Kann com seus capítulos e variantes"
+        "alt": "Lição da posição de Lucena: o tabuleiro com suas setas e o texto do primeiro passo",
+        "guide": "Por onde começar? Nosso guia dos {guide} mostra a ordem.",
+        "guideLink": "finais de xadrez essenciais"
       },
       "games": {
         "kicker": "Suas partidas",
@@ -179,10 +169,45 @@
         "bullets": [
           "Partidas do lichess e do chess.com sincronizadas, ou de torneio, digitadas lance a lance, em PGN ou por link",
           "Análise às cegas, depois com o Stockfish, partida a partida ou por torneio",
-          "Lances esquecidos em partida, para treinar de novo",
-          "Erros organizados por tema (peça pendurada, garfo, final de torres…) e treino nessas posições"
+          "Avaliação, precisão e erros por fase do jogo",
+          "Lances esquecidos em partida, para treinar de novo"
         ],
-        "alt": "Tela de resumo da partida: avaliação, precisão e erros por fase do jogo"
+        "alt": "Tela de resumo da partida: avaliação, precisão e erros por fase do jogo",
+        "guide": "Primeiro às cegas, depois o motor: nosso guia sobre {guide} explica por quê.",
+        "guideLink": "como analisar suas partidas de xadrez"
+      },
+      "errors": {
+        "kicker": "Seus erros",
+        "title": "Seus pontos fracos, com nome e preço",
+        "text": "Mais uma torre pendurada num final? Depois da análise, você diz qual foi o erro. Partida após partida, o Caïssio mostra quais custam mais pontos e depois faz você repetir essas posições.",
+        "bullets": [
+          "30 tipos de erros em 4 temas (peça pendurada, garfo, roque enfraquecido, final de torres…), mais os seus",
+          "Os pontos perdidos por tema, por momento da partida e por tempo de reflexão",
+          "As posições logo antes dos seus erros, para repetir e achar algo melhor"
+        ],
+        "alt": "Tela Por erro: 57 erros divididos por tipo, da captura grátis perdida ao garfo, com os pontos perdidos"
+      },
+      "tools": {
+        "kicker": "Ferramentas",
+        "title": "Do livro ao tabuleiro, com uma foto",
+        "text": "Um diagrama de um livro de finais está difícil? Tire uma foto dele. O Caïssio lê a posição, você corrige se precisar, e o Stockfish responde.",
+        "bullets": [
+          "Scanner de posições: a foto de um diagrama impresso ou uma captura de tela, lida no seu celular",
+          "Editor de posição: coloque as peças, ou cole uma FEN ou um PGN",
+          "Continue a partida contra o Stockfish, de 1350 Elo à força total, ou contra os lances que os jogadores do lichess escolhem"
+        ],
+        "alt": "Tela Editor de posição: um tabuleiro, as peças a colocar e os botões Tirar uma foto e De uma imagem"
+      },
+      "explorer": {
+        "kicker": "Explorar",
+        "title": "Toda a sua teoria em uma só árvore",
+        "text": "Seu Gambito da Dama e sua Inglesa se encontram por transposição? A árvore junta as duas. Compare seus lances com o explorador do lichess, a base de mestres e suas próprias partidas.",
+        "bullets": [
+          "Explorador de aberturas: partidas do lichess, partidas de mestres e as suas",
+          "Stockfish integrado e offline: barra e melhores linhas",
+          "Auditoria do repertório com o Stockfish e as estatísticas do lichess"
+        ],
+        "alt": "Tela da árvore de um repertório Caro-Kann com seus capítulos e variantes"
       },
       "stats": {
         "kicker": "Estatísticas",
@@ -229,7 +254,7 @@
   },
   "pricing": {
     "title": "O treino diário continua grátis",
-    "subtitle": "O Caïssio Pro remove os limites diários e libera os modos e estatísticas avançados: lances difíceis, preparação de partidas, resumo dos seus erros.",
+    "subtitle": "O Caïssio Pro remove os limites diários e libera mais 60 finais e os modos e estatísticas avançados: lances difíceis, preparação de partidas, resumo dos seus erros.",
     "feature": "Recurso",
     "free": "Grátis",
     "pro": "Pro",
@@ -249,6 +274,9 @@
       },
       "explorer": {
         "label": "Explorador e Stockfish offline"
+      },
+      "scanner": {
+        "label": "Scanner e editor de posição"
       },
       "games": {
         "label": "Sincronização e análise de partidas"
@@ -312,8 +340,12 @@
     "title": "Perguntas frequentes",
     "items": [
       {
+        "q": "O que posso treinar com o Caïssio?",
+        "a": "Suas aberturas, com um repertório que você repete de memória. Seus finais, com 64 clássicos: uma lição, depois a posição para jogar contra a melhor defesa. E suas próprias partidas, analisadas às cegas e depois com o Stockfish. Há também um explorador de aberturas, um editor de posição e um scanner de diagramas."
+      },
+      {
         "q": "O Caïssio é grátis?",
-        "a": "Sim. Montar um repertório, aprendê-lo e revisá-lo todo dia é grátis, até 100 lances aprendidos e 100 revisados por dia, sem anúncios. O Caïssio Pro remove esses limites e acrescenta modos e estatísticas avançados."
+        "a": "Sim. Montar um repertório, aprendê-lo e revisá-lo todo dia é grátis, até 100 lances aprendidos e 100 revisados por dia, sem anúncios. A análise das suas partidas, o explorador, o scanner e 4 finais também são grátis. O Caïssio Pro remove esses limites, libera os outros 60 finais e acrescenta modos e estatísticas avançados."
       },
       {
         "q": "Quanto custa o Caïssio Pro?",
@@ -325,7 +357,7 @@
       },
       {
         "q": "Funciona offline?",
-        "a": "Sim. O treino, a árvore das suas aberturas e o Stockfish funcionam offline: você revisa no ônibus ou no torneio. Só o explorador do lichess, a importação de estudos e a sincronização de partidas precisam de internet."
+        "a": "Sim. O treino, os finais, a árvore das suas aberturas e o Stockfish funcionam offline: você revisa no ônibus ou no torneio. Só o explorador do lichess, a importação de estudos e a sincronização de partidas precisam de internet."
       },
       {
         "q": "Existe versão para iOS ou web?",
@@ -338,6 +370,10 @@
       {
         "q": "Posso importar meu repertório atual?",
         "a": "Sim: cole um PGN, abra um arquivo ou importe um estudo do lichess, que você poderá atualizar a partir da origem. A exportação em PGN também está disponível."
+      },
+      {
+        "q": "Posso escanear uma posição de xadrez?",
+        "a": "Sim, e de graça. Tire uma foto de um diagrama de livro ou escolha uma captura de tela: a posição abre no editor, pronta para ser corrigida e analisada. A imagem é lida no seu celular e não é enviada a lugar nenhum. O leitor é baixado uma única vez, no primeiro escaneamento. Ele não lê fotos de um tabuleiro real."
       },
       {
         "q": "Minhas partidas contam para as revisões?",
@@ -354,7 +390,7 @@
     "text": "Instale o Caïssio, escolha um repertório pronto ou importe o seu: sua primeira sessão leva dois minutos."
   },
   "footer": {
-    "tagline": "Suas aberturas de xadrez, aprendidas de vez.",
+    "tagline": "Suas aberturas e seus finais de xadrez, aprendidos de vez.",
     "notAffiliated": "O Caïssio não é afiliado ao lichess.org nem ao Chess.com.",
     "privacy": "Privacidade",
     "legal": "Informações legais",

@@ -1,8 +1,11 @@
 <script setup lang="ts">
+import { fallbackScreenLocale, features, heroScreens, screenLocales } from '~/utils/siteContent'
+
 const { t, locale } = useI18n()
 const { pricing } = useAppConfig()
 const playStoreLink = usePlayStoreLink()
 const faqItems = useFaqItems()
+const screenLocale = locale.value in screenLocales ? locale.value : fallbackScreenLocale
 const earlyHydration = { rootMargin: '600px' }
 
 usePageSeo({
@@ -24,7 +27,10 @@ useSchemaOrg([
     'description': t('meta.homeDescription'),
     'operatingSystem': 'Android',
     'applicationCategory': 'EducationalApplication',
-    'inLanguage': ['fr', 'en', 'es', 'pt-BR', 'de'],
+    // The app's own languages: the site's German pages say it has none in German.
+    'inLanguage': ['fr', 'en', 'es', 'pt-BR'],
+    'featureList': features.map(feature => t(`features.items.${feature.id}.title`)),
+    'screenshot': heroScreens.map(screen => `https://caissio.app/screens/${screenLocale}/${screen}.png`),
     'downloadUrl': playStoreLink('schema'),
     'installUrl': playStoreLink('schema'),
     'image': 'https://caissio.app/logo-512.png',

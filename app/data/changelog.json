@@ -1,5 +1,35 @@
 [
   {
+    "version": "1.1.3",
+    "date": "2026-12-23",
+    "notes": {
+      "fr": [
+        "Une recherche dans les finales, par nom, par thème ou dans les leçons, et les finales ratées à rejouer en fin de séance",
+        "« Annuler » après une suppression dans les finales, et pour les derniers changements de l'éditeur de position",
+        "Avant de restaurer une sauvegarde, l'appli compare ce qu'elle contient avec ton téléphone",
+        "Une partie ne compte plus deux fois, et changer d'ouverture dès tes deux premiers coups n'est plus un oubli"
+      ],
+      "en": [
+        "A search in the endgames, by name, theme or in the lessons, and the endgames you missed to replay at the end of a session",
+        "\"Undo\" after a deletion in the endgames, and for the last changes of the position editor",
+        "Before restoring a backup, the app compares what it holds with your phone",
+        "A game no longer counts twice, and picking another opening in your first two moves is no longer a forgotten move"
+      ],
+      "es": [
+        "Un buscador de finales, por nombre, por tema o en las lecciones, y los finales fallados para repetir al acabar la sesión",
+        "«Deshacer» tras borrar algo en los finales, y para los últimos cambios del editor de posición",
+        "Antes de restaurar una copia de seguridad, la app compara lo que contiene con tu teléfono",
+        "Una partida ya no cuenta dos veces, y elegir otra apertura en tus dos primeras jugadas ya no es un olvido"
+      ],
+      "pt-br": [
+        "Uma busca nos finais, por nome, por tema ou nas lições, e os finais errados para repetir no fim da sessão",
+        "\"Desfazer\" depois de apagar algo nos finais, e para as últimas mudanças do editor de posição",
+        "Antes de restaurar um backup, o app compara o que ele contém com o seu celular",
+        "Uma partida não conta mais duas vezes, e escolher outra abertura nos seus dois primeiros lances não é mais um esquecimento"
+      ]
+    }
+  },
+  {
     "version": "1.1.2",
     "date": "2026-12-19",
     "notes": {

@@ -1,9 +1,9 @@
 ---
 title: "Sobre o Caïssio"
-updated: "2026-12-05"
+updated: "2026-12-23"
 ---
 
-O Caïssio é um app Android gratuito que treina seus repertórios de aberturas de xadrez com repetição espaçada e faz você trabalhar a partir das suas próprias partidas.
+O Caïssio é um app Android gratuito para treinar xadrez: seus repertórios de aberturas e os finais clássicos, revisados com repetição espaçada, e suas próprias partidas, analisadas para mostrar o que treinar.
 
 ::author-section
 ## Quem faz o Caïssio
@@ -18,6 +18,8 @@ Criei o Caïssio primeiro para mim. Queria montar meus próprios repertórios e 
 
 - **Repetição espaçada FSRS-6**: todo dia, o algoritmo encontra os lances que você está prestes a esquecer. O Caïssio os agrupa no menor número possível de variantes, que você repete inteiras, como numa partida.
 - **Suas partidas**: sincronize suas partidas do lichess e do Chess.com, ou digite-as. O Caïssio mostra onde você desvia da sua preparação, analisa suas partidas às cegas primeiro e depois com o motor, e classifica seus erros por tema.
+- **Finais**: 64 finais clássicos, cada um com sua lição, que você depois joga contra a melhor defesa e revisa como suas aberturas.
+- **Ferramentas**: um explorador de aberturas, um editor de posição e um scanner que lê a foto de um diagrama impresso ou uma captura de tela.
 - **Offline**: o treino e o Stockfish funcionam sem internet.
 - **Sem conta**: nada de cadastro, anúncios ou rastreadores. Seus repertórios e partidas ficam no seu celular; nenhum dado é enviado ao editor.
 - **Software livre**: o Caïssio é distribuído sob a licença GNU GPL v3, e o código-fonte está disponível sob pedido.

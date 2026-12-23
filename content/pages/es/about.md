@@ -1,9 +1,9 @@
 ---
 title: "Acerca de Caïssio"
-updated: "2026-12-05"
+updated: "2026-12-23"
 ---
 
-Caïssio es una app Android gratuita que entrena tus repertorios de aperturas de ajedrez con repetición espaciada y te hace trabajar a partir de tus propias partidas.
+Caïssio es una app Android gratuita para entrenar ajedrez: tus repertorios de aperturas y los finales clásicos, repasados con repetición espaciada, y tus propias partidas, analizadas para saber qué trabajar.
 
 ::author-section
 ## Quién hace Caïssio
@@ -18,6 +18,8 @@ Primero hice Caïssio para mí. Quería construir mis propios repertorios y enco
 
 - **Repetición espaciada FSRS-6**: cada día, el algoritmo detecta las jugadas que estás a punto de olvidar. Caïssio las agrupa en el menor número posible de variantes, que repites enteras, como en una partida.
 - **Tus partidas**: sincroniza tus partidas de lichess y Chess.com, o introdúcelas a mano. Caïssio detecta dónde te desvías de tu preparación, analiza tus partidas a ciegas primero y luego con el motor, y clasifica tus errores por tema.
+- **Finales**: 64 finales clásicos, cada uno con su lección, que luego juegas contra la mejor defensa y repasas como tus aperturas.
+- **Herramientas**: un explorador de aperturas, un editor de posición y un escáner que lee la foto de un diagrama impreso o una captura de pantalla.
 - **Sin conexión**: el entrenamiento y Stockfish funcionan sin internet.
 - **Sin cuenta**: nada que registrar, sin anuncios ni rastreadores. Tus repertorios y tus partidas se quedan en tu teléfono; no se envía ningún dato al editor.
 - **Software libre**: Caïssio se distribuye bajo licencia GNU GPL v3 y su código fuente está disponible a petición.

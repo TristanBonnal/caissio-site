@@ -1,7 +1,7 @@
 {
   "meta": {
-    "homeTitle": "Schacheröffnungen lernen mit Spaced Repetition",
-    "homeDescription": "Schluss mit dem Blackout im 9. Zug: Lerne dein Eröffnungsrepertoire mit FSRS, ganze Varianten, Stockfish offline, PGN-Import. Gratis für Android.",
+    "homeTitle": "Schacheröffnungen, Endspiele & Partieanalyse",
+    "homeDescription": "Lerne deine Schacheröffnungen und die wichtigsten Endspiele, analysiere deine Partien mit Stockfish, scanne ein Diagramm. Gratis für Android, auch offline.",
     "privacyTitle": "Datenschutzerklärung",
     "privacyDescription": "Caïssio verlangt kein Konto, schickt dem Herausgeber keine Daten und hat weder Werbung noch Tracker. Was auf deinem Handy bleibt und was es nie verlässt.",
     "legalTitle": "Impressum",
@@ -17,7 +17,7 @@
     "feedbackThanksDescription": "Deine Nachricht ist beim Autor von Caïssio angekommen.",
     "aboutTitle": "Über Caïssio und seinen Autor",
     "aboutDescription": "Wer Caïssio macht, warum, und wie die App funktioniert: FSRS-6, offline, ohne Konto, keine Daten an den Herausgeber, Lizenz GNU GPL v3.",
-    "organizationDescription": "Caïssio ist eine kostenlose Android-App, mit der du deine Schacheröffnungen per Spaced Repetition lernst.",
+    "organizationDescription": "Caïssio ist eine kostenlose Android-App, mit der du Schacheröffnungen und Endspiele per Spaced Repetition lernst und deine Partien analysierst.",
     "openingsTitle": "Schacheröffnungen: 12 Repertoires erklärt",
     "openingsDescription": "Caro-Kann, Londoner System, Italienisch und neun weitere: die Abspiele, die Pläne und die typischen Fehler, mit einem fertigen Repertoire zum Trainieren.",
     "toolsTitle": "Kostenlose Schach-Tools: Eröffnung, Training, Elo",
@@ -49,15 +49,15 @@
     "appLanguages": "Die App gibt es auf Englisch, Französisch, Spanisch und Portugiesisch."
   },
   "hero": {
-    "eyebrow": "Eröffnungstrainer für Schach",
-    "title": "Lerne deine Schach\u00ADeröffnungen und hab sie am Brett parat",
-    "subtitle": "Dein Gegner läuft in deine Vorbereitung, und im 9. Zug ist alles weg. Caïssio lässt dich ganze Varianten nachspielen, kurz bevor sie dir entgleiten, mit Spaced Repetition nach FSRS.",
+    "eyebrow": "Schachtrainer für Android",
+    "title": "Lerne deine Schach­eröffnungen und Endspiele, und versteh deine Partien",
+    "subtitle": "Im 9. Zug ist alles weg. Im Endspiel entgleitet dir der Gewinn. Caïssio lässt dich ganze Varianten und Endspiele nachspielen, kurz bevor du sie vergisst.",
     "perks": "Gratis · Ohne Konto · Ohne Werbung · Offline",
-    "phoneAlt": "Trainingsbildschirm von Caïssio: 11 Varianten zu lernen, 53 zu wiederholen, schwierige Varianten und schwierige Züge",
+    "phoneAlt": "Trainingsbildschirm von Caïssio: 7 Varianten zu wiederholen, 12 Tage in Folge, schwierige Varianten und schwierige Züge",
     "floatMemory": "Gedächtnis",
     "floatMemoryValue": "90 %",
     "floatStreak": "Tage in Folge",
-    "floatStreakValue": "11"
+    "floatStreakValue": "12"
   },
   "trust": {
     "label": "Caïssio auf einen Blick",
@@ -71,12 +71,12 @@
         "label": "fertige Repertoires zum Loslegen"
       },
       {
-        "value": "Stockfish",
-        "label": "eingebaut, auch offline"
+        "value": "64",
+        "label": "klassische Endspiele, jedes mit seiner Lektion"
       },
       {
-        "value": "4",
-        "label": "App-Sprachen: Englisch, Französisch, Spanisch, Portugiesisch"
+        "value": "Stockfish",
+        "label": "eingebaut, auch offline"
       },
       {
         "value": "0",
@@ -85,8 +85,8 @@
     ]
   },
   "features": {
-    "title": "Von der Vorbereitung ans Brett",
-    "subtitle": "Importiere deine Abspiele, lerne sie, wiederhole sie. Wenn dein Gegner hineinläuft, spielst du deine Buchzüge, ohne Zeit auf der Uhr zu verbrennen.",
+    "title": "Von der Eröffnung bis zum Endspiel",
+    "subtitle": "Du lernst deine Abspiele, übst deine Endspiele und spielst. Danach zeigen dir deine Partien, was du dir noch einmal ansehen solltest.",
     "proTag": "Pro",
     "items": {
       "training": {
@@ -120,7 +120,7 @@
           "Ein Schlüsselzug markiert, wo das Training beginnt: kein Aufsagen von 1.e4 e5 2.Sf3",
           "Hilfe nach Wunsch: Die Notiz eines Zugs erscheint in den ersten 4 Tagen, bevor du ihn spielst"
         ],
-        "alt": "Lernbildschirm: ein Brett mit einem Pfeil, der den zu spielenden Zug zeigt",
+        "alt": "Trainingssitzung: das Brett, der gefundene Zug als richtig markiert und der nächste, den du aus dem Kopf finden musst",
         "guide": "Du baust ein Repertoire von null auf? Unser Leitfaden „{guide}“ zeigt die Methode: wenige Abspiele, ganze Varianten, Wiederholung im richtigen Moment.",
         "guideLink": "Eine Schacheröffnung lernen"
       },
@@ -158,19 +158,9 @@
           "Wiederholt mit Spaced Repetition, wie deine Eröffnungen",
           "4 Grundendspiele kostenlos, die anderen 60 mit Pro"
         ],
-        "alt": "Lektion zur Lucena-Stellung: das Brett mit seinen Pfeilen und dem Text des ersten Schritts"
-      },
-      "explorer": {
-        "kicker": "Erkunden",
-        "title": "Deine ganze Theorie in einem Baum",
-        "text": "Dein Damengambit und deine Englische Eröffnung treffen sich per Zugumstellung? Der Baum führt sie zusammen. Prüfe deine Züge mit dem lichess-Explorer, der Meisterdatenbank und deinen eigenen Partien.",
-        "bullets": [
-          "Stellungseditor (in der App „Position editor“): Figuren setzen oder ein Brett aus einem Bild einlesen",
-          "Stockfish eingebaut und offline: Bewertung und beste Abspiele",
-          "Repertoire-Check durch Stockfish und die lichess-Statistik",
-          "Aus jeder Stellung gegen Stockfish weiterspielen"
-        ],
-        "alt": "Repertoire-Baum eines Caro-Kann mit seinen Kapiteln und Varianten"
+        "alt": "Lektion zur Lucena-Stellung: das Brett mit seinen Pfeilen und dem Text des ersten Schritts",
+        "guide": "Womit anfangen? Unser Leitfaden „{guide}“ bringt sie in eine Reihenfolge.",
+        "guideLink": "Schach-Endspiele lernen"
       },
       "games": {
         "kicker": "Deine Partien",
@@ -179,10 +169,45 @@
         "bullets": [
           "Synchronisierte Partien von lichess und chess.com oder Brettpartien, Zug für Zug eingegeben, aus einer PGN oder per Link",
           "Blindanalyse, dann mit Stockfish, Partie für Partie oder nach Turnier",
-          "In Partien vergessene Züge, zum erneuten Training",
-          "Fehler nach Motiv sortiert (hängende Figur, Gabel, Turmendspiel…) und Training dieser Stellungen"
+          "Bewertung, Genauigkeit und Fehler nach Partiephase",
+          "In Partien vergessene Züge, zum erneuten Training"
         ],
-        "alt": "Partieanalyse: Bewertung, Genauigkeit und Fehler nach Partiephase"
+        "alt": "Partieanalyse: Bewertung, Genauigkeit und Fehler nach Partiephase",
+        "guide": "Erst blind, dann die Engine: Unser Leitfaden „{guide}“ erklärt, warum.",
+        "guideLink": "Schachpartien analysieren"
+      },
+      "errors": {
+        "kicker": "Deine Fehler",
+        "title": "Deine Schwächen, mit Namen und Preis",
+        "text": "Schon wieder ein Turm eingestellt, mitten im Endspiel? Nach der Analyse benennst du den Fehler. Partie für Partie zeigt Caïssio, welche dich am meisten Punkte kosten, und lässt dich diese Stellungen nachspielen.",
+        "bullets": [
+          "30 Fehlerarten in 4 Themen (hängende Figur, Gabel, geschwächte Königsstellung, Turmendspiel…), dazu deine eigenen",
+          "Verlorene Punkte nach Thema, nach Partieabschnitt und nach Bedenkzeit",
+          "Die Stellungen direkt vor deinen Fehlern, um einen besseren Zug zu finden"
+        ],
+        "alt": "Fehlerübersicht: 57 Fehler nach Art, vom verpassten Gratisschlag bis zur Gabel, mit den verlorenen Punkten"
+      },
+      "tools": {
+        "kicker": "Werkzeuge",
+        "title": "Vom Buch aufs Brett, mit einem Foto",
+        "text": "Ein Diagramm im Endspielbuch lässt dich nicht los? Mach ein Foto davon. Caïssio liest die Stellung ein, du korrigierst sie bei Bedarf, und Stockfish antwortet.",
+        "bullets": [
+          "Stellungsscanner: das Foto eines gedruckten Diagramms oder ein Screenshot, auf deinem Handy gelesen",
+          "Stellungseditor (in der App „Position editor“): Figuren setzen oder eine FEN oder PGN einfügen",
+          "Spiel weiter gegen Stockfish, von 1350 Elo bis zur vollen Stärke, oder gegen die Züge, die lichess-Spieler wählen"
+        ],
+        "alt": "Stellungseditor: ein Brett, die Figuren zum Setzen und die Schaltflächen „Take a photo“ und „From an image“"
+      },
+      "explorer": {
+        "kicker": "Erkunden",
+        "title": "Deine ganze Theorie in einem Baum",
+        "text": "Dein Damengambit und deine Englische Eröffnung treffen sich per Zugumstellung? Der Baum führt sie zusammen. Prüfe deine Züge mit dem lichess-Explorer, der Meisterdatenbank und deinen eigenen Partien.",
+        "bullets": [
+          "Eröffnungsexplorer: Partien von lichess, Meisterpartien und deine eigenen",
+          "Stockfish eingebaut und offline: Bewertung und beste Abspiele",
+          "Repertoire-Check durch Stockfish und die lichess-Statistik"
+        ],
+        "alt": "Repertoire-Baum eines Caro-Kann mit seinen Kapiteln und Varianten"
       },
       "stats": {
         "kicker": "Statistik",
@@ -229,7 +254,7 @@
   },
   "pricing": {
     "title": "Das tägliche Training bleibt gratis",
-    "subtitle": "Caïssio Pro hebt die Tageslimits auf und öffnet die erweiterten Modi und Statistiken: schwierige Züge, Turniervorbereitung, die Übersicht deiner Fehler.",
+    "subtitle": "Caïssio Pro hebt die Tageslimits auf und öffnet 60 weitere Endspiele sowie die erweiterten Modi und Statistiken: schwierige Züge, Turniervorbereitung, die Übersicht deiner Fehler.",
     "feature": "Funktion",
     "free": "Gratis",
     "pro": "Pro",
@@ -249,6 +274,9 @@
       },
       "explorer": {
         "label": "Explorer und Stockfish offline"
+      },
+      "scanner": {
+        "label": "Stellungsscanner und Stellungseditor"
       },
       "games": {
         "label": "Partien synchronisieren und analysieren"
@@ -312,8 +340,12 @@
     "title": "Häufige Fragen",
     "items": [
       {
+        "q": "Was kann ich mit Caïssio trainieren?",
+        "a": "Deine Eröffnungen, mit einem Repertoire, das du aus dem Kopf nachspielst. Deine Endspiele, mit 64 Klassikern: erst eine Lektion, dann die Stellung gegen die beste Verteidigung. Und deine eigenen Partien, erst blind analysiert, dann mit Stockfish. Dazu kommen ein Eröffnungsexplorer, ein Stellungseditor und ein Diagrammscanner."
+      },
+      {
         "q": "Ist Caïssio kostenlos?",
-        "a": "Ja. Ein Repertoire aufbauen, es lernen und täglich wiederholen ist gratis, bis zu 100 gelernte und 100 wiederholte Züge pro Tag, ohne Werbung. Caïssio Pro hebt diese Limits auf und bringt erweiterte Modi und Statistiken."
+        "a": "Ja. Ein Repertoire aufbauen, es lernen und täglich wiederholen ist gratis, bis zu 100 gelernte und 100 wiederholte Züge pro Tag, ohne Werbung. Auch die Partieanalyse, der Explorer, der Scanner und 4 Endspiele kosten nichts. Caïssio Pro hebt diese Limits auf, öffnet die anderen 60 Endspiele und bringt erweiterte Modi und Statistiken."
       },
       {
         "q": "Was kostet Caïssio Pro?",
@@ -325,7 +357,7 @@
       },
       {
         "q": "Funktioniert die App offline?",
-        "a": "Ja. Training, der Baum deiner Eröffnungen und Stockfish funktionieren offline, im Zug genauso wie im Turniersaal. Nur der lichess-Explorer, der Studienimport und die Partiesynchronisierung brauchen Internet."
+        "a": "Ja. Training, Endspiele, der Baum deiner Eröffnungen und Stockfish funktionieren offline, im Zug genauso wie im Turniersaal. Nur der lichess-Explorer, der Studienimport und die Partiesynchronisierung brauchen Internet."
       },
       {
         "q": "Gibt es eine Version für iOS oder das Web?",
@@ -338,6 +370,10 @@
       {
         "q": "Kann ich mein bestehendes Repertoire importieren?",
         "a": "Ja: Füge eine PGN ein, öffne eine Datei oder importiere eine lichess-Studie, die du später aus der Quelle aktualisieren kannst. Ein PGN-Export ist auch dabei."
+      },
+      {
+        "q": "Kann ich eine Schachstellung scannen?",
+        "a": "Ja, und das gratis. Fotografiere ein Diagramm aus einem Buch oder wähle einen Screenshot: Die Stellung öffnet sich im Editor, wo du sie korrigieren und analysieren kannst. Das Bild wird auf deinem Handy gelesen und nirgendwohin geschickt. Das Lesemodul wird beim ersten Scan einmal heruntergeladen. Fotos eines echten Bretts liest es nicht."
       },
       {
         "q": "Zählen meine Partien für meine Wiederholungen?",
@@ -354,7 +390,7 @@
     "text": "Installiere Caïssio, wähle ein fertiges Repertoire oder importiere dein eigenes: Deine erste Sitzung dauert zwei Minuten."
   },
   "footer": {
-    "tagline": "Deine Schacheröffnungen, gelernt für immer.",
+    "tagline": "Deine Schacheröffnungen und Endspiele, gelernt für immer.",
     "notAffiliated": "Caïssio ist nicht mit lichess.org oder Chess.com verbunden.",
     "privacy": "Datenschutz",
     "legal": "Impressum",

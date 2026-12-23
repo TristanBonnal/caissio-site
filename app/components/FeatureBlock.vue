@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { Feature } from '~/utils/siteContent'
+import { isGuidedFeature } from '~/utils/siteContent'
 
 const props = defineProps<{
   feature: Feature
@@ -35,7 +36,7 @@ const alt = computed(() => (te(`${key.value}.alt`) ? t(`${key.value}.alt`) : '')
           </span>
         </li>
       </ul>
-      <OpeningGuideSentence v-if="feature.id === 'learning'" />
+      <GuideSentence v-if="isGuidedFeature(feature.id)" :feature-id="feature.id" />
     </div>
 
     <div v-reveal="120" class="feature-visual relative" :class="{ 'md:order-1': reversed }">

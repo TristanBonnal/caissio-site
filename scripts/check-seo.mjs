@@ -105,7 +105,8 @@ export function pageFaults(url, head, html) {
   const below = pathBelowPrefix(path)
   if (below === '/') {
     const phrase = homePhrases[pathLocale(path)]
-    const index = normalizeApostrophes(head.title).indexOf(phrase)
+    // Search engines ignore case, and the phrase may open the title.
+    const index = normalizeApostrophes(head.title).toLowerCase().indexOf(phrase.toLowerCase())
     if (index < 0 || index + phrase.length > HOME_PHRASE_WITHIN) {
       faults.push(`home title lacks "${phrase}" within its first ${HOME_PHRASE_WITHIN} characters`)
     }

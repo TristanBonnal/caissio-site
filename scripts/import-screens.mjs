@@ -25,10 +25,9 @@ const shots = {
   stats: 'stats',
   game: 'game',
   endgame: 'endgame',
+  weak: 'errors',
+  editor: 'editor',
 }
-
-// The themes: the fan of the store's last screenshot, below its caption.
-const themesFan = { left: 0, top: 360, width: 1080, height: 940 }
 
 for (const [language, locale] of Object.entries(locales)) {
   const target = `${outputDir}/${locale}`
@@ -41,15 +40,7 @@ for (const [language, locale] of Object.entries(locales)) {
     await sharp(await composePhoneScreen(await readFile(`${source}/${screen}.png`), { fontFile })).toFile(`${target}/${name}.png`)
     console.log(`${source}/${screen}.png → ${target}/${name}.png`)
   }
-  const store = await readdir(`${appRepo}/docs/store`)
-  const last = store
-    .map(file => file.match(new RegExp(`^${language}-(\\d+)\\.png$`)))
-    .filter(Boolean)
-    .map(match => Number(match[1]))
-    .sort((a, b) => b - a)[0]
-  if (last) {
-    const fan = `${appRepo}/docs/store/${language}-${last}.png`
-    await sharp(fan).extract(themesFan).png({ compressionLevel: 9 }).toFile(`${target}/themes.png`)
-    console.log(`${fan} → ${target}/themes.png`)
-  }
+  const fan = `${appRepo}/docs/store/themes-${language}.png`
+  await sharp(fan).png({ compressionLevel: 9 }).toFile(`${target}/themes.png`)
+  console.log(`${fan} → ${target}/themes.png`)
 }

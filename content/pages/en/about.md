@@ -1,9 +1,9 @@
 ---
 title: "About Caïssio"
-updated: "2026-12-05"
+updated: "2026-12-23"
 ---
 
-Caïssio is a free Android app that trains your chess opening repertoires with spaced repetition and puts your own games to work.
+Caïssio is a free Android app for chess training: your opening repertoires and the classic endgames, reviewed with spaced repetition, and your own games, analysed to show you what to work on.
 
 ::author-section
 ## Who makes Caïssio
@@ -18,6 +18,8 @@ I wrote Caïssio for myself first. I wanted to build my own repertoires and find
 
 - **FSRS-6 spaced repetition**: every day, the algorithm finds the moves you are about to forget. Caïssio groups them into as few variations as possible, and you replay them whole, as in a game.
 - **Your games**: sync your lichess and Chess.com games, or enter them by hand. Caïssio spots where you leave your prep, analyses your games blind first and then with the engine, and sorts your mistakes by theme.
+- **Endgames**: 64 classic endgames, each with its lesson, which you then play against the best defence and review like your openings.
+- **Tools**: an opening explorer, a position editor and a scanner that reads a photo of a printed diagram or a screenshot.
 - **Offline**: training and Stockfish work without a connection.
 - **No account**: nothing to sign up for, no ads, no trackers. Your repertoires and games stay on your phone; no data is sent to the publisher.
 - **Free software**: Caïssio is released under the GNU GPL v3 license, and its source code is available on request.

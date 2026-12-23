@@ -14,7 +14,7 @@ The home page SHALL show, in this order: header, hero, a short trust strip, the 
 - **THEN** they meet the hero, trust strip, features, comparison and plans, FAQ, final call to action and footer in that order
 
 ### Requirement: Hero
-The hero SHALL show one `h1` stating the benefit (French: "Apprenez vos ouvertures d'échecs et ne les oubliez plus", or the localized equivalent), a subtitle of at most 160 characters naming spaced repetition and whole variations, the Google Play badge, the line "Free · No account · No ads · Offline" localized, and a phone showing the app's training screen.
+The hero SHALL show one `h1` stating the benefit and naming the app's three uses, openings, endgames and the user's own games (French: "Apprenez vos ouvertures d'échecs, vos finales, et comprenez vos parties", or the localized equivalent), a subtitle of at most 160 characters naming whole variations, endgames and their return right before they are forgotten, the Google Play badge, the line "Free · No account · No ads · Offline" localized, and a phone showing the app's training screen.
 
 #### Scenario: Above the fold on a phone
 - **GIVEN** a 375 × 667 px viewport
@@ -55,7 +55,7 @@ A Google Play download button SHALL be reachable without scrolling at every scro
 - **THEN** the download button is visible in the header or the floating bar
 
 ### Requirement: Trust strip
-The trust strip SHALL state facts only, each checked against the app repo: FSRS-6 scheduling, 12 ready-made repertoires, offline Stockfish, 4 languages, and no account and no tracker in the app, worded so that the "no tracker" fact clearly concerns the app. It SHALL NOT show ratings, download counts or reviews until real ones exist.
+The trust strip SHALL state facts only, each checked against the app repo: FSRS-6 scheduling, 12 ready-made repertoires, 64 classic endgames, offline Stockfish, and no account and no tracker in the app, worded so that the "no tracker" fact clearly concerns the app. It SHALL NOT show ratings, download counts or reviews until real ones exist.
 
 #### Scenario: No invented social proof
 - **WHEN** the trust strip renders
@@ -66,7 +66,7 @@ The trust strip SHALL state facts only, each checked against the app repo: FSRS-
 - **THEN** its "0" fact reads as the app having no account, ads or tracker
 
 ### Requirement: Feature sections
-The page SHALL present these features, each with a benefit title, at most 3 short sentences or 4 bullets, and a real app screenshot where one exists (an icon card otherwise, never a fake screen): FSRS training on whole variations; synced games counting as reviews; learning by demo then from memory; repertoire and PGN/lichess import; 12 ready-made repertoires; endgames; explorer and offline Stockfish; game sync and error training; memory stats; 16 themes; offline and private.
+The page SHALL present these features, each with a benefit title and at most 3 short sentences or 4 bullets: FSRS training on whole variations; synced games counting as reviews; learning by demo then from memory; repertoire and PGN/lichess import; 12 ready-made repertoires; endgames; game sync and analysis; errors by theme and their training; tools (position scanner, position editor, playing on); explorer and offline Stockfish; memory stats; 16 themes; offline and private.
 
 #### Scenario: Screenshot language
 - **GIVEN** a feature has a screenshot captured in the page language
@@ -87,7 +87,7 @@ The page SHALL present these features, each with a benefit title, at most 3 shor
 - **THEN** it says 16 themes, 9 soft and 7 frosted glass (the app's own group names), each light or dark
 
 ### Requirement: Free and Pro comparison
-The page SHALL show a comparison of Free and Pro whose lines match the app's rules: free daily review and learning (100 moves learnt and 100 reviewed per day), repertoires, imports, explorer, learning stats, game analysis, synced games counting as reviews, all boards and pieces, 4 themes; Pro lifts the daily limits and adds game stats, moves forgotten in games, preparation, analyses' summary, hard variations and moves, repertoire audit, play against Stockfish and 12 more themes.
+The page SHALL show a comparison of Free and Pro whose lines match the app's rules: free daily review and learning (100 moves of each a day), repertoires, imports, explorer, position scanner and editor, learning stats, game analysis, synced games counting as reviews, all boards and pieces, 4 themes; Pro lifts these limits and adds game stats, moves forgotten in games, preparation, analyses' summary, hard variations and moves, repertoire audit, play against Stockfish and 12 more themes.
 
 #### Scenario: Daily training stays free
 - **WHEN** a visitor reads the comparison
@@ -109,7 +109,7 @@ The plans block SHALL show three plans: yearly at €19.99 with a 7-day free tri
 - **THEN** prices read "€19.99", and on `/` they read "19,99 €"
 
 ### Requirement: FAQ
-The page SHALL answer at least: is it free, what Pro adds and costs, is my data private, does it work offline, is there an iOS or web version (Android only for now), how lichess and chess.com are used, can I import my PGN, do my games count for my reviews, which languages. Each answer SHALL be collapsible and readable without JavaScript.
+The page SHALL answer at least: what can be trained, is it free, what Pro adds and costs, is my data private, does it work offline, is there an iOS or web version (Android only for now), how lichess and chess.com are used, can I import my PGN, do my games count for my reviews, can a position be scanned, which languages. Each answer SHALL be collapsible and readable without JavaScript.
 
 #### Scenario: JavaScript disabled
 - **GIVEN** JavaScript is disabled
@@ -245,11 +245,11 @@ Besides its links, the footer SHALL list every tool page by its name in the page
 - **THEN** the tools list sits below the main links and the page does not scroll sideways
 
 ### Requirement: Endgames feature
-The endgames section SHALL come right after the ready-made repertoires and before the explorer, say 64 classic endings in 9 themes, each a lesson then played against the best defence judged by the tablebase and reviewed with spaced repetition, and show the app's screen of the Lucena lesson; its Pro bullet SHALL be the one saying that the 4 basic endgames are free and the 60 others Pro.
+The endgames section SHALL come right after the ready-made repertoires and before the game analysis, say 64 classic endings in 9 themes, each a lesson then played against the best defence judged by the tablebase and reviewed with spaced repetition, and show the app's screen of the Lucena lesson; its Pro bullet SHALL be the one saying that the 4 basic endgames are free and the 60 others Pro.
 
 #### Scenario: Endgames after the ready-made repertoires
 - **WHEN** a visitor scrolls the features of `/en/`
-- **THEN** the endgames section comes right after the ready-made repertoires and before the explorer
+- **THEN** the endgames section comes right after the ready-made repertoires and before the game analysis
 - **AND** it shows the app's screen of the Lucena lesson, with an alternative text describing it
 
 #### Scenario: Free endgames stated
@@ -267,3 +267,32 @@ The Free/Pro comparison SHALL hold an endgames line, after the themes line and b
 #### Scenario: Endgames line
 - **WHEN** a visitor reads the comparison on `/en/`
 - **THEN** an endgames line reads "4 basic endgames" in the Free column and "All 64" in the Pro column
+
+### Requirement: Errors feature
+The errors section SHALL come right after the game analysis, say that the 30 kinds of errors in 4 themes and the user's own ones name the mistakes of analysed games, that the app shows the points they cost and has the positions before them replayed, and show the app's ranking of errors; the bullets on the figures and on the training SHALL carry the "Pro" tag, naming an error being free.
+
+#### Scenario: Pro bullets
+- **WHEN** a visitor reads the errors section of `/en/`
+- **THEN** the bullets on the points lost and on the positions to replay carry the "Pro" tag, and the one on the kinds of mistakes does not
+
+### Requirement: Tools feature
+The tools section SHALL come right after the errors, present the position scanner, the position editor and playing on from the position against Stockfish or the moves of lichess players, and show the app's position editor. It SHALL say that the scanner reads a printed diagram or a screenshot, never that it reads a real board. Only the bullet on playing on SHALL carry the "Pro" tag.
+
+#### Scenario: What the scanner reads
+- **WHEN** a visitor reads the tools section or the FAQ answer on scanning
+- **THEN** the scanner is said to read a photo of a printed diagram or a screenshot, on the phone
+- **AND** the FAQ answer says that it does not read photos of a real board
+
+### Requirement: Features lead to their guides
+The learning, endgames and game analysis sections SHALL each end with a sentence linking the site's guide on their subject in the page language.
+
+#### Scenario: Endgames guide
+- **WHEN** a visitor follows the link ending the endgames section of `/`
+- **THEN** they land on `/blog/finales-d-echecs-a-connaitre/`
+
+### Requirement: Real screens only
+Each feature section SHALL show a real app screenshot where one exists, and an icon card otherwise, never a fake screen.
+
+#### Scenario: Section without a screen
+- **WHEN** a feature has no screenshot of the app
+- **THEN** its section shows an icon card
